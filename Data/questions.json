@@ -141,8 +141,8 @@
       },
       {
         "Text": "Marmor",
-        "Correct": true,
-        "Comment": "1290 °C"
+        "Correct": false,
+        "Comment": "zersetzen sich; kein Schmelzen bei 1500 °C"
       },
       {
         "Text": "Messing",
@@ -161,8 +161,8 @@
       },
       {
         "Text": "Quarz",
-        "Correct": true,
-        "Comment": "1400 °C"
+        "Correct": false,
+        "Comment": "Schmelzpunkt ~1710 °C (>1500 °C)"
       },
       {
         "Text": "Stahl",
@@ -284,7 +284,7 @@
       {
         "Text": "Karawanken",
         "Correct": false,
-        "Comment": "Gebirge bis 2238m (Österreich/Kroatien)"
+        "Comment": "Gebirge an der Grenze Österreich/Slowenien"
       },
       {
         "Text": "Komoren",
@@ -359,8 +359,8 @@
       },
       {
         "Text": "Bambus",
-        "Correct": false,
-        "Comment": "800 g/dm³"
+        "Correct": true,
+        "Comment": "je nach Art ca. 300–600 g/dm³ (< Rotbuche)"
       },
       {
         "Text": "Birke",
@@ -404,8 +404,8 @@
       },
       {
         "Text": "Mahagoni",
-        "Correct": false,
-        "Comment": "700 g/dm³"
+        "Correct": true,
+        "Comment": "typisch ~500–600 g/dm³"
       },
       {
         "Text": "Pappel",
@@ -521,8 +521,8 @@
     "Answers": [
       {
         "Text": "Apfel",
-        "Correct": false,
-        "Comment": null
+        "Correct": true,
+        "Comment": "Malus domestica stammt aus Zentralasien"
       },
       {
         "Text": "Erdbeere",
@@ -592,7 +592,7 @@
       {
         "Text": "Wein",
         "Correct": true,
-        "Comment": "Nordeuropa"
+        "Comment": "Kulturrebe aus dem Vorderen Orient"
       },
       {
         "Text": "Weizen",
@@ -738,8 +738,8 @@
       },
       {
         "Text": "Monte Rosa",
-        "Correct": true,
-        "Comment": "Schweiz / Italien 4.634 m"
+        "Correct": false,
+        "Comment": "4634 m – höher als das Matterhorn"
       },
       {
         "Text": "Mount Everest",
@@ -1396,8 +1396,8 @@
       },
       {
         "Text": "Haschimiden",
-        "Correct": true,
-        "Comment": "Jordanien"
+        "Correct": false,
+        "Comment": "Herrscherdynastie, keine Volksgruppe"
       },
       {
         "Text": "Inka",
@@ -1836,8 +1836,8 @@
       },
       {
         "Text": "Ill",
-        "Correct": false,
-        "Comment": "Österreich"
+        "Correct": true,
+        "Comment": "Fluss im Saarland (Deutschland)"
       },
       {
         "Text": "Iller",
@@ -2328,82 +2328,82 @@
       {
         "Text": "Amazonas",
         "Correct": true,
-        "Comment": "6.518 km"
+        "Comment": "ca. 6400 km"
       },
       {
         "Text": "Dnjepr",
         "Correct": false,
-        "Comment": "2.200 km"
+        "Comment": "ca. 2200 km"
       },
       {
         "Text": "Don",
         "Correct": false,
-        "Comment": "1.870 km"
+        "Comment": "ca. 1870 km"
       },
       {
         "Text": "Donau",
         "Correct": false,
-        "Comment": "647 km"
+        "Comment": "ca. 2850 km (< Yukon)"
       },
       {
         "Text": "Elbe",
         "Correct": false,
-        "Comment": "700 km"
+        "Comment": "ca. 1094 km"
       },
       {
         "Text": "Hwangho",
         "Correct": true,
-        "Comment": "4.845 km"
+        "Comment": "ca. 5464 km"
       },
       {
         "Text": "Indus",
-        "Correct": true,
-        "Comment": "3.200 km"
+        "Correct": false,
+        "Comment": "ca. 3180 km (knapp kürzer als der Yukon)"
       },
       {
         "Text": "Jangtsekiang",
         "Correct": true,
-        "Comment": "6.000 km"
+        "Comment": "ca. 6300 km"
       },
       {
         "Text": "Kongo",
         "Correct": true,
-        "Comment": "4.374 km"
+        "Comment": "ca. 4370 km"
       },
       {
         "Text": "Mekong",
         "Correct": true,
-        "Comment": "4.500 km"
+        "Comment": "ca. 4350 km"
       },
       {
         "Text": "Nil",
         "Correct": true,
-        "Comment": "6.671 km"
+        "Comment": "ca. 6650 km"
       },
       {
         "Text": "Oder",
         "Correct": false,
-        "Comment": "750 km"
+        "Comment": "ca. 854 km"
       },
       {
         "Text": "Orinoko",
         "Correct": false,
-        "Comment": "2.140 km"
+        "Comment": "ca. 2140 km"
       },
       {
         "Text": "Rhein",
         "Correct": false,
-        "Comment": "1.320 km"
+        "Comment": "ca. 1230 km"
       },
       {
         "Text": "Rio Grande",
         "Correct": false,
-        "Comment": "3.034 km"
+        "Comment": "ca. 3030 km"
       },
       {
         "Text": "Wolga",
         "Correct": true,
-        "Comment": "3.530 km"
+        "Comment": "ca. 3530 km"
       }
     ]
   },
@@ -2499,8 +2499,8 @@
     "Answers": [
       {
         "Text": "Bergahorn",
-        "Correct": false,
-        "Comment": "25 m"
+        "Correct": true,
+        "Comment": "wird häufig 30–35 m hoch"
       },
       {
         "Text": "Birke",
@@ -2549,8 +2549,8 @@
       },
       {
         "Text": "Schwarzerle",
-        "Correct": false,
-        "Comment": "25 m"
+        "Correct": true,
+        "Comment": "erreicht bis ca. 30 m"
       },
       {
         "Text": "Schwarzpappel",
@@ -2559,8 +2559,8 @@
       },
       {
         "Text": "Spitzahorn",
-        "Correct": false,
-        "Comment": "25 m"
+        "Correct": true,
+        "Comment": "kann 30 m erreichen"
       },
       {
         "Text": "Tanne",
@@ -2908,8 +2908,8 @@
       },
       {
         "Text": "Stockente",
-        "Correct": false,
-        "Comment": "50 g"
+        "Correct": true,
+        "Comment": "typisch etwa 55–65 g"
       },
       {
         "Text": "Uhu",
@@ -4011,8 +4011,8 @@
       },
       {
         "Text": "Navaronne",
-        "Correct": true,
-        "Comment": null
+        "Correct": false,
+        "Comment": "fiktiver Schauplatz (Roman/Film)"
       },
       {
         "Text": "Normandie",
@@ -5660,8 +5660,8 @@
       },
       {
         "Text": "Trampolin",
-        "Correct": false,
-        "Comment": null
+        "Correct": true,
+        "Comment": "seit 2000 olympisch (Turnen)"
       },
       {
         "Text": "Triathlon",
@@ -5711,8 +5711,8 @@
       },
       {
         "Text": "Mull of Kentyre",
-        "Correct": true,
-        "Comment": null
+        "Correct": false,
+        "Comment": "Wings-Song (Paul McCartney nach den Beatles)"
       },
       {
         "Text": "Ob la di, Ob la da",
@@ -6090,8 +6090,8 @@
       },
       {
         "Text": "143",
-        "Correct": true,
-        "Comment": null
+        "Correct": false,
+        "Comment": "11 × 13"
       },
       {
         "Text": "151",
@@ -7391,7 +7391,7 @@
       {
         "Text": "Wombat",
         "Correct": false,
-        "Comment": "Marder"
+        "Comment": "Beuteltier, keine Katze"
       }
     ]
   },
@@ -8806,7 +8806,7 @@
         "Comment": null
       },
       {
-        "Text": "Lomborghini",
+        "Text": "Lamborghini",
         "Correct": true,
         "Comment": null
       },
@@ -8964,8 +8964,8 @@
       },
       {
         "Text": "Dudelsack",
-        "Correct": false,
-        "Comment": "Rohrblattinstrument"
+        "Correct": true,
+        "Comment": "Sackpfeife, aerophones Blasinstrument"
       },
       {
         "Text": "Fagott",
@@ -9121,8 +9121,8 @@
     "Answers": [
       {
         "Text": "Adler",
-        "Correct": false,
-        "Comment": null
+        "Correct": true,
+        "Comment": "deutsche Marke; u. a. MB 250"
       },
       {
         "Text": "Africa Twin",
@@ -9192,7 +9192,7 @@
       {
         "Text": "Wasserbüffel",
         "Correct": true,
-        "Comment": "Yamaha RD 350"
+        "Comment": "Spitzname der Suzuki GT 750"
       },
       {
         "Text": "Wonder",
@@ -9312,9 +9312,9 @@
         "Comment": null
       },
       {
-        "Text": "Damon Hill",
+        "Text": "Phil Hill",
         "Correct": true,
-        "Comment": null
+        "Comment": "Formel-1-Weltmeister 1961"
       },
       {
         "Text": "Jacques Villeneuve",
@@ -9389,8 +9389,8 @@
       },
       {
         "Text": "Didi Thurau",
-        "Correct": true,
-        "Comment": null
+        "Correct": false,
+        "Comment": "führte 1977, gewann die Gesamtwertung aber nie"
       },
       {
         "Text": "Eddy Merckx",
@@ -10703,7 +10703,7 @@
         "Comment": null
       },
       {
-        "Text": "Johnny Logon",
+        "Text": "Johnny Logan",
         "Correct": true,
         "Comment": null
       },
@@ -10769,9 +10769,9 @@
         "Comment": null
       },
       {
-        "Text": "Der Auslands-korrespondent",
-        "Correct": false,
-        "Comment": null
+        "Text": "Der Auslandskorrespondent",
+        "Correct": true,
+        "Comment": "deutscher Titel von \"Foreign Correspondent\" (1940)"
       },
       {
         "Text": "Der dritte Mann",
@@ -11194,7 +11194,7 @@
         "Comment": null
       },
       {
-        "Text": "Charmonix",
+        "Text": "Chamonix",
         "Correct": true,
         "Comment": null
       },
@@ -14388,9 +14388,9 @@
         "Comment": "1939 (Perey)"
       },
       {
-        "Text": "Astat",
+        "Text": "Promethium",
         "Correct": true,
-        "Comment": "1940 (Corson/MacKenzie/Segrè)"
+        "Comment": "1945 (Marinsky, Glendenin, Coryell)"
       },
       {
         "Text": "Neptunium",
@@ -15107,9 +15107,9 @@
         "Comment": "1933; Röhm (DE)"
       },
       {
-        "Text": "Velcro? (Klettband Marke)",
+        "Text": "Velcro (Klettband)",
         "Correct": true,
-        "Comment": "Marke aus CH"
+        "Comment": "1941 von George de Mestral (Schweiz)"
       },
       {
         "Text": "Kaffeefilter",
