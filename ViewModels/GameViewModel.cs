@@ -212,13 +212,7 @@ namespace RiskierWas.ViewModels
 
             StopDecayTimer();
 
-            // Punkte „banking“
-            if (CurrentTeam.PendingScore > 0)
-            {
-                CurrentTeam.Score += CurrentTeam.PendingScore;
-                CurrentTeam.PendingScore = 0;
-                OnPropertyChanged(nameof(CurrentRoundPoints));
-            }
+            BankCurrentTeamScore();
 
             // Zum nächsten Team wechseln
             _main.CurrentTeamIndex = (_main.CurrentTeamIndex + 1) % _main.Teams.Count;
@@ -242,6 +236,8 @@ namespace RiskierWas.ViewModels
         {
             StopDecayTimer();
 
+            BankCurrentTeamScore();
+
             var selected = _main.Questions.Where(q => q.Selected).ToList();
             if (selected.Count == 0)
             {
@@ -261,10 +257,19 @@ namespace RiskierWas.ViewModels
             // Neue Frage -> Einsatz zurücksetzen
             _baseNextPoints = 50;
             NextPoints = _baseNextPoints;
-            CurrentTeam.PendingScore = 0;
             OnPropertyChanged(nameof(CurrentRoundPoints));
             OnPropertyChanged(nameof(InfoLine));
             StartDecayTimer();
+        }
+
+        private void BankCurrentTeamScore()
+        {
+            if (CurrentTeam.PendingScore > 0)
+            {
+                CurrentTeam.Score += CurrentTeam.PendingScore;
+                CurrentTeam.PendingScore = 0;
+                OnPropertyChanged(nameof(CurrentRoundPoints));
+            }
         }
 
         public event PropertyChangedEventHandler? PropertyChanged;
