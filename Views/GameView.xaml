@@ -12,6 +12,7 @@
         <local:CorrectToTextConverter x:Key="CorrectToTextConverter"/>
         <local:CorrectToSymbolConverter x:Key="CorrectToSymbolConverter"/>
         <local:CorrectToBrushConverter x:Key="CorrectToBrushConverter"/>
+        <local:FontScaleConverter x:Key="FontScaleConverter"/>
 
         <!-- Zum Vergleichen der Team-Instanzen wird ein MultiValueConverter benötigt -->
         <local:ReferenceEqualsMultiConverter x:Key="ReferenceEqualsMultiConverter"/>
@@ -25,110 +26,149 @@
             <RowDefinition Height="Auto"/>
         </Grid.RowDefinitions>
 
-        <!-- Teams und Kopfzeile -->
-        <StackPanel Orientation="Horizontal" Margin="0,0,0,8">
-            <ItemsControl ItemsSource="{Binding Teams}">
-                <ItemsControl.ItemsPanel>
-                    <ItemsPanelTemplate>
-                        <StackPanel Orientation="Horizontal"/>
-                    </ItemsPanelTemplate>
-                </ItemsControl.ItemsPanel>
+        <Grid Margin="0,0,0,8">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="Auto"/>
+            </Grid.ColumnDefinitions>
 
-                <ItemsControl.ItemTemplate>
-                    <DataTemplate>
-                        <Border CornerRadius="12" Padding="12" Margin="8">
-                            <Border.Style>
-                                <Style TargetType="Border">
-                                    <Setter Property="Background" Value="#111111"/>
-                                    <Setter Property="BorderBrush" Value="#444"/>
-                                    <Setter Property="BorderThickness" Value="1"/>
-                                    <Setter Property="RenderTransformOrigin" Value="0.5,0.5"/>
+            <!-- Teams und Kopfzeile -->
+            <StackPanel Orientation="Horizontal">
+                <ItemsControl ItemsSource="{Binding Teams}">
+                    <ItemsControl.ItemsPanel>
+                        <ItemsPanelTemplate>
+                            <StackPanel Orientation="Horizontal"/>
+                        </ItemsPanelTemplate>
+                    </ItemsControl.ItemsPanel>
 
-                                    <Style.Triggers>
-                                        <!-- Ist dieses Item == CurrentTeam ? Dann gold markieren -->
-                                        <DataTrigger Value="True">
-                                            <DataTrigger.Binding>
-                                                <!-- Vergleich: Ist das aktuelle Item das aktive Team? -->
-                                                <MultiBinding Converter="{StaticResource ReferenceEqualsMultiConverter}">
-                                                    <!-- Dieses Team-Item -->
-                                                    <Binding/>
-                                                    <!-- Aktuelles Team aus dem ViewModel -->
-                                                    <Binding Path="DataContext.CurrentTeam" RelativeSource="{RelativeSource AncestorType=UserControl}"/>
-                                                </MultiBinding>
-                                            </DataTrigger.Binding>
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <Border CornerRadius="12" Padding="12" Margin="8">
+                                <Border.Style>
+                                    <Style TargetType="Border">
+                                        <Setter Property="Background" Value="#111111"/>
+                                        <Setter Property="BorderBrush" Value="#444"/>
+                                        <Setter Property="BorderThickness" Value="1"/>
+                                        <Setter Property="RenderTransformOrigin" Value="0.5,0.5"/>
 
-                                            <Setter Property="BorderBrush" Value="#FFD700"/>
-                                            <Setter Property="BorderThickness" Value="3"/>
-                                            <Setter Property="Background">
-                                                <Setter.Value>
-                                                    <LinearGradientBrush StartPoint="0,0" EndPoint="0,1">
-                                                        <GradientStop Color="#1a1a1a" Offset="0"/>
-                                                        <GradientStop Color="#333333" Offset="1"/>
-                                                    </LinearGradientBrush>
-                                                </Setter.Value>
-                                            </Setter>
-                                            <Setter Property="RenderTransform">
-                                                <Setter.Value>
-                                                    <ScaleTransform ScaleX="1.05" ScaleY="1.05"/>
-                                                </Setter.Value>
-                                            </Setter>
-                                            <Setter Property="Effect">
-                                                <Setter.Value>
-                                                    <DropShadowEffect BlurRadius="10" ShadowDepth="0" Color="#FFD700" Opacity="0.7"/>
-                                                </Setter.Value>
-                                            </Setter>
-                                        </DataTrigger>
-                                    </Style.Triggers>
-                                </Style>
-                            </Border.Style>
+                                        <Style.Triggers>
+                                            <!-- Ist dieses Item == CurrentTeam ? Dann gold markieren -->
+                                            <DataTrigger Value="True">
+                                                <DataTrigger.Binding>
+                                                    <!-- Vergleich: Ist das aktuelle Item das aktive Team? -->
+                                                    <MultiBinding Converter="{StaticResource ReferenceEqualsMultiConverter}">
+                                                        <!-- Dieses Team-Item -->
+                                                        <Binding/>
+                                                        <!-- Aktuelles Team aus dem ViewModel -->
+                                                        <Binding Path="DataContext.CurrentTeam" RelativeSource="{RelativeSource AncestorType=UserControl}"/>
+                                                    </MultiBinding>
+                                                </DataTrigger.Binding>
 
-                            <StackPanel>
-                                <TextBlock Text="{Binding Name}" Foreground="White" FontWeight="Bold"/>
-                                <TextBlock Text="{Binding Score}" Foreground="White" FontSize="24"/>
-                            </StackPanel>
+                                                <Setter Property="BorderBrush" Value="#FFD700"/>
+                                                <Setter Property="BorderThickness" Value="3"/>
+                                                <Setter Property="Background">
+                                                    <Setter.Value>
+                                                        <LinearGradientBrush StartPoint="0,0" EndPoint="0,1">
+                                                            <GradientStop Color="#1a1a1a" Offset="0"/>
+                                                            <GradientStop Color="#333333" Offset="1"/>
+                                                        </LinearGradientBrush>
+                                                    </Setter.Value>
+                                                </Setter>
+                                                <Setter Property="RenderTransform">
+                                                    <Setter.Value>
+                                                        <ScaleTransform ScaleX="1.05" ScaleY="1.05"/>
+                                                    </Setter.Value>
+                                                </Setter>
+                                                <Setter Property="Effect">
+                                                    <Setter.Value>
+                                                        <DropShadowEffect BlurRadius="10" ShadowDepth="0" Color="#FFD700" Opacity="0.7"/>
+                                                    </Setter.Value>
+                                                </Setter>
+                                            </DataTrigger>
+                                        </Style.Triggers>
+                                    </Style>
+                                </Border.Style>
+
+                                <StackPanel>
+                                    <TextBlock Text="{Binding Name}" Foreground="White" FontWeight="Bold"
+                                               FontSize="{Binding DataContext.FontScale, RelativeSource={RelativeSource AncestorType=UserControl}, Converter={StaticResource FontScaleConverter}, ConverterParameter=16}"/>
+                                    <TextBlock Text="{Binding Score}" Foreground="White"
+                                               FontSize="{Binding DataContext.FontScale, RelativeSource={RelativeSource AncestorType=UserControl}, Converter={StaticResource FontScaleConverter}, ConverterParameter=24}"/>
+                                </StackPanel>
+                            </Border>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+
+
+                <!-- Kachel: Nächste richtige Antwort -->
+                <Border CornerRadius="12" Padding="12" Margin="8,0,0,0" Background="#1F2937">
+                    <StackPanel>
+                        <TextBlock Text="Nächste richtige Antwort:" Foreground="White"
+                                   FontSize="{Binding DataContext.FontScale, RelativeSource={RelativeSource AncestorType=UserControl}, Converter={StaticResource FontScaleConverter}, ConverterParameter=16}"/>
+                        <TextBlock Text="{Binding NextPoints}" Foreground="LightGreen"
+                                   FontSize="{Binding DataContext.FontScale, RelativeSource={RelativeSource AncestorType=UserControl}, Converter={StaticResource FontScaleConverter}, ConverterParameter=24}"/>
+                        <!-- Fortschrittsbalken für Punkteverfall direkt unter den Punkten -->
+                        <Border Height="8" Margin="0,4,0,0" CornerRadius="4" Background="#333" ClipToBounds="True"
+                                Visibility="{Binding EnablePointDecay, Converter={StaticResource BooleanToVisibilityConverter}}">
+                            <ProgressBar Height="8" Minimum="0" Maximum="1" Value="{Binding DecayProgress, Mode=OneWay}"
+                                         Background="Transparent" BorderThickness="0" Foreground="LightGreen"/>
                         </Border>
-                    </DataTemplate>
-                </ItemsControl.ItemTemplate>
-            </ItemsControl>
-
-
-            <!-- Kachel: Nächste richtige Antwort -->
-            <Border CornerRadius="12" Padding="12" Margin="8,0,0,0" Background="#1F2937">
-                <StackPanel>
-                    <TextBlock Text="Nächste richtige Antwort:" Foreground="White"/>
-                    <TextBlock Text="{Binding NextPoints}" Foreground="LightGreen" FontSize="24"/>
-                    <!-- Fortschrittsbalken für Punkteverfall direkt unter den Punkten -->
-                    <Border Height="8" Margin="0,4,0,0" CornerRadius="4" Background="#333" ClipToBounds="True"
-                            Visibility="{Binding EnablePointDecay, Converter={StaticResource BooleanToVisibilityConverter}}">
-                        <ProgressBar Height="8" Minimum="0" Maximum="1" Value="{Binding DecayProgress, Mode=OneWay}"
-                                     Background="Transparent" BorderThickness="0" Foreground="LightGreen"/>
-                    </Border>
-                </StackPanel>
-            </Border>
-            <Border CornerRadius="12" Padding="12" Margin="8,0,0,0" Background="#1F2937">
-                <StackPanel>
-                    <TextBlock Text="Punkte aktuelle Runde:" Foreground="White"/>
-                    <TextBlock Text="{Binding CurrentRoundPoints}" Foreground="White" FontSize="24"/>
-                </StackPanel>
-            </Border>
-            <!-- Kachel: verbleibende ✔ / ✖ -->
-            <Border CornerRadius="12" Padding="12" Margin="8,0,0,0" Background="#1F2937">
-                <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
-                    <StackPanel Orientation="Horizontal" Margin="0,0,12,0">
-                        <TextBlock Text="✔" Foreground="LightGreen" FontSize="22" Margin="0,0,6,0"/>
-                        <TextBlock Text="{Binding RemainingCorrectCount}" Foreground="LightGreen" FontSize="22"/>
                     </StackPanel>
-                    <StackPanel Orientation="Horizontal">
-                        <TextBlock Text="✖" Foreground="Tomato" FontSize="22" Margin="0,0,6,0"/>
-                        <TextBlock Text="{Binding RemainingWrongCount}" Foreground="Tomato" FontSize="22"/>
+                </Border>
+                <Border CornerRadius="12" Padding="12" Margin="8,0,0,0" Background="#1F2937">
+                    <StackPanel>
+                        <TextBlock Text="Punkte aktuelle Runde:" Foreground="White"
+                                   FontSize="{Binding DataContext.FontScale, RelativeSource={RelativeSource AncestorType=UserControl}, Converter={StaticResource FontScaleConverter}, ConverterParameter=16}"/>
+                        <TextBlock Text="{Binding CurrentRoundPoints}" Foreground="White"
+                                   FontSize="{Binding DataContext.FontScale, RelativeSource={RelativeSource AncestorType=UserControl}, Converter={StaticResource FontScaleConverter}, ConverterParameter=24}"/>
                     </StackPanel>
-                </StackPanel>
-            </Border>
-        </StackPanel>
+                </Border>
+                <!-- Kachel: verbleibende ✔ / ✖ -->
+                <Border CornerRadius="12" Padding="12" Margin="8,0,0,0" Background="#1F2937">
+                    <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                        <StackPanel Orientation="Horizontal" Margin="0,0,12,0">
+                            <TextBlock Text="✔" Foreground="LightGreen" Margin="0,0,6,0"
+                                       FontSize="{Binding DataContext.FontScale, RelativeSource={RelativeSource AncestorType=UserControl}, Converter={StaticResource FontScaleConverter}, ConverterParameter=22}"/>
+                            <TextBlock Text="{Binding RemainingCorrectCount}" Foreground="LightGreen"
+                                       FontSize="{Binding DataContext.FontScale, RelativeSource={RelativeSource AncestorType=UserControl}, Converter={StaticResource FontScaleConverter}, ConverterParameter=22}"/>
+                        </StackPanel>
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="✖" Foreground="Tomato" Margin="0,0,6,0"
+                                       FontSize="{Binding DataContext.FontScale, RelativeSource={RelativeSource AncestorType=UserControl}, Converter={StaticResource FontScaleConverter}, ConverterParameter=22}"/>
+                            <TextBlock Text="{Binding RemainingWrongCount}" Foreground="Tomato"
+                                       FontSize="{Binding DataContext.FontScale, RelativeSource={RelativeSource AncestorType=UserControl}, Converter={StaticResource FontScaleConverter}, ConverterParameter=22}"/>
+                        </StackPanel>
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+
+            <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Top" Margin="16,0,0,0">
+                <Button Width="44" Height="44" Padding="0" Margin="0,0,0,0" Background="#1F2937" BorderBrush="#444" BorderThickness="1"
+                        Command="{Binding DecreaseFontScaleCommand}" ToolTip="Schrift verkleinern">
+                    <Grid>
+                        <TextBlock Text="🔍" FontSize="20" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        <Border Width="18" Height="18" Background="White" CornerRadius="9" HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="2">
+                            <TextBlock Text="-" FontWeight="Bold" Foreground="#1F2937" FontSize="12" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                    </Grid>
+                </Button>
+                <Button Width="44" Height="44" Padding="0" Margin="8,0,0,0" Background="#1F2937" BorderBrush="#444" BorderThickness="1"
+                        Command="{Binding IncreaseFontScaleCommand}" ToolTip="Schrift vergrößern">
+                    <Grid>
+                        <TextBlock Text="🔍" FontSize="20" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        <Border Width="18" Height="18" Background="White" CornerRadius="9" HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="2">
+                            <TextBlock Text="+" FontWeight="Bold" Foreground="#1F2937" FontSize="12" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                    </Grid>
+                </Button>
+            </StackPanel>
+        </Grid>
 
         <!-- Frage -->
         <Border Grid.Row="1" CornerRadius="12" Padding="12" Background="#1F2937">
-            <TextBlock Text="{Binding CurrentQuestion.Text}" TextWrapping="Wrap" Foreground="White" FontSize="20"/>
+            <TextBlock Text="{Binding CurrentQuestion.Text}" TextWrapping="Wrap" Foreground="White"
+                       FontSize="{Binding DataContext.FontScale, RelativeSource={RelativeSource AncestorType=UserControl}, Converter={StaticResource FontScaleConverter}, ConverterParameter=20}"/>
         </Border>
 
         <!-- Antworten -->
@@ -176,17 +216,20 @@
                                     </Style>
                                 </Button.Style>
                                 <StackPanel>
-                                    <TextBlock Text="{Binding Text}" FontSize="18" TextWrapping="Wrap" TextAlignment="Center"/>
+                                    <TextBlock Text="{Binding Text}" TextWrapping="Wrap" TextAlignment="Center"
+                                               FontSize="{Binding DataContext.FontScale, RelativeSource={RelativeSource AncestorType=UserControl}, Converter={StaticResource FontScaleConverter}, ConverterParameter=18}"/>
                                     <StackPanel Orientation="Horizontal" HorizontalAlignment="Center"
                                                 Visibility="{Binding Revealed, Converter={StaticResource BooleanToVisibilityConverter}}">
                                         <TextBlock Text="{Binding Correct, Converter={StaticResource CorrectToSymbolConverter}}"
-                                                   FontSize="16" Margin="0,0,8,0" VerticalAlignment="Center"/>
+                                                   Margin="0,0,8,0" VerticalAlignment="Center"
+                                                   FontSize="{Binding DataContext.FontScale, RelativeSource={RelativeSource AncestorType=UserControl}, Converter={StaticResource FontScaleConverter}, ConverterParameter=16}"/>
                                         <TextBlock Text="{Binding Correct, Converter={StaticResource CorrectToTextConverter}}"
-                                                   FontSize="16"/>
+                                                   FontSize="{Binding DataContext.FontScale, RelativeSource={RelativeSource AncestorType=UserControl}, Converter={StaticResource FontScaleConverter}, ConverterParameter=16}"/>
                                     </StackPanel>
-                                    <TextBlock Text="{Binding Comment}" FontSize="12" Foreground="White"
+                                    <TextBlock Text="{Binding Comment}" Foreground="White"
                                                TextWrapping="Wrap" TextAlignment="Center"
-                                               Visibility="{Binding Revealed, Converter={StaticResource BooleanToVisibilityConverter}}"/>
+                                               Visibility="{Binding Revealed, Converter={StaticResource BooleanToVisibilityConverter}}"
+                                               FontSize="{Binding DataContext.FontScale, RelativeSource={RelativeSource AncestorType=UserControl}, Converter={StaticResource FontScaleConverter}, ConverterParameter=12}"/>
                                 </StackPanel>
                             </Button>
                         </Border>
@@ -198,18 +241,24 @@
         <!-- Footer / Controls -->
         <DockPanel Grid.Row="3" Panel.ZIndex="10" Margin="0,12,0,0">
             <StackPanel Orientation="Vertical">
-                <TextBlock Text="{Binding InfoLine}" Margin="0,0,16,2" Foreground="White"/>
-                <TextBlock Foreground="White">
+                <TextBlock Text="{Binding InfoLine}" Margin="0,0,16,2" Foreground="White"
+                           FontSize="{Binding DataContext.FontScale, RelativeSource={RelativeSource AncestorType=UserControl}, Converter={StaticResource FontScaleConverter}, ConverterParameter=14}"/>
+                <TextBlock Foreground="White"
+                           FontSize="{Binding DataContext.FontScale, RelativeSource={RelativeSource AncestorType=UserControl}, Converter={StaticResource FontScaleConverter}, ConverterParameter=14}">
                     <Run Text="Punkte aktuelle Runde: "/>
                     <Run Text="{Binding CurrentTeam.PendingScore}"/>
                 </TextBlock>
             </StackPanel>
             <StackPanel Orientation="Horizontal" DockPanel.Dock="Right">
                 <Button Content="{Binding PauseButtonText}" Command="{Binding ToggleDecayPauseCommand}" Margin="6,0"
-                        Visibility="{Binding EnablePointDecay, Converter={StaticResource BooleanToVisibilityConverter}}"/>
-                <Button Content="Weitergeben" Command="{Binding PassTurnCommand}" Margin="6,0"/>
-                <Button Content="Nächste Frage" Command="{Binding NextQuestionCommand}" Margin="6,0"/>
-                <Button Content="Zurück" Command="{Binding BackToStartCommand}" Margin="6,0"/>
+                        Visibility="{Binding EnablePointDecay, Converter={StaticResource BooleanToVisibilityConverter}}"
+                        FontSize="{Binding DataContext.FontScale, RelativeSource={RelativeSource AncestorType=UserControl}, Converter={StaticResource FontScaleConverter}, ConverterParameter=16}"/>
+                <Button Content="Weitergeben" Command="{Binding PassTurnCommand}" Margin="6,0"
+                        FontSize="{Binding DataContext.FontScale, RelativeSource={RelativeSource AncestorType=UserControl}, Converter={StaticResource FontScaleConverter}, ConverterParameter=16}"/>
+                <Button Content="Nächste Frage" Command="{Binding NextQuestionCommand}" Margin="6,0"
+                        FontSize="{Binding DataContext.FontScale, RelativeSource={RelativeSource AncestorType=UserControl}, Converter={StaticResource FontScaleConverter}, ConverterParameter=16}"/>
+                <Button Content="Zurück" Command="{Binding BackToStartCommand}" Margin="6,0"
+                        FontSize="{Binding DataContext.FontScale, RelativeSource={RelativeSource AncestorType=UserControl}, Converter={StaticResource FontScaleConverter}, ConverterParameter=16}"/>
             </StackPanel>
         </DockPanel>
     </Grid>

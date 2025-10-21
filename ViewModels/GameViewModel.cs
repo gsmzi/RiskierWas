@@ -21,6 +21,11 @@ namespace RiskierWas.ViewModels
         private double _decayProgress;
         private bool _decayPaused;
 
+        private const double MinFontScale = 0.8;
+        private const double MaxFontScale = 1.6;
+        private const double FontScaleStep = 0.1;
+        private double _fontScale = 1.0;
+
         private Question? _currentQuestion;
         public Question? CurrentQuestion
         {
@@ -70,6 +75,8 @@ namespace RiskierWas.ViewModels
         public RelayCommand PassTurnCommand { get; }
         public RelayCommand BackToStartCommand { get; }
         public RelayCommand ToggleDecayPauseCommand { get; }
+        public RelayCommand IncreaseFontScaleCommand { get; }
+        public RelayCommand DecreaseFontScaleCommand { get; }
 
         public bool EnablePointDecay => _main.EnablePointDecay;
 
@@ -102,6 +109,21 @@ namespace RiskierWas.ViewModels
 
         public string PauseButtonText => DecayPaused ? "Fortsetzen" : "Pause";
 
+        public double FontScale
+        {
+            get => _fontScale;
+            private set
+            {
+                var clamped = Math.Clamp(Math.Round(value, 2), MinFontScale, MaxFontScale);
+                if (Math.Abs(_fontScale - clamped) > 0.0001)
+                {
+                    _fontScale = clamped;
+                    OnPropertyChanged(nameof(FontScale));
+                }
+            }
+        }
+
+
         public GameViewModel(MainViewModel main)
         {
             _main = main;
@@ -125,6 +147,8 @@ namespace RiskierWas.ViewModels
             PassTurnCommand = new RelayCommand(_ => PassTurn(), _ => CurrentQuestion != null);
             BackToStartCommand = new RelayCommand(_ => BackToStart());
             ToggleDecayPauseCommand = new RelayCommand(_ => ToggleDecayPause());
+            IncreaseFontScaleCommand = new RelayCommand(_ => ChangeFontScale(FontScaleStep), _ => FontScale < MaxFontScale);
+            DecreaseFontScaleCommand = new RelayCommand(_ => ChangeFontScale(-FontScaleStep), _ => FontScale > MinFontScale);
 
             NextQuestion();
         }
@@ -161,6 +185,13 @@ namespace RiskierWas.ViewModels
                 DecayPaused = true;
                 StopDecayTimer();
             }
+        }
+
+        private void ChangeFontScale(double delta)
+        {
+            FontScale = FontScale + delta;
+            IncreaseFontScaleCommand.RaiseCanExecuteChanged();
+            DecreaseFontScaleCommand.RaiseCanExecuteChanged();
         }
 
         private void RevealAnswer(object? param)
