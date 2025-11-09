@@ -149,12 +149,12 @@
                        HorizontalAlignment="Center"
                        FontSize="12"
                        VerticalAlignment="Top"/>
-            <TextBlock Text="Version 1.2 – 21.10.2025"
+            <TextBlock
                        Foreground="Gray"
                        FontSize="10"
                        HorizontalAlignment="Right"
                        VerticalAlignment="Bottom"
-                       Margin="0,0,4,0"/>
+                       Margin="0,0,4,0"><Run Text="Version 1."/><Run Language="de-de" Text="3"/><Run Text=" – "/><Run Language="de-de" Text="09.11"/><Run Text=".2025"/></TextBlock>
         </Grid>
     </Grid>
 </UserControl>
