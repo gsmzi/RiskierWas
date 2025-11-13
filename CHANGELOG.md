@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.3] - 2025-11-09
+### Added
+- Zoom-Steuerung im Spielfeld – Schaltflächen zum Verkleinern und Vergrößern passen alle Texte dynamisch an die aktuelle Spielsituation an.
+
+### Changed
+- Überarbeitete Hover- und Fokuszustände der Antwortfelder für ein klareres Feedback beim Beantworten.
+
+## [1.2] - 2025-10-21
+### Fixed
+- Rundenscore wird beim Weitergeben und beim Start der nächsten Frage automatisch dem Team gutgeschrieben, sodass keine erspielten Punkte verloren gehen.
+
 ## [1.1] - 2023-08-26
 ### Added
 - Fortschrittsbalken für Punkteverfall – zeigt beim Spielen den aktuellen Verfallsfortschritt an.
