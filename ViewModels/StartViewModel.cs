@@ -1,7 +1,6 @@
-using System.ComponentModel;
 using System.Collections.ObjectModel;
-using System.Windows;
-using Microsoft.Win32;
+using System.ComponentModel;
+using System.Threading.Tasks;
 using RiskierWas.Models;
 using RiskierWas.Services;
 
@@ -11,6 +10,7 @@ namespace RiskierWas.ViewModels
     {
         private readonly MainViewModel _main;
 
+        public int[] AvailableTeamCounts { get; } = new[] { 2, 3, 4 };
         public int TeamCount { get; set; } = 2;
         public ObservableCollection<Team> Teams { get; set; } = new()
         {
@@ -53,7 +53,7 @@ namespace RiskierWas.ViewModels
             _main = main;
             StartGameCommand = new RelayCommand(_ => StartGame(), _ => HasQuestions && TeamCount >= 2 && TeamCount <= 4);
             OpenEditorCommand = new RelayCommand(_ => _main.NavigateToEditor(), _ => HasQuestions);
-            LoadQuestionsCommand = new RelayCommand(_ => LoadQuestions());
+            LoadQuestionsCommand = new RelayCommand(async _ => await LoadQuestionsAsync());
         }
 
         private void StartGame()
@@ -67,7 +67,6 @@ namespace RiskierWas.ViewModels
             // los geht's
             _main.NavigateToGame();
         }
-
 
         private void RebuildTeams()
         {
@@ -96,28 +95,23 @@ namespace RiskierWas.ViewModels
             _main.CurrentTeamIndex = 0;
         }
 
-
-        private void LoadQuestions()
+        private async Task LoadQuestionsAsync()
         {
-            var ofd = new OpenFileDialog
-            {
-                Filter = "JSON (*.json)|*.json",
-                Title = "Fragen laden"
-            };
-            if (ofd.ShowDialog() == true)
+            var filePath = await _main.DialogService.OpenFileDialogAsync("Fragen laden", "JSON-Dateien", new[] { "json" });
+            if (!string.IsNullOrEmpty(filePath))
             {
                 try
                 {
-                    _main.Questions = QuestionService.LoadFromJson(ofd.FileName);
+                    _main.Questions = QuestionService.LoadFromJson(filePath);
                     OnPropertyChanged(nameof(HasQuestions));
                     OnPropertyChanged(nameof(LoadStatus));
                     StartGameCommand.RaiseCanExecuteChanged();
                     OpenEditorCommand.RaiseCanExecuteChanged();
-                    MessageBox.Show($"Es wurden {_main.Questions.Count} Fragen geladen.", "Erfolg", MessageBoxButton.OK, MessageBoxImage.Information);
+                    await _main.DialogService.ShowInfoAsync("Erfolg", $"Es wurden {_main.Questions.Count} Fragen geladen.");
                 }
                 catch (System.Exception ex)
                 {
-                    MessageBox.Show($"Fehler beim Laden: {ex.Message}", "Fehler", MessageBoxButton.OK, MessageBoxImage.Error);
+                    await _main.DialogService.ShowErrorAsync("Fehler", $"Fehler beim Laden: {ex.Message}");
                 }
             }
         }

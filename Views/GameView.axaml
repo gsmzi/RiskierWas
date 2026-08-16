@@ -1,0 +1,274 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:local="using:RiskierWas"
+             xmlns:views="using:RiskierWas.Views"
+             xmlns:vm="using:RiskierWas.ViewModels"
+             xmlns:models="using:RiskierWas.Models"
+             x:DataType="vm:GameViewModel"
+             x:Name="RootGameView"
+             mc:Ignorable="d"
+             x:Class="RiskierWas.Views.GameView">
+
+    <UserControl.Resources>
+        <local:CorrectToTextConverter x:Key="CorrectToTextConverter"/>
+        <local:CorrectToSymbolConverter x:Key="CorrectToSymbolConverter"/>
+        <local:CorrectToBrushConverter x:Key="CorrectToBrushConverter"/>
+        <local:FontScaleConverter x:Key="FontScaleConverter"/>
+    </UserControl.Resources>
+
+    <UserControl.Styles>
+        <!-- Team-Karten Styles -->
+        <Style Selector="Border.teamCard">
+            <Setter Property="Background" Value="#111111"/>
+            <Setter Property="BorderBrush" Value="#444444"/>
+            <Setter Property="BorderThickness" Value="1"/>
+        </Style>
+        <Style Selector="Border.teamCard.active">
+            <Setter Property="BorderBrush" Value="#FFD700"/>
+            <Setter Property="BorderThickness" Value="3"/>
+            <Setter Property="Background" Value="#252110"/>
+            <Setter Property="BoxShadow" Value="0 0 14 0 #FFD700"/>
+        </Style>
+
+        <!-- Zoom-Button Style -->
+        <Style Selector="Button.zoomBtn">
+            <Setter Property="Width" Value="44"/>
+            <Setter Property="Height" Value="44"/>
+            <Setter Property="Padding" Value="0"/>
+            <Setter Property="Background" Value="#111827"/>
+            <Setter Property="BorderBrush" Value="#374151"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="CornerRadius" Value="12"/>
+            <Setter Property="HorizontalContentAlignment" Value="Center"/>
+            <Setter Property="VerticalContentAlignment" Value="Center"/>
+        </Style>
+        <Style Selector="Button.zoomBtn:pointerover">
+            <Setter Property="Background" Value="#1B2538"/>
+            <Setter Property="BorderBrush" Value="#4B5563"/>
+        </Style>
+        <Style Selector="Button.zoomBtn:pressed">
+            <Setter Property="Background" Value="#0F172A"/>
+            <Setter Property="BorderBrush" Value="#2563EB"/>
+        </Style>
+
+        <!-- Antwort-Button Styles -->
+        <Style Selector="Button.answerBtn">
+            <Setter Property="Background" Value="#1F1F1F"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="BorderBrush" Value="#444444"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="CornerRadius" Value="10"/>
+            <Setter Property="HorizontalAlignment" Value="Stretch"/>
+            <Setter Property="VerticalAlignment" Value="Stretch"/>
+            <Setter Property="HorizontalContentAlignment" Value="Center"/>
+            <Setter Property="VerticalContentAlignment" Value="Center"/>
+        </Style>
+        <Style Selector="Button.answerBtn:pointerover">
+            <Setter Property="Background" Value="#2B2B2B"/>
+            <Setter Property="BorderBrush" Value="#666666"/>
+        </Style>
+        <Style Selector="Button.answerBtn.revealed">
+            <Setter Property="BorderBrush" Value="Transparent"/>
+        </Style>
+        <Style Selector="Button.answerBtn.revealed.correct">
+            <Setter Property="Background" Value="#16A34A"/>
+            <Setter Property="Foreground" Value="White"/>
+        </Style>
+        <Style Selector="Button.answerBtn.revealed.correct:pointerover">
+            <Setter Property="Background" Value="#22C55E"/>
+        </Style>
+        <Style Selector="Button.answerBtn.revealed:not(.correct)">
+            <Setter Property="Background" Value="#DC2626"/>
+            <Setter Property="Foreground" Value="White"/>
+        </Style>
+        <Style Selector="Button.answerBtn.revealed:not(.correct):pointerover">
+            <Setter Property="Background" Value="#EF4444"/>
+        </Style>
+    </UserControl.Styles>
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Kopfzeile: Teams, Punkte, Indikatoren, Zoom -->
+        <Grid Grid.Row="0" Margin="0,0,0,8">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="Auto"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- Teams und Kopfzeile -->
+            <StackPanel Orientation="Horizontal" Spacing="8">
+                <ItemsControl ItemsSource="{Binding Teams}">
+                    <ItemsControl.ItemsPanel>
+                        <ItemsPanelTemplate>
+                            <StackPanel Orientation="Horizontal" Spacing="8"/>
+                        </ItemsPanelTemplate>
+                    </ItemsControl.ItemsPanel>
+
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate DataType="models:Team">
+                            <Border Classes="teamCard"
+                                    Classes.active="{Binding IsActive}"
+                                    CornerRadius="12"
+                                    Padding="14,10"
+                                    Margin="0">
+                                <StackPanel Spacing="2">
+                                    <TextBlock Text="{Binding Name}" Foreground="White" FontWeight="Bold"
+                                               FontSize="{Binding $parent[views:GameView].((vm:GameViewModel)DataContext).FontScale, Converter={StaticResource FontScaleConverter}, ConverterParameter=16}"/>
+                                    <TextBlock Text="{Binding Score}" Foreground="White"
+                                               FontSize="{Binding $parent[views:GameView].((vm:GameViewModel)DataContext).FontScale, Converter={StaticResource FontScaleConverter}, ConverterParameter=24}"/>
+                                </StackPanel>
+                            </Border>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+
+                <!-- Kachel: Nächste richtige Antwort -->
+                <Border CornerRadius="12" Padding="14,10" Background="#1F2937">
+                    <StackPanel Spacing="2">
+                        <TextBlock Text="Nächste richtige Antwort:" Foreground="White"
+                                   FontSize="{Binding FontScale, Converter={StaticResource FontScaleConverter}, ConverterParameter=16}"/>
+                        <TextBlock Text="{Binding NextPoints}" Foreground="LightGreen" FontWeight="Bold"
+                                   FontSize="{Binding FontScale, Converter={StaticResource FontScaleConverter}, ConverterParameter=24}"/>
+                        <!-- Fortschrittsbalken für Punkteverfall direkt unter den Punkten -->
+                        <Border Height="8" Margin="0,4,0,0" CornerRadius="4" Background="#333333" ClipToBounds="True"
+                                IsVisible="{Binding EnablePointDecay}">
+                            <ProgressBar Height="8" Minimum="0" Maximum="1" Value="{Binding DecayProgress, Mode=OneWay}"
+                                         Background="Transparent" BorderThickness="0" Foreground="LightGreen"/>
+                        </Border>
+                    </StackPanel>
+                </Border>
+
+                <!-- Kachel: Punkte aktuelle Runde -->
+                <Border CornerRadius="12" Padding="14,10" Background="#1F2937">
+                    <StackPanel Spacing="2">
+                        <TextBlock Text="Punkte aktuelle Runde:" Foreground="White"
+                                   FontSize="{Binding FontScale, Converter={StaticResource FontScaleConverter}, ConverterParameter=16}"/>
+                        <TextBlock Text="{Binding CurrentRoundPoints}" Foreground="White" FontWeight="Bold"
+                                   FontSize="{Binding FontScale, Converter={StaticResource FontScaleConverter}, ConverterParameter=24}"/>
+                    </StackPanel>
+                </Border>
+
+                <!-- Kachel: verbleibende ✔ / ✖ -->
+                <Border CornerRadius="12" Padding="14,10" Background="#1F2937">
+                    <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Spacing="16">
+                        <StackPanel Orientation="Horizontal" Spacing="6" VerticalAlignment="Center">
+                            <TextBlock Text="✔" Foreground="LightGreen" FontWeight="Bold"
+                                       FontSize="{Binding FontScale, Converter={StaticResource FontScaleConverter}, ConverterParameter=22}"/>
+                            <TextBlock Text="{Binding RemainingCorrectCount}" Foreground="LightGreen" FontWeight="Bold"
+                                       FontSize="{Binding FontScale, Converter={StaticResource FontScaleConverter}, ConverterParameter=22}"/>
+                        </StackPanel>
+                        <StackPanel Orientation="Horizontal" Spacing="6" VerticalAlignment="Center">
+                            <TextBlock Text="✖" Foreground="Tomato" FontWeight="Bold"
+                                       FontSize="{Binding FontScale, Converter={StaticResource FontScaleConverter}, ConverterParameter=22}"/>
+                            <TextBlock Text="{Binding RemainingWrongCount}" Foreground="Tomato" FontWeight="Bold"
+                                       FontSize="{Binding FontScale, Converter={StaticResource FontScaleConverter}, ConverterParameter=22}"/>
+                        </StackPanel>
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+
+            <!-- Zoom-Buttons rechts -->
+            <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Top" Spacing="8" Margin="16,0,0,0">
+                <Button Classes="zoomBtn"
+                        Command="{Binding DecreaseFontScaleCommand}"
+                        ToolTip.Tip="Schrift verkleinern">
+                    <TextBlock Text="A−" Foreground="White" FontWeight="Bold" FontSize="16"/>
+                </Button>
+                <Button Classes="zoomBtn"
+                        Command="{Binding IncreaseFontScaleCommand}"
+                        ToolTip.Tip="Schrift vergrößern">
+                    <TextBlock Text="A+" Foreground="White" FontWeight="Bold" FontSize="16"/>
+                </Button>
+            </StackPanel>
+        </Grid>
+
+        <!-- Frage -->
+        <Border Grid.Row="1" CornerRadius="12" Padding="16" Background="#1F2937">
+            <TextBlock Text="{Binding CurrentQuestion.Text}" TextWrapping="Wrap" Foreground="White" FontWeight="SemiBold"
+                       FontSize="{Binding FontScale, Converter={StaticResource FontScaleConverter}, ConverterParameter=20}"/>
+        </Border>
+
+        <!-- Antworten Grid (4x4) -->
+        <Border Grid.Row="2" Margin="0,8,0,8" Background="#0F172A" CornerRadius="12" Padding="8">
+            <ItemsControl ItemsSource="{Binding CurrentQuestion.Answers}">
+                <ItemsControl.ItemsPanel>
+                    <ItemsPanelTemplate>
+                        <UniformGrid Columns="4" Rows="4"/>
+                    </ItemsPanelTemplate>
+                </ItemsControl.ItemsPanel>
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate DataType="models:Answer">
+                        <Border Margin="6" CornerRadius="10">
+                            <Button Classes="answerBtn"
+                                    Classes.revealed="{Binding Revealed}"
+                                    Classes.correct="{Binding Correct}"
+                                    Padding="10"
+                                    Command="{Binding $parent[views:GameView].((vm:GameViewModel)DataContext).RevealAnswerCommand}"
+                                    CommandParameter="{Binding}">
+                                <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center" Spacing="4">
+                                    <TextBlock Text="{Binding Text}" TextWrapping="Wrap" TextAlignment="Center"
+                                               FontSize="{Binding $parent[views:GameView].((vm:GameViewModel)DataContext).FontScale, Converter={StaticResource FontScaleConverter}, ConverterParameter=18}"/>
+                                    
+                                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Spacing="6"
+                                                IsVisible="{Binding Revealed}">
+                                        <TextBlock Text="{Binding Correct, Converter={StaticResource CorrectToSymbolConverter}}"
+                                                   FontWeight="Bold" VerticalAlignment="Center"
+                                                   FontSize="{Binding $parent[views:GameView].((vm:GameViewModel)DataContext).FontScale, Converter={StaticResource FontScaleConverter}, ConverterParameter=16}"/>
+                                        <TextBlock Text="{Binding Correct, Converter={StaticResource CorrectToTextConverter}}"
+                                                   FontWeight="Bold" VerticalAlignment="Center"
+                                                   FontSize="{Binding $parent[views:GameView].((vm:GameViewModel)DataContext).FontScale, Converter={StaticResource FontScaleConverter}, ConverterParameter=16}"/>
+                                    </StackPanel>
+
+                                    <TextBlock Text="{Binding Comment}" Foreground="#E0E7FF"
+                                               TextWrapping="Wrap" TextAlignment="Center"
+                                               IsVisible="{Binding Revealed}"
+                                               FontSize="{Binding $parent[views:GameView].((vm:GameViewModel)DataContext).FontScale, Converter={StaticResource FontScaleConverter}, ConverterParameter=12}"/>
+                                </StackPanel>
+                            </Button>
+                        </Border>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+        </Border>
+
+        <!-- Footer / Controls -->
+        <DockPanel Grid.Row="3" Margin="0,12,0,0" LastChildFill="False">
+            <StackPanel Orientation="Vertical" DockPanel.Dock="Left" Spacing="2">
+                <TextBlock Text="{Binding InfoLine}" Foreground="White"
+                           FontSize="{Binding FontScale, Converter={StaticResource FontScaleConverter}, ConverterParameter=14}"/>
+                <StackPanel Orientation="Horizontal" Spacing="4">
+                    <TextBlock Text="Punkte aktuelle Runde: " Foreground="White"
+                               FontSize="{Binding FontScale, Converter={StaticResource FontScaleConverter}, ConverterParameter=14}"/>
+                    <TextBlock Text="{Binding CurrentTeam.PendingScore}" Foreground="White" FontWeight="Bold"
+                               FontSize="{Binding FontScale, Converter={StaticResource FontScaleConverter}, ConverterParameter=14}"/>
+                </StackPanel>
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" DockPanel.Dock="Right" Spacing="10">
+                <Button Content="{Binding PauseButtonText}" Command="{Binding ToggleDecayPauseCommand}"
+                        Padding="14,8" CornerRadius="8"
+                        IsVisible="{Binding EnablePointDecay}"
+                        FontSize="{Binding FontScale, Converter={StaticResource FontScaleConverter}, ConverterParameter=16}"/>
+                <Button Content="Weitergeben" Command="{Binding PassTurnCommand}"
+                        Background="#3B82F6" Foreground="White" FontWeight="Bold"
+                        Padding="16,8" CornerRadius="8"
+                        FontSize="{Binding FontScale, Converter={StaticResource FontScaleConverter}, ConverterParameter=16}"/>
+                <Button Content="Nächste Frage" Command="{Binding NextQuestionCommand}"
+                        Background="#10B981" Foreground="White" FontWeight="Bold"
+                        Padding="16,8" CornerRadius="8"
+                        FontSize="{Binding FontScale, Converter={StaticResource FontScaleConverter}, ConverterParameter=16}"/>
+                <Button Content="Zurück" Command="{Binding BackToStartCommand}"
+                        Padding="14,8" CornerRadius="8"
+                        FontSize="{Binding FontScale, Converter={StaticResource FontScaleConverter}, ConverterParameter=16}"/>
+            </StackPanel>
+        </DockPanel>
+    </Grid>
+</UserControl>

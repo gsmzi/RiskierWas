@@ -1,13 +1,11 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Collections.ObjectModel;
 using System.Collections.Specialized;
 using System.ComponentModel;
 using System.IO;
 using System.Linq;
-using System.Windows;
-using System.Windows.Data;
-using Microsoft.Win32;
+using System.Threading.Tasks;
 using RiskierWas.Models;
 using RiskierWas.Services;
 
@@ -19,8 +17,9 @@ namespace RiskierWas.ViewModels
         private readonly Random _rng = new();
 
         public ObservableCollection<Question> Questions => _main.Questions;
-        private readonly ICollectionView _filteredQuestions;
-        public ICollectionView FilteredQuestions => _filteredQuestions;
+
+        public IEnumerable<Question> FilteredQuestions
+            => FilterSelectedOnly ? Questions.Where(x => x.Selected).ToList() : Questions;
 
         private bool _filterSelectedOnly;
         public bool FilterSelectedOnly
@@ -31,7 +30,7 @@ namespace RiskierWas.ViewModels
                 if (_filterSelectedOnly == value) return;
                 _filterSelectedOnly = value;
                 OnPropertyChanged(nameof(FilterSelectedOnly));
-                _filteredQuestions.Refresh();
+                OnPropertyChanged(nameof(FilteredQuestions));
                 MoveQuestionUpCommand.RaiseCanExecuteChanged();
                 MoveQuestionDownCommand.RaiseCanExecuteChanged();
             }
@@ -53,11 +52,11 @@ namespace RiskierWas.ViewModels
         }
 
         public RelayCommand BackCommand { get; }
-        public RelayCommand SaveCommand { get; }          // Speichern (fest)
-        public RelayCommand SaveAsCommand { get; }        // Speichern unter…
+        public RelayCommand SaveCommand { get; }
+        public RelayCommand SaveAsCommand { get; }
         public RelayCommand AddQuestionCommand { get; }
-        public RelayCommand RemoveQuestionCommand { get; }          // löscht SelectedQuestion
-        public RelayCommand RemoveQuestionItemCommand { get; }      // löscht per Parameter (Listeneintrag)
+        public RelayCommand RemoveQuestionCommand { get; }
+        public RelayCommand RemoveQuestionItemCommand { get; }
         public RelayCommand MoveQuestionUpCommand { get; }
         public RelayCommand MoveQuestionDownCommand { get; }
         public RelayCommand AddAnswerCommand { get; }
@@ -69,20 +68,17 @@ namespace RiskierWas.ViewModels
         {
             _main = main;
 
-            _filteredQuestions = CollectionViewSource.GetDefaultView(Questions);
-            _filteredQuestions.Filter = o => !FilterSelectedOnly || ((Question)o).Selected;
-
             foreach (var q in Questions)
                 q.PropertyChanged += Question_PropertyChanged;
             Questions.CollectionChanged += Questions_CollectionChanged;
 
             BackCommand = new RelayCommand(_ => _main.NavigateToStart());
-            SaveCommand = new RelayCommand(_ => SaveToDefault());
-            SaveAsCommand = new RelayCommand(_ => SaveAs());
+            SaveCommand = new RelayCommand(async _ => await SaveToDefaultAsync());
+            SaveAsCommand = new RelayCommand(async _ => await SaveAsAsync());
             AddQuestionCommand = new RelayCommand(_ => AddQuestion());
 
-            RemoveQuestionCommand = new RelayCommand(_ => RemoveQuestion(), _ => SelectedQuestion != null);
-            RemoveQuestionItemCommand = new RelayCommand(q => RemoveQuestion(q as Question), q => q is Question);
+            RemoveQuestionCommand = new RelayCommand(async _ => await RemoveQuestionAsync(SelectedQuestion), _ => SelectedQuestion != null);
+            RemoveQuestionItemCommand = new RelayCommand(async q => await RemoveQuestionAsync(q as Question), q => q is Question);
             MoveQuestionUpCommand = new RelayCommand(q => MoveQuestion(q as Question, -1),
                                              q => CanMoveQuestion(q as Question, -1));
             MoveQuestionDownCommand = new RelayCommand(q => MoveQuestion(q as Question, 1),
@@ -96,7 +92,6 @@ namespace RiskierWas.ViewModels
             DeselectAllCommand = new RelayCommand(_ => DeselectAll());
             SelectRandom20Command = new RelayCommand(_ => SelectRandom20());
 
-            // Nach der Command-Initialisierung auswählen
             SelectedQuestion = Questions.FirstOrDefault();
         }
 
@@ -110,40 +105,37 @@ namespace RiskierWas.ViewModels
             return Path.Combine(dataDir, "questions.json");
         }
 
-        private void SaveToDefault()
+        private async Task SaveToDefaultAsync()
         {
             var path = GetDefaultPath();
-            SaveTo(path, showOkInfo: true);
+            await SaveToAsync(path, showOkInfo: true);
         }
 
-        private void SaveAs()
+        private async Task SaveAsAsync()
         {
-            var sfd = new SaveFileDialog
+            var filePath = await _main.DialogService.SaveFileDialogAsync("Speichern unter…", "questions.json", "JSON-Dateien", new[] { "json" });
+            if (!string.IsNullOrEmpty(filePath))
             {
-                Filter = "JSON (*.json)|*.json",
-                Title = "Speichern unter…",
-                FileName = "questions.json",
-                InitialDirectory = Path.GetDirectoryName(GetDefaultPath())
-            };
-            if (sfd.ShowDialog() == true)
-            {
-                SaveTo(sfd.FileName, showOkInfo: true);
+                await SaveToAsync(filePath, showOkInfo: true);
             }
         }
 
-        private void SaveTo(string path, bool showOkInfo)
+        private async Task SaveToAsync(string path, bool showOkInfo)
         {
             try
             {
-                var dir = Path.GetDirectoryName(path)!;
-                Directory.CreateDirectory(dir);
+                var dir = Path.GetDirectoryName(path);
+                if (!string.IsNullOrEmpty(dir))
+                {
+                    Directory.CreateDirectory(dir);
+                }
                 QuestionService.SaveToJson(path, Questions);
                 if (showOkInfo)
-                    MessageBox.Show($"Gespeichert: {path}", "Speichern", MessageBoxButton.OK, MessageBoxImage.Information);
+                    await _main.DialogService.ShowInfoAsync("Speichern", $"Gespeichert: {path}");
             }
             catch (Exception ex)
             {
-                MessageBox.Show($"Fehler beim Speichern: {ex.Message}", "Fehler", MessageBoxButton.OK, MessageBoxImage.Error);
+                await _main.DialogService.ShowErrorAsync("Fehler", $"Fehler beim Speichern: {ex.Message}");
             }
         }
 
@@ -152,30 +144,19 @@ namespace RiskierWas.ViewModels
         private void AddQuestion()
         {
             var q = new Question { Text = "Neue Frage", Selected = true };
-            // optional: gleich eine leere Antwort
-            // q.Answers.Add(new Answer { Text = "", Correct = false });
             Questions.Add(q);
             SelectedQuestion = q;
+            OnPropertyChanged(nameof(FilteredQuestions));
             MoveQuestionUpCommand.RaiseCanExecuteChanged();
             MoveQuestionDownCommand.RaiseCanExecuteChanged();
         }
 
-        // Löscht die aktuell ausgewählte Frage
-        private void RemoveQuestion() => RemoveQuestion(SelectedQuestion);
-
-        // Löscht eine konkrete Frage (für ✕-Button/ContextMenu)
-        private void RemoveQuestion(Question? q)
+        private async Task RemoveQuestionAsync(Question? q)
         {
             if (q == null) return;
 
-            // Optional: Sicherheitsabfrage
-            var ask = MessageBox.Show(
-                "Diese Frage wirklich löschen?",
-                "Löschen bestätigen",
-                MessageBoxButton.YesNo,
-                MessageBoxImage.Question);
-
-            if (ask != MessageBoxResult.Yes) return;
+            var confirmed = await _main.DialogService.ShowConfirmAsync("Löschen bestätigen", "Diese Frage wirklich löschen?");
+            if (!confirmed) return;
 
             var idx = Questions.IndexOf(q);
             Questions.Remove(q);
@@ -187,10 +168,12 @@ namespace RiskierWas.ViewModels
                     : Questions[Math.Min(idx, Math.Max(0, Questions.Count - 1))];
             }
 
+            OnPropertyChanged(nameof(FilteredQuestions));
             RemoveQuestionCommand.RaiseCanExecuteChanged();
             MoveQuestionUpCommand.RaiseCanExecuteChanged();
             MoveQuestionDownCommand.RaiseCanExecuteChanged();
         }
+
         private bool CanMoveQuestion(Question? q, int delta)
         {
             if (q == null) return false;
@@ -223,6 +206,7 @@ namespace RiskierWas.ViewModels
                 if (newIndex < 0 || newIndex >= Questions.Count) return;
                 Questions.Move(oldIndex, newIndex);
             }
+            OnPropertyChanged(nameof(FilteredQuestions));
             MoveQuestionUpCommand.RaiseCanExecuteChanged();
             MoveQuestionDownCommand.RaiseCanExecuteChanged();
         }
@@ -258,6 +242,7 @@ namespace RiskierWas.ViewModels
             if (e.OldItems != null)
                 foreach (Question q in e.OldItems)
                     q.PropertyChanged -= Question_PropertyChanged;
+            OnPropertyChanged(nameof(FilteredQuestions));
             MoveQuestionUpCommand.RaiseCanExecuteChanged();
             MoveQuestionDownCommand.RaiseCanExecuteChanged();
         }
@@ -267,7 +252,7 @@ namespace RiskierWas.ViewModels
             if (e.PropertyName == nameof(Question.Selected))
             {
                 if (FilterSelectedOnly)
-                    _filteredQuestions.Refresh();
+                    OnPropertyChanged(nameof(FilteredQuestions));
                 MoveQuestionUpCommand.RaiseCanExecuteChanged();
                 MoveQuestionDownCommand.RaiseCanExecuteChanged();
             }
@@ -279,6 +264,7 @@ namespace RiskierWas.ViewModels
         {
             foreach (var q in Questions) q.Selected = false;
             OnPropertyChanged(nameof(Questions));
+            OnPropertyChanged(nameof(FilteredQuestions));
         }
 
         private void SelectRandom20()
@@ -298,6 +284,7 @@ namespace RiskierWas.ViewModels
                 Questions[indices[k]].Selected = true;
 
             OnPropertyChanged(nameof(Questions));
+            OnPropertyChanged(nameof(FilteredQuestions));
         }
 
         public event PropertyChangedEventHandler? PropertyChanged;

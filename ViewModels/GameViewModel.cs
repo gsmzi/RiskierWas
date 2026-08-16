@@ -1,10 +1,10 @@
-using RiskierWas.Models;
 using System;
 using System.Collections.ObjectModel;
+using System.Collections.Specialized;
 using System.ComponentModel;
 using System.Linq;
-using System.Collections.Specialized;
-using System.Windows.Threading;
+using Avalonia.Threading;
+using RiskierWas.Models;
 
 namespace RiskierWas.ViewModels
 {
@@ -16,7 +16,7 @@ namespace RiskierWas.ViewModels
         private readonly Random _rng = new();
         private int _baseNextPoints = 50;
         private readonly DispatcherTimer _decayTimer;
-        private readonly DispatcherTimer _decayProgressTimer = new() { Interval = TimeSpan.FromMilliseconds(100) };
+        private readonly DispatcherTimer _decayProgressTimer;
         private DateTime _decayStartTime;
         private double _decayProgress;
         private bool _decayPaused;
@@ -42,7 +42,7 @@ namespace RiskierWas.ViewModels
         }
 
         public ObservableCollection<Team> Teams => _main.Teams;
-        public Team CurrentTeam => _main.Teams[_main.CurrentTeamIndex];
+        public Team? CurrentTeam => (_main.Teams != null && _main.CurrentTeamIndex >= 0 && _main.CurrentTeamIndex < _main.Teams.Count) ? _main.Teams[_main.CurrentTeamIndex] : null;
 
         /// <summary>
         /// Punkte der aktuellen Runde des aktiven Teams (werden nur bei Weitergeben gutgeschrieben).
@@ -123,11 +123,12 @@ namespace RiskierWas.ViewModels
             }
         }
 
-
         public GameViewModel(MainViewModel main)
         {
             _main = main;
-            _decayTimer = new DispatcherTimer { Interval = TimeSpan.FromSeconds(_main.PointDecaySeconds) };
+            var decaySeconds = _main.PointDecaySeconds < 1 ? 10 : _main.PointDecaySeconds;
+            _decayTimer = new DispatcherTimer { Interval = TimeSpan.FromSeconds(decaySeconds) };
+            _decayProgressTimer = new DispatcherTimer { Interval = TimeSpan.FromMilliseconds(100) };
             SubscribeTeamEvents();
 
             _decayTimer.Tick += (_, _) =>
@@ -139,7 +140,10 @@ namespace RiskierWas.ViewModels
             _decayProgressTimer.Tick += (_, _) =>
             {
                 var elapsed = DateTime.Now - _decayStartTime;
-                DecayProgress = Math.Min(1.0, elapsed.TotalMilliseconds / _decayTimer.Interval.TotalMilliseconds);
+                if (_decayTimer.Interval.TotalMilliseconds > 0)
+                {
+                    DecayProgress = Math.Min(1.0, elapsed.TotalMilliseconds / _decayTimer.Interval.TotalMilliseconds);
+                }
             };
 
             RevealAnswerCommand = new RelayCommand(RevealAnswer, _ => CurrentQuestion != null);
@@ -151,6 +155,15 @@ namespace RiskierWas.ViewModels
             DecreaseFontScaleCommand = new RelayCommand(_ => ChangeFontScale(-FontScaleStep), _ => FontScale > MinFontScale);
 
             NextQuestion();
+            UpdateActiveTeam();
+        }
+
+        private void UpdateActiveTeam()
+        {
+            for (int i = 0; i < Teams.Count; i++)
+            {
+                Teams[i].IsActive = (i == _main.CurrentTeamIndex);
+            }
         }
 
         private void StartDecayTimer()
@@ -204,16 +217,22 @@ namespace RiskierWas.ViewModels
             answer.Revealed = true;
             if (answer.Correct)
             {
-                CurrentTeam.PendingScore += NextPoints;
-                OnPropertyChanged(nameof(CurrentRoundPoints));
+                if (CurrentTeam != null)
+                {
+                    CurrentTeam.PendingScore += NextPoints;
+                    OnPropertyChanged(nameof(CurrentRoundPoints));
+                }
                 _baseNextPoints += 50;
                 NextPoints = _baseNextPoints;
             }
             else
             {
-                // falsche Antwort: Rundenpunkte verfallen, Zugwechsel (NextPoints bleibt erhalten!)
-                CurrentTeam.PendingScore = 0;
-                OnPropertyChanged(nameof(CurrentRoundPoints));
+                // Falsche Antwort: Rundenpunkte verfallen, Zugwechsel
+                if (CurrentTeam != null)
+                {
+                    CurrentTeam.PendingScore = 0;
+                    OnPropertyChanged(nameof(CurrentRoundPoints));
+                }
                 NextPoints = _baseNextPoints;
                 PassTurn();
             }
@@ -246,13 +265,16 @@ namespace RiskierWas.ViewModels
             BankCurrentTeamScore();
 
             // Zum nächsten Team wechseln
-            _main.CurrentTeamIndex = (_main.CurrentTeamIndex + 1) % _main.Teams.Count;
-            OnPropertyChanged(nameof(CurrentTeam));
-            OnPropertyChanged(nameof(CurrentRoundPoints));
+            if (_main.Teams.Count > 0)
+            {
+                _main.CurrentTeamIndex = (_main.CurrentTeamIndex + 1) % _main.Teams.Count;
+                UpdateActiveTeam();
+                OnPropertyChanged(nameof(CurrentTeam));
+                OnPropertyChanged(nameof(CurrentRoundPoints));
+            }
 
             NextPoints = _baseNextPoints;
 
-            // Hinweis: NextPoints NICHT zurücksetzen bei Zugwechsel; nur bei NextQuestion()
             OnPropertyChanged(nameof(InfoLine));
             StartDecayTimer();
         }
@@ -270,6 +292,13 @@ namespace RiskierWas.ViewModels
             BankCurrentTeamScore();
 
             var selected = _main.Questions.Where(q => q.Selected).ToList();
+            if (selected.Count == 0)
+            {
+                // Falls keine Frage ausgewählt ist, alle auswählen als Fallback
+                foreach (var q in _main.Questions) q.Selected = true;
+                selected = _main.Questions.ToList();
+            }
+
             if (selected.Count == 0)
             {
                 CurrentQuestion = null;
@@ -295,7 +324,7 @@ namespace RiskierWas.ViewModels
 
         private void BankCurrentTeamScore()
         {
-            if (CurrentTeam.PendingScore > 0)
+            if (CurrentTeam != null && CurrentTeam.PendingScore > 0)
             {
                 CurrentTeam.Score += CurrentTeam.PendingScore;
                 CurrentTeam.PendingScore = 0;
@@ -308,7 +337,6 @@ namespace RiskierWas.ViewModels
 
         private void SubscribeTeamEvents()
         {
-            // Subscribe to team changes to relay PendingScore updates
             foreach (var t in _main.Teams)
             {
                 t.PropertyChanged += OnTeamPropertyChanged;
@@ -327,7 +355,6 @@ namespace RiskierWas.ViewModels
         {
             if (e.PropertyName == nameof(Team.PendingScore))
             {
-                // Nur für das aktuell aktive Team die Anzeige aktualisieren
                 if (ReferenceEquals(sender, CurrentTeam))
                     OnPropertyChanged(nameof(CurrentRoundPoints));
             }

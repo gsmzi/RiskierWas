@@ -24,5 +24,7 @@ obj/
 # Sonstiges
 publish/
 artifacts/
+dist/
 *.patch
 *.zip
+

@@ -1,4 +1,4 @@
-using System.Windows.Controls;
+using Avalonia.Controls;
 
 namespace RiskierWas.Views
 {
@@ -7,11 +7,6 @@ namespace RiskierWas.Views
         public EditorView()
         {
             InitializeComponent();
-        }
-
-        private void Button_Click(object sender, System.Windows.RoutedEventArgs e)
-        {
-
         }
     }
 }

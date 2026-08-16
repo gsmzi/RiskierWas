@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.4] - 2026-08-16
+### Added
+- Portierung auf Avalonia UI – läuft nun plattformübergreifend nativ auf macOS (Apple Silicon & Intel), Windows und Linux.
+- Modernes Dark Theme mit optimierten UI-Elementen und Dialogen.
+- Vollständige Absicherung aller Datenbindungen und Übergänge.
+
 ## [1.3] - 2025-11-09
 ### Added
 - Zoom-Steuerung im Spielfeld – Schaltflächen zum Verkleinern und Vergrößern passen alle Texte dynamisch an die aktuelle Spielsituation an.

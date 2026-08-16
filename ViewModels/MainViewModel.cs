@@ -17,6 +17,7 @@ namespace RiskierWas.ViewModels
             set { _currentViewModel = value; OnPropertyChanged(nameof(CurrentViewModel)); }
         }
 
+        public IDialogService DialogService { get; } = new DialogService();
         public ObservableCollection<Question> Questions { get; set; } = new();
         public ObservableCollection<Team> Teams { get; set; } = new();
         public int CurrentTeamIndex { get; set; } = 0;

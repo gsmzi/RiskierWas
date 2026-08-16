@@ -1,0 +1,46 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="RiskierWas.Views.DialogWindow"
+        Width="440" SizeToContent="Height"
+        WindowStartupLocation="CenterOwner"
+        CanResize="False"
+        SystemDecorations="Full"
+        Background="#111827"
+        Title="Hinweis">
+
+    <Border Padding="20" Background="#111827" CornerRadius="12">
+        <StackPanel Spacing="16">
+            <TextBlock x:Name="TitleText"
+                       FontSize="18"
+                       FontWeight="Bold"
+                       Foreground="White"
+                       Text="Titel"/>
+
+            <TextBlock x:Name="MessageText"
+                       FontSize="14"
+                       Foreground="#D1D5DB"
+                       TextWrapping="Wrap"
+                       Text="Nachrichtentext"/>
+
+            <StackPanel x:Name="ButtonsPanel"
+                        Orientation="Horizontal"
+                        HorizontalAlignment="Right"
+                        Spacing="12"
+                        Margin="0,8,0,0">
+                <Button x:Name="CancelButton"
+                        Content="Nein"
+                        Width="80"
+                        HorizontalContentAlignment="Center"
+                        Background="#374151"
+                        Foreground="White"
+                        IsVisible="False"/>
+                <Button x:Name="OkButton"
+                        Content="OK"
+                        Width="80"
+                        HorizontalContentAlignment="Center"
+                        Background="#2563EB"
+                        Foreground="White"/>
+            </StackPanel>
+        </StackPanel>
+    </Border>
+</Window>

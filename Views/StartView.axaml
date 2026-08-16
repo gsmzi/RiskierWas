@@ -1,0 +1,152 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:vm="using:RiskierWas.ViewModels"
+             x:DataType="vm:StartViewModel"
+             mc:Ignorable="d"
+             x:Class="RiskierWas.Views.StartView">
+
+    <Grid Background="#0D0D0D">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <!-- Header -->
+            <RowDefinition Height="*"/>
+            <!-- Inhalt -->
+            <RowDefinition Height="Auto"/>
+            <!-- Fußzeile -->
+        </Grid.RowDefinitions>
+
+        <!-- HEADER: Logo + Erklärung -->
+        <Border Grid.Row="0" Background="#1F2937" Padding="16" CornerRadius="12" Margin="8">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="24"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <!-- Logo -->
+                <Image Source="/Assets/logo.png"
+                       Height="150"
+                       HorizontalAlignment="Left"
+                       Stretch="Uniform"/>
+
+                <!-- Erklärung rechts -->
+                <ScrollViewer Grid.Column="2" VerticalScrollBarVisibility="Auto">
+                    <StackPanel Spacing="4">
+                        <TextBlock Text="So funktioniert eine Runde"
+                                   Foreground="White" FontSize="20" FontWeight="Bold" Margin="0,0,0,8"/>
+                        <TextBlock Foreground="White" TextWrapping="Wrap">
+                            <Run Text="Das "/><Run FontWeight="Bold" Text="aktive Team"/><Run Text=" deckt nacheinander Antworten auf."/>
+                        </TextBlock>
+                        <TextBlock Foreground="White" TextWrapping="Wrap">
+                            <Run Text="Punktewert: "/><Run FontWeight="Bold" Text="50, 100, 150, …"/><Run Text=" (steigt pro richtiger Antwort um +50)."/>
+                        </TextBlock>
+                        <TextBlock Foreground="White" TextWrapping="Wrap">
+                            <Run FontWeight="Bold" Text="Falsche Antwort:"/><Run Text=" Alle "/><Run FontWeight="Bold" Text="Punkte der aktuellen Runde"/>
+                            <Run Text=" verfallen, der Zug wechselt. Der Punktewert bleibt unverändert."/>
+                        </TextBlock>
+                        <TextBlock Foreground="White" TextWrapping="Wrap">
+                            <Run FontWeight="Bold" Text="Weitergeben:"/><Run Text=" Rundenpunkte werden dem Konto gutgeschrieben (ohne Risiko), Zug wechselt."/>
+                        </TextBlock>
+                        <TextBlock Foreground="White" TextWrapping="Wrap">
+                            <Run FontWeight="Bold" Text="Auto-Aufdecken:"/><Run Text=" Wenn alle richtigen oder alle falschen Antworten offen sind."/>
+                        </TextBlock>
+                        <TextBlock Foreground="White" TextWrapping="Wrap" Margin="0,4,0,0">
+                            <Run Text="Anzeige im Spiel: "/><Run FontWeight="Bold" Text="Punkte aktuelle Runde"/><Run Text=" (Risiko) &amp; "/>
+                            <Run FontWeight="Bold" Text="Nächste richtige Antwort"/><Run Text=" (aktueller Punktewert)."/>
+                        </TextBlock>
+                    </StackPanel>
+                </ScrollViewer>
+            </Grid>
+        </Border>
+
+        <!-- INHALT: Teams links / Fragen & Editor rechts -->
+        <Grid Grid.Row="1" Margin="8">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="420"/>
+                <!-- Teams -->
+                <ColumnDefinition Width="24"/>
+                <ColumnDefinition Width="*"/>
+                <!-- Fragen & Editor -->
+            </Grid.ColumnDefinitions>
+
+            <!-- TEAMS (links) -->
+            <StackPanel Grid.Column="0" Margin="0,8,0,8" Spacing="8">
+                <TextBlock Text="Teams" FontSize="20" Foreground="White" Margin="0,0,0,4"/>
+                <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Spacing="8">
+                    <TextBlock Text="Anzahl:" Foreground="White" VerticalAlignment="Center"/>
+                    <ComboBox Width="80" ItemsSource="{Binding AvailableTeamCounts}" SelectedItem="{Binding TeamCount, Mode=TwoWay}"/>
+                </StackPanel>
+
+                <ItemsControl ItemsSource="{Binding Teams}">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <StackPanel Orientation="Horizontal" Margin="0,0,0,8" Spacing="8">
+                                <TextBlock Text="Name:" Foreground="White" Width="60" VerticalAlignment="Center"/>
+                                <TextBox Text="{Binding Name, Mode=TwoWay}" Width="260"/>
+                            </StackPanel>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+
+                <StackPanel Orientation="Horizontal" Margin="0,8,0,0" VerticalAlignment="Center" Spacing="8">
+                    <CheckBox Content="Punkteverfall: -10% alle" IsChecked="{Binding EnablePointDecay}" Foreground="White"/>
+                    <TextBox Width="50" Text="{Binding PointDecaySeconds, Mode=TwoWay}" IsEnabled="{Binding EnablePointDecay}"/>
+                    <TextBlock Text="s" Foreground="White" VerticalAlignment="Center"/>
+                </StackPanel>
+
+                <StackPanel Orientation="Horizontal" Margin="0,16,0,0">
+                    <Button Content="Spiel starten" Command="{Binding StartGameCommand}" Padding="16,10" Background="#2563EB" Foreground="White" FontWeight="Bold" CornerRadius="8"/>
+                </StackPanel>
+            </StackPanel>
+
+            <!-- FRAGEN & EDITOR (rechts) -->
+            <StackPanel Grid.Column="2" Margin="0,8,0,8" VerticalAlignment="Top" Spacing="8">
+                <TextBlock Text="Fragen" FontSize="20" Foreground="White" Margin="0,0,0,4"/>
+                <TextBlock Text="{Binding LoadStatus}" Foreground="LightGreen"/>
+                <Button Content="Fragen laden…" Command="{Binding LoadQuestionsCommand}" Padding="12,8" Width="220"/>
+
+                <!-- Editor öffnen -->
+                <Button Content="Frageneditor öffnen"
+                        Command="{Binding OpenEditorCommand}"
+                        Padding="12,8" Width="220" Margin="0,4,0,0"/>
+
+                <TextBlock Text="(Standard: Data/questions.json neben der App)"
+                           Foreground="Gray" Margin="0,4,0,0"/>
+
+                <!-- Anleitung zum Editor -->
+                <Border Margin="0,16,0,0" Background="#111827" CornerRadius="12" Padding="12">
+                    <StackPanel Spacing="6">
+                        <TextBlock Text="Frageneditor – Kurzinfo"
+                                   Foreground="White" FontSize="18" FontWeight="Bold" Margin="0,0,0,4"/>
+                        <TextBlock Foreground="White" TextWrapping="Wrap"
+                                   Text="Mit dem Häkchen wählst du Fragen aus, die im nächsten Spiel verwendet werden."/>
+                        <TextBlock Foreground="White" TextWrapping="Wrap"
+                                   Text="„Alle abwählen“ setzt alle Häkchen aus; „20 zufällige Fragen“ setzt Häkchen bei 20 zufälligen."/>
+                        <TextBlock Foreground="White" TextWrapping="Wrap"
+                                   Text="„Neue Frage“ / „Frage löschen“: Fragenbestand anpassen; Antworten rechts bearbeiten (max. 16)."/>
+                        <TextBlock Foreground="White" TextWrapping="Wrap"
+                                   Text="„Speichern“ schreibt nach Data/questions.json; „Speichern unter…“ exportiert die aktuelle Liste."/>
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+        </Grid>
+
+        <!-- Fußzeile: Hinweis zur Urheberschaft und Versionsinfo -->
+        <Grid Grid.Row="2" Margin="0,8,0,0">
+            <TextBlock Text="nach einer tollen Excel-Makro-Vorlage von Thommes Volz programmiert von Matthias Zimmer + ChatGPT"
+                       Foreground="Gray"
+                       HorizontalAlignment="Center"
+                       FontSize="12"
+                       VerticalAlignment="Top"/>
+            <TextBlock Foreground="Gray"
+                       FontSize="10"
+                       HorizontalAlignment="Right"
+                       VerticalAlignment="Bottom"
+                       Margin="0,0,4,0"
+                       Text="Version 1.4 – 16.08.2026"/>
+        </Grid>
+    </Grid>
+</UserControl>

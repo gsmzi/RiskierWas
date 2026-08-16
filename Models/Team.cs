@@ -15,6 +15,13 @@ namespace RiskierWas.Models
             set { if (_pendingScore != value) { _pendingScore = value; OnPropertyChanged(nameof(PendingScore)); } }
         }
 
+        private bool _isActive;
+        public bool IsActive
+        {
+            get => _isActive;
+            set { if (_isActive != value) { _isActive = value; OnPropertyChanged(nameof(IsActive)); } }
+        }
+
         public string Name { get => _name; set { _name = value; OnPropertyChanged(nameof(Name)); } }
         public int Score { get => _score; set { _score = value; OnPropertyChanged(nameof(Score)); } }
 
