@@ -3,11 +3,9 @@
              xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
              xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
              xmlns:local="using:RiskierWas"
-             xmlns:views="using:RiskierWas.Views"
              xmlns:vm="using:RiskierWas.ViewModels"
              xmlns:models="using:RiskierWas.Models"
              x:DataType="vm:GameViewModel"
-             x:Name="RootGameView"
              mc:Ignorable="d"
              x:Class="RiskierWas.Views.GameView">
 
@@ -121,9 +119,9 @@
                                     Margin="0">
                                 <StackPanel Spacing="2">
                                     <TextBlock Text="{Binding Name}" Foreground="White" FontWeight="Bold"
-                                               FontSize="{Binding $parent[views:GameView].((vm:GameViewModel)DataContext).FontScale, Converter={StaticResource FontScaleConverter}, ConverterParameter=16}"/>
+                                               FontSize="{Binding $parent[UserControl].DataContext.FontScale, Converter={StaticResource FontScaleConverter}, ConverterParameter=16}"/>
                                     <TextBlock Text="{Binding Score}" Foreground="White"
-                                               FontSize="{Binding $parent[views:GameView].((vm:GameViewModel)DataContext).FontScale, Converter={StaticResource FontScaleConverter}, ConverterParameter=24}"/>
+                                               FontSize="{Binding $parent[UserControl].DataContext.FontScale, Converter={StaticResource FontScaleConverter}, ConverterParameter=24}"/>
                                 </StackPanel>
                             </Border>
                         </DataTemplate>
@@ -211,26 +209,26 @@
                                     Classes.revealed="{Binding Revealed}"
                                     Classes.correct="{Binding Correct}"
                                     Padding="10"
-                                    Command="{Binding $parent[views:GameView].((vm:GameViewModel)DataContext).RevealAnswerCommand}"
+                                    Command="{Binding $parent[UserControl].DataContext.RevealAnswerCommand}"
                                     CommandParameter="{Binding}">
                                 <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center" Spacing="4">
                                     <TextBlock Text="{Binding Text}" TextWrapping="Wrap" TextAlignment="Center"
-                                               FontSize="{Binding $parent[views:GameView].((vm:GameViewModel)DataContext).FontScale, Converter={StaticResource FontScaleConverter}, ConverterParameter=18}"/>
+                                               FontSize="{Binding $parent[UserControl].DataContext.FontScale, Converter={StaticResource FontScaleConverter}, ConverterParameter=18}"/>
                                     
                                     <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Spacing="6"
                                                 IsVisible="{Binding Revealed}">
                                         <TextBlock Text="{Binding Correct, Converter={StaticResource CorrectToSymbolConverter}}"
                                                    FontWeight="Bold" VerticalAlignment="Center"
-                                                   FontSize="{Binding $parent[views:GameView].((vm:GameViewModel)DataContext).FontScale, Converter={StaticResource FontScaleConverter}, ConverterParameter=16}"/>
+                                                   FontSize="{Binding $parent[UserControl].DataContext.FontScale, Converter={StaticResource FontScaleConverter}, ConverterParameter=16}"/>
                                         <TextBlock Text="{Binding Correct, Converter={StaticResource CorrectToTextConverter}}"
                                                    FontWeight="Bold" VerticalAlignment="Center"
-                                                   FontSize="{Binding $parent[views:GameView].((vm:GameViewModel)DataContext).FontScale, Converter={StaticResource FontScaleConverter}, ConverterParameter=16}"/>
+                                                   FontSize="{Binding $parent[UserControl].DataContext.FontScale, Converter={StaticResource FontScaleConverter}, ConverterParameter=16}"/>
                                     </StackPanel>
 
                                     <TextBlock Text="{Binding Comment}" Foreground="#E0E7FF"
                                                TextWrapping="Wrap" TextAlignment="Center"
                                                IsVisible="{Binding Revealed}"
-                                               FontSize="{Binding $parent[views:GameView].((vm:GameViewModel)DataContext).FontScale, Converter={StaticResource FontScaleConverter}, ConverterParameter=12}"/>
+                                               FontSize="{Binding $parent[UserControl].DataContext.FontScale, Converter={StaticResource FontScaleConverter}, ConverterParameter=12}"/>
                                 </StackPanel>
                             </Button>
                         </Border>

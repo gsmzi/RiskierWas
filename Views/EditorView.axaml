@@ -2,7 +2,6 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
              xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
              xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-             xmlns:views="using:RiskierWas.Views"
              xmlns:vm="using:RiskierWas.ViewModels"
              xmlns:models="using:RiskierWas.Models"
              x:DataType="vm:EditorViewModel"
@@ -108,14 +107,14 @@
                                               ToolTip.Tip="Ausgewählt = im nächsten Spiel dabei"/>
 
                                     <Button Grid.Column="1" Content="↑"
-                                            Command="{Binding $parent[views:EditorView].((vm:EditorViewModel)DataContext).MoveQuestionUpCommand}"
+                                            Command="{Binding $parent[UserControl].DataContext.MoveQuestionUpCommand}"
                                             CommandParameter="{Binding}"
                                             Width="26" Height="26" Padding="0"
                                             HorizontalContentAlignment="Center" VerticalContentAlignment="Center"
                                             ToolTip.Tip="Frage nach oben verschieben"/>
 
                                     <Button Grid.Column="2" Content="↓"
-                                            Command="{Binding $parent[views:EditorView].((vm:EditorViewModel)DataContext).MoveQuestionDownCommand}"
+                                            Command="{Binding $parent[UserControl].DataContext.MoveQuestionDownCommand}"
                                             CommandParameter="{Binding}"
                                             Width="26" Height="26" Padding="0"
                                             HorizontalContentAlignment="Center" VerticalContentAlignment="Center"
@@ -130,7 +129,7 @@
                                                Margin="8,0,0,0"/>
 
                                     <Button Grid.Column="4" Content="✕"
-                                            Command="{Binding $parent[views:EditorView].((vm:EditorViewModel)DataContext).RemoveQuestionItemCommand}"
+                                            Command="{Binding $parent[UserControl].DataContext.RemoveQuestionItemCommand}"
                                             CommandParameter="{Binding}"
                                             Width="26" Height="26" Padding="0"
                                             HorizontalContentAlignment="Center" VerticalContentAlignment="Center"
@@ -141,7 +140,7 @@
                                     <Grid.ContextMenu>
                                         <ContextMenu>
                                             <MenuItem Header="Frage löschen"
-                                                      Command="{Binding $parent[views:EditorView].((vm:EditorViewModel)DataContext).RemoveQuestionItemCommand}"
+                                                      Command="{Binding $parent[UserControl].DataContext.RemoveQuestionItemCommand}"
                                                       CommandParameter="{Binding}"/>
                                         </ContextMenu>
                                     </Grid.ContextMenu>
@@ -167,7 +166,7 @@
                                 <DataTemplate DataType="models:Answer">
                                     <DockPanel Margin="0,4" LastChildFill="True">
                                         <Button Content="✕"
-                                                Command="{Binding $parent[views:EditorView].((vm:EditorViewModel)DataContext).RemoveAnswerCommand}"
+                                                Command="{Binding $parent[UserControl].DataContext.RemoveAnswerCommand}"
                                                 CommandParameter="{Binding}"
                                                 DockPanel.Dock="Right"
                                                 Width="26" Height="26" Padding="0"
