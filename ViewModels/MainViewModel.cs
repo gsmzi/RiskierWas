@@ -1,8 +1,8 @@
 using System;
 using System.Collections.ObjectModel;
 using System.ComponentModel;
+using System.Diagnostics;
 using System.IO;
-using System.Linq;
 using RiskierWas.Models;
 using RiskierWas.Services;
 
@@ -14,21 +14,40 @@ namespace RiskierWas.ViewModels
         public object CurrentViewModel
         {
             get => _currentViewModel;
-            set { _currentViewModel = value; OnPropertyChanged(nameof(CurrentViewModel)); }
+            private set
+            {
+                if (ReferenceEquals(_currentViewModel, value)) return;
+                if (_currentViewModel is IDisposable disposable) disposable.Dispose();
+                _currentViewModel = value;
+                OnPropertyChanged(nameof(CurrentViewModel));
+            }
         }
 
-        public IDialogService DialogService { get; } = new DialogService();
-        public ObservableCollection<Question> Questions { get; set; } = new();
+        public IDialogService DialogService { get; }
+
+        private ObservableCollection<Question> _questions = new();
+        public ObservableCollection<Question> Questions
+        {
+            get => _questions;
+            set
+            {
+                if (ReferenceEquals(_questions, value)) return;
+                _questions = value;
+                OnPropertyChanged(nameof(Questions));
+            }
+        }
         public ObservableCollection<Team> Teams { get; set; } = new();
         public int CurrentTeamIndex { get; set; } = 0;
         public int PointsPerCorrect => 50;
         public bool EnablePointDecay { get; set; } = false;
         public int PointDecaySeconds { get; set; } = 10;
+        public string? QuestionLoadWarning { get; internal set; }
 
-        public MainViewModel()
+        public MainViewModel(IDialogService? dialogService = null, bool loadDefaultQuestions = true)
         {
+            DialogService = dialogService ?? new DialogService();
+            if (loadDefaultQuestions) TryLoadDefaultQuestions();
             CurrentViewModel = new StartViewModel(this);
-            TryLoadDefaultQuestions();
         }
 
         public void NavigateToGame() => CurrentViewModel = new GameViewModel(this);
@@ -37,16 +56,40 @@ namespace RiskierWas.ViewModels
 
         private void TryLoadDefaultQuestions()
         {
-            try
+            string? warning = null;
+
+            if (File.Exists(AppDataPaths.UserQuestionsPath))
             {
-                var exeDir = AppContext.BaseDirectory;
-                var defaultPath = Path.Combine(exeDir, "Data", "questions.json");
-                if (File.Exists(defaultPath))
+                try
                 {
-                    Questions = QuestionService.LoadFromJson(defaultPath);
+                    Questions = QuestionService.LoadFromJson(AppDataPaths.UserQuestionsPath);
+                    return;
+                }
+                catch (Exception ex)
+                {
+                    warning = $"Eigene Fragen konnten nicht geladen werden; Standardfragen werden verwendet. {ex.Message}";
+                    Trace.TraceError($"Failed to load user questions from '{AppDataPaths.UserQuestionsPath}': {ex}");
                 }
             }
-            catch { }
+
+            try
+            {
+                if (File.Exists(AppDataPaths.BundledQuestionsPath))
+                {
+                    Questions = QuestionService.LoadFromJson(AppDataPaths.BundledQuestionsPath);
+                }
+                else
+                {
+                    warning ??= "Die mitgelieferte Fragendatei wurde nicht gefunden.";
+                }
+            }
+            catch (Exception ex)
+            {
+                warning = $"Die Standardfragen konnten nicht geladen werden. {ex.Message}";
+                Trace.TraceError($"Failed to load bundled questions from '{AppDataPaths.BundledQuestionsPath}': {ex}");
+            }
+
+            QuestionLoadWarning = warning;
         }
 
         public event PropertyChangedEventHandler? PropertyChanged;

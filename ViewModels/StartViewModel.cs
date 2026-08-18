@@ -43,17 +43,21 @@ namespace RiskierWas.ViewModels
 
         public RelayCommand StartGameCommand { get; }
         public RelayCommand OpenEditorCommand { get; }
-        public RelayCommand LoadQuestionsCommand { get; }
+        public AsyncRelayCommand LoadQuestionsCommand { get; }
 
         public bool HasQuestions => _main.Questions.Count > 0;
-        public string LoadStatus => HasQuestions ? $"\u2714 {_main.Questions.Count} Fragen geladen" : "⚠ Keine Fragen geladen";
+        public string LoadStatus => !string.IsNullOrWhiteSpace(_main.QuestionLoadWarning)
+            ? $"⚠ {_main.QuestionLoadWarning}"
+            : HasQuestions
+                ? $"\u2714 {_main.Questions.Count} Fragen geladen"
+                : "⚠ Keine Fragen geladen";
 
         public StartViewModel(MainViewModel main)
         {
             _main = main;
             StartGameCommand = new RelayCommand(_ => StartGame(), _ => HasQuestions && TeamCount >= 2 && TeamCount <= 4);
             OpenEditorCommand = new RelayCommand(_ => _main.NavigateToEditor(), _ => HasQuestions);
-            LoadQuestionsCommand = new RelayCommand(async _ => await LoadQuestionsAsync());
+            LoadQuestionsCommand = new AsyncRelayCommand(_ => LoadQuestionsAsync());
         }
 
         private void StartGame()
@@ -103,6 +107,7 @@ namespace RiskierWas.ViewModels
                 try
                 {
                     _main.Questions = QuestionService.LoadFromJson(filePath);
+                    _main.QuestionLoadWarning = null;
                     OnPropertyChanged(nameof(HasQuestions));
                     OnPropertyChanged(nameof(LoadStatus));
                     StartGameCommand.RaiseCanExecuteChanged();

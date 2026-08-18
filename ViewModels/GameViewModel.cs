@@ -1,71 +1,109 @@
 using System;
+using System.Collections.Generic;
 using System.Collections.ObjectModel;
 using System.Collections.Specialized;
 using System.ComponentModel;
 using System.Linq;
 using Avalonia.Threading;
 using RiskierWas.Models;
+using RiskierWas.Services;
 
 namespace RiskierWas.ViewModels
 {
-    public class GameViewModel : INotifyPropertyChanged
+    public class GameViewModel : INotifyPropertyChanged, IDisposable
     {
-        private readonly MainViewModel _main;
-        private int _questionIndex = -1;
-        private int _nextPoints = 50;
-        private readonly Random _rng = new();
-        private int _baseNextPoints = 50;
-        private readonly DispatcherTimer _decayTimer;
-        private readonly DispatcherTimer _decayProgressTimer;
-        private DateTime _decayStartTime;
-        private double _decayProgress;
-        private bool _decayPaused;
-
         private const double MinFontScale = 0.8;
         private const double MaxFontScale = 1.6;
         private const double FontScaleStep = 0.1;
-        private double _fontScale = 1.0;
 
+        private readonly MainViewModel _main;
+        private readonly Random _rng = new();
+        private readonly List<Question> _gameQuestions;
+        private readonly DispatcherTimer _decayProgressTimer;
+        private readonly TimeSpan _decayInterval;
+        private DateTimeOffset _decayResumeStartedAt;
+        private TimeSpan _decayRemaining;
+        private bool _decayTimerRunning;
+        private bool _disposed;
+        private int _questionIndex = -1;
+        private int _nextPoints = 50;
+        private int _baseNextPoints = 50;
+        private double _decayProgress;
+        private bool _decayPaused;
+        private double _fontScale = 1.0;
         private Question? _currentQuestion;
-        public Question? CurrentQuestion
+
+        public GameViewModel(MainViewModel main)
         {
-            get => _currentQuestion;
-            set
-            {
-                if (_currentQuestion == value) return;
-                _currentQuestion = value;
-                OnPropertyChanged(nameof(CurrentQuestion));
-                OnPropertyChanged(nameof(InfoLine));
-                OnPropertyChanged(nameof(RemainingCorrectCount));
-                OnPropertyChanged(nameof(RemainingWrongCount));
-            }
+            _main = main;
+            _decayInterval = TimeSpan.FromSeconds(Math.Max(1, _main.PointDecaySeconds));
+            _decayRemaining = _decayInterval;
+            _decayProgressTimer = new DispatcherTimer { Interval = TimeSpan.FromMilliseconds(100) };
+            _decayProgressTimer.Tick += OnDecayProgressTick;
+
+            _gameQuestions = _main.Questions.Where(question => question.Selected).ToList();
+            if (_gameQuestions.Count == 0)
+                _gameQuestions = _main.Questions.ToList();
+
+            SubscribeTeamEvents();
+
+            RevealAnswerCommand = new RelayCommand(RevealAnswer, parameter => parameter is Answer { Revealed: false } && CurrentQuestion != null);
+            NextQuestionCommand = new RelayCommand(_ => NextQuestion());
+            PassTurnCommand = new RelayCommand(_ => PassTurn(), _ => CurrentQuestion != null);
+            BackToStartCommand = new RelayCommand(_ => BackToStart());
+            ToggleDecayPauseCommand = new RelayCommand(_ => ToggleDecayPause());
+            IncreaseFontScaleCommand = new RelayCommand(_ => ChangeFontScale(FontScaleStep), _ => FontScale < MaxFontScale);
+            DecreaseFontScaleCommand = new RelayCommand(_ => ChangeFontScale(-FontScaleStep), _ => FontScale > MinFontScale);
+
+            NextQuestion();
+            UpdateActiveTeam();
         }
 
         public ObservableCollection<Team> Teams => _main.Teams;
-        public Team? CurrentTeam => (_main.Teams != null && _main.CurrentTeamIndex >= 0 && _main.CurrentTeamIndex < _main.Teams.Count) ? _main.Teams[_main.CurrentTeamIndex] : null;
 
-        /// <summary>
-        /// Punkte der aktuellen Runde des aktiven Teams (werden nur bei Weitergeben gutgeschrieben).
-        /// </summary>
+        public Team? CurrentTeam => _main.CurrentTeamIndex >= 0 && _main.CurrentTeamIndex < _main.Teams.Count
+            ? _main.Teams[_main.CurrentTeamIndex]
+            : null;
+
+        public Question? CurrentQuestion
+        {
+            get => _currentQuestion;
+            private set
+            {
+                if (ReferenceEquals(_currentQuestion, value)) return;
+                _currentQuestion = value;
+                OnPropertyChanged(nameof(CurrentQuestion));
+                NotifyRoundStateChanged();
+                RevealAnswerCommand.RaiseCanExecuteChanged();
+            }
+        }
+
         public int CurrentRoundPoints => CurrentTeam?.PendingScore ?? 0;
 
         public int NextPoints
         {
             get => _nextPoints;
-            set { if (_nextPoints != value) { _nextPoints = value; OnPropertyChanged(nameof(NextPoints)); OnPropertyChanged(nameof(InfoLine)); } }
+            private set
+            {
+                if (_nextPoints == value) return;
+                _nextPoints = value;
+                OnPropertyChanged(nameof(NextPoints));
+                OnPropertyChanged(nameof(InfoLine));
+            }
         }
 
-        public int RemainingCorrectCount => CurrentQuestion?.Answers.Count(a => a.Correct && !a.Revealed) ?? 0;
-        public int RemainingWrongCount => CurrentQuestion?.Answers.Count(a => !a.Correct && !a.Revealed) ?? 0;
+        public int RemainingCorrectCount => CurrentQuestion?.Answers.Count(answer => answer.Correct && !answer.Revealed) ?? 0;
+
+        public int RemainingWrongCount => CurrentQuestion?.Answers.Count(answer => !answer.Correct && !answer.Revealed) ?? 0;
 
         public string InfoLine
         {
             get
             {
                 if (CurrentQuestion == null) return string.Empty;
-                int correctTotal = CurrentQuestion.Answers.Count(a => a.Correct);
-                int revealedCorrect = CurrentQuestion.Answers.Count(a => a.Correct && a.Revealed);
-                int revealedWrong = CurrentQuestion.Answers.Count(a => !a.Correct && a.Revealed);
+                var correctTotal = CurrentQuestion.Answers.Count(answer => answer.Correct);
+                var revealedCorrect = CurrentQuestion.Answers.Count(answer => answer.Correct && answer.Revealed);
+                var revealedWrong = CurrentQuestion.Answers.Count(answer => !answer.Correct && answer.Revealed);
                 return $"Richtig {revealedCorrect}/{correctTotal} | Falsch {revealedWrong} | Runde: {CurrentRoundPoints} | Aktuelle Antwort wert: {NextPoints}";
             }
         }
@@ -85,11 +123,9 @@ namespace RiskierWas.ViewModels
             get => _decayProgress;
             private set
             {
-                if (Math.Abs(_decayProgress - value) > 0.0001)
-                {
-                    _decayProgress = value;
-                    OnPropertyChanged(nameof(DecayProgress));
-                }
+                if (Math.Abs(_decayProgress - value) <= 0.0001) return;
+                _decayProgress = value;
+                OnPropertyChanged(nameof(DecayProgress));
             }
         }
 
@@ -98,12 +134,10 @@ namespace RiskierWas.ViewModels
             get => _decayPaused;
             private set
             {
-                if (_decayPaused != value)
-                {
-                    _decayPaused = value;
-                    OnPropertyChanged(nameof(DecayPaused));
-                    OnPropertyChanged(nameof(PauseButtonText));
-                }
+                if (_decayPaused == value) return;
+                _decayPaused = value;
+                OnPropertyChanged(nameof(DecayPaused));
+                OnPropertyChanged(nameof(PauseButtonText));
             }
         }
 
@@ -115,156 +149,42 @@ namespace RiskierWas.ViewModels
             private set
             {
                 var clamped = Math.Clamp(Math.Round(value, 2), MinFontScale, MaxFontScale);
-                if (Math.Abs(_fontScale - clamped) > 0.0001)
-                {
-                    _fontScale = clamped;
-                    OnPropertyChanged(nameof(FontScale));
-                }
+                if (Math.Abs(_fontScale - clamped) <= 0.0001) return;
+                _fontScale = clamped;
+                OnPropertyChanged(nameof(FontScale));
             }
         }
 
-        public GameViewModel(MainViewModel main)
+        private void RevealAnswer(object? parameter)
         {
-            _main = main;
-            var decaySeconds = _main.PointDecaySeconds < 1 ? 10 : _main.PointDecaySeconds;
-            _decayTimer = new DispatcherTimer { Interval = TimeSpan.FromSeconds(decaySeconds) };
-            _decayProgressTimer = new DispatcherTimer { Interval = TimeSpan.FromMilliseconds(100) };
-            SubscribeTeamEvents();
+            if (CurrentQuestion == null || parameter is not Answer answer || answer.Revealed) return;
 
-            _decayTimer.Tick += (_, _) =>
+            StopDecayTimer(reset: true);
+            var resolution = GameRules.RevealAnswer(CurrentQuestion, answer, CurrentTeam, NextPoints, _baseNextPoints);
+            NextPoints = resolution.NextPoints;
+            _baseNextPoints = resolution.BaseNextPoints;
+            NotifyRoundStateChanged();
+            RevealAnswerCommand.RaiseCanExecuteChanged();
+
+            if (resolution.ShouldPassTurn)
             {
-                NextPoints = Math.Max(1, (int)Math.Ceiling(NextPoints * 0.9));
-                _decayStartTime = DateTime.Now;
-                DecayProgress = 0;
-            };
-            _decayProgressTimer.Tick += (_, _) =>
+                PassTurn(restartTimer: !resolution.QuestionCompleted);
+            }
+            else if (!resolution.QuestionCompleted)
             {
-                var elapsed = DateTime.Now - _decayStartTime;
-                if (_decayTimer.Interval.TotalMilliseconds > 0)
-                {
-                    DecayProgress = Math.Min(1.0, elapsed.TotalMilliseconds / _decayTimer.Interval.TotalMilliseconds);
-                }
-            };
-
-            RevealAnswerCommand = new RelayCommand(RevealAnswer, _ => CurrentQuestion != null);
-            NextQuestionCommand = new RelayCommand(_ => NextQuestion());
-            PassTurnCommand = new RelayCommand(_ => PassTurn(), _ => CurrentQuestion != null);
-            BackToStartCommand = new RelayCommand(_ => BackToStart());
-            ToggleDecayPauseCommand = new RelayCommand(_ => ToggleDecayPause());
-            IncreaseFontScaleCommand = new RelayCommand(_ => ChangeFontScale(FontScaleStep), _ => FontScale < MaxFontScale);
-            DecreaseFontScaleCommand = new RelayCommand(_ => ChangeFontScale(-FontScaleStep), _ => FontScale > MinFontScale);
-
-            NextQuestion();
-            UpdateActiveTeam();
-        }
-
-        private void UpdateActiveTeam()
-        {
-            for (int i = 0; i < Teams.Count; i++)
-            {
-                Teams[i].IsActive = (i == _main.CurrentTeamIndex);
+                StartDecayTimer(reset: true);
             }
         }
 
-        private void StartDecayTimer()
-        {
-            if (_main.EnablePointDecay && !DecayPaused)
-            {
-                _decayStartTime = DateTime.Now;
-                DecayProgress = 0;
-                _decayTimer.Stop();
-                _decayProgressTimer.Stop();
-                _decayTimer.Start();
-                _decayProgressTimer.Start();
-            }
-        }
+        private void PassTurn() => PassTurn(CurrentQuestion != null && !GameRules.IsCompleted(CurrentQuestion));
 
-        private void StopDecayTimer()
-        {
-            _decayTimer.Stop();
-            _decayProgressTimer.Stop();
-            DecayProgress = 0;
-        }
-
-        private void ToggleDecayPause()
-        {
-            if (DecayPaused)
-            {
-                DecayPaused = false;
-                StartDecayTimer();
-            }
-            else
-            {
-                DecayPaused = true;
-                StopDecayTimer();
-            }
-        }
-
-        private void ChangeFontScale(double delta)
-        {
-            FontScale = FontScale + delta;
-            IncreaseFontScaleCommand.RaiseCanExecuteChanged();
-            DecreaseFontScaleCommand.RaiseCanExecuteChanged();
-        }
-
-        private void RevealAnswer(object? param)
-        {
-            if (CurrentQuestion == null) return;
-            if (param is not Answer answer || answer.Revealed) return;
-
-            StopDecayTimer();
-
-            answer.Revealed = true;
-            if (answer.Correct)
-            {
-                if (CurrentTeam != null)
-                {
-                    CurrentTeam.PendingScore += NextPoints;
-                    OnPropertyChanged(nameof(CurrentRoundPoints));
-                }
-                _baseNextPoints += 50;
-                NextPoints = _baseNextPoints;
-            }
-            else
-            {
-                // Falsche Antwort: Rundenpunkte verfallen, Zugwechsel
-                if (CurrentTeam != null)
-                {
-                    CurrentTeam.PendingScore = 0;
-                    OnPropertyChanged(nameof(CurrentRoundPoints));
-                }
-                NextPoints = _baseNextPoints;
-                PassTurn();
-            }
-
-            OnPropertyChanged(nameof(InfoLine));
-            OnPropertyChanged(nameof(RemainingCorrectCount));
-            OnPropertyChanged(nameof(RemainingWrongCount));
-            AutoRevealIfDone();
-            StartDecayTimer();
-        }
-
-        private void AutoRevealIfDone()
-        {
-            if (CurrentQuestion == null) return;
-            bool noCorrectLeft = CurrentQuestion.Answers.All(a => !a.Correct || a.Revealed);
-            bool noWrongLeft = CurrentQuestion.Answers.All(a => a.Correct || a.Revealed);
-            if (noCorrectLeft || noWrongLeft)
-            {
-                foreach (var a in CurrentQuestion.Answers)
-                    a.Revealed = true;
-            }
-        }
-
-        private void PassTurn()
+        private void PassTurn(bool restartTimer)
         {
             if (CurrentQuestion == null) return;
 
-            StopDecayTimer();
-
+            StopDecayTimer(reset: true);
             BankCurrentTeamScore();
 
-            // Zum nächsten Team wechseln
             if (_main.Teams.Count > 0)
             {
                 _main.CurrentTeamIndex = (_main.CurrentTeamIndex + 1) % _main.Teams.Count;
@@ -273,91 +193,169 @@ namespace RiskierWas.ViewModels
                 OnPropertyChanged(nameof(CurrentRoundPoints));
             }
 
-            NextPoints = _baseNextPoints;
-
             OnPropertyChanged(nameof(InfoLine));
-            StartDecayTimer();
-        }
-
-        private void BackToStart()
-        {
-            StopDecayTimer();
-            _main.NavigateToStart();
+            if (restartTimer) StartDecayTimer(reset: true);
         }
 
         private void NextQuestion()
         {
-            StopDecayTimer();
-
+            StopDecayTimer(reset: true);
             BankCurrentTeamScore();
 
-            var selected = _main.Questions.Where(q => q.Selected).ToList();
-            if (selected.Count == 0)
-            {
-                // Falls keine Frage ausgewählt ist, alle auswählen als Fallback
-                foreach (var q in _main.Questions) q.Selected = true;
-                selected = _main.Questions.ToList();
-            }
-
-            if (selected.Count == 0)
+            if (_gameQuestions.Count == 0)
             {
                 CurrentQuestion = null;
                 return;
             }
 
-            _questionIndex = (_questionIndex + 1) % selected.Count;
-            CurrentQuestion = selected[_questionIndex];
-
-            if (CurrentQuestion != null)
-            {
-                var shuffled = CurrentQuestion.Answers.OrderBy(_ => _rng.Next()).ToList();
-                CurrentQuestion.Answers = new ObservableCollection<Answer>(shuffled);
-            }
-
-            // Neue Frage -> Einsatz zurücksetzen
+            _questionIndex = (_questionIndex + 1) % _gameQuestions.Count;
+            CurrentQuestion = GameRules.CreateGameQuestion(_gameQuestions[_questionIndex], _rng);
             _baseNextPoints = 50;
-            NextPoints = _baseNextPoints;
-            OnPropertyChanged(nameof(CurrentRoundPoints));
-            OnPropertyChanged(nameof(InfoLine));
-            StartDecayTimer();
+            NextPoints = 50;
+            NotifyRoundStateChanged();
+            StartDecayTimer(reset: true);
         }
 
         private void BankCurrentTeamScore()
         {
-            if (CurrentTeam != null && CurrentTeam.PendingScore > 0)
+            if (CurrentTeam == null || CurrentTeam.PendingScore <= 0) return;
+            CurrentTeam.Score += CurrentTeam.PendingScore;
+            CurrentTeam.PendingScore = 0;
+            OnPropertyChanged(nameof(CurrentRoundPoints));
+        }
+
+        private void StartDecayTimer(bool reset)
+        {
+            if (reset)
             {
-                CurrentTeam.Score += CurrentTeam.PendingScore;
-                CurrentTeam.PendingScore = 0;
-                OnPropertyChanged(nameof(CurrentRoundPoints));
+                _decayRemaining = _decayInterval;
+                DecayProgress = 1;
+            }
+
+            if (!EnablePointDecay || DecayPaused || CurrentQuestion == null || GameRules.IsCompleted(CurrentQuestion)) return;
+
+            _decayResumeStartedAt = DateTimeOffset.UtcNow;
+            _decayTimerRunning = true;
+            _decayProgressTimer.Start();
+        }
+
+        private void StopDecayTimer(bool reset)
+        {
+            CaptureRemainingTime();
+            _decayTimerRunning = false;
+            _decayProgressTimer.Stop();
+
+            if (reset)
+            {
+                _decayRemaining = _decayInterval;
+                DecayProgress = 0;
             }
         }
 
-        public event PropertyChangedEventHandler? PropertyChanged;
-        protected void OnPropertyChanged(string name) => PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(name));
+        private void ToggleDecayPause()
+        {
+            if (DecayPaused)
+            {
+                DecayPaused = false;
+                StartDecayTimer(reset: false);
+            }
+            else
+            {
+                StopDecayTimer(reset: false);
+                DecayPaused = true;
+            }
+        }
+
+        private void OnDecayProgressTick(object? sender, EventArgs e)
+        {
+            if (!_decayTimerRunning) return;
+
+            var remaining = CurrentRemainingTime();
+            if (remaining <= TimeSpan.Zero)
+            {
+                NextPoints = Math.Max(1, (int)Math.Ceiling(NextPoints * 0.9));
+                _decayRemaining = _decayInterval;
+                _decayResumeStartedAt = DateTimeOffset.UtcNow;
+                DecayProgress = 1;
+                return;
+            }
+
+            DecayProgress = remaining.TotalMilliseconds / _decayInterval.TotalMilliseconds;
+        }
+
+        private TimeSpan CurrentRemainingTime()
+        {
+            if (!_decayTimerRunning) return _decayRemaining;
+            return _decayRemaining - (DateTimeOffset.UtcNow - _decayResumeStartedAt);
+        }
+
+        private void CaptureRemainingTime()
+        {
+            if (!_decayTimerRunning) return;
+            _decayRemaining = CurrentRemainingTime();
+            if (_decayRemaining < TimeSpan.Zero) _decayRemaining = TimeSpan.Zero;
+        }
+
+        private void ChangeFontScale(double delta)
+        {
+            FontScale += delta;
+            IncreaseFontScaleCommand.RaiseCanExecuteChanged();
+            DecreaseFontScaleCommand.RaiseCanExecuteChanged();
+        }
+
+        private void BackToStart()
+        {
+            StopDecayTimer(reset: true);
+            _main.NavigateToStart();
+        }
+
+        private void UpdateActiveTeam()
+        {
+            for (var index = 0; index < Teams.Count; index++)
+                Teams[index].IsActive = index == _main.CurrentTeamIndex;
+        }
 
         private void SubscribeTeamEvents()
         {
-            foreach (var t in _main.Teams)
-            {
-                t.PropertyChanged += OnTeamPropertyChanged;
-            }
-            if (_main.Teams is INotifyCollectionChanged ncc)
-            {
-                ncc.CollectionChanged += (s, e) =>
-                {
-                    if (e.NewItems != null) foreach (Team t in e.NewItems) t.PropertyChanged += OnTeamPropertyChanged;
-                    if (e.OldItems != null) foreach (Team t in e.OldItems) t.PropertyChanged -= OnTeamPropertyChanged;
-                };
-            }
+            foreach (var team in Teams)
+                team.PropertyChanged += OnTeamPropertyChanged;
+            Teams.CollectionChanged += OnTeamsCollectionChanged;
+        }
+
+        private void OnTeamsCollectionChanged(object? sender, NotifyCollectionChangedEventArgs e)
+        {
+            if (e.NewItems != null)
+                foreach (Team team in e.NewItems) team.PropertyChanged += OnTeamPropertyChanged;
+            if (e.OldItems != null)
+                foreach (Team team in e.OldItems) team.PropertyChanged -= OnTeamPropertyChanged;
         }
 
         private void OnTeamPropertyChanged(object? sender, PropertyChangedEventArgs e)
         {
-            if (e.PropertyName == nameof(Team.PendingScore))
-            {
-                if (ReferenceEquals(sender, CurrentTeam))
-                    OnPropertyChanged(nameof(CurrentRoundPoints));
-            }
+            if (e.PropertyName == nameof(Team.PendingScore) && ReferenceEquals(sender, CurrentTeam))
+                OnPropertyChanged(nameof(CurrentRoundPoints));
         }
+
+        private void NotifyRoundStateChanged()
+        {
+            OnPropertyChanged(nameof(CurrentRoundPoints));
+            OnPropertyChanged(nameof(InfoLine));
+            OnPropertyChanged(nameof(RemainingCorrectCount));
+            OnPropertyChanged(nameof(RemainingWrongCount));
+        }
+
+        public void Dispose()
+        {
+            if (_disposed) return;
+            _disposed = true;
+            StopDecayTimer(reset: true);
+            _decayProgressTimer.Tick -= OnDecayProgressTick;
+            Teams.CollectionChanged -= OnTeamsCollectionChanged;
+            foreach (var team in Teams)
+                team.PropertyChanged -= OnTeamPropertyChanged;
+        }
+
+        public event PropertyChangedEventHandler? PropertyChanged;
+        protected void OnPropertyChanged(string name) => PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(name));
     }
 }

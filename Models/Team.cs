@@ -22,8 +22,8 @@ namespace RiskierWas.Models
             set { if (_isActive != value) { _isActive = value; OnPropertyChanged(nameof(IsActive)); } }
         }
 
-        public string Name { get => _name; set { _name = value; OnPropertyChanged(nameof(Name)); } }
-        public int Score { get => _score; set { _score = value; OnPropertyChanged(nameof(Score)); } }
+        public string Name { get => _name; set { value ??= string.Empty; if (_name != value) { _name = value; OnPropertyChanged(nameof(Name)); } } }
+        public int Score { get => _score; set { if (_score != value) { _score = value; OnPropertyChanged(nameof(Score)); } } }
 
         public event PropertyChangedEventHandler? PropertyChanged;
         protected void OnPropertyChanged(string name) => PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(name));

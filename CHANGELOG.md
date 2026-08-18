@@ -1,5 +1,26 @@
 # Changelog
 
+## [1.6.0] - 2026-08-18
+### Added
+- Automatisierte Tests für C#- und Browser-Spielregeln sowie einen CI-Workflow.
+- Reproduzierbare Release-Artefakte für Windows, Web, macOS Apple Silicon und macOS Intel.
+- macOS-Paketierung mit korrekten Unix-Rechten, App-Icon, Signaturprüfung und optionaler Developer-ID-Notarisierung.
+- Validierung importierter Fragen mit verständlichen Fehlermeldungen.
+
+### Changed
+- Avalonia auf 11.3.20 aktualisiert und damit die verwundbare transitive D-Bus-Abhängigkeit ersetzt.
+- JSON-Export auf ein einheitliches camelCase-Format umgestellt; ältere PascalCase-Dateien bleiben kompatibel.
+- Eigene Desktop-Fragen und Absturzprotokolle werden im Benutzerprofil statt im Installationsordner gespeichert.
+- Browser-Fragendaten werden aus einer einzigen Quelldatei generiert.
+- Tastaturfokus, Dialogsemantik und Textauswahl der Weboberfläche verbessert.
+
+### Fixed
+- Desktop-Fragen werden pro Runde geklont und erscheinen beim nächsten Durchlauf nicht mehr aufgedeckt.
+- Automatisches Aufdecken funktioniert nun auch nach der letzten falschen Browser-Antwort.
+- Ein verfallener Punktewert bleibt nach einer falschen Antwort bestehen.
+- Die Pause des Punkteverfalls bewahrt die Restzeit, statt den Countdown neu zu starten.
+- ViewModels lösen Event-Abonnements und Timer beim Navigieren zuverlässig.
+
 ## [1.5] - 2026-08-18
 ### Added
 - Vollwertige Browser-Version (`web/`) hinzugefügt – ohne Installation und ohne Abhängigkeiten auf allen Geräten (Mac, Windows, iPad, iPhone, Android) spielbar.

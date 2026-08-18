@@ -11,7 +11,7 @@ using RiskierWas.Services;
 
 namespace RiskierWas.ViewModels
 {
-    public class EditorViewModel : INotifyPropertyChanged
+    public class EditorViewModel : INotifyPropertyChanged, IDisposable
     {
         private readonly MainViewModel _main;
         private readonly Random _rng = new();
@@ -52,11 +52,11 @@ namespace RiskierWas.ViewModels
         }
 
         public RelayCommand BackCommand { get; }
-        public RelayCommand SaveCommand { get; }
-        public RelayCommand SaveAsCommand { get; }
+        public AsyncRelayCommand SaveCommand { get; }
+        public AsyncRelayCommand SaveAsCommand { get; }
         public RelayCommand AddQuestionCommand { get; }
-        public RelayCommand RemoveQuestionCommand { get; }
-        public RelayCommand RemoveQuestionItemCommand { get; }
+        public AsyncRelayCommand RemoveQuestionCommand { get; }
+        public AsyncRelayCommand RemoveQuestionItemCommand { get; }
         public RelayCommand MoveQuestionUpCommand { get; }
         public RelayCommand MoveQuestionDownCommand { get; }
         public RelayCommand AddAnswerCommand { get; }
@@ -73,12 +73,12 @@ namespace RiskierWas.ViewModels
             Questions.CollectionChanged += Questions_CollectionChanged;
 
             BackCommand = new RelayCommand(_ => _main.NavigateToStart());
-            SaveCommand = new RelayCommand(async _ => await SaveToDefaultAsync());
-            SaveAsCommand = new RelayCommand(async _ => await SaveAsAsync());
+            SaveCommand = new AsyncRelayCommand(_ => SaveToDefaultAsync());
+            SaveAsCommand = new AsyncRelayCommand(_ => SaveAsAsync());
             AddQuestionCommand = new RelayCommand(_ => AddQuestion());
 
-            RemoveQuestionCommand = new RelayCommand(async _ => await RemoveQuestionAsync(SelectedQuestion), _ => SelectedQuestion != null);
-            RemoveQuestionItemCommand = new RelayCommand(async q => await RemoveQuestionAsync(q as Question), q => q is Question);
+            RemoveQuestionCommand = new AsyncRelayCommand(_ => RemoveQuestionAsync(SelectedQuestion), _ => SelectedQuestion != null);
+            RemoveQuestionItemCommand = new AsyncRelayCommand(q => RemoveQuestionAsync(q as Question), q => q is Question);
             MoveQuestionUpCommand = new RelayCommand(q => MoveQuestion(q as Question, -1),
                                              q => CanMoveQuestion(q as Question, -1));
             MoveQuestionDownCommand = new RelayCommand(q => MoveQuestion(q as Question, 1),
@@ -97,18 +97,10 @@ namespace RiskierWas.ViewModels
 
         // ---------- Speichern ----------
 
-        private string GetDefaultPath()
-        {
-            var baseDir = AppContext.BaseDirectory;
-            var dataDir = Path.Combine(baseDir, "Data");
-            Directory.CreateDirectory(dataDir);
-            return Path.Combine(dataDir, "questions.json");
-        }
-
         private async Task SaveToDefaultAsync()
         {
-            var path = GetDefaultPath();
-            await SaveToAsync(path, showOkInfo: true);
+            AppDataPaths.EnsureUserDataDirectory();
+            await SaveToAsync(AppDataPaths.UserQuestionsPath, showOkInfo: true);
         }
 
         private async Task SaveAsAsync()
@@ -143,7 +135,16 @@ namespace RiskierWas.ViewModels
 
         private void AddQuestion()
         {
-            var q = new Question { Text = "Neue Frage", Selected = true };
+            var q = new Question
+            {
+                Text = "Neue Frage",
+                Selected = true,
+                Answers = new ObservableCollection<Answer>
+                {
+                    new() { Text = "Antwort 1", Correct = true },
+                    new() { Text = "Antwort 2", Correct = false },
+                },
+            };
             Questions.Add(q);
             SelectedQuestion = q;
             OnPropertyChanged(nameof(FilteredQuestions));
@@ -290,5 +291,12 @@ namespace RiskierWas.ViewModels
         public event PropertyChangedEventHandler? PropertyChanged;
         private void OnPropertyChanged(string name)
             => PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(name));
+
+        public void Dispose()
+        {
+            Questions.CollectionChanged -= Questions_CollectionChanged;
+            foreach (var question in Questions)
+                question.PropertyChanged -= Question_PropertyChanged;
+        }
     }
 }

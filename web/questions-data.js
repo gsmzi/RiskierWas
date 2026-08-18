@@ -1,14191 +1,14191 @@
 window.DEFAULT_QUESTIONS = [
   {
-    "Text": "Welche Erfindungen kannte Otto Graf von Bismarck (gestorben 1897)?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Erfindungen kannte Otto Graf von Bismarck (gestorben 1897)?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Aspirin",
-        "Correct": false,
-        "Comment": null
+        "text": "Aspirin",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Dieselmotor",
-        "Correct": true,
-        "Comment": null
+        "text": "Dieselmotor",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Dreifarbdurck",
-        "Correct": true,
-        "Comment": null
+        "text": "Dreifarbdurck",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Dynamit",
-        "Correct": true,
-        "Comment": null
+        "text": "Dynamit",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Dynamo",
-        "Correct": true,
-        "Comment": null
+        "text": "Dynamo",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "el. Aufzug",
-        "Correct": true,
-        "Comment": null
+        "text": "el. Aufzug",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "el. Lokomotive",
-        "Correct": true,
-        "Comment": null
+        "text": "el. Lokomotive",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Elektronenröhre",
-        "Correct": false,
-        "Comment": null
+        "text": "Elektronenröhre",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Glühbirne",
-        "Correct": true,
-        "Comment": null
+        "text": "Glühbirne",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Luftreifen",
-        "Correct": true,
-        "Comment": null
+        "text": "Luftreifen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Röntgenstrahlen",
-        "Correct": true,
-        "Comment": null
+        "text": "Röntgenstrahlen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Segelflugzeug",
-        "Correct": true,
-        "Comment": null
+        "text": "Segelflugzeug",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Telefon",
-        "Correct": true,
-        "Comment": null
+        "text": "Telefon",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "U-Boot",
-        "Correct": true,
-        "Comment": null
+        "text": "U-Boot",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Wankelmotor",
-        "Correct": false,
-        "Comment": null
+        "text": "Wankelmotor",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Zeppelin",
-        "Correct": false,
-        "Comment": null
+        "text": "Zeppelin",
+        "correct": false,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Welches Material ist bei 1500°C flüssig?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welches Material ist bei 1500°C flüssig?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Aluminium",
-        "Correct": true,
-        "Comment": "658 °C"
+        "text": "Aluminium",
+        "correct": true,
+        "comment": "658 °C"
       },
       {
-        "Text": "Blei",
-        "Correct": true,
-        "Comment": "327 °C"
+        "text": "Blei",
+        "correct": true,
+        "comment": "327 °C"
       },
       {
-        "Text": "Bronze",
-        "Correct": true,
-        "Comment": "910 °C"
+        "text": "Bronze",
+        "correct": true,
+        "comment": "910 °C"
       },
       {
-        "Text": "Chrom",
-        "Correct": false,
-        "Comment": "1800 °C"
+        "text": "Chrom",
+        "correct": false,
+        "comment": "1800 °C"
       },
       {
-        "Text": "Eisen",
-        "Correct": false,
-        "Comment": "1530 °C"
+        "text": "Eisen",
+        "correct": false,
+        "comment": "1530 °C"
       },
       {
-        "Text": "Glas",
-        "Correct": true,
-        "Comment": "700 °C"
+        "text": "Glas",
+        "correct": true,
+        "comment": "700 °C"
       },
       {
-        "Text": "Gold",
-        "Correct": true,
-        "Comment": "1063 °C"
+        "text": "Gold",
+        "correct": true,
+        "comment": "1063 °C"
       },
       {
-        "Text": "Graphit",
-        "Correct": false,
-        "Comment": "3830 °C"
+        "text": "Graphit",
+        "correct": false,
+        "comment": "3830 °C"
       },
       {
-        "Text": "Kochsalz",
-        "Correct": true,
-        "Comment": "802 °C"
+        "text": "Kochsalz",
+        "correct": true,
+        "comment": "802 °C"
       },
       {
-        "Text": "Kupfer",
-        "Correct": true,
-        "Comment": "1083 °C"
+        "text": "Kupfer",
+        "correct": true,
+        "comment": "1083 °C"
       },
       {
-        "Text": "Marmor",
-        "Correct": false,
-        "Comment": "zersetzen sich; kein Schmelzen bei 1500 °C"
+        "text": "Marmor",
+        "correct": false,
+        "comment": "zersetzen sich; kein Schmelzen bei 1500 °C"
       },
       {
-        "Text": "Messing",
-        "Correct": true,
-        "Comment": "900 °C"
+        "text": "Messing",
+        "correct": true,
+        "comment": "900 °C"
       },
       {
-        "Text": "Nickel",
-        "Correct": true,
-        "Comment": "1452 °C"
+        "text": "Nickel",
+        "correct": true,
+        "comment": "1452 °C"
       },
       {
-        "Text": "Platin",
-        "Correct": false,
-        "Comment": "1770 °C"
+        "text": "Platin",
+        "correct": false,
+        "comment": "1770 °C"
       },
       {
-        "Text": "Quarz",
-        "Correct": false,
-        "Comment": "Schmelzpunkt ~1710 °C (>1500 °C)"
+        "text": "Quarz",
+        "correct": false,
+        "comment": "Schmelzpunkt ~1710 °C (>1500 °C)"
       },
       {
-        "Text": "Stahl",
-        "Correct": true,
-        "Comment": "1450 °C"
+        "text": "Stahl",
+        "correct": true,
+        "comment": "1450 °C"
       }
     ]
   },
   {
-    "Text": "Welche Namen gehören Inselgruppen?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Namen gehören Inselgruppen?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Azoren",
-        "Correct": true,
-        "Comment": "zu Portugal: 9 Inseln im Atlantik"
+        "text": "Azoren",
+        "correct": true,
+        "comment": "zu Portugal: 9 Inseln im Atlantik"
       },
       {
-        "Text": "Balearen",
-        "Correct": true,
-        "Comment": "zu Spanien: 4 Inseln im Mittelmeer"
+        "text": "Balearen",
+        "correct": true,
+        "comment": "zu Spanien: 4 Inseln im Mittelmeer"
       },
       {
-        "Text": "Bengalen",
-        "Correct": false,
-        "Comment": "Landschaft in Indien"
+        "text": "Bengalen",
+        "correct": false,
+        "comment": "Landschaft in Indien"
       },
       {
-        "Text": "Hebriden",
-        "Correct": true,
-        "Comment": "zu Schottland: ca. 500 Inseln im Atlantik"
+        "text": "Hebriden",
+        "correct": true,
+        "comment": "zu Schottland: ca. 500 Inseln im Atlantik"
       },
       {
-        "Text": "Karawanken",
-        "Correct": false,
-        "Comment": "Gebirge an der Grenze Österreich/Slowenien"
+        "text": "Karawanken",
+        "correct": false,
+        "comment": "Gebirge an der Grenze Österreich/Slowenien"
       },
       {
-        "Text": "Komoren",
-        "Correct": true,
-        "Comment": "eigene Republik im indischen Ozean"
+        "text": "Komoren",
+        "correct": true,
+        "comment": "eigene Republik im indischen Ozean"
       },
       {
-        "Text": "Kordilleren",
-        "Correct": false,
-        "Comment": "Gebirge in Amerika (=Anden)"
+        "text": "Kordilleren",
+        "correct": false,
+        "comment": "Gebirge in Amerika (=Anden)"
       },
       {
-        "Text": "Kurilen",
-        "Correct": true,
-        "Comment": "zu Rußland: NW von Japan im Pazifik"
+        "text": "Kurilen",
+        "correct": true,
+        "comment": "zu Rußland: NW von Japan im Pazifik"
       },
       {
-        "Text": "Kykladen",
-        "Correct": true,
-        "Comment": "zu Griechenland: ca. 200 Inseln im Mittelmeer"
+        "text": "Kykladen",
+        "correct": true,
+        "comment": "zu Griechenland: ca. 200 Inseln im Mittelmeer"
       },
       {
-        "Text": "Lakkadiven",
-        "Correct": true,
-        "Comment": "indische Koralleninseln im indischen Ozean"
+        "text": "Lakkadiven",
+        "correct": true,
+        "comment": "indische Koralleninseln im indischen Ozean"
       },
       {
-        "Text": "Lofoten",
-        "Correct": true,
-        "Comment": "zu Norwegen: nördlich des Polarkreises im Atlantik"
+        "text": "Lofoten",
+        "correct": true,
+        "comment": "zu Norwegen: nördlich des Polarkreises im Atlantik"
       },
       {
-        "Text": "Malediven",
-        "Correct": true,
-        "Comment": "eigene Republik SW von Ceylon im ind. Ozean"
+        "text": "Malediven",
+        "correct": true,
+        "comment": "eigene Republik SW von Ceylon im ind. Ozean"
       },
       {
-        "Text": "Molukken",
-        "Correct": true,
-        "Comment": "zu Indonesien westlich von Neuguinea im Pazifik"
+        "text": "Molukken",
+        "correct": true,
+        "comment": "zu Indonesien westlich von Neuguinea im Pazifik"
       },
       {
-        "Text": "Seychellen",
-        "Correct": true,
-        "Comment": "eigene Republik nördlich von Madagaskar im ind. Ozean"
+        "text": "Seychellen",
+        "correct": true,
+        "comment": "eigene Republik nördlich von Madagaskar im ind. Ozean"
       },
       {
-        "Text": "Sporaden",
-        "Correct": true,
-        "Comment": "zu Griechenland: Inseln in der Ägäis (Mittelmeer)"
+        "text": "Sporaden",
+        "correct": true,
+        "comment": "zu Griechenland: Inseln in der Ägäis (Mittelmeer)"
       },
       {
-        "Text": "Tamilen",
-        "Correct": false,
-        "Comment": "Volksstamm in Indien"
+        "text": "Tamilen",
+        "correct": false,
+        "comment": "Volksstamm in Indien"
       }
     ]
   },
   {
-    "Text": "Welches Holz ist leichter als Rotbuche (680 g/dm³)",
-    "Selected": true,
-    "Answers": [
+    "text": "Welches Holz ist leichter als Rotbuche (680 g/dm³)",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Ahorn",
-        "Correct": true,
-        "Comment": "670 g/dm³"
+        "text": "Ahorn",
+        "correct": true,
+        "comment": "670 g/dm³"
       },
       {
-        "Text": "Balsa",
-        "Correct": true,
-        "Comment": "150 g/dm³"
+        "text": "Balsa",
+        "correct": true,
+        "comment": "150 g/dm³"
       },
       {
-        "Text": "Bambus",
-        "Correct": true,
-        "Comment": "je nach Art ca. 300–600 g/dm³ (< Rotbuche)"
+        "text": "Bambus",
+        "correct": true,
+        "comment": "je nach Art ca. 300–600 g/dm³ (< Rotbuche)"
       },
       {
-        "Text": "Birke",
-        "Correct": true,
-        "Comment": "610 g/dm³"
+        "text": "Birke",
+        "correct": true,
+        "comment": "610 g/dm³"
       },
       {
-        "Text": "Bleistiftzeder",
-        "Correct": true,
-        "Comment": "580 g/dm³"
+        "text": "Bleistiftzeder",
+        "correct": true,
+        "comment": "580 g/dm³"
       },
       {
-        "Text": "Ebenholz",
-        "Correct": false,
-        "Comment": "1080 g/dm³"
+        "text": "Ebenholz",
+        "correct": false,
+        "comment": "1080 g/dm³"
       },
       {
-        "Text": "Erle",
-        "Correct": true,
-        "Comment": "490 g/dm³"
+        "text": "Erle",
+        "correct": true,
+        "comment": "490 g/dm³"
       },
       {
-        "Text": "Fichte",
-        "Correct": true,
-        "Comment": "420 g/dm³"
+        "text": "Fichte",
+        "correct": true,
+        "comment": "420 g/dm³"
       },
       {
-        "Text": "Kastanie",
-        "Correct": true,
-        "Comment": "560 g/dm³"
+        "text": "Kastanie",
+        "correct": true,
+        "comment": "560 g/dm³"
       },
       {
-        "Text": "Kirschbaum",
-        "Correct": true,
-        "Comment": "660 g/dm³"
+        "text": "Kirschbaum",
+        "correct": true,
+        "comment": "660 g/dm³"
       },
       {
-        "Text": "Linde",
-        "Correct": true,
-        "Comment": "530 g/dm³"
+        "text": "Linde",
+        "correct": true,
+        "comment": "530 g/dm³"
       },
       {
-        "Text": "Mahagoni",
-        "Correct": true,
-        "Comment": "typisch ~500–600 g/dm³"
+        "text": "Mahagoni",
+        "correct": true,
+        "comment": "typisch ~500–600 g/dm³"
       },
       {
-        "Text": "Pappel",
-        "Correct": true,
-        "Comment": "510 g/dm³"
+        "text": "Pappel",
+        "correct": true,
+        "comment": "510 g/dm³"
       },
       {
-        "Text": "Rosenholz",
-        "Correct": false,
-        "Comment": "910 g/dm³"
+        "text": "Rosenholz",
+        "correct": false,
+        "comment": "910 g/dm³"
       },
       {
-        "Text": "Tanne",
-        "Correct": true,
-        "Comment": "410 g/dm³"
+        "text": "Tanne",
+        "correct": true,
+        "comment": "410 g/dm³"
       },
       {
-        "Text": "Ulme",
-        "Correct": true,
-        "Comment": "660 g/dm³"
+        "text": "Ulme",
+        "correct": true,
+        "comment": "660 g/dm³"
       }
     ]
   },
   {
-    "Text": "Welche Tiere bekommen den Nachwuchs schneller als wir Menschen?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Tiere bekommen den Nachwuchs schneller als wir Menschen?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Bär",
-        "Correct": true,
-        "Comment": "8 Monate"
+        "text": "Bär",
+        "correct": true,
+        "comment": "8 Monate"
       },
       {
-        "Text": "Dachs",
-        "Correct": true,
-        "Comment": "5 Monate"
+        "text": "Dachs",
+        "correct": true,
+        "comment": "5 Monate"
       },
       {
-        "Text": "Elefant",
-        "Correct": false,
-        "Comment": "22 Monate"
+        "text": "Elefant",
+        "correct": false,
+        "comment": "22 Monate"
       },
       {
-        "Text": "Giraffe",
-        "Correct": false,
-        "Comment": "14 Monate"
+        "text": "Giraffe",
+        "correct": false,
+        "comment": "14 Monate"
       },
       {
-        "Text": "Hamster",
-        "Correct": true,
-        "Comment": "20 Tage"
+        "text": "Hamster",
+        "correct": true,
+        "comment": "20 Tage"
       },
       {
-        "Text": "Igel",
-        "Correct": true,
-        "Comment": "50 Tage"
+        "text": "Igel",
+        "correct": true,
+        "comment": "50 Tage"
       },
       {
-        "Text": "Känguruh",
-        "Correct": true,
-        "Comment": "39 Tage"
+        "text": "Känguruh",
+        "correct": true,
+        "comment": "39 Tage"
       },
       {
-        "Text": "Kaninchen",
-        "Correct": true,
-        "Comment": "1 Monat"
+        "text": "Kaninchen",
+        "correct": true,
+        "comment": "1 Monat"
       },
       {
-        "Text": "Katze",
-        "Correct": true,
-        "Comment": "2 Monate"
+        "text": "Katze",
+        "correct": true,
+        "comment": "2 Monate"
       },
       {
-        "Text": "Kuh",
-        "Correct": false,
-        "Comment": "9,5 Monate"
+        "text": "Kuh",
+        "correct": false,
+        "comment": "9,5 Monate"
       },
       {
-        "Text": "Löwe",
-        "Correct": true,
-        "Comment": "3,5 Monate"
+        "text": "Löwe",
+        "correct": true,
+        "comment": "3,5 Monate"
       },
       {
-        "Text": "Pferd",
-        "Correct": false,
-        "Comment": "11,2 Monate"
+        "text": "Pferd",
+        "correct": false,
+        "comment": "11,2 Monate"
       },
       {
-        "Text": "Schaf",
-        "Correct": true,
-        "Comment": "5,3 Monate"
+        "text": "Schaf",
+        "correct": true,
+        "comment": "5,3 Monate"
       },
       {
-        "Text": "Schwein",
-        "Correct": true,
-        "Comment": "4 Monate"
+        "text": "Schwein",
+        "correct": true,
+        "comment": "4 Monate"
       },
       {
-        "Text": "Wolf",
-        "Correct": true,
-        "Comment": "2,1 Monate"
+        "text": "Wolf",
+        "correct": true,
+        "comment": "2,1 Monate"
       },
       {
-        "Text": "Ziege",
-        "Correct": true,
-        "Comment": "5,3 Monate"
+        "text": "Ziege",
+        "correct": true,
+        "comment": "5,3 Monate"
       }
     ]
   },
   {
-    "Text": "Welche Pflanzen sind nach Deutschland „eingewandert“?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Pflanzen sind nach Deutschland „eingewandert“?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Apfel",
-        "Correct": true,
-        "Comment": "Malus domestica stammt aus Zentralasien"
+        "text": "Apfel",
+        "correct": true,
+        "comment": "Malus domestica stammt aus Zentralasien"
       },
       {
-        "Text": "Erdbeere",
-        "Correct": false,
-        "Comment": null
+        "text": "Erdbeere",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Gurke",
-        "Correct": true,
-        "Comment": "Indien"
+        "text": "Gurke",
+        "correct": true,
+        "comment": "Indien"
       },
       {
-        "Text": "Hafer",
-        "Correct": false,
-        "Comment": null
+        "text": "Hafer",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Hirse",
-        "Correct": false,
-        "Comment": null
+        "text": "Hirse",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Kartoffel",
-        "Correct": true,
-        "Comment": "Peru"
+        "text": "Kartoffel",
+        "correct": true,
+        "comment": "Peru"
       },
       {
-        "Text": "Kürbis",
-        "Correct": true,
-        "Comment": "Amerika"
+        "text": "Kürbis",
+        "correct": true,
+        "comment": "Amerika"
       },
       {
-        "Text": "Mais",
-        "Correct": true,
-        "Comment": "Amerika"
+        "text": "Mais",
+        "correct": true,
+        "comment": "Amerika"
       },
       {
-        "Text": "Pflaume",
-        "Correct": true,
-        "Comment": "Kaukasus"
+        "text": "Pflaume",
+        "correct": true,
+        "comment": "Kaukasus"
       },
       {
-        "Text": "Quitte",
-        "Correct": true,
-        "Comment": "Kreta"
+        "text": "Quitte",
+        "correct": true,
+        "comment": "Kreta"
       },
       {
-        "Text": "Rose",
-        "Correct": true,
-        "Comment": "Orient"
+        "text": "Rose",
+        "correct": true,
+        "comment": "Orient"
       },
       {
-        "Text": "Sauerkirsche",
-        "Correct": true,
-        "Comment": "Kleinasien"
+        "text": "Sauerkirsche",
+        "correct": true,
+        "comment": "Kleinasien"
       },
       {
-        "Text": "Tabak",
-        "Correct": true,
-        "Comment": "Amerika"
+        "text": "Tabak",
+        "correct": true,
+        "comment": "Amerika"
       },
       {
-        "Text": "Tomate",
-        "Correct": true,
-        "Comment": "Peru"
+        "text": "Tomate",
+        "correct": true,
+        "comment": "Peru"
       },
       {
-        "Text": "Wein",
-        "Correct": true,
-        "Comment": "Kulturrebe aus dem Vorderen Orient"
+        "text": "Wein",
+        "correct": true,
+        "comment": "Kulturrebe aus dem Vorderen Orient"
       },
       {
-        "Text": "Weizen",
-        "Correct": true,
-        "Comment": "Asien"
+        "text": "Weizen",
+        "correct": true,
+        "comment": "Asien"
       }
     ]
   },
   {
-    "Text": "Rein theoretisch: Welcher Berg muß zum Matterhorn aufschauen (4.478 m)",
-    "Selected": true,
-    "Answers": [
+    "text": "Rein theoretisch: Welcher Berg muß zum Matterhorn aufschauen (4.478 m)",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Aconcagua",
-        "Correct": false,
-        "Comment": "Argentinien  6,960 m"
+        "text": "Aconcagua",
+        "correct": false,
+        "comment": "Argentinien  6,960 m"
       },
       {
-        "Text": "Äthna",
-        "Correct": true,
-        "Comment": "Sizilien (Italien) 3.323 m"
+        "text": "Äthna",
+        "correct": true,
+        "comment": "Sizilien (Italien) 3.323 m"
       },
       {
-        "Text": "Dufourspitze",
-        "Correct": false,
-        "Comment": "Walliser Alpen 4.634 m"
+        "text": "Dufourspitze",
+        "correct": false,
+        "comment": "Walliser Alpen 4.634 m"
       },
       {
-        "Text": "Eiger",
-        "Correct": true,
-        "Comment": "Schweiz 3.970 m"
+        "text": "Eiger",
+        "correct": true,
+        "comment": "Schweiz 3.970 m"
       },
       {
-        "Text": "Eyers Rock",
-        "Correct": true,
-        "Comment": "Australien 867 m"
+        "text": "Eyers Rock",
+        "correct": true,
+        "comment": "Australien 867 m"
       },
       {
-        "Text": "Großglockner",
-        "Correct": true,
-        "Comment": "Österreich 3.798 m"
+        "text": "Großglockner",
+        "correct": true,
+        "comment": "Österreich 3.798 m"
       },
       {
-        "Text": "Jungfrau",
-        "Correct": true,
-        "Comment": "Schweiz 4.158 m"
+        "text": "Jungfrau",
+        "correct": true,
+        "comment": "Schweiz 4.158 m"
       },
       {
-        "Text": "Kilimandjaro",
-        "Correct": false,
-        "Comment": "Tansania 5.895 m"
+        "text": "Kilimandjaro",
+        "correct": false,
+        "comment": "Tansania 5.895 m"
       },
       {
-        "Text": "Mont Blanc",
-        "Correct": false,
-        "Comment": "Frankreich / Italien 4.810 m"
+        "text": "Mont Blanc",
+        "correct": false,
+        "comment": "Frankreich / Italien 4.810 m"
       },
       {
-        "Text": "Monte Rosa",
-        "Correct": false,
-        "Comment": "4634 m – höher als das Matterhorn"
+        "text": "Monte Rosa",
+        "correct": false,
+        "comment": "4634 m – höher als das Matterhorn"
       },
       {
-        "Text": "Mount Everest",
-        "Correct": false,
-        "Comment": "Himalaya 8.850 m"
+        "text": "Mount Everest",
+        "correct": false,
+        "comment": "Himalaya 8.850 m"
       },
       {
-        "Text": "Olymp",
-        "Correct": true,
-        "Comment": "Griechenland 2.917 m"
+        "text": "Olymp",
+        "correct": true,
+        "comment": "Griechenland 2.917 m"
       },
       {
-        "Text": "Ortler",
-        "Correct": true,
-        "Comment": "Italien 3.899 m"
+        "text": "Ortler",
+        "correct": true,
+        "comment": "Italien 3.899 m"
       },
       {
-        "Text": "Piz Bernina",
-        "Correct": true,
-        "Comment": "Schweiz 4.049 m"
+        "text": "Piz Bernina",
+        "correct": true,
+        "comment": "Schweiz 4.049 m"
       },
       {
-        "Text": "Tafelberg (Kapstadt)",
-        "Correct": true,
-        "Comment": "Südafrika Kapstadt 1.086 m"
+        "text": "Tafelberg (Kapstadt)",
+        "correct": true,
+        "comment": "Südafrika Kapstadt 1.086 m"
       },
       {
-        "Text": "Zugspitze",
-        "Correct": true,
-        "Comment": "Deutschland fast 3.000 m"
+        "text": "Zugspitze",
+        "correct": true,
+        "comment": "Deutschland fast 3.000 m"
       }
     ]
   },
   {
-    "Text": "In welchen Staatsflaggen ist die Farbe \"Rot\" enthalten?",
-    "Selected": true,
-    "Answers": [
+    "text": "In welchen Staatsflaggen ist die Farbe \"Rot\" enthalten?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Afghanistan",
-        "Correct": true,
-        "Comment": null
+        "text": "Afghanistan",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Albanien",
-        "Correct": true,
-        "Comment": null
+        "text": "Albanien",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Andorra",
-        "Correct": true,
-        "Comment": null
+        "text": "Andorra",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Griechenland",
-        "Correct": false,
-        "Comment": "Blau mit Kreuz"
+        "text": "Griechenland",
+        "correct": false,
+        "comment": "Blau mit Kreuz"
       },
       {
-        "Text": "Indien",
-        "Correct": false,
-        "Comment": "Orange, Weiss, Grün"
+        "text": "Indien",
+        "correct": false,
+        "comment": "Orange, Weiss, Grün"
       },
       {
-        "Text": "Indonesien",
-        "Correct": true,
-        "Comment": null
+        "text": "Indonesien",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Israel",
-        "Correct": false,
-        "Comment": "Blau mit Stern"
+        "text": "Israel",
+        "correct": false,
+        "comment": "Blau mit Stern"
       },
       {
-        "Text": "Monaco",
-        "Correct": true,
-        "Comment": null
+        "text": "Monaco",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Norwegen",
-        "Correct": true,
-        "Comment": null
+        "text": "Norwegen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Österreich",
-        "Correct": true,
-        "Comment": null
+        "text": "Österreich",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Pakistan",
-        "Correct": false,
-        "Comment": "Grün mit Halbmond"
+        "text": "Pakistan",
+        "correct": false,
+        "comment": "Grün mit Halbmond"
       },
       {
-        "Text": "Philippinen",
-        "Correct": true,
-        "Comment": null
+        "text": "Philippinen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Polen",
-        "Correct": true,
-        "Comment": null
+        "text": "Polen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Süd Korea",
-        "Correct": true,
-        "Comment": null
+        "text": "Süd Korea",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Thailand",
-        "Correct": true,
-        "Comment": null
+        "text": "Thailand",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Ungarn",
-        "Correct": true,
-        "Comment": null
+        "text": "Ungarn",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Städte mit weniger als 550.000 Einwohnern",
-    "Selected": true,
-    "Answers": [
+    "text": "Städte mit weniger als 550.000 Einwohnern",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Bielefeld",
-        "Correct": true,
-        "Comment": "331.605 (Stand: 08/2025)"
+        "text": "Bielefeld",
+        "correct": true,
+        "comment": "331.605 (Stand: 08/2025)"
       },
       {
-        "Text": "Bonn",
-        "Correct": true,
-        "Comment": "323.336 (Stand: 08/2025)"
+        "text": "Bonn",
+        "correct": true,
+        "comment": "323.336 (Stand: 08/2025)"
       },
       {
-        "Text": "Dortmund",
-        "Correct": false,
-        "Comment": "614.495 (Stand: 08/2025)"
+        "text": "Dortmund",
+        "correct": false,
+        "comment": "614.495 (Stand: 08/2025)"
       },
       {
-        "Text": "Dresden",
-        "Correct": false,
-        "Comment": "573.648 (Stand: 08/2025)"
+        "text": "Dresden",
+        "correct": false,
+        "comment": "573.648 (Stand: 08/2025)"
       },
       {
-        "Text": "Duisburg",
-        "Correct": true,
-        "Comment": "507.876 (Stand: 08/2025)"
+        "text": "Duisburg",
+        "correct": true,
+        "comment": "507.876 (Stand: 08/2025)"
       },
       {
-        "Text": "Düsseldorf",
-        "Correct": false,
-        "Comment": "658.245 (Stand: 08/2025)"
+        "text": "Düsseldorf",
+        "correct": false,
+        "comment": "658.245 (Stand: 08/2025)"
       },
       {
-        "Text": "Essen",
-        "Correct": false,
-        "Comment": "596.973 (Stand: 08/2025)"
+        "text": "Essen",
+        "correct": false,
+        "comment": "596.973 (Stand: 08/2025)"
       },
       {
-        "Text": "Hannover",
-        "Correct": true,
-        "Comment": "548.200 (Stand: 08/2025)"
+        "text": "Hannover",
+        "correct": true,
+        "comment": "548.200 (Stand: 08/2025)"
       },
       {
-        "Text": "Kassel",
-        "Correct": true,
-        "Comment": "207.863 (Stand: 08/2025)"
+        "text": "Kassel",
+        "correct": true,
+        "comment": "207.863 (Stand: 08/2025)"
       },
       {
-        "Text": "Kiel",
-        "Correct": true,
-        "Comment": "251.379 (Stand: 08/2025)"
+        "text": "Kiel",
+        "correct": true,
+        "comment": "251.379 (Stand: 08/2025)"
       },
       {
-        "Text": "Leipzig",
-        "Correct": false,
-        "Comment": "632.562 (Stand: 08/2025)"
+        "text": "Leipzig",
+        "correct": false,
+        "comment": "632.562 (Stand: 08/2025)"
       },
       {
-        "Text": "Mannheim",
-        "Correct": true,
-        "Comment": "330.896 (Stand: 08/2025)"
+        "text": "Mannheim",
+        "correct": true,
+        "comment": "330.896 (Stand: 08/2025)"
       },
       {
-        "Text": "Nürnberg",
-        "Correct": true,
-        "Comment": "546.576 (Stand: 08/2025)"
+        "text": "Nürnberg",
+        "correct": true,
+        "comment": "546.576 (Stand: 08/2025)"
       },
       {
-        "Text": "Rostock",
-        "Correct": true,
-        "Comment": "211.645 (Stand: 08/2025)"
+        "text": "Rostock",
+        "correct": true,
+        "comment": "211.645 (Stand: 08/2025)"
       },
       {
-        "Text": "Stuttgart",
-        "Correct": false,
-        "Comment": "607.000 (Stand: 08/2025)"
+        "text": "Stuttgart",
+        "correct": false,
+        "comment": "607.000 (Stand: 08/2025)"
       },
       {
-        "Text": "Wuppertal",
-        "Correct": true,
-        "Comment": "365.655 (Stand: 08/2025)"
+        "text": "Wuppertal",
+        "correct": true,
+        "comment": "365.655 (Stand: 08/2025)"
       }
     ]
   },
   {
-    "Text": "Länder mit mehr als 5 Millionen angemeldeten PKW´s",
-    "Selected": true,
-    "Answers": [
+    "text": "Länder mit mehr als 5 Millionen angemeldeten PKW´s",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Australien",
-        "Correct": true,
-        "Comment": "8,879 Mio."
+        "text": "Australien",
+        "correct": true,
+        "comment": "8,879 Mio."
       },
       {
-        "Text": "Brasilien",
-        "Correct": true,
-        "Comment": "13,400 Mio."
+        "text": "Brasilien",
+        "correct": true,
+        "comment": "13,400 Mio."
       },
       {
-        "Text": "Deutschland",
-        "Correct": true,
-        "Comment": "40,988 Mio."
+        "text": "Deutschland",
+        "correct": true,
+        "comment": "40,988 Mio."
       },
       {
-        "Text": "Frankreich",
-        "Correct": true,
-        "Comment": "25,500 Mio."
+        "text": "Frankreich",
+        "correct": true,
+        "comment": "25,500 Mio."
       },
       {
-        "Text": "Großbritannien",
-        "Correct": true,
-        "Comment": "21,092 Mio."
+        "text": "Großbritannien",
+        "correct": true,
+        "comment": "21,092 Mio."
       },
       {
-        "Text": "Indien",
-        "Correct": false,
-        "Comment": "4,065 Mio."
+        "text": "Indien",
+        "correct": false,
+        "comment": "4,065 Mio."
       },
       {
-        "Text": "Italien",
-        "Correct": true,
-        "Comment": "32,789 Mio."
+        "text": "Italien",
+        "correct": true,
+        "comment": "32,789 Mio."
       },
       {
-        "Text": "Kanada",
-        "Correct": true,
-        "Comment": "13,183 Mio."
+        "text": "Kanada",
+        "correct": true,
+        "comment": "13,183 Mio."
       },
       {
-        "Text": "Mexiko",
-        "Correct": true,
-        "Comment": "8,607 Mio."
+        "text": "Mexiko",
+        "correct": true,
+        "comment": "8,607 Mio."
       },
       {
-        "Text": "Niederlande",
-        "Correct": true,
-        "Comment": "5,636 Mio."
+        "text": "Niederlande",
+        "correct": true,
+        "comment": "5,636 Mio."
       },
       {
-        "Text": "Österreich",
-        "Correct": false,
-        "Comment": "3,691 Mio."
+        "text": "Österreich",
+        "correct": false,
+        "comment": "3,691 Mio."
       },
       {
-        "Text": "Polen",
-        "Correct": true,
-        "Comment": "8,054 Mio."
+        "text": "Polen",
+        "correct": true,
+        "comment": "8,054 Mio."
       },
       {
-        "Text": "Schweiz",
-        "Correct": false,
-        "Comment": "3,268 Mio."
+        "text": "Schweiz",
+        "correct": false,
+        "comment": "3,268 Mio."
       },
       {
-        "Text": "Spanien",
-        "Correct": true,
-        "Comment": "14,754 Mio."
+        "text": "Spanien",
+        "correct": true,
+        "comment": "14,754 Mio."
       },
       {
-        "Text": "Südkorea",
-        "Correct": true,
-        "Comment": "6,894 Mio."
+        "text": "Südkorea",
+        "correct": true,
+        "comment": "6,894 Mio."
       },
       {
-        "Text": "VR China",
-        "Correct": false,
-        "Comment": "3,894 Mio."
+        "text": "VR China",
+        "correct": false,
+        "comment": "3,894 Mio."
       }
     ]
   },
   {
-    "Text": "Personen die zur Zeit Mose lebten (persönlicher Kontakt)",
-    "Selected": true,
-    "Answers": [
+    "text": "Personen die zur Zeit Mose lebten (persönlicher Kontakt)",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Aaron",
-        "Correct": true,
-        "Comment": "Bruder"
+        "text": "Aaron",
+        "correct": true,
+        "comment": "Bruder"
       },
       {
-        "Text": "Abihu",
-        "Correct": true,
-        "Comment": "Priester"
+        "text": "Abihu",
+        "correct": true,
+        "comment": "Priester"
       },
       {
-        "Text": "Amon",
-        "Correct": false,
-        "Comment": "König Israels"
+        "text": "Amon",
+        "correct": false,
+        "comment": "König Israels"
       },
       {
-        "Text": "Amram",
-        "Correct": true,
-        "Comment": "Vater"
+        "text": "Amram",
+        "correct": true,
+        "comment": "Vater"
       },
       {
-        "Text": "Bileam",
-        "Correct": true,
-        "Comment": "Prophet"
+        "text": "Bileam",
+        "correct": true,
+        "comment": "Prophet"
       },
       {
-        "Text": "Gaddi",
-        "Correct": true,
-        "Comment": "Kundschafter"
+        "text": "Gaddi",
+        "correct": true,
+        "comment": "Kundschafter"
       },
       {
-        "Text": "Jakob",
-        "Correct": false,
-        "Comment": "Erzvater"
+        "text": "Jakob",
+        "correct": false,
+        "comment": "Erzvater"
       },
       {
-        "Text": "Jitros",
-        "Correct": true,
-        "Comment": "Schwiegervater"
+        "text": "Jitros",
+        "correct": true,
+        "comment": "Schwiegervater"
       },
       {
-        "Text": "Josua",
-        "Correct": true,
-        "Comment": "Nachfolger"
+        "text": "Josua",
+        "correct": true,
+        "comment": "Nachfolger"
       },
       {
-        "Text": "Kaleb",
-        "Correct": true,
-        "Comment": "Kundschafter"
+        "text": "Kaleb",
+        "correct": true,
+        "comment": "Kundschafter"
       },
       {
-        "Text": "Korach",
-        "Correct": true,
-        "Comment": "Aufrührer"
+        "text": "Korach",
+        "correct": true,
+        "comment": "Aufrührer"
       },
       {
-        "Text": "Levi",
-        "Correct": false,
-        "Comment": "er kam aus dem Stamm Levi"
+        "text": "Levi",
+        "correct": false,
+        "comment": "er kam aus dem Stamm Levi"
       },
       {
-        "Text": "Michal",
-        "Correct": false,
-        "Comment": "Frau von David"
+        "text": "Michal",
+        "correct": false,
+        "comment": "Frau von David"
       },
       {
-        "Text": "Mirjam",
-        "Correct": true,
-        "Comment": "Schwester"
+        "text": "Mirjam",
+        "correct": true,
+        "comment": "Schwester"
       },
       {
-        "Text": "Nadab",
-        "Correct": true,
-        "Comment": "Priester"
+        "text": "Nadab",
+        "correct": true,
+        "comment": "Priester"
       },
       {
-        "Text": "Zippora",
-        "Correct": true,
-        "Comment": "Frau"
+        "text": "Zippora",
+        "correct": true,
+        "comment": "Frau"
       }
     ]
   },
   {
-    "Text": "Frauen zur Zeit des Neuen Testamentes",
-    "Selected": true,
-    "Answers": [
+    "text": "Frauen zur Zeit des Neuen Testamentes",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Berenike",
-        "Correct": true,
-        "Comment": null
+        "text": "Berenike",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Debora",
-        "Correct": false,
-        "Comment": null
+        "text": "Debora",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Elisabeth",
-        "Correct": true,
-        "Comment": null
+        "text": "Elisabeth",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Eunike",
-        "Correct": true,
-        "Comment": "Mutter von Timotheus"
+        "text": "Eunike",
+        "correct": true,
+        "comment": "Mutter von Timotheus"
       },
       {
-        "Text": "Hanna",
-        "Correct": true,
-        "Comment": "im Tempel"
+        "text": "Hanna",
+        "correct": true,
+        "comment": "im Tempel"
       },
       {
-        "Text": "Herodias",
-        "Correct": true,
-        "Comment": null
+        "text": "Herodias",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Isolde",
-        "Correct": false,
-        "Comment": null
+        "text": "Isolde",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Lydia",
-        "Correct": true,
-        "Comment": "Purpurverkäuferin"
+        "text": "Lydia",
+        "correct": true,
+        "comment": "Purpurverkäuferin"
       },
       {
-        "Text": "M. Magdalena",
-        "Correct": true,
-        "Comment": null
+        "text": "M. Magdalena",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Marta",
-        "Correct": true,
-        "Comment": null
+        "text": "Marta",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Phöbe",
-        "Correct": true,
-        "Comment": null
+        "text": "Phöbe",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Priszilla",
-        "Correct": true,
-        "Comment": "Aquilas Frau"
+        "text": "Priszilla",
+        "correct": true,
+        "comment": "Aquilas Frau"
       },
       {
-        "Text": "Sabina",
-        "Correct": false,
-        "Comment": null
+        "text": "Sabina",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Salome",
-        "Correct": true,
-        "Comment": "Mutter des Jakobus"
+        "text": "Salome",
+        "correct": true,
+        "comment": "Mutter des Jakobus"
       },
       {
-        "Text": "Sara",
-        "Correct": false,
-        "Comment": null
+        "text": "Sara",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Tabita",
-        "Correct": true,
-        "Comment": null
+        "text": "Tabita",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Welche der folgenden Bücher des AT kündigen den Messias an?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche der folgenden Bücher des AT kündigen den Messias an?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "1. Mose",
-        "Correct": true,
-        "Comment": "1. Mose 3,15"
+        "text": "1. Mose",
+        "correct": true,
+        "comment": "1. Mose 3,15"
       },
       {
-        "Text": "4. Mose",
-        "Correct": true,
-        "Comment": "4. Mose 24,17"
+        "text": "4. Mose",
+        "correct": true,
+        "comment": "4. Mose 24,17"
       },
       {
-        "Text": "5. Mose",
-        "Correct": true,
-        "Comment": "5. Mose 18,15"
+        "text": "5. Mose",
+        "correct": true,
+        "comment": "5. Mose 18,15"
       },
       {
-        "Text": "Esther",
-        "Correct": false,
-        "Comment": null
+        "text": "Esther",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Psalm 22",
-        "Correct": true,
-        "Comment": "Leiden Jesus am Kreuz"
+        "text": "Psalm 22",
+        "correct": true,
+        "comment": "Leiden Jesus am Kreuz"
       },
       {
-        "Text": "Psalm 117",
-        "Correct": false,
-        "Comment": "kürzester Psalm der Bibel"
+        "text": "Psalm 117",
+        "correct": false,
+        "comment": "kürzester Psalm der Bibel"
       },
       {
-        "Text": "Sprüche",
-        "Correct": false,
-        "Comment": null
+        "text": "Sprüche",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Jesaja 53",
-        "Correct": true,
-        "Comment": "bekanntestes Kapitel"
+        "text": "Jesaja 53",
+        "correct": true,
+        "comment": "bekanntestes Kapitel"
       },
       {
-        "Text": "Jesaja 61",
-        "Correct": true,
-        "Comment": "Lukas 4 (Geist d. Herrn)"
+        "text": "Jesaja 61",
+        "correct": true,
+        "comment": "Lukas 4 (Geist d. Herrn)"
       },
       {
-        "Text": "Jeremia",
-        "Correct": true,
-        "Comment": "Kap. 23,5"
+        "text": "Jeremia",
+        "correct": true,
+        "comment": "Kap. 23,5"
       },
       {
-        "Text": "Hosea",
-        "Correct": true,
-        "Comment": "Hos 11,1"
+        "text": "Hosea",
+        "correct": true,
+        "comment": "Hos 11,1"
       },
       {
-        "Text": "Micha",
-        "Correct": true,
-        "Comment": "Micha 5,1"
+        "text": "Micha",
+        "correct": true,
+        "comment": "Micha 5,1"
       },
       {
-        "Text": "Nahum",
-        "Correct": false,
-        "Comment": null
+        "text": "Nahum",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Haggai",
-        "Correct": true,
-        "Comment": "Kap. 2,7"
+        "text": "Haggai",
+        "correct": true,
+        "comment": "Kap. 2,7"
       },
       {
-        "Text": "Sacharia",
-        "Correct": true,
-        "Comment": "viele z.B. 9,9"
+        "text": "Sacharia",
+        "correct": true,
+        "comment": "viele z.B. 9,9"
       },
       {
-        "Text": "Maleachi",
-        "Correct": true,
-        "Comment": "Mal. 3,1"
+        "text": "Maleachi",
+        "correct": true,
+        "comment": "Mal. 3,1"
       }
     ]
   },
   {
-    "Text": "Welche Namen gehören zu Volksgruppen?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Namen gehören zu Volksgruppen?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Angolonen",
-        "Correct": false,
-        "Comment": null
+        "text": "Angolonen",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Esten",
-        "Correct": true,
-        "Comment": "Esland"
+        "text": "Esten",
+        "correct": true,
+        "comment": "Esland"
       },
       {
-        "Text": "Flamen",
-        "Correct": true,
-        "Comment": "Belgien"
+        "text": "Flamen",
+        "correct": true,
+        "comment": "Belgien"
       },
       {
-        "Text": "Haschimiden",
-        "Correct": false,
-        "Comment": "Herrscherdynastie, keine Volksgruppe"
+        "text": "Haschimiden",
+        "correct": false,
+        "comment": "Herrscherdynastie, keine Volksgruppe"
       },
       {
-        "Text": "Inka",
-        "Correct": true,
-        "Comment": "Peru"
+        "text": "Inka",
+        "correct": true,
+        "comment": "Peru"
       },
       {
-        "Text": "Kasachstanier",
-        "Correct": false,
-        "Comment": "heißen: Kasachen"
+        "text": "Kasachstanier",
+        "correct": false,
+        "comment": "heißen: Kasachen"
       },
       {
-        "Text": "Khmer",
-        "Correct": true,
-        "Comment": "aus Kambotscha"
+        "text": "Khmer",
+        "correct": true,
+        "comment": "aus Kambotscha"
       },
       {
-        "Text": "Malagenen",
-        "Correct": false,
-        "Comment": "Blödsinn"
+        "text": "Malagenen",
+        "correct": false,
+        "comment": "Blödsinn"
       },
       {
-        "Text": "Mongolen",
-        "Correct": true,
-        "Comment": "Mongulei"
+        "text": "Mongolen",
+        "correct": true,
+        "comment": "Mongulei"
       },
       {
-        "Text": "Osseten",
-        "Correct": true,
-        "Comment": "aus Georgien"
+        "text": "Osseten",
+        "correct": true,
+        "comment": "aus Georgien"
       },
       {
-        "Text": "Perser",
-        "Correct": true,
-        "Comment": "Iran"
+        "text": "Perser",
+        "correct": true,
+        "comment": "Iran"
       },
       {
-        "Text": "Singhalesen",
-        "Correct": true,
-        "Comment": "Sri Lanka"
+        "text": "Singhalesen",
+        "correct": true,
+        "comment": "Sri Lanka"
       },
       {
-        "Text": "Sorben",
-        "Correct": true,
-        "Comment": "slavische Volksgr. In Deutschland"
+        "text": "Sorben",
+        "correct": true,
+        "comment": "slavische Volksgr. In Deutschland"
       },
       {
-        "Text": "Thainesen",
-        "Correct": false,
-        "Comment": "Siamesen oder Thai"
+        "text": "Thainesen",
+        "correct": false,
+        "comment": "Siamesen oder Thai"
       },
       {
-        "Text": "Waliser",
-        "Correct": true,
-        "Comment": "Wales"
+        "text": "Waliser",
+        "correct": true,
+        "comment": "Wales"
       },
       {
-        "Text": "Wallonen",
-        "Correct": true,
-        "Comment": "Südbelgier"
+        "text": "Wallonen",
+        "correct": true,
+        "comment": "Südbelgier"
       }
     ]
   },
   {
-    "Text": "Welche der folgenden Städte sind Hauptstädte?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche der folgenden Städte sind Hauptstädte?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Amsterdam",
-        "Correct": true,
-        "Comment": "Niederlande"
+        "text": "Amsterdam",
+        "correct": true,
+        "comment": "Niederlande"
       },
       {
-        "Text": "Barcelona",
-        "Correct": false,
-        "Comment": "Spanien: Madrid"
+        "text": "Barcelona",
+        "correct": false,
+        "comment": "Spanien: Madrid"
       },
       {
-        "Text": "Bern",
-        "Correct": true,
-        "Comment": "Schweiz"
+        "text": "Bern",
+        "correct": true,
+        "comment": "Schweiz"
       },
       {
-        "Text": "Bombay",
-        "Correct": false,
-        "Comment": "Indien: Neu-Dehli"
+        "text": "Bombay",
+        "correct": false,
+        "comment": "Indien: Neu-Dehli"
       },
       {
-        "Text": "Damaskus",
-        "Correct": true,
-        "Comment": "Syrien"
+        "text": "Damaskus",
+        "correct": true,
+        "comment": "Syrien"
       },
       {
-        "Text": "Istanbul",
-        "Correct": false,
-        "Comment": "Türkei: Ankara"
+        "text": "Istanbul",
+        "correct": false,
+        "comment": "Türkei: Ankara"
       },
       {
-        "Text": "Jaunde",
-        "Correct": true,
-        "Comment": "Kamarun"
+        "text": "Jaunde",
+        "correct": true,
+        "comment": "Kamarun"
       },
       {
-        "Text": "Kabul",
-        "Correct": true,
-        "Comment": "Afganistan"
+        "text": "Kabul",
+        "correct": true,
+        "comment": "Afganistan"
       },
       {
-        "Text": "Manila",
-        "Correct": true,
-        "Comment": "Philipien"
+        "text": "Manila",
+        "correct": true,
+        "comment": "Philipien"
       },
       {
-        "Text": "Montevideo",
-        "Correct": true,
-        "Comment": "Uruguay"
+        "text": "Montevideo",
+        "correct": true,
+        "comment": "Uruguay"
       },
       {
-        "Text": "Nairobi",
-        "Correct": true,
-        "Comment": "KENIA"
+        "text": "Nairobi",
+        "correct": true,
+        "comment": "KENIA"
       },
       {
-        "Text": "Ottawa",
-        "Correct": true,
-        "Comment": "Kanada"
+        "text": "Ottawa",
+        "correct": true,
+        "comment": "Kanada"
       },
       {
-        "Text": "Rio de Janeiro",
-        "Correct": false,
-        "Comment": "Brasilien: Brasilia"
+        "text": "Rio de Janeiro",
+        "correct": false,
+        "comment": "Brasilien: Brasilia"
       },
       {
-        "Text": "Tiflis",
-        "Correct": true,
-        "Comment": "Georgien"
+        "text": "Tiflis",
+        "correct": true,
+        "comment": "Georgien"
       },
       {
-        "Text": "Tirana",
-        "Correct": true,
-        "Comment": "Albanien"
+        "text": "Tirana",
+        "correct": true,
+        "comment": "Albanien"
       },
       {
-        "Text": "Warschau",
-        "Correct": true,
-        "Comment": "Polen"
+        "text": "Warschau",
+        "correct": true,
+        "comment": "Polen"
       }
     ]
   },
   {
-    "Text": "Was fand in der Welt vor dem Jahr 1000 n. Chr. statt?",
-    "Selected": true,
-    "Answers": [
+    "text": "Was fand in der Welt vor dem Jahr 1000 n. Chr. statt?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "1. Germanische Völkerwanderung",
-        "Correct": true,
-        "Comment": "um 150"
+        "text": "1. Germanische Völkerwanderung",
+        "correct": true,
+        "comment": "um 150"
       },
       {
-        "Text": "2. Germanische Völkerwanderung",
-        "Correct": true,
-        "Comment": null
+        "text": "2. Germanische Völkerwanderung",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Aufruf zum zweiten Kreuzzug",
-        "Correct": false,
-        "Comment": null
+        "text": "Aufruf zum zweiten Kreuzzug",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Bau der chinesischen Mauer",
-        "Correct": true,
-        "Comment": "um 580"
+        "text": "Bau der chinesischen Mauer",
+        "correct": true,
+        "comment": "um 580"
       },
       {
-        "Text": "Entstehung  älteste deut. Schulordnung",
-        "Correct": true,
-        "Comment": "731 in Fritzlar"
+        "text": "Entstehung  älteste deut. Schulordnung",
+        "correct": true,
+        "comment": "731 in Fritzlar"
       },
       {
-        "Text": "Entstehung ält. dt. Kirchenlied",
-        "Correct": true,
-        "Comment": "885 (\"Petruslied\")"
+        "text": "Entstehung ält. dt. Kirchenlied",
+        "correct": true,
+        "comment": "885 (\"Petruslied\")"
       },
       {
-        "Text": "erste Orgel in Frankreich",
-        "Correct": true,
-        "Comment": null
+        "text": "erste Orgel in Frankreich",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Fertigstellung der Wartburg",
-        "Correct": false,
-        "Comment": "um 1260"
+        "text": "Fertigstellung der Wartburg",
+        "correct": false,
+        "comment": "um 1260"
       },
       {
-        "Text": "Kaiserkrönung Barbarossas",
-        "Correct": false,
-        "Comment": null
+        "text": "Kaiserkrönung Barbarossas",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Köln wird Stadt",
-        "Correct": true,
-        "Comment": null
+        "text": "Köln wird Stadt",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Krönung Karls des Großen",
-        "Correct": true,
-        "Comment": null
+        "text": "Krönung Karls des Großen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Papst Leo III.",
-        "Correct": true,
-        "Comment": "um 800"
+        "text": "Papst Leo III.",
+        "correct": true,
+        "comment": "um 800"
       },
       {
-        "Text": "Richard Löwenherz wird König",
-        "Correct": false,
-        "Comment": null
+        "text": "Richard Löwenherz wird König",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Tod von Harun al Raschid",
-        "Correct": true,
-        "Comment": "809 (s. \"1001 Nacht\")"
+        "text": "Tod von Harun al Raschid",
+        "correct": true,
+        "comment": "809 (s. \"1001 Nacht\")"
       },
       {
-        "Text": "Tod von Kaiser Otto III.",
-        "Correct": false,
-        "Comment": null
+        "text": "Tod von Kaiser Otto III.",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Vasco da Gama",
-        "Correct": false,
-        "Comment": "um 1500 (port. Seefahrer)"
+        "text": "Vasco da Gama",
+        "correct": false,
+        "comment": "um 1500 (port. Seefahrer)"
       }
     ]
   },
   {
-    "Text": "Was fand in Deutschland zwischen 1970 und 1980 statt?",
-    "Selected": true,
-    "Answers": [
+    "text": "Was fand in Deutschland zwischen 1970 und 1980 statt?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Ausbürgerung von Nina Hagen/Wolf Biermann",
-        "Correct": true,
-        "Comment": "in 1976"
+        "text": "Ausbürgerung von Nina Hagen/Wolf Biermann",
+        "correct": true,
+        "comment": "in 1976"
       },
       {
-        "Text": "Beginn der \"Dallas\"-Ausstrahlungen",
-        "Correct": false,
-        "Comment": null
+        "text": "Beginn der \"Dallas\"-Ausstrahlungen",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Entführung der Kronzucker-Kinder",
-        "Correct": true,
-        "Comment": "in 1980"
+        "text": "Entführung der Kronzucker-Kinder",
+        "correct": true,
+        "comment": "in 1980"
       },
       {
-        "Text": "Erste Direktwahl zum Europa-Parlament",
-        "Correct": true,
-        "Comment": "10.06.1979"
+        "text": "Erste Direktwahl zum Europa-Parlament",
+        "correct": true,
+        "comment": "10.06.1979"
       },
       {
-        "Text": "FC Bayern wird zum 7. Mal Deut. Meister",
-        "Correct": false,
-        "Comment": "13.06.1981"
+        "text": "FC Bayern wird zum 7. Mal Deut. Meister",
+        "correct": false,
+        "comment": "13.06.1981"
       },
       {
-        "Text": "Karl Carstens wird Bundespräsident",
-        "Correct": true,
-        "Comment": "23.05.1979"
+        "text": "Karl Carstens wird Bundespräsident",
+        "correct": true,
+        "comment": "23.05.1979"
       },
       {
-        "Text": "kirchliches Lehrverbot für Theol. Hans Küng",
-        "Correct": true,
-        "Comment": "18.12.1979"
+        "text": "kirchliches Lehrverbot für Theol. Hans Küng",
+        "correct": true,
+        "comment": "18.12.1979"
       },
       {
-        "Text": "Ludwig Erhard stirbt",
-        "Correct": true,
-        "Comment": "15.12.1977"
+        "text": "Ludwig Erhard stirbt",
+        "correct": true,
+        "comment": "15.12.1977"
       },
       {
-        "Text": "M. Bachmeier tötet Mörder ihrer Tochter",
-        "Correct": false,
-        "Comment": "06.03.1981"
+        "text": "M. Bachmeier tötet Mörder ihrer Tochter",
+        "correct": false,
+        "comment": "06.03.1981"
       },
       {
-        "Text": "Produktion letzter \"Käfers\" in BRD",
-        "Correct": true,
-        "Comment": "19.01.1978"
+        "text": "Produktion letzter \"Käfers\" in BRD",
+        "correct": true,
+        "comment": "19.01.1978"
       },
       {
-        "Text": "Rücktritt von Bundeskanzler Willy Brandt",
-        "Correct": true,
-        "Comment": "07.05.1974"
+        "text": "Rücktritt von Bundeskanzler Willy Brandt",
+        "correct": true,
+        "comment": "07.05.1974"
       },
       {
-        "Text": "Schüsse auf Rudi Dutschke",
-        "Correct": false,
-        "Comment": "11.04.1969"
+        "text": "Schüsse auf Rudi Dutschke",
+        "correct": false,
+        "comment": "11.04.1969"
       },
       {
-        "Text": "Tod von Walter Ulbricht",
-        "Correct": true,
-        "Comment": "01.08.1973"
+        "text": "Tod von Walter Ulbricht",
+        "correct": true,
+        "comment": "01.08.1973"
       },
       {
-        "Text": "Verhaftung von Baader und Meinhof",
-        "Correct": true,
-        "Comment": "2.+15.6.72"
+        "text": "Verhaftung von Baader und Meinhof",
+        "correct": true,
+        "comment": "2.+15.6.72"
       },
       {
-        "Text": "Wahl Gustav Heinemanns zum Bundespräsidenten",
-        "Correct": false,
-        "Comment": "05.03.1969"
+        "text": "Wahl Gustav Heinemanns zum Bundespräsidenten",
+        "correct": false,
+        "comment": "05.03.1969"
       },
       {
-        "Text": "Zusammenbruch der Herstatt-Bank",
-        "Correct": true,
-        "Comment": "26.06.1974"
+        "text": "Zusammenbruch der Herstatt-Bank",
+        "correct": true,
+        "comment": "26.06.1974"
       }
     ]
   },
   {
-    "Text": "Welche Flüsse fließen in Deutschland?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Flüsse fließen in Deutschland?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Aa",
-        "Correct": true,
-        "Comment": "NRW"
+        "text": "Aa",
+        "correct": true,
+        "comment": "NRW"
       },
       {
-        "Text": "Aller",
-        "Correct": true,
-        "Comment": "Niedersachsen"
+        "text": "Aller",
+        "correct": true,
+        "comment": "Niedersachsen"
       },
       {
-        "Text": "Drau",
-        "Correct": false,
-        "Comment": "Österr./Jugoslawien"
+        "text": "Drau",
+        "correct": false,
+        "comment": "Österr./Jugoslawien"
       },
       {
-        "Text": "Eider",
-        "Correct": true,
-        "Comment": "Schleswig-Holstein"
+        "text": "Eider",
+        "correct": true,
+        "comment": "Schleswig-Holstein"
       },
       {
-        "Text": "Etsch",
-        "Correct": false,
-        "Comment": "Italien"
+        "text": "Etsch",
+        "correct": false,
+        "comment": "Italien"
       },
       {
-        "Text": "Ill",
-        "Correct": true,
-        "Comment": "Fluss im Saarland (Deutschland)"
+        "text": "Ill",
+        "correct": true,
+        "comment": "Fluss im Saarland (Deutschland)"
       },
       {
-        "Text": "Iller",
-        "Correct": true,
-        "Comment": "Bayern"
+        "text": "Iller",
+        "correct": true,
+        "comment": "Bayern"
       },
       {
-        "Text": "Inn",
-        "Correct": true,
-        "Comment": "Bayern"
+        "text": "Inn",
+        "correct": true,
+        "comment": "Bayern"
       },
       {
-        "Text": "Kocher",
-        "Correct": true,
-        "Comment": "Baden-Württemberg"
+        "text": "Kocher",
+        "correct": true,
+        "comment": "Baden-Württemberg"
       },
       {
-        "Text": "Meurthe",
-        "Correct": false,
-        "Comment": "Frankreich"
+        "text": "Meurthe",
+        "correct": false,
+        "comment": "Frankreich"
       },
       {
-        "Text": "Nidda",
-        "Correct": true,
-        "Comment": "Hessen"
+        "text": "Nidda",
+        "correct": true,
+        "comment": "Hessen"
       },
       {
-        "Text": "Platte",
-        "Correct": false,
-        "Comment": "USA"
+        "text": "Platte",
+        "correct": false,
+        "comment": "USA"
       },
       {
-        "Text": "Po",
-        "Correct": false,
-        "Comment": "Italien"
+        "text": "Po",
+        "correct": false,
+        "comment": "Italien"
       },
       {
-        "Text": "Olt",
-        "Correct": false,
-        "Comment": "Rumänien"
+        "text": "Olt",
+        "correct": false,
+        "comment": "Rumänien"
       },
       {
-        "Text": "Treene",
-        "Correct": true,
-        "Comment": "Schleswig-Holstein"
+        "text": "Treene",
+        "correct": true,
+        "comment": "Schleswig-Holstein"
       },
       {
-        "Text": "Warnow",
-        "Correct": true,
-        "Comment": "Meckl.-Vorpommern"
+        "text": "Warnow",
+        "correct": true,
+        "comment": "Meckl.-Vorpommern"
       }
     ]
   },
   {
-    "Text": "Welche Flüsse fließen in Europa?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Flüsse fließen in Europa?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Basento",
-        "Correct": true,
-        "Comment": "Süditalien"
+        "text": "Basento",
+        "correct": true,
+        "comment": "Süditalien"
       },
       {
-        "Text": "Ebro",
-        "Correct": true,
-        "Comment": "Spanien"
+        "text": "Ebro",
+        "correct": true,
+        "comment": "Spanien"
       },
       {
-        "Text": "Enz",
-        "Correct": true,
-        "Comment": "Deutschland"
+        "text": "Enz",
+        "correct": true,
+        "comment": "Deutschland"
       },
       {
-        "Text": "Flinders",
-        "Correct": false,
-        "Comment": "Australien"
+        "text": "Flinders",
+        "correct": false,
+        "comment": "Australien"
       },
       {
-        "Text": "Iijoki",
-        "Correct": true,
-        "Comment": "Finnland"
+        "text": "Iijoki",
+        "correct": true,
+        "comment": "Finnland"
       },
       {
-        "Text": "Lena",
-        "Correct": false,
-        "Comment": "Sibirien (Asien)"
+        "text": "Lena",
+        "correct": false,
+        "comment": "Sibirien (Asien)"
       },
       {
-        "Text": "Naab",
-        "Correct": true,
-        "Comment": "Bayern"
+        "text": "Naab",
+        "correct": true,
+        "comment": "Bayern"
       },
       {
-        "Text": "Oranje",
-        "Correct": false,
-        "Comment": "Südafrika"
+        "text": "Oranje",
+        "correct": false,
+        "comment": "Südafrika"
       },
       {
-        "Text": "Parana",
-        "Correct": false,
-        "Comment": "Brasilien"
+        "text": "Parana",
+        "correct": false,
+        "comment": "Brasilien"
       },
       {
-        "Text": "Pruth",
-        "Correct": true,
-        "Comment": "Ukraine"
+        "text": "Pruth",
+        "correct": true,
+        "comment": "Ukraine"
       },
       {
-        "Text": "Reno",
-        "Correct": true,
-        "Comment": "Italien"
+        "text": "Reno",
+        "correct": true,
+        "comment": "Italien"
       },
       {
-        "Text": "San",
-        "Correct": true,
-        "Comment": "Polen"
+        "text": "San",
+        "correct": true,
+        "comment": "Polen"
       },
       {
-        "Text": "Son",
-        "Correct": false,
-        "Comment": "Indien"
+        "text": "Son",
+        "correct": false,
+        "comment": "Indien"
       },
       {
-        "Text": "St.-Lorenz-Strom",
-        "Correct": false,
-        "Comment": "USA/Kanada"
+        "text": "St.-Lorenz-Strom",
+        "correct": false,
+        "comment": "USA/Kanada"
       },
       {
-        "Text": "Tejo",
-        "Correct": true,
-        "Comment": "Portugal"
+        "text": "Tejo",
+        "correct": true,
+        "comment": "Portugal"
       },
       {
-        "Text": "Yukon",
-        "Correct": false,
-        "Comment": "Alaska"
+        "text": "Yukon",
+        "correct": false,
+        "comment": "Alaska"
       }
     ]
   },
   {
-    "Text": "Welche Titel gehören zu Krimi-Serien?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Titel gehören zu Krimi-Serien?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Alphateam",
-        "Correct": false,
-        "Comment": "SAT1"
+        "text": "Alphateam",
+        "correct": false,
+        "comment": "SAT1"
       },
       {
-        "Text": "Broti & Pacek",
-        "Correct": false,
-        "Comment": "SAT1"
+        "text": "Broti & Pacek",
+        "correct": false,
+        "comment": "SAT1"
       },
       {
-        "Text": "Bulle von Tölz",
-        "Correct": true,
-        "Comment": "SAT1"
+        "text": "Bulle von Tölz",
+        "correct": true,
+        "comment": "SAT1"
       },
       {
-        "Text": "Corneil & Bernie",
-        "Correct": false,
-        "Comment": "KIKA"
+        "text": "Corneil & Bernie",
+        "correct": false,
+        "comment": "KIKA"
       },
       {
-        "Text": "CSI - den Tätern auf der Spur",
-        "Correct": true,
-        "Comment": "VOX"
+        "text": "CSI - den Tätern auf der Spur",
+        "correct": true,
+        "comment": "VOX"
       },
       {
-        "Text": "Dangerfield",
-        "Correct": true,
-        "Comment": "RTL"
+        "text": "Dangerfield",
+        "correct": true,
+        "comment": "RTL"
       },
       {
-        "Text": "Der Alte",
-        "Correct": true,
-        "Comment": "ZDF"
+        "text": "Der Alte",
+        "correct": true,
+        "comment": "ZDF"
       },
       {
-        "Text": "Derrick",
-        "Correct": true,
-        "Comment": "ZDF"
+        "text": "Derrick",
+        "correct": true,
+        "comment": "ZDF"
       },
       {
-        "Text": "Diagnose Mord",
-        "Correct": true,
-        "Comment": "Kabel 1"
+        "text": "Diagnose Mord",
+        "correct": true,
+        "comment": "Kabel 1"
       },
       {
-        "Text": "Fastlane",
-        "Correct": false,
-        "Comment": "SAT1"
+        "text": "Fastlane",
+        "correct": false,
+        "comment": "SAT1"
       },
       {
-        "Text": "Friends",
-        "Correct": false,
-        "Comment": "PRO7"
+        "text": "Friends",
+        "correct": false,
+        "comment": "PRO7"
       },
       {
-        "Text": "Herz und Handschellen",
-        "Correct": true,
-        "Comment": "SAT1"
+        "text": "Herz und Handschellen",
+        "correct": true,
+        "comment": "SAT1"
       },
       {
-        "Text": "King of Queens",
-        "Correct": false,
-        "Comment": "RTL II"
+        "text": "King of Queens",
+        "correct": false,
+        "comment": "RTL II"
       },
       {
-        "Text": "Quincy",
-        "Correct": true,
-        "Comment": "RTL"
+        "text": "Quincy",
+        "correct": true,
+        "comment": "RTL"
       },
       {
-        "Text": "Tatort",
-        "Correct": true,
-        "Comment": "ARD"
+        "text": "Tatort",
+        "correct": true,
+        "comment": "ARD"
       },
       {
-        "Text": "Wolffs Revier",
-        "Correct": true,
-        "Comment": "SAT1"
+        "text": "Wolffs Revier",
+        "correct": true,
+        "comment": "SAT1"
       }
     ]
   },
   {
-    "Text": "Welche Städte liegen zwischen Äquator und nördl. Wendekreis (23 Grad n.B.)?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Städte liegen zwischen Äquator und nördl. Wendekreis (23 Grad n.B.)?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Bangkok",
-        "Correct": true,
-        "Comment": "Thailand (14 Grad n.B.)"
+        "text": "Bangkok",
+        "correct": true,
+        "comment": "Thailand (14 Grad n.B.)"
       },
       {
-        "Text": "Caracas",
-        "Correct": true,
-        "Comment": "Venezuala (10 Grad n.B.)"
+        "text": "Caracas",
+        "correct": true,
+        "comment": "Venezuala (10 Grad n.B.)"
       },
       {
-        "Text": "Havanna",
-        "Correct": true,
-        "Comment": "Kuba (23 Grad n.B.)"
+        "text": "Havanna",
+        "correct": true,
+        "comment": "Kuba (23 Grad n.B.)"
       },
       {
-        "Text": "Hongkong",
-        "Correct": true,
-        "Comment": "China (22 Grad n.B.)"
+        "text": "Hongkong",
+        "correct": true,
+        "comment": "China (22 Grad n.B.)"
       },
       {
-        "Text": "Jakarta",
-        "Correct": false,
-        "Comment": "Indonesien (6 Grad s.B.)"
+        "text": "Jakarta",
+        "correct": false,
+        "comment": "Indonesien (6 Grad s.B.)"
       },
       {
-        "Text": "Kalkutta",
-        "Correct": true,
-        "Comment": "Indien (22 Grad n.B.)"
+        "text": "Kalkutta",
+        "correct": true,
+        "comment": "Indien (22 Grad n.B.)"
       },
       {
-        "Text": "Karachi",
-        "Correct": false,
-        "Comment": "Pakistan (25 Grad n.B.)"
+        "text": "Karachi",
+        "correct": false,
+        "comment": "Pakistan (25 Grad n.B.)"
       },
       {
-        "Text": "Kinshasa",
-        "Correct": false,
-        "Comment": "Zaire (5 Grad s.B.)"
+        "text": "Kinshasa",
+        "correct": false,
+        "comment": "Zaire (5 Grad s.B.)"
       },
       {
-        "Text": "Miami",
-        "Correct": false,
-        "Comment": "USA (24 Grad n.B.)"
+        "text": "Miami",
+        "correct": false,
+        "comment": "USA (24 Grad n.B.)"
       },
       {
-        "Text": "Monrovia",
-        "Correct": true,
-        "Comment": "Liberia (7 Grad n.B.)"
+        "text": "Monrovia",
+        "correct": true,
+        "comment": "Liberia (7 Grad n.B.)"
       },
       {
-        "Text": "Nairobi",
-        "Correct": false,
-        "Comment": "Kenia (2 Grad s.B.)"
+        "text": "Nairobi",
+        "correct": false,
+        "comment": "Kenia (2 Grad s.B.)"
       },
       {
-        "Text": "Panama",
-        "Correct": true,
-        "Comment": "Panama (9 Grad n.B.)"
+        "text": "Panama",
+        "correct": true,
+        "comment": "Panama (9 Grad n.B.)"
       },
       {
-        "Text": "Quito",
-        "Correct": false,
-        "Comment": "Ecuador (1 Grad s.B.)"
+        "text": "Quito",
+        "correct": false,
+        "comment": "Ecuador (1 Grad s.B.)"
       },
       {
-        "Text": "Riad",
-        "Correct": false,
-        "Comment": "Saudi-Arabien (25 G.n.B.)"
+        "text": "Riad",
+        "correct": false,
+        "comment": "Saudi-Arabien (25 G.n.B.)"
       },
       {
-        "Text": "Singapur",
-        "Correct": true,
-        "Comment": "Singapur (2 Grad n.B.)"
+        "text": "Singapur",
+        "correct": true,
+        "comment": "Singapur (2 Grad n.B.)"
       },
       {
-        "Text": "Taipeh",
-        "Correct": false,
-        "Comment": "Taiwan (25 Grad n.B.)"
+        "text": "Taipeh",
+        "correct": false,
+        "comment": "Taiwan (25 Grad n.B.)"
       }
     ]
   },
   {
-    "Text": "Welche Flüsse sind länger als der Yukon-River (3.185 km)?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Flüsse sind länger als der Yukon-River (3.185 km)?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Amazonas",
-        "Correct": true,
-        "Comment": "ca. 6400 km"
+        "text": "Amazonas",
+        "correct": true,
+        "comment": "ca. 6400 km"
       },
       {
-        "Text": "Dnjepr",
-        "Correct": false,
-        "Comment": "ca. 2200 km"
+        "text": "Dnjepr",
+        "correct": false,
+        "comment": "ca. 2200 km"
       },
       {
-        "Text": "Don",
-        "Correct": false,
-        "Comment": "ca. 1870 km"
+        "text": "Don",
+        "correct": false,
+        "comment": "ca. 1870 km"
       },
       {
-        "Text": "Donau",
-        "Correct": false,
-        "Comment": "ca. 2850 km (< Yukon)"
+        "text": "Donau",
+        "correct": false,
+        "comment": "ca. 2850 km (< Yukon)"
       },
       {
-        "Text": "Elbe",
-        "Correct": false,
-        "Comment": "ca. 1094 km"
+        "text": "Elbe",
+        "correct": false,
+        "comment": "ca. 1094 km"
       },
       {
-        "Text": "Hwangho",
-        "Correct": true,
-        "Comment": "ca. 5464 km"
+        "text": "Hwangho",
+        "correct": true,
+        "comment": "ca. 5464 km"
       },
       {
-        "Text": "Indus",
-        "Correct": false,
-        "Comment": "ca. 3180 km (knapp kürzer als der Yukon)"
+        "text": "Indus",
+        "correct": false,
+        "comment": "ca. 3180 km (knapp kürzer als der Yukon)"
       },
       {
-        "Text": "Jangtsekiang",
-        "Correct": true,
-        "Comment": "ca. 6300 km"
+        "text": "Jangtsekiang",
+        "correct": true,
+        "comment": "ca. 6300 km"
       },
       {
-        "Text": "Kongo",
-        "Correct": true,
-        "Comment": "ca. 4370 km"
+        "text": "Kongo",
+        "correct": true,
+        "comment": "ca. 4370 km"
       },
       {
-        "Text": "Mekong",
-        "Correct": true,
-        "Comment": "ca. 4350 km"
+        "text": "Mekong",
+        "correct": true,
+        "comment": "ca. 4350 km"
       },
       {
-        "Text": "Nil",
-        "Correct": true,
-        "Comment": "ca. 6650 km"
+        "text": "Nil",
+        "correct": true,
+        "comment": "ca. 6650 km"
       },
       {
-        "Text": "Oder",
-        "Correct": false,
-        "Comment": "ca. 854 km"
+        "text": "Oder",
+        "correct": false,
+        "comment": "ca. 854 km"
       },
       {
-        "Text": "Orinoko",
-        "Correct": false,
-        "Comment": "ca. 2140 km"
+        "text": "Orinoko",
+        "correct": false,
+        "comment": "ca. 2140 km"
       },
       {
-        "Text": "Rhein",
-        "Correct": false,
-        "Comment": "ca. 1230 km"
+        "text": "Rhein",
+        "correct": false,
+        "comment": "ca. 1230 km"
       },
       {
-        "Text": "Rio Grande",
-        "Correct": false,
-        "Comment": "ca. 3030 km"
+        "text": "Rio Grande",
+        "correct": false,
+        "comment": "ca. 3030 km"
       },
       {
-        "Text": "Wolga",
-        "Correct": true,
-        "Comment": "ca. 3530 km"
+        "text": "Wolga",
+        "correct": true,
+        "comment": "ca. 3530 km"
       }
     ]
   },
   {
-    "Text": "Welche Alpenpässe gehen teilweise über 2.500 m ü. d. M. hinaus?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Alpenpässe gehen teilweise über 2.500 m ü. d. M. hinaus?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Albulapass (Tiefencastel-La Punt)",
-        "Correct": false,
-        "Comment": "2.312 m"
+        "text": "Albulapass (Tiefencastel-La Punt)",
+        "correct": false,
+        "comment": "2.312 m"
       },
       {
-        "Text": "Berninapass (Pontresina-Tirano)",
-        "Correct": false,
-        "Comment": "2.382 m"
+        "text": "Berninapass (Pontresina-Tirano)",
+        "correct": false,
+        "comment": "2.382 m"
       },
       {
-        "Text": "Col de la Bonette (Jausiers-Nizza)",
-        "Correct": true,
-        "Comment": "2.802 m"
+        "text": "Col de la Bonette (Jausiers-Nizza)",
+        "correct": true,
+        "comment": "2.802 m"
       },
       {
-        "Text": "Col de l'Iseran (Seez-Bonneval-sur-Arc)",
-        "Correct": true,
-        "Comment": "2.770 m"
+        "text": "Col de l'Iseran (Seez-Bonneval-sur-Arc)",
+        "correct": true,
+        "comment": "2.770 m"
       },
       {
-        "Text": "Col du Galibier (Arctal-Briancon)",
-        "Correct": true,
-        "Comment": "2.646 m"
+        "text": "Col du Galibier (Arctal-Briancon)",
+        "correct": true,
+        "comment": "2.646 m"
       },
       {
-        "Text": "Flüelapass (Davos-Susch)",
-        "Correct": false,
-        "Comment": "2.383 m"
+        "text": "Flüelapass (Davos-Susch)",
+        "correct": false,
+        "comment": "2.383 m"
       },
       {
-        "Text": "Furka (Gletsch-Hospental)",
-        "Correct": false,
-        "Comment": "2.431 m"
+        "text": "Furka (Gletsch-Hospental)",
+        "correct": false,
+        "comment": "2.431 m"
       },
       {
-        "Text": "Großer St. Bernhard (Martigny-Aosta)",
-        "Correct": false,
-        "Comment": "2.469 m"
+        "text": "Großer St. Bernhard (Martigny-Aosta)",
+        "correct": false,
+        "comment": "2.469 m"
       },
       {
-        "Text": "Großglockner-Hochalpenstrasse (Zell a. S.-Lienz)",
-        "Correct": true,
-        "Comment": "2.505 m"
+        "text": "Großglockner-Hochalpenstrasse (Zell a. S.-Lienz)",
+        "correct": true,
+        "comment": "2.505 m"
       },
       {
-        "Text": "Julier (Tiefencastel-Silvaplana)",
-        "Correct": false,
-        "Comment": "2.284 m"
+        "text": "Julier (Tiefencastel-Silvaplana)",
+        "correct": false,
+        "comment": "2.284 m"
       },
       {
-        "Text": "Monte Schlacko (Wedau)",
-        "Correct": false,
-        "Comment": "63 m"
+        "text": "Monte Schlacko (Wedau)",
+        "correct": false,
+        "comment": "63 m"
       },
       {
-        "Text": "Nufenenpass (Ulrichen-Airolo)",
-        "Correct": false,
-        "Comment": "2.478 m"
+        "text": "Nufenenpass (Ulrichen-Airolo)",
+        "correct": false,
+        "comment": "2.478 m"
       },
       {
-        "Text": "Stilfser Joch (Prad-Bormio)",
-        "Correct": true,
-        "Comment": "2.757 m"
+        "text": "Stilfser Joch (Prad-Bormio)",
+        "correct": true,
+        "comment": "2.757 m"
       },
       {
-        "Text": "Susten (Innertkirchen-Wassen)",
-        "Correct": false,
-        "Comment": "2.224 m"
+        "text": "Susten (Innertkirchen-Wassen)",
+        "correct": false,
+        "comment": "2.224 m"
       },
       {
-        "Text": "Timmelsjoch (Oetz-Meran)",
-        "Correct": false,
-        "Comment": "2.497 m"
+        "text": "Timmelsjoch (Oetz-Meran)",
+        "correct": false,
+        "comment": "2.497 m"
       },
       {
-        "Text": "Umbrailpass (Santa Maria i. M.-Cantoniera)",
-        "Correct": true,
-        "Comment": "2.501 m"
+        "text": "Umbrailpass (Santa Maria i. M.-Cantoniera)",
+        "correct": true,
+        "comment": "2.501 m"
       }
     ]
   },
   {
-    "Text": "Welcher Baum kann in Deutschland ausgewachsen größer als 26 m werden?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welcher Baum kann in Deutschland ausgewachsen größer als 26 m werden?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Bergahorn",
-        "Correct": true,
-        "Comment": "wird häufig 30–35 m hoch"
+        "text": "Bergahorn",
+        "correct": true,
+        "comment": "wird häufig 30–35 m hoch"
       },
       {
-        "Text": "Birke",
-        "Correct": true,
-        "Comment": "28 m"
+        "text": "Birke",
+        "correct": true,
+        "comment": "28 m"
       },
       {
-        "Text": "Douglasie",
-        "Correct": true,
-        "Comment": "58 m"
+        "text": "Douglasie",
+        "correct": true,
+        "comment": "58 m"
       },
       {
-        "Text": "Eiche",
-        "Correct": true,
-        "Comment": "40 m"
+        "text": "Eiche",
+        "correct": true,
+        "comment": "40 m"
       },
       {
-        "Text": "Esche",
-        "Correct": true,
-        "Comment": "40 m"
+        "text": "Esche",
+        "correct": true,
+        "comment": "40 m"
       },
       {
-        "Text": "Fichte",
-        "Correct": true,
-        "Comment": "60 m"
+        "text": "Fichte",
+        "correct": true,
+        "comment": "60 m"
       },
       {
-        "Text": "Kiefer",
-        "Correct": true,
-        "Comment": "48 m"
+        "text": "Kiefer",
+        "correct": true,
+        "comment": "48 m"
       },
       {
-        "Text": "Lärche",
-        "Correct": true,
-        "Comment": "54 m"
+        "text": "Lärche",
+        "correct": true,
+        "comment": "54 m"
       },
       {
-        "Text": "Magnolie",
-        "Correct": false,
-        "Comment": "10 m"
+        "text": "Magnolie",
+        "correct": false,
+        "comment": "10 m"
       },
       {
-        "Text": "Rotbuche",
-        "Correct": true,
-        "Comment": "30 m"
+        "text": "Rotbuche",
+        "correct": true,
+        "comment": "30 m"
       },
       {
-        "Text": "Schwarzerle",
-        "Correct": true,
-        "Comment": "erreicht bis ca. 30 m"
+        "text": "Schwarzerle",
+        "correct": true,
+        "comment": "erreicht bis ca. 30 m"
       },
       {
-        "Text": "Schwarzpappel",
-        "Correct": true,
-        "Comment": "30 m"
+        "text": "Schwarzpappel",
+        "correct": true,
+        "comment": "30 m"
       },
       {
-        "Text": "Spitzahorn",
-        "Correct": true,
-        "Comment": "kann 30 m erreichen"
+        "text": "Spitzahorn",
+        "correct": true,
+        "comment": "kann 30 m erreichen"
       },
       {
-        "Text": "Tanne",
-        "Correct": true,
-        "Comment": "50 m"
+        "text": "Tanne",
+        "correct": true,
+        "comment": "50 m"
       },
       {
-        "Text": "Ulme",
-        "Correct": true,
-        "Comment": "30 m"
+        "text": "Ulme",
+        "correct": true,
+        "comment": "30 m"
       },
       {
-        "Text": "Weißbuche",
-        "Correct": false,
-        "Comment": "25 m"
+        "text": "Weißbuche",
+        "correct": false,
+        "comment": "25 m"
       }
     ]
   },
   {
-    "Text": "Welches Tier ist länger trächtig als ein Wildschwein (ca. 135 Tage)?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welches Tier ist länger trächtig als ein Wildschwein (ca. 135 Tage)?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Blauwal",
-        "Correct": true,
-        "Comment": "320-365 Tage"
+        "text": "Blauwal",
+        "correct": true,
+        "comment": "320-365 Tage"
       },
       {
-        "Text": "Eis-/Braunbär",
-        "Correct": true,
-        "Comment": "240 Tage"
+        "text": "Eis-/Braunbär",
+        "correct": true,
+        "comment": "240 Tage"
       },
       {
-        "Text": "Europ. Feldhase",
-        "Correct": false,
-        "Comment": "42-44 Tage"
+        "text": "Europ. Feldhase",
+        "correct": false,
+        "comment": "42-44 Tage"
       },
       {
-        "Text": "Gämse",
-        "Correct": true,
-        "Comment": "147-190 Tage"
+        "text": "Gämse",
+        "correct": true,
+        "comment": "147-190 Tage"
       },
       {
-        "Text": "Gorilla",
-        "Correct": true,
-        "Comment": "251-289 Tage"
+        "text": "Gorilla",
+        "correct": true,
+        "comment": "251-289 Tage"
       },
       {
-        "Text": "Hausmaus",
-        "Correct": false,
-        "Comment": "21-24 Tage"
+        "text": "Hausmaus",
+        "correct": false,
+        "comment": "21-24 Tage"
       },
       {
-        "Text": "Indischer Elefant",
-        "Correct": true,
-        "Comment": "623-660 Tage"
+        "text": "Indischer Elefant",
+        "correct": true,
+        "comment": "623-660 Tage"
       },
       {
-        "Text": "Löwe",
-        "Correct": false,
-        "Comment": "108 Tage"
+        "text": "Löwe",
+        "correct": false,
+        "comment": "108 Tage"
       },
       {
-        "Text": "Panzernashorn",
-        "Correct": true,
-        "Comment": "480 Tage"
+        "text": "Panzernashorn",
+        "correct": true,
+        "comment": "480 Tage"
       },
       {
-        "Text": "Riesenkänguru",
-        "Correct": false,
-        "Comment": "33 Tage"
+        "text": "Riesenkänguru",
+        "correct": false,
+        "comment": "33 Tage"
       },
       {
-        "Text": "Rotfuchs",
-        "Correct": false,
-        "Comment": "52-55 Tage"
+        "text": "Rotfuchs",
+        "correct": false,
+        "comment": "52-55 Tage"
       },
       {
-        "Text": "Rothirsch",
-        "Correct": true,
-        "Comment": "280 Tage"
+        "text": "Rothirsch",
+        "correct": true,
+        "comment": "280 Tage"
       },
       {
-        "Text": "Sattelrobbe",
-        "Correct": true,
-        "Comment": "355 Tage"
+        "text": "Sattelrobbe",
+        "correct": true,
+        "comment": "355 Tage"
       },
       {
-        "Text": "Schimpanse",
-        "Correct": true,
-        "Comment": "216-261 Tage"
+        "text": "Schimpanse",
+        "correct": true,
+        "comment": "216-261 Tage"
       },
       {
-        "Text": "Tiger",
-        "Correct": false,
-        "Comment": "103-110 Tage"
+        "text": "Tiger",
+        "correct": false,
+        "comment": "103-110 Tage"
       },
       {
-        "Text": "Wildkaninchen",
-        "Correct": false,
-        "Comment": "28-31 Tage"
+        "text": "Wildkaninchen",
+        "correct": false,
+        "comment": "28-31 Tage"
       }
     ]
   },
   {
-    "Text": "Welches Tier ist leichter als ein Rothirsch (230 kg)?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welches Tier ist leichter als ein Rothirsch (230 kg)?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Braunbär",
-        "Correct": false,
-        "Comment": "280 kg"
+        "text": "Braunbär",
+        "correct": false,
+        "comment": "280 kg"
       },
       {
-        "Text": "Forelle",
-        "Correct": true,
-        "Comment": "bis 5 kg"
+        "text": "Forelle",
+        "correct": true,
+        "comment": "bis 5 kg"
       },
       {
-        "Text": "Karpfen",
-        "Correct": true,
-        "Comment": "bis 25 kg"
+        "text": "Karpfen",
+        "correct": true,
+        "comment": "bis 25 kg"
       },
       {
-        "Text": "Landschildkröte",
-        "Correct": true,
-        "Comment": "2,5 kg"
+        "text": "Landschildkröte",
+        "correct": true,
+        "comment": "2,5 kg"
       },
       {
-        "Text": "Lederschildkröte",
-        "Correct": false,
-        "Comment": "bis 600 kg"
+        "text": "Lederschildkröte",
+        "correct": false,
+        "comment": "bis 600 kg"
       },
       {
-        "Text": "Löwe",
-        "Correct": true,
-        "Comment": "130 kg"
+        "text": "Löwe",
+        "correct": true,
+        "comment": "130 kg"
       },
       {
-        "Text": "männl. Seeelefant",
-        "Correct": false,
-        "Comment": "4000 kg"
+        "text": "männl. Seeelefant",
+        "correct": false,
+        "comment": "4000 kg"
       },
       {
-        "Text": "Nashorn",
-        "Correct": false,
-        "Comment": "2000 kg"
+        "text": "Nashorn",
+        "correct": false,
+        "comment": "2000 kg"
       },
       {
-        "Text": "Pferd",
-        "Correct": false,
-        "Comment": "bis 1000 kg"
+        "text": "Pferd",
+        "correct": false,
+        "comment": "bis 1000 kg"
       },
       {
-        "Text": "Reh",
-        "Correct": true,
-        "Comment": "25 kg"
+        "text": "Reh",
+        "correct": true,
+        "comment": "25 kg"
       },
       {
-        "Text": "Strauß",
-        "Correct": true,
-        "Comment": "90 kg"
+        "text": "Strauß",
+        "correct": true,
+        "comment": "90 kg"
       },
       {
-        "Text": "Teufelsrochen",
-        "Correct": false,
-        "Comment": "bis 600 kg"
+        "text": "Teufelsrochen",
+        "correct": false,
+        "comment": "bis 600 kg"
       },
       {
-        "Text": "Thunfisch",
-        "Correct": false,
-        "Comment": "bis 500 kg"
+        "text": "Thunfisch",
+        "correct": false,
+        "comment": "bis 500 kg"
       },
       {
-        "Text": "weibl. Seeelefant",
-        "Correct": false,
-        "Comment": "1500 kg"
+        "text": "weibl. Seeelefant",
+        "correct": false,
+        "comment": "1500 kg"
       },
       {
-        "Text": "Wildschwein",
-        "Correct": true,
-        "Comment": "200 kg"
+        "text": "Wildschwein",
+        "correct": true,
+        "comment": "200 kg"
       },
       {
-        "Text": "Wolf",
-        "Correct": true,
-        "Comment": "bis 50 kg"
+        "text": "Wolf",
+        "correct": true,
+        "comment": "bis 50 kg"
       }
     ]
   },
   {
-    "Text": "Welche Tiere haben mehr als 15 Jahre Lebenserwartung?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Tiere haben mehr als 15 Jahre Lebenserwartung?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Amsel",
-        "Correct": true,
-        "Comment": "20 Jahre"
+        "text": "Amsel",
+        "correct": true,
+        "comment": "20 Jahre"
       },
       {
-        "Text": "Auster",
-        "Correct": false,
-        "Comment": "10 Jahre"
+        "text": "Auster",
+        "correct": false,
+        "comment": "10 Jahre"
       },
       {
-        "Text": "Biber",
-        "Correct": true,
-        "Comment": "15-25 Jahre"
+        "text": "Biber",
+        "correct": true,
+        "comment": "15-25 Jahre"
       },
       {
-        "Text": "Blindschleiche",
-        "Correct": true,
-        "Comment": "30 Jahre"
+        "text": "Blindschleiche",
+        "correct": true,
+        "comment": "30 Jahre"
       },
       {
-        "Text": "Eichhörnchen",
-        "Correct": false,
-        "Comment": "8-12 Jahre"
+        "text": "Eichhörnchen",
+        "correct": false,
+        "comment": "8-12 Jahre"
       },
       {
-        "Text": "Fuchs",
-        "Correct": false,
-        "Comment": "10-12 Jahre"
+        "text": "Fuchs",
+        "correct": false,
+        "comment": "10-12 Jahre"
       },
       {
-        "Text": "Haushund",
-        "Correct": true,
-        "Comment": "15-25 Jahre"
+        "text": "Haushund",
+        "correct": true,
+        "comment": "15-25 Jahre"
       },
       {
-        "Text": "Hausschaf",
-        "Correct": false,
-        "Comment": "15 Jahre"
+        "text": "Hausschaf",
+        "correct": false,
+        "comment": "15 Jahre"
       },
       {
-        "Text": "Hering",
-        "Correct": true,
-        "Comment": "18 Jahre"
+        "text": "Hering",
+        "correct": true,
+        "comment": "18 Jahre"
       },
       {
-        "Text": "Kanarienvogel",
-        "Correct": true,
-        "Comment": "24 Jahre"
+        "text": "Kanarienvogel",
+        "correct": true,
+        "comment": "24 Jahre"
       },
       {
-        "Text": "Maikäfer",
-        "Correct": false,
-        "Comment": "3-4 Jahre"
+        "text": "Maikäfer",
+        "correct": false,
+        "comment": "3-4 Jahre"
       },
       {
-        "Text": "Meerschweinchen",
-        "Correct": false,
-        "Comment": "7 Jahre"
+        "text": "Meerschweinchen",
+        "correct": false,
+        "comment": "7 Jahre"
       },
       {
-        "Text": "Möwe",
-        "Correct": true,
-        "Comment": "30-45 Jahre"
+        "text": "Möwe",
+        "correct": true,
+        "comment": "30-45 Jahre"
       },
       {
-        "Text": "Regenwurm",
-        "Correct": false,
-        "Comment": "8-12 Jahre"
+        "text": "Regenwurm",
+        "correct": false,
+        "comment": "8-12 Jahre"
       },
       {
-        "Text": "Reh",
-        "Correct": false,
-        "Comment": "10-12 Jahre"
+        "text": "Reh",
+        "correct": false,
+        "comment": "10-12 Jahre"
       },
       {
-        "Text": "Wellensittich",
-        "Correct": false,
-        "Comment": "10-13 Jahre"
+        "text": "Wellensittich",
+        "correct": false,
+        "comment": "10-13 Jahre"
       }
     ]
   },
   {
-    "Text": "Welches Vogelei wiegt mehr als 50 g?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welches Vogelei wiegt mehr als 50 g?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Birkhuhn",
-        "Correct": false,
-        "Comment": "35 g"
+        "text": "Birkhuhn",
+        "correct": false,
+        "comment": "35 g"
       },
       {
-        "Text": "Elster",
-        "Correct": false,
-        "Comment": "10 g"
+        "text": "Elster",
+        "correct": false,
+        "comment": "10 g"
       },
       {
-        "Text": "Flamingo",
-        "Correct": true,
-        "Comment": "160 g"
+        "text": "Flamingo",
+        "correct": true,
+        "comment": "160 g"
       },
       {
-        "Text": "Gänsegeier",
-        "Correct": true,
-        "Comment": "240 g"
+        "text": "Gänsegeier",
+        "correct": true,
+        "comment": "240 g"
       },
       {
-        "Text": "Habicht",
-        "Correct": true,
-        "Comment": "60 g"
+        "text": "Habicht",
+        "correct": true,
+        "comment": "60 g"
       },
       {
-        "Text": "Haushuhn",
-        "Correct": true,
-        "Comment": "60 g"
+        "text": "Haushuhn",
+        "correct": true,
+        "comment": "60 g"
       },
       {
-        "Text": "Höckerschwan",
-        "Correct": true,
-        "Comment": "350 g"
+        "text": "Höckerschwan",
+        "correct": true,
+        "comment": "350 g"
       },
       {
-        "Text": "Kiwi",
-        "Correct": true,
-        "Comment": "450 g"
+        "text": "Kiwi",
+        "correct": true,
+        "comment": "450 g"
       },
       {
-        "Text": "Lachmöwe",
-        "Correct": false,
-        "Comment": "40 g"
+        "text": "Lachmöwe",
+        "correct": false,
+        "comment": "40 g"
       },
       {
-        "Text": "Pinguin",
-        "Correct": true,
-        "Comment": "100 g"
+        "text": "Pinguin",
+        "correct": true,
+        "comment": "100 g"
       },
       {
-        "Text": "Rauchschwalbe",
-        "Correct": false,
-        "Comment": "1,7 g"
+        "text": "Rauchschwalbe",
+        "correct": false,
+        "comment": "1,7 g"
       },
       {
-        "Text": "Saatkrähe",
-        "Correct": false,
-        "Comment": "20 g"
+        "text": "Saatkrähe",
+        "correct": false,
+        "comment": "20 g"
       },
       {
-        "Text": "Silbermöwe",
-        "Correct": true,
-        "Comment": "90 g"
+        "text": "Silbermöwe",
+        "correct": true,
+        "comment": "90 g"
       },
       {
-        "Text": "Stockente",
-        "Correct": true,
-        "Comment": "typisch etwa 55–65 g"
+        "text": "Stockente",
+        "correct": true,
+        "comment": "typisch etwa 55–65 g"
       },
       {
-        "Text": "Uhu",
-        "Correct": true,
-        "Comment": "75 g"
+        "text": "Uhu",
+        "correct": true,
+        "comment": "75 g"
       },
       {
-        "Text": "Weißer Storch",
-        "Correct": true,
-        "Comment": "115 g"
+        "text": "Weißer Storch",
+        "correct": true,
+        "comment": "115 g"
       }
     ]
   },
   {
-    "Text": "Welches Insekt fliegt schneller als 2 m pro Sekunde?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welches Insekt fliegt schneller als 2 m pro Sekunde?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Eintagsfliege",
-        "Correct": false,
-        "Comment": "0,5 m/s"
+        "text": "Eintagsfliege",
+        "correct": false,
+        "comment": "0,5 m/s"
       },
       {
-        "Text": "Erdhummel",
-        "Correct": false,
-        "Comment": "0,8 m/s"
+        "text": "Erdhummel",
+        "correct": false,
+        "comment": "0,8 m/s"
       },
       {
-        "Text": "Feldheuschrecke",
-        "Correct": false,
-        "Comment": "0,5 m/s"
+        "text": "Feldheuschrecke",
+        "correct": false,
+        "comment": "0,5 m/s"
       },
       {
-        "Text": "Fiebermücke",
-        "Correct": false,
-        "Comment": "0,9 m/s"
+        "text": "Fiebermücke",
+        "correct": false,
+        "comment": "0,9 m/s"
       },
       {
-        "Text": "Hirschbremse",
-        "Correct": true,
-        "Comment": "11 m/s"
+        "text": "Hirschbremse",
+        "correct": true,
+        "comment": "11 m/s"
       },
       {
-        "Text": "Hirschkäfer",
-        "Correct": false,
-        "Comment": "1,5 m/s"
+        "text": "Hirschkäfer",
+        "correct": false,
+        "comment": "1,5 m/s"
       },
       {
-        "Text": "Honigbiene",
-        "Correct": true,
-        "Comment": "3,7 m/s"
+        "text": "Honigbiene",
+        "correct": true,
+        "comment": "3,7 m/s"
       },
       {
-        "Text": "Hornisse",
-        "Correct": true,
-        "Comment": "6,2 m/s"
+        "text": "Hornisse",
+        "correct": true,
+        "comment": "6,2 m/s"
       },
       {
-        "Text": "Kohlweißling",
-        "Correct": false,
-        "Comment": "2 m/s"
+        "text": "Kohlweißling",
+        "correct": false,
+        "comment": "2 m/s"
       },
       {
-        "Text": "Libelle",
-        "Correct": true,
-        "Comment": "15 m/s"
+        "text": "Libelle",
+        "correct": true,
+        "comment": "15 m/s"
       },
       {
-        "Text": "Maikäfer",
-        "Correct": true,
-        "Comment": "3 m/s"
+        "text": "Maikäfer",
+        "correct": true,
+        "comment": "3 m/s"
       },
       {
-        "Text": "Rinderbremse",
-        "Correct": true,
-        "Comment": "14 m/s"
+        "text": "Rinderbremse",
+        "correct": true,
+        "comment": "14 m/s"
       },
       {
-        "Text": "Schmeißfliege",
-        "Correct": true,
-        "Comment": "2,7 m/s"
+        "text": "Schmeißfliege",
+        "correct": true,
+        "comment": "2,7 m/s"
       },
       {
-        "Text": "Stubenfliege",
-        "Correct": false,
-        "Comment": "2 m/s"
+        "text": "Stubenfliege",
+        "correct": false,
+        "comment": "2 m/s"
       },
       {
-        "Text": "Wespe",
-        "Correct": false,
-        "Comment": "1,8 m/s"
+        "text": "Wespe",
+        "correct": false,
+        "comment": "1,8 m/s"
       },
       {
-        "Text": "Wüsten-heuschrecke",
-        "Correct": true,
-        "Comment": "4,4 m/s"
+        "text": "Wüsten-heuschrecke",
+        "correct": true,
+        "comment": "4,4 m/s"
       }
     ]
   },
   {
-    "Text": "Wo fällt pro Jahr mehr Regen als in Peking (63 cm)?",
-    "Selected": true,
-    "Answers": [
+    "text": "Wo fällt pro Jahr mehr Regen als in Peking (63 cm)?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Athen",
-        "Correct": false,
-        "Comment": "40 cm"
+        "text": "Athen",
+        "correct": false,
+        "comment": "40 cm"
       },
       {
-        "Text": "Berlin",
-        "Correct": false,
-        "Comment": "58 cm"
+        "text": "Berlin",
+        "correct": false,
+        "comment": "58 cm"
       },
       {
-        "Text": "Buenos Aires",
-        "Correct": true,
-        "Comment": "98 cm"
+        "text": "Buenos Aires",
+        "correct": true,
+        "comment": "98 cm"
       },
       {
-        "Text": "Delhi",
-        "Correct": true,
-        "Comment": "77 cm"
+        "text": "Delhi",
+        "correct": true,
+        "comment": "77 cm"
       },
       {
-        "Text": "Hamburg",
-        "Correct": true,
-        "Comment": "74 cm"
+        "text": "Hamburg",
+        "correct": true,
+        "comment": "74 cm"
       },
       {
-        "Text": "Lissabon",
-        "Correct": true,
-        "Comment": "71 cm"
+        "text": "Lissabon",
+        "correct": true,
+        "comment": "71 cm"
       },
       {
-        "Text": "London",
-        "Correct": false,
-        "Comment": "59 cm"
+        "text": "London",
+        "correct": false,
+        "comment": "59 cm"
       },
       {
-        "Text": "Moskau",
-        "Correct": false,
-        "Comment": "58 cm"
+        "text": "Moskau",
+        "correct": false,
+        "comment": "58 cm"
       },
       {
-        "Text": "New York",
-        "Correct": true,
-        "Comment": "108 cm"
+        "text": "New York",
+        "correct": true,
+        "comment": "108 cm"
       },
       {
-        "Text": "Paris",
-        "Correct": false,
-        "Comment": "62 cm"
+        "text": "Paris",
+        "correct": false,
+        "comment": "62 cm"
       },
       {
-        "Text": "Rio de Janeiro",
-        "Correct": true,
-        "Comment": "114 cm"
+        "text": "Rio de Janeiro",
+        "correct": true,
+        "comment": "114 cm"
       },
       {
-        "Text": "Rom",
-        "Correct": true,
-        "Comment": "76 cm"
+        "text": "Rom",
+        "correct": true,
+        "comment": "76 cm"
       },
       {
-        "Text": "San Francisco",
-        "Correct": false,
-        "Comment": "52 cm"
+        "text": "San Francisco",
+        "correct": false,
+        "comment": "52 cm"
       },
       {
-        "Text": "Stockholm",
-        "Correct": false,
-        "Comment": "55 cm"
+        "text": "Stockholm",
+        "correct": false,
+        "comment": "55 cm"
       },
       {
-        "Text": "Tokio",
-        "Correct": true,
-        "Comment": "162 cm"
+        "text": "Tokio",
+        "correct": true,
+        "comment": "162 cm"
       },
       {
-        "Text": "Wien",
-        "Correct": true,
-        "Comment": "66 cm"
+        "text": "Wien",
+        "correct": true,
+        "comment": "66 cm"
       }
     ]
   },
   {
-    "Text": "Welche Komponisten gehören zur Romantik (1820-1910)?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Komponisten gehören zur Romantik (1820-1910)?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Albert Lortzing",
-        "Correct": true,
-        "Comment": "1801-1851"
+        "text": "Albert Lortzing",
+        "correct": true,
+        "comment": "1801-1851"
       },
       {
-        "Text": "Carl Maria von Weber",
-        "Correct": true,
-        "Comment": "1786-1826"
+        "text": "Carl Maria von Weber",
+        "correct": true,
+        "comment": "1786-1826"
       },
       {
-        "Text": "Carl Philipp Emanuel Bach",
-        "Correct": false,
-        "Comment": "1714-1788"
+        "text": "Carl Philipp Emanuel Bach",
+        "correct": false,
+        "comment": "1714-1788"
       },
       {
-        "Text": "Felix Mendelssohn-Bartholdy",
-        "Correct": true,
-        "Comment": "1809-1847"
+        "text": "Felix Mendelssohn-Bartholdy",
+        "correct": true,
+        "comment": "1809-1847"
       },
       {
-        "Text": "Franz Schubert",
-        "Correct": true,
-        "Comment": "1797-1828"
+        "text": "Franz Schubert",
+        "correct": true,
+        "comment": "1797-1828"
       },
       {
-        "Text": "Franz von Liszt",
-        "Correct": true,
-        "Comment": "1811-1886"
+        "text": "Franz von Liszt",
+        "correct": true,
+        "comment": "1811-1886"
       },
       {
-        "Text": "Frederic Chopin",
-        "Correct": true,
-        "Comment": "1810-1849"
+        "text": "Frederic Chopin",
+        "correct": true,
+        "comment": "1810-1849"
       },
       {
-        "Text": "Gustav Mahler",
-        "Correct": true,
-        "Comment": "1860-1911"
+        "text": "Gustav Mahler",
+        "correct": true,
+        "comment": "1860-1911"
       },
       {
-        "Text": "Johannes Brahms",
-        "Correct": true,
-        "Comment": "1833-1897"
+        "text": "Johannes Brahms",
+        "correct": true,
+        "comment": "1833-1897"
       },
       {
-        "Text": "Joseph Haydn",
-        "Correct": false,
-        "Comment": "1732-1809"
+        "text": "Joseph Haydn",
+        "correct": false,
+        "comment": "1732-1809"
       },
       {
-        "Text": "Ludwig von Beethoven",
-        "Correct": false,
-        "Comment": "1770-1827"
+        "text": "Ludwig von Beethoven",
+        "correct": false,
+        "comment": "1770-1827"
       },
       {
-        "Text": "Maurice Ravel",
-        "Correct": false,
-        "Comment": "1875-1937"
+        "text": "Maurice Ravel",
+        "correct": false,
+        "comment": "1875-1937"
       },
       {
-        "Text": "Richard Strauss",
-        "Correct": true,
-        "Comment": "1864-1949"
+        "text": "Richard Strauss",
+        "correct": true,
+        "comment": "1864-1949"
       },
       {
-        "Text": "Richard Wagner",
-        "Correct": true,
-        "Comment": "1813-1883"
+        "text": "Richard Wagner",
+        "correct": true,
+        "comment": "1813-1883"
       },
       {
-        "Text": "Robert Schumann",
-        "Correct": true,
-        "Comment": "1810-1849"
+        "text": "Robert Schumann",
+        "correct": true,
+        "comment": "1810-1849"
       },
       {
-        "Text": "Wolfgang Amadeus Mozart",
-        "Correct": false,
-        "Comment": "1756-1827"
+        "text": "Wolfgang Amadeus Mozart",
+        "correct": false,
+        "comment": "1756-1827"
       }
     ]
   },
   {
-    "Text": "deutsche Filme seit 1985 mit mehr als 4 Mio. Kinobesuchern",
-    "Selected": true,
-    "Answers": [
+    "text": "deutsche Filme seit 1985 mit mehr als 4 Mio. Kinobesuchern",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Asterix und Obelix gegen Cäsar",
-        "Correct": false,
-        "Comment": "3,55 Mio."
+        "text": "Asterix und Obelix gegen Cäsar",
+        "correct": false,
+        "comment": "3,55 Mio."
       },
       {
-        "Text": "Das Geisterhaus",
-        "Correct": false,
-        "Comment": "3,86 Mio."
+        "text": "Das Geisterhaus",
+        "correct": false,
+        "comment": "3,86 Mio."
       },
       {
-        "Text": "Der bewegte Mann",
-        "Correct": true,
-        "Comment": "6,57 Mio."
+        "text": "Der bewegte Mann",
+        "correct": true,
+        "comment": "6,57 Mio."
       },
       {
-        "Text": "Der Name der Rose",
-        "Correct": true,
-        "Comment": "5,89 Mio."
+        "text": "Der Name der Rose",
+        "correct": true,
+        "comment": "5,89 Mio."
       },
       {
-        "Text": "Die unendliche Geschichte II",
-        "Correct": true,
-        "Comment": "4,79 Mio."
+        "text": "Die unendliche Geschichte II",
+        "correct": true,
+        "comment": "4,79 Mio."
       },
       {
-        "Text": "Ich und er",
-        "Correct": false,
-        "Comment": "3,52 Mio."
+        "text": "Ich und er",
+        "correct": false,
+        "comment": "3,52 Mio."
       },
       {
-        "Text": "Knockin' on Heaven's Door",
-        "Correct": false,
-        "Comment": "3,59 Mio."
+        "text": "Knockin' on Heaven's Door",
+        "correct": false,
+        "comment": "3,59 Mio."
       },
       {
-        "Text": "Männer",
-        "Correct": true,
-        "Comment": "5,21 Mio."
+        "text": "Männer",
+        "correct": true,
+        "comment": "5,21 Mio."
       },
       {
-        "Text": "Männerpension",
-        "Correct": false,
-        "Comment": "3,32 Mio."
+        "text": "Männerpension",
+        "correct": false,
+        "comment": "3,32 Mio."
       },
       {
-        "Text": "Ödipussi",
-        "Correct": true,
-        "Comment": "4,67 Mio."
+        "text": "Ödipussi",
+        "correct": true,
+        "comment": "4,67 Mio."
       },
       {
-        "Text": "Otto - der Außerfriesische",
-        "Correct": false,
-        "Comment": "3,59 Mio."
+        "text": "Otto - der Außerfriesische",
+        "correct": false,
+        "comment": "3,59 Mio."
       },
       {
-        "Text": "Otto - der Film",
-        "Correct": true,
-        "Comment": "8,75 Mio."
+        "text": "Otto - der Film",
+        "correct": true,
+        "comment": "8,75 Mio."
       },
       {
-        "Text": "Otto - der Liebesfilm",
-        "Correct": false,
-        "Comment": "2,86 Mio."
+        "text": "Otto - der Liebesfilm",
+        "correct": false,
+        "comment": "2,86 Mio."
       },
       {
-        "Text": "Otto - der neue Film",
-        "Correct": true,
-        "Comment": "6,45 Mio."
+        "text": "Otto - der neue Film",
+        "correct": true,
+        "comment": "6,45 Mio."
       },
       {
-        "Text": "Werner - beinhart",
-        "Correct": true,
-        "Comment": "4,90 Mio."
+        "text": "Werner - beinhart",
+        "correct": true,
+        "comment": "4,90 Mio."
       },
       {
-        "Text": "Werner - das muss kesseln!",
-        "Correct": true,
-        "Comment": "4,95 Mio."
+        "text": "Werner - das muss kesseln!",
+        "correct": true,
+        "comment": "4,95 Mio."
       }
     ]
   },
   {
-    "Text": "Wer war Oscarpreisträger \"Hauptdarsteller\" 1980-1999?",
-    "Selected": true,
-    "Answers": [
+    "text": "Wer war Oscarpreisträger \"Hauptdarsteller\" 1980-1999?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Brad Pitt",
-        "Correct": false,
-        "Comment": "-------"
+        "text": "Brad Pitt",
+        "correct": false,
+        "comment": "-------"
       },
       {
-        "Text": "Daniel Day-Lewis",
-        "Correct": true,
-        "Comment": "1989"
+        "text": "Daniel Day-Lewis",
+        "correct": true,
+        "comment": "1989"
       },
       {
-        "Text": "Gene Hackman",
-        "Correct": false,
-        "Comment": "1971"
+        "text": "Gene Hackman",
+        "correct": false,
+        "comment": "1971"
       },
       {
-        "Text": "Jack Lemmon",
-        "Correct": false,
-        "Comment": "1973"
+        "text": "Jack Lemmon",
+        "correct": false,
+        "comment": "1973"
       },
       {
-        "Text": "Jack Nicholson",
-        "Correct": true,
-        "Comment": "1997"
+        "text": "Jack Nicholson",
+        "correct": true,
+        "comment": "1997"
       },
       {
-        "Text": "Jackie Chan",
-        "Correct": false,
-        "Comment": "-------"
+        "text": "Jackie Chan",
+        "correct": false,
+        "comment": "-------"
       },
       {
-        "Text": "Kevin Spacey",
-        "Correct": true,
-        "Comment": "1999"
+        "text": "Kevin Spacey",
+        "correct": true,
+        "comment": "1999"
       },
       {
-        "Text": "Michael Douglas",
-        "Correct": true,
-        "Comment": "1987"
+        "text": "Michael Douglas",
+        "correct": true,
+        "comment": "1987"
       },
       {
-        "Text": "Morgan Freeman",
-        "Correct": false,
-        "Comment": "-------"
+        "text": "Morgan Freeman",
+        "correct": false,
+        "comment": "-------"
       },
       {
-        "Text": "Nicolas Cage",
-        "Correct": true,
-        "Comment": "1995"
+        "text": "Nicolas Cage",
+        "correct": true,
+        "comment": "1995"
       },
       {
-        "Text": "Peter Finch",
-        "Correct": false,
-        "Comment": "1976"
+        "text": "Peter Finch",
+        "correct": false,
+        "comment": "1976"
       },
       {
-        "Text": "Richard Dreyfuss",
-        "Correct": false,
-        "Comment": "1977"
+        "text": "Richard Dreyfuss",
+        "correct": false,
+        "comment": "1977"
       },
       {
-        "Text": "Robert Duvall",
-        "Correct": true,
-        "Comment": "1983"
+        "text": "Robert Duvall",
+        "correct": true,
+        "comment": "1983"
       },
       {
-        "Text": "Terence Hill",
-        "Correct": false,
-        "Comment": "-------"
+        "text": "Terence Hill",
+        "correct": false,
+        "comment": "-------"
       },
       {
-        "Text": "Tom Cruise",
-        "Correct": false,
-        "Comment": "-------"
+        "text": "Tom Cruise",
+        "correct": false,
+        "comment": "-------"
       },
       {
-        "Text": "Tom Hanks",
-        "Correct": true,
-        "Comment": "1993, 1994"
+        "text": "Tom Hanks",
+        "correct": true,
+        "comment": "1993, 1994"
       }
     ]
   },
   {
-    "Text": "Wer war Oscarpreisträgerin \"Hauptdarstellerin\" 1980-1999?",
-    "Selected": true,
-    "Answers": [
+    "text": "Wer war Oscarpreisträgerin \"Hauptdarstellerin\" 1980-1999?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Diane Keaton",
-        "Correct": false,
-        "Comment": "1977"
+        "text": "Diane Keaton",
+        "correct": false,
+        "comment": "1977"
       },
       {
-        "Text": "Emma Thompson",
-        "Correct": true,
-        "Comment": "1992"
+        "text": "Emma Thompson",
+        "correct": true,
+        "comment": "1992"
       },
       {
-        "Text": "Goldie Hawn",
-        "Correct": false,
-        "Comment": "-------"
+        "text": "Goldie Hawn",
+        "correct": false,
+        "comment": "-------"
       },
       {
-        "Text": "Helen Hunt",
-        "Correct": true,
-        "Comment": "1997"
+        "text": "Helen Hunt",
+        "correct": true,
+        "comment": "1997"
       },
       {
-        "Text": "Hillary Swank",
-        "Correct": true,
-        "Comment": "1999"
+        "text": "Hillary Swank",
+        "correct": true,
+        "comment": "1999"
       },
       {
-        "Text": "Isabella Rosselini",
-        "Correct": false,
-        "Comment": "-------"
+        "text": "Isabella Rosselini",
+        "correct": false,
+        "comment": "-------"
       },
       {
-        "Text": "Jane Fonda",
-        "Correct": false,
-        "Comment": "1971, 1978"
+        "text": "Jane Fonda",
+        "correct": false,
+        "comment": "1971, 1978"
       },
       {
-        "Text": "Jodie Foster",
-        "Correct": true,
-        "Comment": "1988,1991"
+        "text": "Jodie Foster",
+        "correct": true,
+        "comment": "1988,1991"
       },
       {
-        "Text": "Julia Roberts",
-        "Correct": false,
-        "Comment": "-------"
+        "text": "Julia Roberts",
+        "correct": false,
+        "comment": "-------"
       },
       {
-        "Text": "Katherine Hepburn",
-        "Correct": true,
-        "Comment": "1967, 1968, 1981"
+        "text": "Katherine Hepburn",
+        "correct": true,
+        "comment": "1967, 1968, 1981"
       },
       {
-        "Text": "Liza Minelli",
-        "Correct": false,
-        "Comment": "1972"
+        "text": "Liza Minelli",
+        "correct": false,
+        "comment": "1972"
       },
       {
-        "Text": "Meg Ryan",
-        "Correct": false,
-        "Comment": "-------"
+        "text": "Meg Ryan",
+        "correct": false,
+        "comment": "-------"
       },
       {
-        "Text": "Meryl Streep",
-        "Correct": true,
-        "Comment": "1982"
+        "text": "Meryl Streep",
+        "correct": true,
+        "comment": "1982"
       },
       {
-        "Text": "Reese Witherspoon",
-        "Correct": false,
-        "Comment": "-------"
+        "text": "Reese Witherspoon",
+        "correct": false,
+        "comment": "-------"
       },
       {
-        "Text": "Sandra Bullock",
-        "Correct": false,
-        "Comment": "-------"
+        "text": "Sandra Bullock",
+        "correct": false,
+        "comment": "-------"
       },
       {
-        "Text": "Shirley MacLaine",
-        "Correct": true,
-        "Comment": "1983"
+        "text": "Shirley MacLaine",
+        "correct": true,
+        "comment": "1983"
       }
     ]
   },
   {
-    "Text": "Welche Länder sind kleiner als 100.000 km²?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Länder sind kleiner als 100.000 km²?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Belgien",
-        "Correct": true,
-        "Comment": "30.519 km²"
+        "text": "Belgien",
+        "correct": true,
+        "comment": "30.519 km²"
       },
       {
-        "Text": "Bulgarien",
-        "Correct": false,
-        "Comment": "110.912 km²"
+        "text": "Bulgarien",
+        "correct": false,
+        "comment": "110.912 km²"
       },
       {
-        "Text": "Dänemark",
-        "Correct": true,
-        "Comment": "43.094 km²"
+        "text": "Dänemark",
+        "correct": true,
+        "comment": "43.094 km²"
       },
       {
-        "Text": "Ecuador",
-        "Correct": false,
-        "Comment": "283.561 km²"
+        "text": "Ecuador",
+        "correct": false,
+        "comment": "283.561 km²"
       },
       {
-        "Text": "Finnland",
-        "Correct": false,
-        "Comment": "338.145 km²"
+        "text": "Finnland",
+        "correct": false,
+        "comment": "338.145 km²"
       },
       {
-        "Text": "Gabun",
-        "Correct": false,
-        "Comment": "267.667 km²"
+        "text": "Gabun",
+        "correct": false,
+        "comment": "267.667 km²"
       },
       {
-        "Text": "Griechenland",
-        "Correct": false,
-        "Comment": "131.957 km²"
+        "text": "Griechenland",
+        "correct": false,
+        "comment": "131.957 km²"
       },
       {
-        "Text": "Großbritannien & Nordirland",
-        "Correct": false,
-        "Comment": "244.101 km²"
+        "text": "Großbritannien & Nordirland",
+        "correct": false,
+        "comment": "244.101 km²"
       },
       {
-        "Text": "Irland",
-        "Correct": true,
-        "Comment": "70.284 km²"
+        "text": "Irland",
+        "correct": true,
+        "comment": "70.284 km²"
       },
       {
-        "Text": "Island",
-        "Correct": false,
-        "Comment": "103.000 km²"
+        "text": "Island",
+        "correct": false,
+        "comment": "103.000 km²"
       },
       {
-        "Text": "Italien",
-        "Correct": false,
-        "Comment": "301.341 km²"
+        "text": "Italien",
+        "correct": false,
+        "comment": "301.341 km²"
       },
       {
-        "Text": "Kroatien",
-        "Correct": true,
-        "Comment": "56.538 km²"
+        "text": "Kroatien",
+        "correct": true,
+        "comment": "56.538 km²"
       },
       {
-        "Text": "Niederlande",
-        "Correct": true,
-        "Comment": "41.526 km²"
+        "text": "Niederlande",
+        "correct": true,
+        "comment": "41.526 km²"
       },
       {
-        "Text": "Portugal",
-        "Correct": true,
-        "Comment": "92.389 km²"
+        "text": "Portugal",
+        "correct": true,
+        "comment": "92.389 km²"
       },
       {
-        "Text": "Rumänien",
-        "Correct": false,
-        "Comment": "238.391 km²"
+        "text": "Rumänien",
+        "correct": false,
+        "comment": "238.391 km²"
       },
       {
-        "Text": "Ungarn",
-        "Correct": true,
-        "Comment": "93.030 km²"
+        "text": "Ungarn",
+        "correct": true,
+        "comment": "93.030 km²"
       }
     ]
   },
   {
-    "Text": "Welche Länder haben im Währungsnamen \"Dollar\"?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Länder haben im Währungsnamen \"Dollar\"?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Australien",
-        "Correct": true,
-        "Comment": "austr. $"
+        "text": "Australien",
+        "correct": true,
+        "comment": "austr. $"
       },
       {
-        "Text": "Bahrein",
-        "Correct": false,
-        "Comment": "Bahrein-Dinar"
+        "text": "Bahrein",
+        "correct": false,
+        "comment": "Bahrein-Dinar"
       },
       {
-        "Text": "Belize",
-        "Correct": true,
-        "Comment": "Belize-$"
+        "text": "Belize",
+        "correct": true,
+        "comment": "Belize-$"
       },
       {
-        "Text": "Brunei",
-        "Correct": true,
-        "Comment": "Brunei-$"
+        "text": "Brunei",
+        "correct": true,
+        "comment": "Brunei-$"
       },
       {
-        "Text": "Ecuador",
-        "Correct": true,
-        "Comment": "US-$"
+        "text": "Ecuador",
+        "correct": true,
+        "comment": "US-$"
       },
       {
-        "Text": "Gambia",
-        "Correct": false,
-        "Comment": "Dalasi"
+        "text": "Gambia",
+        "correct": false,
+        "comment": "Dalasi"
       },
       {
-        "Text": "Guyana",
-        "Correct": true,
-        "Comment": "Guyana-$"
+        "text": "Guyana",
+        "correct": true,
+        "comment": "Guyana-$"
       },
       {
-        "Text": "Kanada",
-        "Correct": true,
-        "Comment": "kanad. $"
+        "text": "Kanada",
+        "correct": true,
+        "comment": "kanad. $"
       },
       {
-        "Text": "Kenia",
-        "Correct": false,
-        "Comment": "Kenia-Schilling"
+        "text": "Kenia",
+        "correct": false,
+        "comment": "Kenia-Schilling"
       },
       {
-        "Text": "Kuwait",
-        "Correct": false,
-        "Comment": "Kuwait-Dinar"
+        "text": "Kuwait",
+        "correct": false,
+        "comment": "Kuwait-Dinar"
       },
       {
-        "Text": "Namibia",
-        "Correct": true,
-        "Comment": "Namibia-$"
+        "text": "Namibia",
+        "correct": true,
+        "comment": "Namibia-$"
       },
       {
-        "Text": "Simbabwe",
-        "Correct": true,
-        "Comment": "Simbabwe-$"
+        "text": "Simbabwe",
+        "correct": true,
+        "comment": "Simbabwe-$"
       },
       {
-        "Text": "Singapur",
-        "Correct": true,
-        "Comment": "Singapur-$"
+        "text": "Singapur",
+        "correct": true,
+        "comment": "Singapur-$"
       },
       {
-        "Text": "Südafrika",
-        "Correct": false,
-        "Comment": "Rand"
+        "text": "Südafrika",
+        "correct": false,
+        "comment": "Rand"
       },
       {
-        "Text": "Taiwan",
-        "Correct": true,
-        "Comment": "Neuer Taiwan-$"
+        "text": "Taiwan",
+        "correct": true,
+        "comment": "Neuer Taiwan-$"
       },
       {
-        "Text": "Zentralafrikan. Republik",
-        "Correct": false,
-        "Comment": "CFA-Franc"
+        "text": "Zentralafrikan. Republik",
+        "correct": false,
+        "comment": "CFA-Franc"
       }
     ]
   },
   {
-    "Text": "Welche Berge gehören zu den Alpen?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Berge gehören zu den Alpen?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Col du Gallibier",
-        "Correct": true,
-        "Comment": null
+        "text": "Col du Gallibier",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Col du Tourmalet",
-        "Correct": false,
-        "Comment": "Pyrenäen"
+        "text": "Col du Tourmalet",
+        "correct": false,
+        "comment": "Pyrenäen"
       },
       {
-        "Text": "Dachstein",
-        "Correct": true,
-        "Comment": null
+        "text": "Dachstein",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Grand Ballon",
-        "Correct": false,
-        "Comment": "Vogesen"
+        "text": "Grand Ballon",
+        "correct": false,
+        "comment": "Vogesen"
       },
       {
-        "Text": "Herzogenhorn",
-        "Correct": false,
-        "Comment": "Schwarzwald"
+        "text": "Herzogenhorn",
+        "correct": false,
+        "comment": "Schwarzwald"
       },
       {
-        "Text": "Jenner",
-        "Correct": true,
-        "Comment": null
+        "text": "Jenner",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Marmorlata",
-        "Correct": true,
-        "Comment": null
+        "text": "Marmorlata",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Matterhorn",
-        "Correct": true,
-        "Comment": null
+        "text": "Matterhorn",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Monte Rosa",
-        "Correct": true,
-        "Comment": null
+        "text": "Monte Rosa",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Nebelhorn",
-        "Correct": true,
-        "Comment": null
+        "text": "Nebelhorn",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Ortler",
-        "Correct": true,
-        "Comment": null
+        "text": "Ortler",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Piz Buin",
-        "Correct": true,
-        "Comment": null
+        "text": "Piz Buin",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Säntis",
-        "Correct": true,
-        "Comment": null
+        "text": "Säntis",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Schneekoppe",
-        "Correct": false,
-        "Comment": "Riesengebirge"
+        "text": "Schneekoppe",
+        "correct": false,
+        "comment": "Riesengebirge"
       },
       {
-        "Text": "Watzmann",
-        "Correct": true,
-        "Comment": null
+        "text": "Watzmann",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Wildspitze",
-        "Correct": true,
-        "Comment": null
+        "text": "Wildspitze",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Welches sind bekannte Kriegsschauplätze aus dem 2.Weltkrieg?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welches sind bekannte Kriegsschauplätze aus dem 2.Weltkrieg?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Ardennen",
-        "Correct": true,
-        "Comment": null
+        "text": "Ardennen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Arnheim",
-        "Correct": true,
-        "Comment": null
+        "text": "Arnheim",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Beresina",
-        "Correct": false,
-        "Comment": "Napoleonischen Kriege"
+        "text": "Beresina",
+        "correct": false,
+        "comment": "Napoleonischen Kriege"
       },
       {
-        "Text": "Dien Bien Phu",
-        "Correct": false,
-        "Comment": "Vietnam-Krieg"
+        "text": "Dien Bien Phu",
+        "correct": false,
+        "comment": "Vietnam-Krieg"
       },
       {
-        "Text": "Dünkirchen",
-        "Correct": true,
-        "Comment": null
+        "text": "Dünkirchen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "El Alamein",
-        "Correct": true,
-        "Comment": null
+        "text": "El Alamein",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Guadalcanal",
-        "Correct": true,
-        "Comment": null
+        "text": "Guadalcanal",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Midway",
-        "Correct": true,
-        "Comment": null
+        "text": "Midway",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Monte Cassino",
-        "Correct": true,
-        "Comment": null
+        "text": "Monte Cassino",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Narvik",
-        "Correct": true,
-        "Comment": null
+        "text": "Narvik",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Navaronne",
-        "Correct": false,
-        "Comment": "fiktiver Schauplatz (Roman/Film)"
+        "text": "Navaronne",
+        "correct": false,
+        "comment": "fiktiver Schauplatz (Roman/Film)"
       },
       {
-        "Text": "Normandie",
-        "Correct": true,
-        "Comment": null
+        "text": "Normandie",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Pearl Harbour",
-        "Correct": true,
-        "Comment": null
+        "text": "Pearl Harbour",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Stalingrad",
-        "Correct": true,
-        "Comment": null
+        "text": "Stalingrad",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Tannenberg",
-        "Correct": false,
-        "Comment": "1.Weltkrieg"
+        "text": "Tannenberg",
+        "correct": false,
+        "comment": "1.Weltkrieg"
       },
       {
-        "Text": "Verdun",
-        "Correct": false,
-        "Comment": "1. Weltkrieg"
+        "text": "Verdun",
+        "correct": false,
+        "comment": "1. Weltkrieg"
       }
     ]
   },
   {
-    "Text": "Wobei handelt es sich um James Bond Filme?",
-    "Selected": true,
-    "Answers": [
+    "text": "Wobei handelt es sich um James Bond Filme?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Der Hauch des Todes",
-        "Correct": true,
-        "Comment": null
+        "text": "Der Hauch des Todes",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Der Hexer",
-        "Correct": false,
-        "Comment": "Edgar Wallace"
+        "text": "Der Hexer",
+        "correct": false,
+        "comment": "Edgar Wallace"
       },
       {
-        "Text": "Der Morgen stirbt nie",
-        "Correct": true,
-        "Comment": null
+        "text": "Der Morgen stirbt nie",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Der Spion der aus der Kälte kam",
-        "Correct": false,
-        "Comment": "Simmel"
+        "text": "Der Spion der aus der Kälte kam",
+        "correct": false,
+        "comment": "Simmel"
       },
       {
-        "Text": "Der Spion der mich liebte",
-        "Correct": true,
-        "Comment": null
+        "text": "Der Spion der mich liebte",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Der unsichtbare Dritte",
-        "Correct": false,
-        "Comment": "Hitchcock"
+        "text": "Der unsichtbare Dritte",
+        "correct": false,
+        "comment": "Hitchcock"
       },
       {
-        "Text": "Diamantenfieber",
-        "Correct": true,
-        "Comment": null
+        "text": "Diamantenfieber",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Die Welt ist nicht genug",
-        "Correct": true,
-        "Comment": null
+        "text": "Die Welt ist nicht genug",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Feuerball",
-        "Correct": true,
-        "Comment": null
+        "text": "Feuerball",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "French Connection",
-        "Correct": false,
-        "Comment": "Drogenkrimi"
+        "text": "French Connection",
+        "correct": false,
+        "comment": "Drogenkrimi"
       },
       {
-        "Text": "Golden Eye",
-        "Correct": true,
-        "Comment": null
+        "text": "Golden Eye",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Goldfinger",
-        "Correct": true,
-        "Comment": null
+        "text": "Goldfinger",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Leben und sterben lassen",
-        "Correct": true,
-        "Comment": null
+        "text": "Leben und sterben lassen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Liebesgrüße aus Moskau",
-        "Correct": true,
-        "Comment": null
+        "text": "Liebesgrüße aus Moskau",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Man lebt nur zweimal",
-        "Correct": true,
-        "Comment": null
+        "text": "Man lebt nur zweimal",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Octopussy",
-        "Correct": true,
-        "Comment": null
+        "text": "Octopussy",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Welches sind Schlager und Songs der 60er Jahre?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welches sind Schlager und Songs der 60er Jahre?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "In the Summertime",
-        "Correct": false,
-        "Comment": null
+        "text": "In the Summertime",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Junge komm bald wieder",
-        "Correct": true,
-        "Comment": null
+        "text": "Junge komm bald wieder",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Liebeskummer lohnt sich nicht",
-        "Correct": true,
-        "Comment": null
+        "text": "Liebeskummer lohnt sich nicht",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Love me tender",
-        "Correct": false,
-        "Comment": null
+        "text": "Love me tender",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Marmor, Stein und Eisen bricht",
-        "Correct": true,
-        "Comment": null
+        "text": "Marmor, Stein und Eisen bricht",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Mit 17 hat man noch Träume",
-        "Correct": true,
-        "Comment": null
+        "text": "Mit 17 hat man noch Träume",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Popcorn",
-        "Correct": false,
-        "Comment": null
+        "text": "Popcorn",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Pretty Belinda",
-        "Correct": true,
-        "Comment": null
+        "text": "Pretty Belinda",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Puppet on a string",
-        "Correct": true,
-        "Comment": null
+        "text": "Puppet on a string",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Rote Lippen soll man küssen",
-        "Correct": true,
-        "Comment": null
+        "text": "Rote Lippen soll man küssen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Satisfaction",
-        "Correct": true,
-        "Comment": null
+        "text": "Satisfaction",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Schuld war nur der Bossa Nova",
-        "Correct": true,
-        "Comment": null
+        "text": "Schuld war nur der Bossa Nova",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "We will rock you",
-        "Correct": false,
-        "Comment": null
+        "text": "We will rock you",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Wild Thing",
-        "Correct": true,
-        "Comment": null
+        "text": "Wild Thing",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Yesterday",
-        "Correct": true,
-        "Comment": null
+        "text": "Yesterday",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Zwei kleine Italiener",
-        "Correct": true,
-        "Comment": null
+        "text": "Zwei kleine Italiener",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Welche Städte liegen in Baden-Württemberg?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Städte liegen in Baden-Württemberg?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Aalen",
-        "Correct": true,
-        "Comment": null
+        "text": "Aalen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Bruchsal",
-        "Correct": true,
-        "Comment": null
+        "text": "Bruchsal",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Donaueschingen",
-        "Correct": true,
-        "Comment": null
+        "text": "Donaueschingen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Freudenstadt",
-        "Correct": true,
-        "Comment": null
+        "text": "Freudenstadt",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Friedrichshafen",
-        "Correct": true,
-        "Comment": null
+        "text": "Friedrichshafen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Heidelberg",
-        "Correct": true,
-        "Comment": null
+        "text": "Heidelberg",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Koblenz",
-        "Correct": false,
-        "Comment": "Rheinland-Pfalz"
+        "text": "Koblenz",
+        "correct": false,
+        "comment": "Rheinland-Pfalz"
       },
       {
-        "Text": "Konstanz",
-        "Correct": true,
-        "Comment": null
+        "text": "Konstanz",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Lindau",
-        "Correct": false,
-        "Comment": "Bayern"
+        "text": "Lindau",
+        "correct": false,
+        "comment": "Bayern"
       },
       {
-        "Text": "Memmingen",
-        "Correct": false,
-        "Comment": "Bayern"
+        "text": "Memmingen",
+        "correct": false,
+        "comment": "Bayern"
       },
       {
-        "Text": "Nördlingen",
-        "Correct": false,
-        "Comment": "Bayern"
+        "text": "Nördlingen",
+        "correct": false,
+        "comment": "Bayern"
       },
       {
-        "Text": "Offenburg",
-        "Correct": true,
-        "Comment": null
+        "text": "Offenburg",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Ravensburg",
-        "Correct": true,
-        "Comment": null
+        "text": "Ravensburg",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Ulm",
-        "Correct": true,
-        "Comment": null
+        "text": "Ulm",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Waldshut",
-        "Correct": true,
-        "Comment": null
+        "text": "Waldshut",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Wangen",
-        "Correct": true,
-        "Comment": null
+        "text": "Wangen",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Welche Vereine gewannen bisher den Europapokal der Landesmeister?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Vereine gewannen bisher den Europapokal der Landesmeister?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "FC Barcelona",
-        "Correct": true,
-        "Comment": null
+        "text": "FC Barcelona",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Arsenal London",
-        "Correct": false,
-        "Comment": null
+        "text": "Arsenal London",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Aston Villa",
-        "Correct": true,
-        "Comment": null
+        "text": "Aston Villa",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Benfica Lissabon",
-        "Correct": true,
-        "Comment": "1961/1962"
+        "text": "Benfica Lissabon",
+        "correct": true,
+        "comment": "1961/1962"
       },
       {
-        "Text": "FC Liverpool",
-        "Correct": true,
-        "Comment": "1977/1978/1981/1984"
+        "text": "FC Liverpool",
+        "correct": true,
+        "comment": "1977/1978/1981/1984"
       },
       {
-        "Text": "FC Porto",
-        "Correct": true,
-        "Comment": null
+        "text": "FC Porto",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "FC Valencia",
-        "Correct": false,
-        "Comment": null
+        "text": "FC Valencia",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Feynoord Rotterdam",
-        "Correct": true,
-        "Comment": null
+        "text": "Feynoord Rotterdam",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Glasgow Rangers",
-        "Correct": false,
-        "Comment": null
+        "text": "Glasgow Rangers",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Hamburger SV",
-        "Correct": true,
-        "Comment": null
+        "text": "Hamburger SV",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Juventus Turin",
-        "Correct": true,
-        "Comment": "1985/1996"
+        "text": "Juventus Turin",
+        "correct": true,
+        "comment": "1985/1996"
       },
       {
-        "Text": "Nottingham Forest",
-        "Correct": true,
-        "Comment": "1979/1980"
+        "text": "Nottingham Forest",
+        "correct": true,
+        "comment": "1979/1980"
       },
       {
-        "Text": "Olympique Marseille",
-        "Correct": true,
-        "Comment": null
+        "text": "Olympique Marseille",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Roter Stern Belgrad",
-        "Correct": true,
-        "Comment": null
+        "text": "Roter Stern Belgrad",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Steaua Bukarest",
-        "Correct": true,
-        "Comment": null
+        "text": "Steaua Bukarest",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Werder Bremen",
-        "Correct": false,
-        "Comment": null
+        "text": "Werder Bremen",
+        "correct": false,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Welches sind US-Bundesstaaten?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welches sind US-Bundesstaaten?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Alaska",
-        "Correct": true,
-        "Comment": null
+        "text": "Alaska",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Alberta",
-        "Correct": false,
-        "Comment": "Kanada"
+        "text": "Alberta",
+        "correct": false,
+        "comment": "Kanada"
       },
       {
-        "Text": "Arkansas",
-        "Correct": true,
-        "Comment": null
+        "text": "Arkansas",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Columbia",
-        "Correct": false,
-        "Comment": "Fluß"
+        "text": "Columbia",
+        "correct": false,
+        "comment": "Fluß"
       },
       {
-        "Text": "Connecticut",
-        "Correct": true,
-        "Comment": null
+        "text": "Connecticut",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Hawaii",
-        "Correct": true,
-        "Comment": null
+        "text": "Hawaii",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Maine",
-        "Correct": true,
-        "Comment": null
+        "text": "Maine",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Maryland",
-        "Correct": true,
-        "Comment": null
+        "text": "Maryland",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Montana",
-        "Correct": true,
-        "Comment": null
+        "text": "Montana",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Ontario",
-        "Correct": false,
-        "Comment": "Kanada"
+        "text": "Ontario",
+        "correct": false,
+        "comment": "Kanada"
       },
       {
-        "Text": "Oregon",
-        "Correct": true,
-        "Comment": null
+        "text": "Oregon",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Rhode Island",
-        "Correct": true,
-        "Comment": null
+        "text": "Rhode Island",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Washington",
-        "Correct": true,
-        "Comment": null
+        "text": "Washington",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Wisconsin",
-        "Correct": true,
-        "Comment": null
+        "text": "Wisconsin",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Wyoming",
-        "Correct": true,
-        "Comment": null
+        "text": "Wyoming",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "York",
-        "Correct": false,
-        "Comment": "England"
+        "text": "York",
+        "correct": false,
+        "comment": "England"
       }
     ]
   },
   {
-    "Text": "Wobei handelt es sich um deutsche Olympiasieger?",
-    "Selected": true,
-    "Answers": [
+    "text": "Wobei handelt es sich um deutsche Olympiasieger?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Armin Harry",
-        "Correct": true,
-        "Comment": null
+        "text": "Armin Harry",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Bernhard Langer",
-        "Correct": false,
-        "Comment": "Golfprofi"
+        "text": "Bernhard Langer",
+        "correct": false,
+        "comment": "Golfprofi"
       },
       {
-        "Text": "Birgit Fischer",
-        "Correct": true,
-        "Comment": null
+        "text": "Birgit Fischer",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Boris Becker",
-        "Correct": true,
-        "Comment": null
+        "text": "Boris Becker",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Claudia Pechstein",
-        "Correct": true,
-        "Comment": null
+        "text": "Claudia Pechstein",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Dieter Baumann",
-        "Correct": true,
-        "Comment": null
+        "text": "Dieter Baumann",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Franziska von Almsick",
-        "Correct": false,
-        "Comment": "Silbermedaillen"
+        "text": "Franziska von Almsick",
+        "correct": false,
+        "comment": "Silbermedaillen"
       },
       {
-        "Text": "Heide Rosendahl",
-        "Correct": true,
-        "Comment": null
+        "text": "Heide Rosendahl",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Ingrid Mickler",
-        "Correct": true,
-        "Comment": null
+        "text": "Ingrid Mickler",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Jan Ullrich",
-        "Correct": true,
-        "Comment": null
+        "text": "Jan Ullrich",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Josef Neckermann",
-        "Correct": true,
-        "Comment": null
+        "text": "Josef Neckermann",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Rosi Mittermaier",
-        "Correct": true,
-        "Comment": null
+        "text": "Rosi Mittermaier",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Rudi Altig",
-        "Correct": false,
-        "Comment": "Radweltmeister"
+        "text": "Rudi Altig",
+        "correct": false,
+        "comment": "Radweltmeister"
       },
       {
-        "Text": "Steffi Graf",
-        "Correct": true,
-        "Comment": null
+        "text": "Steffi Graf",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Toni Sailer",
-        "Correct": false,
-        "Comment": "Österreicher"
+        "text": "Toni Sailer",
+        "correct": false,
+        "comment": "Österreicher"
       },
       {
-        "Text": "Willi Holdorf",
-        "Correct": true,
-        "Comment": null
+        "text": "Willi Holdorf",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Wobei handelt es sich um Nobelpreisträger?",
-    "Selected": true,
-    "Answers": [
+    "text": "Wobei handelt es sich um Nobelpreisträger?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Albert Einstein",
-        "Correct": true,
-        "Comment": null
+        "text": "Albert Einstein",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Alexander Fleming",
-        "Correct": true,
-        "Comment": null
+        "text": "Alexander Fleming",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Berta von Suttner",
-        "Correct": true,
-        "Comment": null
+        "text": "Berta von Suttner",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Claus von Klitzing",
-        "Correct": true,
-        "Comment": null
+        "text": "Claus von Klitzing",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Henry Ford",
-        "Correct": false,
-        "Comment": "Autokonstrukteur"
+        "text": "Henry Ford",
+        "correct": false,
+        "comment": "Autokonstrukteur"
       },
       {
-        "Text": "Konrad Röntgen",
-        "Correct": true,
-        "Comment": null
+        "text": "Konrad Röntgen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Lech Walensa",
-        "Correct": true,
-        "Comment": null
+        "text": "Lech Walensa",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Mahatma Gandhi",
-        "Correct": false,
-        "Comment": "ind. Freiheitskämpfer"
+        "text": "Mahatma Gandhi",
+        "correct": false,
+        "comment": "ind. Freiheitskämpfer"
       },
       {
-        "Text": "Marie Curie",
-        "Correct": true,
-        "Comment": null
+        "text": "Marie Curie",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Milton Fridman",
-        "Correct": true,
-        "Comment": null
+        "text": "Milton Fridman",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Mutter Theresa",
-        "Correct": true,
-        "Comment": null
+        "text": "Mutter Theresa",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Nelson Mandela",
-        "Correct": true,
-        "Comment": null
+        "text": "Nelson Mandela",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Otto Hahn",
-        "Correct": true,
-        "Comment": null
+        "text": "Otto Hahn",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Philip Reis",
-        "Correct": false,
-        "Comment": "lebte früher"
+        "text": "Philip Reis",
+        "correct": false,
+        "comment": "lebte früher"
       },
       {
-        "Text": "Werner von Siemens",
-        "Correct": false,
-        "Comment": "lebte früher"
+        "text": "Werner von Siemens",
+        "correct": false,
+        "comment": "lebte früher"
       },
       {
-        "Text": "Willi Brandt",
-        "Correct": true,
-        "Comment": null
+        "text": "Willi Brandt",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Welches sind deutsche Bundespräsidenten und -kanzler?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welches sind deutsche Bundespräsidenten und -kanzler?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Franz Josef Strauß",
-        "Correct": false,
-        "Comment": "Kandidat"
+        "text": "Franz Josef Strauß",
+        "correct": false,
+        "comment": "Kandidat"
       },
       {
-        "Text": "Gustav Heinemann",
-        "Correct": true,
-        "Comment": null
+        "text": "Gustav Heinemann",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Gustav Stresemann",
-        "Correct": false,
-        "Comment": "Weimarer Republik"
+        "text": "Gustav Stresemann",
+        "correct": false,
+        "comment": "Weimarer Republik"
       },
       {
-        "Text": "Heinrich Lübke",
-        "Correct": true,
-        "Comment": null
+        "text": "Heinrich Lübke",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Helmut Kohl",
-        "Correct": true,
-        "Comment": null
+        "text": "Helmut Kohl",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Helmut Schmidt",
-        "Correct": true,
-        "Comment": null
+        "text": "Helmut Schmidt",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Karl Carstens",
-        "Correct": true,
-        "Comment": null
+        "text": "Karl Carstens",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Kurt Georg Kiesinger",
-        "Correct": true,
-        "Comment": null
+        "text": "Kurt Georg Kiesinger",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Kurt Schumacher",
-        "Correct": false,
-        "Comment": "Kandidat"
+        "text": "Kurt Schumacher",
+        "correct": false,
+        "comment": "Kandidat"
       },
       {
-        "Text": "Ludwig Erhardt",
-        "Correct": true,
-        "Comment": null
+        "text": "Ludwig Erhardt",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Richard von Weizäcker",
-        "Correct": true,
-        "Comment": null
+        "text": "Richard von Weizäcker",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Roman Herzog",
-        "Correct": true,
-        "Comment": null
+        "text": "Roman Herzog",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Theodor Heuss",
-        "Correct": true,
-        "Comment": null
+        "text": "Theodor Heuss",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Walter Scheel",
-        "Correct": true,
-        "Comment": null
+        "text": "Walter Scheel",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Walter Ulbricht",
-        "Correct": false,
-        "Comment": "DDR-Staatsrat"
+        "text": "Walter Ulbricht",
+        "correct": false,
+        "comment": "DDR-Staatsrat"
       },
       {
-        "Text": "Willy Brandt",
-        "Correct": true,
-        "Comment": null
+        "text": "Willy Brandt",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Welches sind Werke von Friedrich von Schiller?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welches sind Werke von Friedrich von Schiller?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Der Handschuh",
-        "Correct": true,
-        "Comment": null
+        "text": "Der Handschuh",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Der Ring des Polykrates",
-        "Correct": true,
-        "Comment": null
+        "text": "Der Ring des Polykrates",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Der Taucher",
-        "Correct": true,
-        "Comment": null
+        "text": "Der Taucher",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Der Zauberlehrling",
-        "Correct": false,
-        "Comment": "Goethe"
+        "text": "Der Zauberlehrling",
+        "correct": false,
+        "comment": "Goethe"
       },
       {
-        "Text": "Die Bürgschaft",
-        "Correct": true,
-        "Comment": null
+        "text": "Die Bürgschaft",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Die Glocke",
-        "Correct": true,
-        "Comment": null
+        "text": "Die Glocke",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Die Jungfrau von Orleans",
-        "Correct": true,
-        "Comment": null
+        "text": "Die Jungfrau von Orleans",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Die Kraniche des Ibikus",
-        "Correct": true,
-        "Comment": null
+        "text": "Die Kraniche des Ibikus",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Die Rache",
-        "Correct": false,
-        "Comment": "Eichendorff"
+        "text": "Die Rache",
+        "correct": false,
+        "comment": "Eichendorff"
       },
       {
-        "Text": "Die Räuber",
-        "Correct": true,
-        "Comment": null
+        "text": "Die Räuber",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Götz von Berlichingen",
-        "Correct": false,
-        "Comment": "Goethe"
+        "text": "Götz von Berlichingen",
+        "correct": false,
+        "comment": "Goethe"
       },
       {
-        "Text": "Kabale und Liebe",
-        "Correct": true,
-        "Comment": null
+        "text": "Kabale und Liebe",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Maria Stuart",
-        "Correct": true,
-        "Comment": null
+        "text": "Maria Stuart",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Nathan der Weise",
-        "Correct": false,
-        "Comment": "Lessing"
+        "text": "Nathan der Weise",
+        "correct": false,
+        "comment": "Lessing"
       },
       {
-        "Text": "Wallenstein",
-        "Correct": true,
-        "Comment": null
+        "text": "Wallenstein",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Wilhelm Tell",
-        "Correct": true,
-        "Comment": null
+        "text": "Wilhelm Tell",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Was gehört zu Italien?",
-    "Selected": true,
-    "Answers": [
+    "text": "Was gehört zu Italien?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Ajaccio",
-        "Correct": false,
-        "Comment": "Frankreich"
+        "text": "Ajaccio",
+        "correct": false,
+        "comment": "Frankreich"
       },
       {
-        "Text": "Ascona",
-        "Correct": false,
-        "Comment": "Schweiz"
+        "text": "Ascona",
+        "correct": false,
+        "comment": "Schweiz"
       },
       {
-        "Text": "Bellinzona",
-        "Correct": false,
-        "Comment": "Schweiz"
+        "text": "Bellinzona",
+        "correct": false,
+        "comment": "Schweiz"
       },
       {
-        "Text": "Bozen",
-        "Correct": true,
-        "Comment": null
+        "text": "Bozen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Catania",
-        "Correct": true,
-        "Comment": null
+        "text": "Catania",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Comer See",
-        "Correct": true,
-        "Comment": null
+        "text": "Comer See",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Elba",
-        "Correct": true,
-        "Comment": null
+        "text": "Elba",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Etsch",
-        "Correct": true,
-        "Comment": null
+        "text": "Etsch",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "La Valetta",
-        "Correct": false,
-        "Comment": "Malta"
+        "text": "La Valetta",
+        "correct": false,
+        "comment": "Malta"
       },
       {
-        "Text": "Meran",
-        "Correct": true,
-        "Comment": null
+        "text": "Meran",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "San Remo",
-        "Correct": true,
-        "Comment": null
+        "text": "San Remo",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Sestriere",
-        "Correct": true,
-        "Comment": null
+        "text": "Sestriere",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Siena",
-        "Correct": true,
-        "Comment": null
+        "text": "Siena",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Tarent",
-        "Correct": true,
-        "Comment": null
+        "text": "Tarent",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Triest",
-        "Correct": true,
-        "Comment": null
+        "text": "Triest",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Vesuv",
-        "Correct": true,
-        "Comment": null
+        "text": "Vesuv",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Welche dieser Personen stammen aus dem Alten Testament",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche dieser Personen stammen aus dem Alten Testament",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Aaron",
-        "Correct": true,
-        "Comment": null
+        "text": "Aaron",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Absalom",
-        "Correct": true,
-        "Comment": null
+        "text": "Absalom",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Benjamin",
-        "Correct": true,
-        "Comment": null
+        "text": "Benjamin",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Elia",
-        "Correct": true,
-        "Comment": null
+        "text": "Elia",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Esau",
-        "Correct": true,
-        "Comment": null
+        "text": "Esau",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Hiob",
-        "Correct": true,
-        "Comment": null
+        "text": "Hiob",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Kain",
-        "Correct": true,
-        "Comment": null
+        "text": "Kain",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Lazarus",
-        "Correct": false,
-        "Comment": "Neues Testament"
+        "text": "Lazarus",
+        "correct": false,
+        "comment": "Neues Testament"
       },
       {
-        "Text": "Lot",
-        "Correct": true,
-        "Comment": null
+        "text": "Lot",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Martha",
-        "Correct": false,
-        "Comment": "Neues Testament"
+        "text": "Martha",
+        "correct": false,
+        "comment": "Neues Testament"
       },
       {
-        "Text": "Nikodemus",
-        "Correct": false,
-        "Comment": "Neues Testament"
+        "text": "Nikodemus",
+        "correct": false,
+        "comment": "Neues Testament"
       },
       {
-        "Text": "Noah",
-        "Correct": true,
-        "Comment": null
+        "text": "Noah",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Ruth",
-        "Correct": true,
-        "Comment": null
+        "text": "Ruth",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Samuel",
-        "Correct": true,
-        "Comment": null
+        "text": "Samuel",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Saul",
-        "Correct": true,
-        "Comment": null
+        "text": "Saul",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Zachäus",
-        "Correct": false,
-        "Comment": "Neues Testament"
+        "text": "Zachäus",
+        "correct": false,
+        "comment": "Neues Testament"
       }
     ]
   },
   {
-    "Text": "Welche Titel stammen aus Karl May`s gesammelten Werken?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Titel stammen aus Karl May`s gesammelten Werken?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Am Jenseits",
-        "Correct": true,
-        "Comment": "Band 25"
+        "text": "Am Jenseits",
+        "correct": true,
+        "comment": "Band 25"
       },
       {
-        "Text": "Am Stillen Ozean",
-        "Correct": true,
-        "Comment": "Band 11"
+        "text": "Am Stillen Ozean",
+        "correct": true,
+        "comment": "Band 11"
       },
       {
-        "Text": "Ardistan",
-        "Correct": true,
-        "Comment": "Band 31"
+        "text": "Ardistan",
+        "correct": true,
+        "comment": "Band 31"
       },
       {
-        "Text": "Auf fremden Pfaden",
-        "Correct": true,
-        "Comment": "Band 23"
+        "text": "Auf fremden Pfaden",
+        "correct": true,
+        "comment": "Band 23"
       },
       {
-        "Text": "Benito Juarez",
-        "Correct": true,
-        "Comment": "Band 53"
+        "text": "Benito Juarez",
+        "correct": true,
+        "comment": "Band 53"
       },
       {
-        "Text": "Das Buschgespenst",
-        "Correct": true,
-        "Comment": "Band 64"
+        "text": "Das Buschgespenst",
+        "correct": true,
+        "comment": "Band 64"
       },
       {
-        "Text": "Der letzte Mohikaner",
-        "Correct": false,
-        "Comment": "James F. Cooper"
+        "text": "Der letzte Mohikaner",
+        "correct": false,
+        "comment": "James F. Cooper"
       },
       {
-        "Text": "Der Ölprinz",
-        "Correct": true,
-        "Comment": "Band 37"
+        "text": "Der Ölprinz",
+        "correct": true,
+        "comment": "Band 37"
       },
       {
-        "Text": "Der Wurzelsepp",
-        "Correct": true,
-        "Comment": "Band 68"
+        "text": "Der Wurzelsepp",
+        "correct": true,
+        "comment": "Band 68"
       },
       {
-        "Text": "Die Flußpiraten vom Mississippi",
-        "Correct": false,
-        "Comment": "Friedrich Gerstäcker"
+        "text": "Die Flußpiraten vom Mississippi",
+        "correct": false,
+        "comment": "Friedrich Gerstäcker"
       },
       {
-        "Text": "Die Sklavenkarawane",
-        "Correct": true,
-        "Comment": "Band 41"
+        "text": "Die Sklavenkarawane",
+        "correct": true,
+        "comment": "Band 41"
       },
       {
-        "Text": "Lockruf des Goldes",
-        "Correct": false,
-        "Comment": "Jack London"
+        "text": "Lockruf des Goldes",
+        "correct": false,
+        "comment": "Jack London"
       },
       {
-        "Text": "Ritter und Rebellen",
-        "Correct": true,
-        "Comment": "Band 69"
+        "text": "Ritter und Rebellen",
+        "correct": true,
+        "comment": "Band 69"
       },
       {
-        "Text": "Schloß Rodriganda",
-        "Correct": true,
-        "Comment": "Band 51"
+        "text": "Schloß Rodriganda",
+        "correct": true,
+        "comment": "Band 51"
       },
       {
-        "Text": "Weihnacht",
-        "Correct": true,
-        "Comment": "Band 24"
+        "text": "Weihnacht",
+        "correct": true,
+        "comment": "Band 24"
       },
       {
-        "Text": "Wildes heiliges Tibet",
-        "Correct": false,
-        "Comment": "Sven Hedin"
+        "text": "Wildes heiliges Tibet",
+        "correct": false,
+        "comment": "Sven Hedin"
       }
     ]
   },
   {
-    "Text": "Wobei handelt es sich um Figuren von Walt Disney?",
-    "Selected": true,
-    "Answers": [
+    "text": "Wobei handelt es sich um Figuren von Walt Disney?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "A-Hörnchen",
-        "Correct": true,
-        "Comment": null
+        "text": "A-Hörnchen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Balou",
-        "Correct": true,
-        "Comment": null
+        "text": "Balou",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Bambi",
-        "Correct": true,
-        "Comment": null
+        "text": "Bambi",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Bernhard",
-        "Correct": true,
-        "Comment": null
+        "text": "Bernhard",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Dagobert Duck",
-        "Correct": true,
-        "Comment": null
+        "text": "Dagobert Duck",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Daniel Düsentrieb",
-        "Correct": true,
-        "Comment": null
+        "text": "Daniel Düsentrieb",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Foxi",
-        "Correct": false,
-        "Comment": "Ralf Kauka"
+        "text": "Foxi",
+        "correct": false,
+        "comment": "Ralf Kauka"
       },
       {
-        "Text": "Fred Feuerstein",
-        "Correct": false,
-        "Comment": "Flintstones"
+        "text": "Fred Feuerstein",
+        "correct": false,
+        "comment": "Flintstones"
       },
       {
-        "Text": "Goofy",
-        "Correct": true,
-        "Comment": null
+        "text": "Goofy",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Idefix",
-        "Correct": false,
-        "Comment": "Uderzo"
+        "text": "Idefix",
+        "correct": false,
+        "comment": "Uderzo"
       },
       {
-        "Text": "Kater Carlo",
-        "Correct": true,
-        "Comment": null
+        "text": "Kater Carlo",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Lupo",
-        "Correct": false,
-        "Comment": "Ralf Kauka"
+        "text": "Lupo",
+        "correct": false,
+        "comment": "Ralf Kauka"
       },
       {
-        "Text": "Mogli",
-        "Correct": true,
-        "Comment": null
+        "text": "Mogli",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Orville",
-        "Correct": true,
-        "Comment": null
+        "text": "Orville",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Pluto",
-        "Correct": true,
-        "Comment": null
+        "text": "Pluto",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Shirkan",
-        "Correct": true,
-        "Comment": null
+        "text": "Shirkan",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Wobei handelt es sich um Edelsteine?",
-    "Selected": true,
-    "Answers": [
+    "text": "Wobei handelt es sich um Edelsteine?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Achat",
-        "Correct": true,
-        "Comment": null
+        "text": "Achat",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Alexandrit",
-        "Correct": true,
-        "Comment": null
+        "text": "Alexandrit",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Amethyst",
-        "Correct": true,
-        "Comment": null
+        "text": "Amethyst",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Aquamarin",
-        "Correct": true,
-        "Comment": null
+        "text": "Aquamarin",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Aureole",
-        "Correct": false,
-        "Comment": "Heiligenschein"
+        "text": "Aureole",
+        "correct": false,
+        "comment": "Heiligenschein"
       },
       {
-        "Text": "Bergkristall",
-        "Correct": true,
-        "Comment": null
+        "text": "Bergkristall",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Bernstein",
-        "Correct": false,
-        "Comment": "Harz"
+        "text": "Bernstein",
+        "correct": false,
+        "comment": "Harz"
       },
       {
-        "Text": "Diamant",
-        "Correct": true,
-        "Comment": null
+        "text": "Diamant",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Gold",
-        "Correct": false,
-        "Comment": "Metall"
+        "text": "Gold",
+        "correct": false,
+        "comment": "Metall"
       },
       {
-        "Text": "Koralle",
-        "Correct": false,
-        "Comment": "Lebewesen"
+        "text": "Koralle",
+        "correct": false,
+        "comment": "Lebewesen"
       },
       {
-        "Text": "Onyx",
-        "Correct": true,
-        "Comment": null
+        "text": "Onyx",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Opal",
-        "Correct": true,
-        "Comment": null
+        "text": "Opal",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Rubin",
-        "Correct": true,
-        "Comment": null
+        "text": "Rubin",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Saphir",
-        "Correct": true,
-        "Comment": null
+        "text": "Saphir",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Smaragd",
-        "Correct": true,
-        "Comment": null
+        "text": "Smaragd",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Topas",
-        "Correct": true,
-        "Comment": null
+        "text": "Topas",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Wobei handelt es sich um Nadelbäume?",
-    "Selected": true,
-    "Answers": [
+    "text": "Wobei handelt es sich um Nadelbäume?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Affenbrotbaum",
-        "Correct": false,
-        "Comment": "Laubbaum"
+        "text": "Affenbrotbaum",
+        "correct": false,
+        "comment": "Laubbaum"
       },
       {
-        "Text": "Eibe",
-        "Correct": true,
-        "Comment": null
+        "text": "Eibe",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Erle",
-        "Correct": false,
-        "Comment": "Laubbaum"
+        "text": "Erle",
+        "correct": false,
+        "comment": "Laubbaum"
       },
       {
-        "Text": "Esche",
-        "Correct": false,
-        "Comment": "Laubbaum"
+        "text": "Esche",
+        "correct": false,
+        "comment": "Laubbaum"
       },
       {
-        "Text": "Föhre",
-        "Correct": true,
-        "Comment": null
+        "text": "Föhre",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Kiefer",
-        "Correct": true,
-        "Comment": null
+        "text": "Kiefer",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Lärche",
-        "Correct": true,
-        "Comment": null
+        "text": "Lärche",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Latsche",
-        "Correct": true,
-        "Comment": null
+        "text": "Latsche",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Mammutbaum",
-        "Correct": true,
-        "Comment": null
+        "text": "Mammutbaum",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Pappel",
-        "Correct": false,
-        "Comment": "Laubbaum"
+        "text": "Pappel",
+        "correct": false,
+        "comment": "Laubbaum"
       },
       {
-        "Text": "Pinie",
-        "Correct": true,
-        "Comment": null
+        "text": "Pinie",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Tanne",
-        "Correct": true,
-        "Comment": null
+        "text": "Tanne",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Thuja",
-        "Correct": true,
-        "Comment": null
+        "text": "Thuja",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Wacholder",
-        "Correct": true,
-        "Comment": null
+        "text": "Wacholder",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Zeder",
-        "Correct": true,
-        "Comment": null
+        "text": "Zeder",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Zypresse",
-        "Correct": true,
-        "Comment": null
+        "text": "Zypresse",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Wobei handelt es sich um Lieder aus Musicals?",
-    "Selected": true,
-    "Answers": [
+    "text": "Wobei handelt es sich um Lieder aus Musicals?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "American Dream",
-        "Correct": true,
-        "Comment": "Miss Saigon"
+        "text": "American Dream",
+        "correct": true,
+        "comment": "Miss Saigon"
       },
       {
-        "Text": "Aquarius",
-        "Correct": true,
-        "Comment": "Hair"
+        "text": "Aquarius",
+        "correct": true,
+        "comment": "Hair"
       },
       {
-        "Text": "Don`t cry for me",
-        "Correct": true,
-        "Comment": "Evita"
+        "text": "Don`t cry for me",
+        "correct": true,
+        "comment": "Evita"
       },
       {
-        "Text": "Es grünt so grün",
-        "Correct": true,
-        "Comment": "My fair Lady"
+        "text": "Es grünt so grün",
+        "correct": true,
+        "comment": "My fair Lady"
       },
       {
-        "Text": "Ich habe die goldene Sonne",
-        "Correct": true,
-        "Comment": "Annie get your gun"
+        "text": "Ich habe die goldene Sonne",
+        "correct": true,
+        "comment": "Annie get your gun"
       },
       {
-        "Text": "It`s time to say good bye",
-        "Correct": false,
-        "Comment": "Schlager"
+        "text": "It`s time to say good bye",
+        "correct": false,
+        "comment": "Schlager"
       },
       {
-        "Text": "Königin der Nacht",
-        "Correct": false,
-        "Comment": "Zauberflöte (Oper)"
+        "text": "Königin der Nacht",
+        "correct": false,
+        "comment": "Zauberflöte (Oper)"
       },
       {
-        "Text": "Lokomotion",
-        "Correct": true,
-        "Comment": "Starlight Express"
+        "text": "Lokomotion",
+        "correct": true,
+        "comment": "Starlight Express"
       },
       {
-        "Text": "Maria",
-        "Correct": true,
-        "Comment": "Westside Story"
+        "text": "Maria",
+        "correct": true,
+        "comment": "Westside Story"
       },
       {
-        "Text": "Mecky Messer",
-        "Correct": false,
-        "Comment": "Dreigroschenoper (Oper)"
+        "text": "Mecky Messer",
+        "correct": false,
+        "comment": "Dreigroschenoper (Oper)"
       },
       {
-        "Text": "Memories",
-        "Correct": true,
-        "Comment": "Cats"
+        "text": "Memories",
+        "correct": true,
+        "comment": "Cats"
       },
       {
-        "Text": "Musik der Nacht",
-        "Correct": true,
-        "Comment": "Phantom der Oper"
+        "text": "Musik der Nacht",
+        "correct": true,
+        "comment": "Phantom der Oper"
       },
       {
-        "Text": "Schlag nach bei Shakespeare",
-        "Correct": true,
-        "Comment": "Kiss me Kate"
+        "text": "Schlag nach bei Shakespeare",
+        "correct": true,
+        "comment": "Kiss me Kate"
       },
       {
-        "Text": "Was kann der Sigesmund dafür",
-        "Correct": false,
-        "Comment": "Weißes Rössel (Operette)"
+        "text": "Was kann der Sigesmund dafür",
+        "correct": false,
+        "comment": "Weißes Rössel (Operette)"
       },
       {
-        "Text": "Wenn ich einmal Reich wär",
-        "Correct": true,
-        "Comment": "Anatevka"
+        "text": "Wenn ich einmal Reich wär",
+        "correct": true,
+        "comment": "Anatevka"
       },
       {
-        "Text": "Willkommen",
-        "Correct": true,
-        "Comment": "Cabaret"
+        "text": "Willkommen",
+        "correct": true,
+        "comment": "Cabaret"
       }
     ]
   },
   {
-    "Text": "Welche Personen sind Zeitgenossen von Martin Luther? (1483-1546)",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Personen sind Zeitgenossen von Martin Luther? (1483-1546)",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Albrecht Dürer",
-        "Correct": true,
-        "Comment": null
+        "text": "Albrecht Dürer",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Fernando Magellan",
-        "Correct": true,
-        "Comment": null
+        "text": "Fernando Magellan",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Galileo Galilei",
-        "Correct": false,
-        "Comment": "1564-1642"
+        "text": "Galileo Galilei",
+        "correct": false,
+        "comment": "1564-1642"
       },
       {
-        "Text": "Götz von Berlichingen",
-        "Correct": true,
-        "Comment": null
+        "text": "Götz von Berlichingen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Heinrich VIII von England",
-        "Correct": true,
-        "Comment": null
+        "text": "Heinrich VIII von England",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Ignatius von Loyola",
-        "Correct": true,
-        "Comment": null
+        "text": "Ignatius von Loyola",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Jeanne d`Arc",
-        "Correct": false,
-        "Comment": "1412-1431"
+        "text": "Jeanne d`Arc",
+        "correct": false,
+        "comment": "1412-1431"
       },
       {
-        "Text": "Johann Calvin",
-        "Correct": true,
-        "Comment": null
+        "text": "Johann Calvin",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Johannes Gutenberg",
-        "Correct": false,
-        "Comment": "1395-1468"
+        "text": "Johannes Gutenberg",
+        "correct": false,
+        "comment": "1395-1468"
       },
       {
-        "Text": "Karl V",
-        "Correct": true,
-        "Comment": null
+        "text": "Karl V",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Lukas Cranach",
-        "Correct": true,
-        "Comment": null
+        "text": "Lukas Cranach",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Michelangelo",
-        "Correct": true,
-        "Comment": null
+        "text": "Michelangelo",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Peter der Große",
-        "Correct": false,
-        "Comment": "1672-1725"
+        "text": "Peter der Große",
+        "correct": false,
+        "comment": "1672-1725"
       },
       {
-        "Text": "Philipp Melanchthon",
-        "Correct": true,
-        "Comment": null
+        "text": "Philipp Melanchthon",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Thomas Münzer",
-        "Correct": true,
-        "Comment": null
+        "text": "Thomas Münzer",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Ulrich Zwingli",
-        "Correct": true,
-        "Comment": null
+        "text": "Ulrich Zwingli",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Wobei handelt es sich um Sportarten der Olymp. Sommerspiele (2012)?",
-    "Selected": true,
-    "Answers": [
+    "text": "Wobei handelt es sich um Sportarten der Olymp. Sommerspiele (2012)?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Badminton",
-        "Correct": true,
-        "Comment": null
+        "text": "Badminton",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Baseball",
-        "Correct": false,
-        "Comment": null
+        "text": "Baseball",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Beachvolleyball",
-        "Correct": true,
-        "Comment": null
+        "text": "Beachvolleyball",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Cricket",
-        "Correct": false,
-        "Comment": null
+        "text": "Cricket",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Taekwondo",
-        "Correct": true,
-        "Comment": null
+        "text": "Taekwondo",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Golf",
-        "Correct": false,
-        "Comment": null
+        "text": "Golf",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Judo",
-        "Correct": true,
-        "Comment": null
+        "text": "Judo",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Kanuslalom",
-        "Correct": true,
-        "Comment": null
+        "text": "Kanuslalom",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Karate",
-        "Correct": false,
-        "Comment": null
+        "text": "Karate",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Reiten",
-        "Correct": true,
-        "Comment": null
+        "text": "Reiten",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Bogenschießen",
-        "Correct": true,
-        "Comment": null
+        "text": "Bogenschießen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Wasserball",
-        "Correct": true,
-        "Comment": null
+        "text": "Wasserball",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Synchronschwimmen",
-        "Correct": true,
-        "Comment": null
+        "text": "Synchronschwimmen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Trampolin",
-        "Correct": true,
-        "Comment": "seit 2000 olympisch (Turnen)"
+        "text": "Trampolin",
+        "correct": true,
+        "comment": "seit 2000 olympisch (Turnen)"
       },
       {
-        "Text": "Triathlon",
-        "Correct": true,
-        "Comment": null
+        "text": "Triathlon",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "BMX",
-        "Correct": true,
-        "Comment": null
+        "text": "BMX",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Was sind Nebenflüsse des Rheins?",
-    "Selected": true,
-    "Answers": [
+    "text": "Was sind Nebenflüsse des Rheins?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Aare",
-        "Correct": true,
-        "Comment": null
+        "text": "Aare",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Ahr",
-        "Correct": true,
-        "Comment": null
+        "text": "Ahr",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Alb",
-        "Correct": true,
-        "Comment": null
+        "text": "Alb",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Aller",
-        "Correct": false,
-        "Comment": "Weser"
+        "text": "Aller",
+        "correct": false,
+        "comment": "Weser"
       },
       {
-        "Text": "ILL",
-        "Correct": true,
-        "Comment": null
+        "text": "ILL",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Lahn",
-        "Correct": true,
-        "Comment": null
+        "text": "Lahn",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Lippe",
-        "Correct": true,
-        "Comment": null
+        "text": "Lippe",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Main",
-        "Correct": true,
-        "Comment": null
+        "text": "Main",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Naab",
-        "Correct": false,
-        "Comment": "Donau"
+        "text": "Naab",
+        "correct": false,
+        "comment": "Donau"
       },
       {
-        "Text": "Nahe",
-        "Correct": true,
-        "Comment": null
+        "text": "Nahe",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Neckar",
-        "Correct": true,
-        "Comment": null
+        "text": "Neckar",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Ruhr",
-        "Correct": true,
-        "Comment": null
+        "text": "Ruhr",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Saale",
-        "Correct": false,
-        "Comment": "Elbe"
+        "text": "Saale",
+        "correct": false,
+        "comment": "Elbe"
       },
       {
-        "Text": "Saar",
-        "Correct": false,
-        "Comment": "Mosel"
+        "text": "Saar",
+        "correct": false,
+        "comment": "Mosel"
       },
       {
-        "Text": "Sieg",
-        "Correct": true,
-        "Comment": null
+        "text": "Sieg",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Wutach",
-        "Correct": true,
-        "Comment": null
+        "text": "Wutach",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Was gehört zu Frankreich?",
-    "Selected": true,
-    "Answers": [
+    "text": "Was gehört zu Frankreich?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Bastia",
-        "Correct": true,
-        "Comment": null
+        "text": "Bastia",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Belfort",
-        "Correct": true,
-        "Comment": null
+        "text": "Belfort",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Biarritz",
-        "Correct": true,
-        "Comment": null
+        "text": "Biarritz",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Cannes",
-        "Correct": true,
-        "Comment": null
+        "text": "Cannes",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Cevennen",
-        "Correct": true,
-        "Comment": null
+        "text": "Cevennen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Chaleroi",
-        "Correct": false,
-        "Comment": "Belgien"
+        "text": "Chaleroi",
+        "correct": false,
+        "comment": "Belgien"
       },
       {
-        "Text": "Dudelange",
-        "Correct": false,
-        "Comment": "Luxemburg"
+        "text": "Dudelange",
+        "correct": false,
+        "comment": "Luxemburg"
       },
       {
-        "Text": "Guadeloupe",
-        "Correct": true,
-        "Comment": null
+        "text": "Guadeloupe",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Gurnsey",
-        "Correct": false,
-        "Comment": "Großbritannien"
+        "text": "Gurnsey",
+        "correct": false,
+        "comment": "Großbritannien"
       },
       {
-        "Text": "Korsika",
-        "Correct": true,
-        "Comment": null
+        "text": "Korsika",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Maas",
-        "Correct": true,
-        "Comment": null
+        "text": "Maas",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Metz",
-        "Correct": true,
-        "Comment": null
+        "text": "Metz",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Montreux",
-        "Correct": false,
-        "Comment": "Schweiz"
+        "text": "Montreux",
+        "correct": false,
+        "comment": "Schweiz"
       },
       {
-        "Text": "Roubaix",
-        "Correct": true,
-        "Comment": null
+        "text": "Roubaix",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Saargemünd",
-        "Correct": true,
-        "Comment": null
+        "text": "Saargemünd",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Tarn",
-        "Correct": true,
-        "Comment": null
+        "text": "Tarn",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Wobei handelt es sich um Kompositionen von W.A. Mozart?",
-    "Selected": true,
-    "Answers": [
+    "text": "Wobei handelt es sich um Kompositionen von W.A. Mozart?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Ave verum",
-        "Correct": true,
-        "Comment": null
+        "text": "Ave verum",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Bastien und Bastienne",
-        "Correct": true,
-        "Comment": null
+        "text": "Bastien und Bastienne",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Cosi fan tutte",
-        "Correct": true,
-        "Comment": null
+        "text": "Cosi fan tutte",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Das Veilchen",
-        "Correct": true,
-        "Comment": null
+        "text": "Das Veilchen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Der Zauberer",
-        "Correct": true,
-        "Comment": null
+        "text": "Der Zauberer",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Die Entführung aus dem Serail",
-        "Correct": true,
-        "Comment": null
+        "text": "Die Entführung aus dem Serail",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Die Forelle",
-        "Correct": false,
-        "Comment": "Schubert"
+        "text": "Die Forelle",
+        "correct": false,
+        "comment": "Schubert"
       },
       {
-        "Text": "Die Zauberflöte",
-        "Correct": true,
-        "Comment": null
+        "text": "Die Zauberflöte",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Don Giovanni",
-        "Correct": true,
-        "Comment": null
+        "text": "Don Giovanni",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Don Juan",
-        "Correct": false,
-        "Comment": "Schiller"
+        "text": "Don Juan",
+        "correct": false,
+        "comment": "Schiller"
       },
       {
-        "Text": "Fidelio",
-        "Correct": false,
-        "Comment": "Beethoven"
+        "text": "Fidelio",
+        "correct": false,
+        "comment": "Beethoven"
       },
       {
-        "Text": "Figaros Hochzeit",
-        "Correct": true,
-        "Comment": null
+        "text": "Figaros Hochzeit",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Idomeneo",
-        "Correct": true,
-        "Comment": null
+        "text": "Idomeneo",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Kleine Nachtmusik",
-        "Correct": true,
-        "Comment": null
+        "text": "Kleine Nachtmusik",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Komm lieber Mai",
-        "Correct": true,
-        "Comment": null
+        "text": "Komm lieber Mai",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Nabucco",
-        "Correct": false,
-        "Comment": "Verdi"
+        "text": "Nabucco",
+        "correct": false,
+        "comment": "Verdi"
       }
     ]
   },
   {
-    "Text": "Welches dieser Spiele sind Kartenspiele?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welches dieser Spiele sind Kartenspiele?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "1000 km",
-        "Correct": true,
-        "Comment": null
+        "text": "1000 km",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Baccarat",
-        "Correct": true,
-        "Comment": null
+        "text": "Baccarat",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Backgammon",
-        "Correct": false,
-        "Comment": "Brettspiel"
+        "text": "Backgammon",
+        "correct": false,
+        "comment": "Brettspiel"
       },
       {
-        "Text": "Black Jack",
-        "Correct": true,
-        "Comment": null
+        "text": "Black Jack",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Bridge",
-        "Correct": true,
-        "Comment": null
+        "text": "Bridge",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Canaster",
-        "Correct": true,
-        "Comment": null
+        "text": "Canaster",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Elfer raus",
-        "Correct": true,
-        "Comment": null
+        "text": "Elfer raus",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Go",
-        "Correct": false,
-        "Comment": "Brettspiel"
+        "text": "Go",
+        "correct": false,
+        "comment": "Brettspiel"
       },
       {
-        "Text": "Kniffel",
-        "Correct": false,
-        "Comment": "Würfelspiel"
+        "text": "Kniffel",
+        "correct": false,
+        "comment": "Würfelspiel"
       },
       {
-        "Text": "Poker",
-        "Correct": true,
-        "Comment": null
+        "text": "Poker",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Rommèe",
-        "Correct": true,
-        "Comment": null
+        "text": "Rommèe",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Schafskopf",
-        "Correct": true,
-        "Comment": null
+        "text": "Schafskopf",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Scrabble",
-        "Correct": false,
-        "Comment": "Buchstabenlegespiel"
+        "text": "Scrabble",
+        "correct": false,
+        "comment": "Buchstabenlegespiel"
       },
       {
-        "Text": "Skat",
-        "Correct": true,
-        "Comment": null
+        "text": "Skat",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Speed",
-        "Correct": true,
-        "Comment": null
+        "text": "Speed",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Uno",
-        "Correct": true,
-        "Comment": null
+        "text": "Uno",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Bei welchen Personen handelt es sich um griechische Götter?",
-    "Selected": true,
-    "Answers": [
+    "text": "Bei welchen Personen handelt es sich um griechische Götter?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Apollon",
-        "Correct": true,
-        "Comment": "Gott der Weisheit"
+        "text": "Apollon",
+        "correct": true,
+        "comment": "Gott der Weisheit"
       },
       {
-        "Text": "Ares",
-        "Correct": true,
-        "Comment": "Kriegsgott"
+        "text": "Ares",
+        "correct": true,
+        "comment": "Kriegsgott"
       },
       {
-        "Text": "Artemis",
-        "Correct": true,
-        "Comment": "Jagdgöttin"
+        "text": "Artemis",
+        "correct": true,
+        "comment": "Jagdgöttin"
       },
       {
-        "Text": "Aurora",
-        "Correct": false,
-        "Comment": "röm. Göttin der Morgenröte"
+        "text": "Aurora",
+        "correct": false,
+        "comment": "röm. Göttin der Morgenröte"
       },
       {
-        "Text": "Demeter",
-        "Correct": true,
-        "Comment": "Göttin des Ackerbaues"
+        "text": "Demeter",
+        "correct": true,
+        "comment": "Göttin des Ackerbaues"
       },
       {
-        "Text": "Dionysos",
-        "Correct": true,
-        "Comment": "Gott des Weines"
+        "text": "Dionysos",
+        "correct": true,
+        "comment": "Gott des Weines"
       },
       {
-        "Text": "Gaia",
-        "Correct": true,
-        "Comment": "Urmutter der Erde"
+        "text": "Gaia",
+        "correct": true,
+        "comment": "Urmutter der Erde"
       },
       {
-        "Text": "Hades",
-        "Correct": true,
-        "Comment": "Gott der Unterwelt"
+        "text": "Hades",
+        "correct": true,
+        "comment": "Gott der Unterwelt"
       },
       {
-        "Text": "Helios",
-        "Correct": true,
-        "Comment": "Sonnengott"
+        "text": "Helios",
+        "correct": true,
+        "comment": "Sonnengott"
       },
       {
-        "Text": "Hera",
-        "Correct": true,
-        "Comment": "Gemahlin des Zeus"
+        "text": "Hera",
+        "correct": true,
+        "comment": "Gemahlin des Zeus"
       },
       {
-        "Text": "Hermes",
-        "Correct": true,
-        "Comment": "Götterbote"
+        "text": "Hermes",
+        "correct": true,
+        "comment": "Götterbote"
       },
       {
-        "Text": "Osiris",
-        "Correct": false,
-        "Comment": "ägypt. Gott"
+        "text": "Osiris",
+        "correct": false,
+        "comment": "ägypt. Gott"
       },
       {
-        "Text": "Pan",
-        "Correct": true,
-        "Comment": "Hirtengott"
+        "text": "Pan",
+        "correct": true,
+        "comment": "Hirtengott"
       },
       {
-        "Text": "Tethys",
-        "Correct": true,
-        "Comment": "Göttin der Feuchtigkeit"
+        "text": "Tethys",
+        "correct": true,
+        "comment": "Göttin der Feuchtigkeit"
       },
       {
-        "Text": "Venus",
-        "Correct": false,
-        "Comment": "röm. Liebesgöttin"
+        "text": "Venus",
+        "correct": false,
+        "comment": "röm. Liebesgöttin"
       },
       {
-        "Text": "Vulcanus",
-        "Correct": false,
-        "Comment": "röm. Gott des Feuers"
+        "text": "Vulcanus",
+        "correct": false,
+        "comment": "röm. Gott des Feuers"
       }
     ]
   },
   {
-    "Text": "Welche Staaten waren Veranstalter von Fußballweltmeisterschaften?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Staaten waren Veranstalter von Fußballweltmeisterschaften?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Spanien",
-        "Correct": true,
-        "Comment": null
+        "text": "Spanien",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Argentinien",
-        "Correct": true,
-        "Comment": null
+        "text": "Argentinien",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Australien",
-        "Correct": false,
-        "Comment": null
+        "text": "Australien",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Chile",
-        "Correct": true,
-        "Comment": null
+        "text": "Chile",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "England",
-        "Correct": true,
-        "Comment": null
+        "text": "England",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Italien",
-        "Correct": true,
-        "Comment": "1934 u. 1990"
+        "text": "Italien",
+        "correct": true,
+        "comment": "1934 u. 1990"
       },
       {
-        "Text": "Japan",
-        "Correct": true,
-        "Comment": null
+        "text": "Japan",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Kolumbien",
-        "Correct": false,
-        "Comment": null
+        "text": "Kolumbien",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Mexiko",
-        "Correct": true,
-        "Comment": "1970 u. 1986"
+        "text": "Mexiko",
+        "correct": true,
+        "comment": "1970 u. 1986"
       },
       {
-        "Text": "Niederlande",
-        "Correct": false,
-        "Comment": null
+        "text": "Niederlande",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Schweden",
-        "Correct": true,
-        "Comment": null
+        "text": "Schweden",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Schweiz",
-        "Correct": true,
-        "Comment": null
+        "text": "Schweiz",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Südkorea",
-        "Correct": true,
-        "Comment": null
+        "text": "Südkorea",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Ungarn",
-        "Correct": false,
-        "Comment": null
+        "text": "Ungarn",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Uruguay",
-        "Correct": true,
-        "Comment": null
+        "text": "Uruguay",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "USA",
-        "Correct": true,
-        "Comment": null
+        "text": "USA",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Was gehört zu einem Computer?",
-    "Selected": true,
-    "Answers": [
+    "text": "Was gehört zu einem Computer?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Browser",
-        "Correct": true,
-        "Comment": null
+        "text": "Browser",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Chip",
-        "Correct": true,
-        "Comment": null
+        "text": "Chip",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Curler",
-        "Correct": false,
-        "Comment": "Fitnessgerät"
+        "text": "Curler",
+        "correct": false,
+        "comment": "Fitnessgerät"
       },
       {
-        "Text": "Cursor",
-        "Correct": true,
-        "Comment": null
+        "text": "Cursor",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Diskette",
-        "Correct": true,
-        "Comment": null
+        "text": "Diskette",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Expander",
-        "Correct": false,
-        "Comment": "Muskeltrainer"
+        "text": "Expander",
+        "correct": false,
+        "comment": "Muskeltrainer"
       },
       {
-        "Text": "Joystick",
-        "Correct": true,
-        "Comment": null
+        "text": "Joystick",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Keyboard",
-        "Correct": true,
-        "Comment": null
+        "text": "Keyboard",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Kompander",
-        "Correct": false,
-        "Comment": "Rauschunterdrückung"
+        "text": "Kompander",
+        "correct": false,
+        "comment": "Rauschunterdrückung"
       },
       {
-        "Text": "Modem",
-        "Correct": true,
-        "Comment": null
+        "text": "Modem",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Mouse",
-        "Correct": true,
-        "Comment": null
+        "text": "Mouse",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Pinpad",
-        "Correct": true,
-        "Comment": null
+        "text": "Pinpad",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Scanner",
-        "Correct": true,
-        "Comment": null
+        "text": "Scanner",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Touchscreen",
-        "Correct": true,
-        "Comment": null
+        "text": "Touchscreen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Transponder",
-        "Correct": false,
-        "Comment": "Datenübertrager"
+        "text": "Transponder",
+        "correct": false,
+        "comment": "Datenübertrager"
       },
       {
-        "Text": "Worm",
-        "Correct": true,
-        "Comment": null
+        "text": "Worm",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Welches sind radioaktive Elemente?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welches sind radioaktive Elemente?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Americium",
-        "Correct": true,
-        "Comment": null
+        "text": "Americium",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Astat",
-        "Correct": true,
-        "Comment": null
+        "text": "Astat",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Berkelium",
-        "Correct": true,
-        "Comment": null
+        "text": "Berkelium",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Blei",
-        "Correct": false,
-        "Comment": null
+        "text": "Blei",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Curium",
-        "Correct": true,
-        "Comment": null
+        "text": "Curium",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Fermium",
-        "Correct": true,
-        "Comment": null
+        "text": "Fermium",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Helium",
-        "Correct": false,
-        "Comment": null
+        "text": "Helium",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Lawrencium",
-        "Correct": true,
-        "Comment": null
+        "text": "Lawrencium",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Nobelium",
-        "Correct": true,
-        "Comment": null
+        "text": "Nobelium",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Plutonium",
-        "Correct": true,
-        "Comment": null
+        "text": "Plutonium",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Polonium",
-        "Correct": true,
-        "Comment": null
+        "text": "Polonium",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Radium",
-        "Correct": true,
-        "Comment": null
+        "text": "Radium",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Radon",
-        "Correct": true,
-        "Comment": null
+        "text": "Radon",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Uran",
-        "Correct": true,
-        "Comment": null
+        "text": "Uran",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Wismut",
-        "Correct": false,
-        "Comment": null
+        "text": "Wismut",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Wolfram",
-        "Correct": false,
-        "Comment": null
+        "text": "Wolfram",
+        "correct": false,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Was sind Stück- oder Zählmaße?",
-    "Selected": true,
-    "Answers": [
+    "text": "Was sind Stück- oder Zählmaße?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Ballen",
-        "Correct": false,
-        "Comment": "Papiermaß"
+        "text": "Ballen",
+        "correct": false,
+        "comment": "Papiermaß"
       },
       {
-        "Text": "Bund",
-        "Correct": true,
-        "Comment": "30 Stück"
+        "text": "Bund",
+        "correct": true,
+        "comment": "30 Stück"
       },
       {
-        "Text": "Dutzend",
-        "Correct": true,
-        "Comment": "12 Stück"
+        "text": "Dutzend",
+        "correct": true,
+        "comment": "12 Stück"
       },
       {
-        "Text": "Gros",
-        "Correct": true,
-        "Comment": "144 Stück"
+        "text": "Gros",
+        "correct": true,
+        "comment": "144 Stück"
       },
       {
-        "Text": "Mandel",
-        "Correct": true,
-        "Comment": "16 Stück"
+        "text": "Mandel",
+        "correct": true,
+        "comment": "16 Stück"
       },
       {
-        "Text": "Mille",
-        "Correct": true,
-        "Comment": "1000 Stück"
+        "text": "Mille",
+        "correct": true,
+        "comment": "1000 Stück"
       },
       {
-        "Text": "Morgen",
-        "Correct": false,
-        "Comment": "Flächenmaß"
+        "text": "Morgen",
+        "correct": false,
+        "comment": "Flächenmaß"
       },
       {
-        "Text": "Paar",
-        "Correct": true,
-        "Comment": "2 Stück"
+        "text": "Paar",
+        "correct": true,
+        "comment": "2 Stück"
       },
       {
-        "Text": "Pack",
-        "Correct": true,
-        "Comment": "15 Stück"
+        "text": "Pack",
+        "correct": true,
+        "comment": "15 Stück"
       },
       {
-        "Text": "Pfund",
-        "Correct": false,
-        "Comment": "Gewichtsmaß"
+        "text": "Pfund",
+        "correct": false,
+        "comment": "Gewichtsmaß"
       },
       {
-        "Text": "Ring",
-        "Correct": true,
-        "Comment": "240 Stück"
+        "text": "Ring",
+        "correct": true,
+        "comment": "240 Stück"
       },
       {
-        "Text": "Schock",
-        "Correct": true,
-        "Comment": "60 Stück"
+        "text": "Schock",
+        "correct": true,
+        "comment": "60 Stück"
       },
       {
-        "Text": "Ster",
-        "Correct": false,
-        "Comment": "Holzmaß"
+        "text": "Ster",
+        "correct": false,
+        "comment": "Holzmaß"
       },
       {
-        "Text": "Stiege",
-        "Correct": true,
-        "Comment": "20 Stück"
+        "text": "Stiege",
+        "correct": true,
+        "comment": "20 Stück"
       },
       {
-        "Text": "Webe",
-        "Correct": true,
-        "Comment": "72 Stück"
+        "text": "Webe",
+        "correct": true,
+        "comment": "72 Stück"
       },
       {
-        "Text": "Zimmer",
-        "Correct": true,
-        "Comment": "40 Stück"
+        "text": "Zimmer",
+        "correct": true,
+        "comment": "40 Stück"
       }
     ]
   },
   {
-    "Text": "Wo ist es am 24.12. 12:00 Uhr, wenn es auch in Bruchsal 12:00 Uhr ist?",
-    "Selected": true,
-    "Answers": [
+    "text": "Wo ist es am 24.12. 12:00 Uhr, wenn es auch in Bruchsal 12:00 Uhr ist?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Algier",
-        "Correct": true,
-        "Comment": null
+        "text": "Algier",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Athen",
-        "Correct": false,
-        "Comment": "13:00 Uhr"
+        "text": "Athen",
+        "correct": false,
+        "comment": "13:00 Uhr"
       },
       {
-        "Text": "Barcelona",
-        "Correct": true,
-        "Comment": null
+        "text": "Barcelona",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Budapest",
-        "Correct": true,
-        "Comment": null
+        "text": "Budapest",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Hammerfest",
-        "Correct": true,
-        "Comment": null
+        "text": "Hammerfest",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Kaliningrad",
-        "Correct": true,
-        "Comment": null
+        "text": "Kaliningrad",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Kapstadt",
-        "Correct": false,
-        "Comment": "13:00 Uhr"
+        "text": "Kapstadt",
+        "correct": false,
+        "comment": "13:00 Uhr"
       },
       {
-        "Text": "Kopenhagen",
-        "Correct": true,
-        "Comment": null
+        "text": "Kopenhagen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Lagos",
-        "Correct": true,
-        "Comment": null
+        "text": "Lagos",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Lissabon",
-        "Correct": false,
-        "Comment": "11:00 Uhr"
+        "text": "Lissabon",
+        "correct": false,
+        "comment": "11:00 Uhr"
       },
       {
-        "Text": "London",
-        "Correct": false,
-        "Comment": "11:00 Uhr"
+        "text": "London",
+        "correct": false,
+        "comment": "11:00 Uhr"
       },
       {
-        "Text": "Prag",
-        "Correct": true,
-        "Comment": null
+        "text": "Prag",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Rom",
-        "Correct": true,
-        "Comment": null
+        "text": "Rom",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Tirana",
-        "Correct": true,
-        "Comment": null
+        "text": "Tirana",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Tunis",
-        "Correct": true,
-        "Comment": null
+        "text": "Tunis",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Warschau",
-        "Correct": true,
-        "Comment": null
+        "text": "Warschau",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "In welchen Ländern zahlt man mit Euro?",
-    "Selected": true,
-    "Answers": [
+    "text": "In welchen Ländern zahlt man mit Euro?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Andorra",
-        "Correct": true,
-        "Comment": null
+        "text": "Andorra",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Belgien",
-        "Correct": true,
-        "Comment": null
+        "text": "Belgien",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Dänemark",
-        "Correct": false,
-        "Comment": "Dänische Krone"
+        "text": "Dänemark",
+        "correct": false,
+        "comment": "Dänische Krone"
       },
       {
-        "Text": "England",
-        "Correct": false,
-        "Comment": "Pfund"
+        "text": "England",
+        "correct": false,
+        "comment": "Pfund"
       },
       {
-        "Text": "Finnland",
-        "Correct": true,
-        "Comment": null
+        "text": "Finnland",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Gibraltar",
-        "Correct": false,
-        "Comment": "Pfund"
+        "text": "Gibraltar",
+        "correct": false,
+        "comment": "Pfund"
       },
       {
-        "Text": "Griechenland",
-        "Correct": true,
-        "Comment": null
+        "text": "Griechenland",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Irland",
-        "Correct": true,
-        "Comment": null
+        "text": "Irland",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Liechtenstein",
-        "Correct": false,
-        "Comment": "Schweizer Franken"
+        "text": "Liechtenstein",
+        "correct": false,
+        "comment": "Schweizer Franken"
       },
       {
-        "Text": "Luxemburg",
-        "Correct": true,
-        "Comment": null
+        "text": "Luxemburg",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Martinique",
-        "Correct": true,
-        "Comment": null
+        "text": "Martinique",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Monaco",
-        "Correct": true,
-        "Comment": null
+        "text": "Monaco",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Österreich",
-        "Correct": true,
-        "Comment": null
+        "text": "Österreich",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Portugal",
-        "Correct": true,
-        "Comment": null
+        "text": "Portugal",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "San Marino",
-        "Correct": true,
-        "Comment": null
+        "text": "San Marino",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Vatikan",
-        "Correct": true,
-        "Comment": null
+        "text": "Vatikan",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Was gehört zu Thüringen?",
-    "Selected": true,
-    "Answers": [
+    "text": "Was gehört zu Thüringen?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Arnstadt",
-        "Correct": true,
-        "Comment": null
+        "text": "Arnstadt",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Coburg",
-        "Correct": false,
-        "Comment": "Bayern"
+        "text": "Coburg",
+        "correct": false,
+        "comment": "Bayern"
       },
       {
-        "Text": "Gotha",
-        "Correct": true,
-        "Comment": null
+        "text": "Gotha",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Großer Beerberg",
-        "Correct": true,
-        "Comment": null
+        "text": "Großer Beerberg",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Jena",
-        "Correct": true,
-        "Comment": null
+        "text": "Jena",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Köstritz",
-        "Correct": true,
-        "Comment": null
+        "text": "Köstritz",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Kyffhäuser Berge",
-        "Correct": true,
-        "Comment": null
+        "text": "Kyffhäuser Berge",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Nordhausen",
-        "Correct": true,
-        "Comment": null
+        "text": "Nordhausen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Oberhof",
-        "Correct": true,
-        "Comment": null
+        "text": "Oberhof",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Oberwiesenthal",
-        "Correct": false,
-        "Comment": "Sachsen"
+        "text": "Oberwiesenthal",
+        "correct": false,
+        "comment": "Sachsen"
       },
       {
-        "Text": "Plauen",
-        "Correct": false,
-        "Comment": "Sachsen"
+        "text": "Plauen",
+        "correct": false,
+        "comment": "Sachsen"
       },
       {
-        "Text": "Saalfeld",
-        "Correct": true,
-        "Comment": null
+        "text": "Saalfeld",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Sangershausen",
-        "Correct": true,
-        "Comment": null
+        "text": "Sangershausen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Schmalkalden",
-        "Correct": true,
-        "Comment": null
+        "text": "Schmalkalden",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Suhl",
-        "Correct": true,
-        "Comment": null
+        "text": "Suhl",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Wernigerode",
-        "Correct": false,
-        "Comment": "Sachsen-Anhalt"
+        "text": "Wernigerode",
+        "correct": false,
+        "comment": "Sachsen-Anhalt"
       }
     ]
   },
   {
-    "Text": "Welches sind berühmte Maler?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welches sind berühmte Maler?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Albrecht Dürer",
-        "Correct": true,
-        "Comment": null
+        "text": "Albrecht Dürer",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Balthasar Neumann",
-        "Correct": false,
-        "Comment": "Baumeister"
+        "text": "Balthasar Neumann",
+        "correct": false,
+        "comment": "Baumeister"
       },
       {
-        "Text": "Caspar David Friedrich",
-        "Correct": true,
-        "Comment": null
+        "text": "Caspar David Friedrich",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Claude Monet",
-        "Correct": true,
-        "Comment": null
+        "text": "Claude Monet",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "El Cid",
-        "Correct": false,
-        "Comment": "span. Nationalheld"
+        "text": "El Cid",
+        "correct": false,
+        "comment": "span. Nationalheld"
       },
       {
-        "Text": "El Greco",
-        "Correct": true,
-        "Comment": null
+        "text": "El Greco",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Emil Nolde",
-        "Correct": true,
-        "Comment": null
+        "text": "Emil Nolde",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Franz Marc",
-        "Correct": true,
-        "Comment": null
+        "text": "Franz Marc",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Käthe Kollwitz",
-        "Correct": true,
-        "Comment": null
+        "text": "Käthe Kollwitz",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Max Frisch",
-        "Correct": false,
-        "Comment": "Schriftsteller"
+        "text": "Max Frisch",
+        "correct": false,
+        "comment": "Schriftsteller"
       },
       {
-        "Text": "Mies van der Rohe",
-        "Correct": false,
-        "Comment": "Architekt"
+        "text": "Mies van der Rohe",
+        "correct": false,
+        "comment": "Architekt"
       },
       {
-        "Text": "Paul Cezanne",
-        "Correct": true,
-        "Comment": null
+        "text": "Paul Cezanne",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Paul Klee",
-        "Correct": true,
-        "Comment": null
+        "text": "Paul Klee",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Paula Modersohn-Becker",
-        "Correct": true,
-        "Comment": null
+        "text": "Paula Modersohn-Becker",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Salvatore Dali",
-        "Correct": true,
-        "Comment": null
+        "text": "Salvatore Dali",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Tizian",
-        "Correct": true,
-        "Comment": null
+        "text": "Tizian",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Welche Vereine waren bisher schon einmal Dt. Fußballmeister?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Vereine waren bisher schon einmal Dt. Fußballmeister?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Bayer 04 Leverkusen",
-        "Correct": false,
-        "Comment": null
+        "text": "Bayer 04 Leverkusen",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Eintracht Frankfurt",
-        "Correct": true,
-        "Comment": null
+        "text": "Eintracht Frankfurt",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Fortuna Düsseldorf",
-        "Correct": true,
-        "Comment": null
+        "text": "Fortuna Düsseldorf",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Holstein Kiel",
-        "Correct": true,
-        "Comment": null
+        "text": "Holstein Kiel",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Karlsruher FV",
-        "Correct": true,
-        "Comment": null
+        "text": "Karlsruher FV",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Kickers Offenbach",
-        "Correct": false,
-        "Comment": null
+        "text": "Kickers Offenbach",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "MSV Duisburg",
-        "Correct": false,
-        "Comment": null
+        "text": "MSV Duisburg",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Rapid Wien",
-        "Correct": true,
-        "Comment": null
+        "text": "Rapid Wien",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Rot-Weiß Essen",
-        "Correct": true,
-        "Comment": null
+        "text": "Rot-Weiß Essen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Spvgg Fürth",
-        "Correct": true,
-        "Comment": "1914,1926,1929"
+        "text": "Spvgg Fürth",
+        "correct": true,
+        "comment": "1914,1926,1929"
       },
       {
-        "Text": "SV Hannover 96",
-        "Correct": true,
-        "Comment": null
+        "text": "SV Hannover 96",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "TSV 1860 München",
-        "Correct": true,
-        "Comment": null
+        "text": "TSV 1860 München",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "VfB Leipzig",
-        "Correct": true,
-        "Comment": "1903,1906,1913"
+        "text": "VfB Leipzig",
+        "correct": true,
+        "comment": "1903,1906,1913"
       },
       {
-        "Text": "VfL Bochum",
-        "Correct": false,
-        "Comment": null
+        "text": "VfL Bochum",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "VfR Mannheim",
-        "Correct": true,
-        "Comment": null
+        "text": "VfR Mannheim",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Viktoria 89 Berlin",
-        "Correct": true,
-        "Comment": null
+        "text": "Viktoria 89 Berlin",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Was sind Nebenflüsse der Donau?",
-    "Selected": true,
-    "Answers": [
+    "text": "Was sind Nebenflüsse der Donau?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Altmühl",
-        "Correct": true,
-        "Comment": null
+        "text": "Altmühl",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Drau",
-        "Correct": true,
-        "Comment": null
+        "text": "Drau",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Eger",
-        "Correct": false,
-        "Comment": "Nebenfluß der Moldau"
+        "text": "Eger",
+        "correct": false,
+        "comment": "Nebenfluß der Moldau"
       },
       {
-        "Text": "Günz",
-        "Correct": true,
-        "Comment": null
+        "text": "Günz",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Iller",
-        "Correct": true,
-        "Comment": null
+        "text": "Iller",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Isar",
-        "Correct": true,
-        "Comment": null
+        "text": "Isar",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Lech",
-        "Correct": true,
-        "Comment": null
+        "text": "Lech",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Murg",
-        "Correct": false,
-        "Comment": "Nebenfluß des Rheins"
+        "text": "Murg",
+        "correct": false,
+        "comment": "Nebenfluß des Rheins"
       },
       {
-        "Text": "Naab",
-        "Correct": true,
-        "Comment": null
+        "text": "Naab",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Regen",
-        "Correct": true,
-        "Comment": null
+        "text": "Regen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Salzach",
-        "Correct": false,
-        "Comment": "Nebenfluß des Inn"
+        "text": "Salzach",
+        "correct": false,
+        "comment": "Nebenfluß des Inn"
       },
       {
-        "Text": "Save",
-        "Correct": true,
-        "Comment": null
+        "text": "Save",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Tauber",
-        "Correct": false,
-        "Comment": "Nebenfluß des Mains"
+        "text": "Tauber",
+        "correct": false,
+        "comment": "Nebenfluß des Mains"
       },
       {
-        "Text": "Theiß",
-        "Correct": true,
-        "Comment": null
+        "text": "Theiß",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Traun",
-        "Correct": true,
-        "Comment": null
+        "text": "Traun",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Würm",
-        "Correct": true,
-        "Comment": null
+        "text": "Würm",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Was gehört zu Großbritannien?",
-    "Selected": true,
-    "Answers": [
+    "text": "Was gehört zu Großbritannien?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Canterbury",
-        "Correct": true,
-        "Comment": null
+        "text": "Canterbury",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Cardiff",
-        "Correct": true,
-        "Comment": null
+        "text": "Cardiff",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Clyde",
-        "Correct": true,
-        "Comment": null
+        "text": "Clyde",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Devon",
-        "Correct": true,
-        "Comment": null
+        "text": "Devon",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Edingburgh",
-        "Correct": true,
-        "Comment": null
+        "text": "Edingburgh",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Georgetown",
-        "Correct": false,
-        "Comment": "Guyana"
+        "text": "Georgetown",
+        "correct": false,
+        "comment": "Guyana"
       },
       {
-        "Text": "Jersey",
-        "Correct": true,
-        "Comment": null
+        "text": "Jersey",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Limerick",
-        "Correct": false,
-        "Comment": "Irland"
+        "text": "Limerick",
+        "correct": false,
+        "comment": "Irland"
       },
       {
-        "Text": "Llandudno",
-        "Correct": true,
-        "Comment": null
+        "text": "Llandudno",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Loch Ness",
-        "Correct": true,
-        "Comment": null
+        "text": "Loch Ness",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Nottingham",
-        "Correct": true,
-        "Comment": null
+        "text": "Nottingham",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Port Elisabeth",
-        "Correct": false,
-        "Comment": "Südafrika"
+        "text": "Port Elisabeth",
+        "correct": false,
+        "comment": "Südafrika"
       },
       {
-        "Text": "Severn",
-        "Correct": true,
-        "Comment": null
+        "text": "Severn",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Shannon",
-        "Correct": false,
-        "Comment": "Irland"
+        "text": "Shannon",
+        "correct": false,
+        "comment": "Irland"
       },
       {
-        "Text": "Snowdon",
-        "Correct": true,
-        "Comment": null
+        "text": "Snowdon",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Winchester",
-        "Correct": true,
-        "Comment": null
+        "text": "Winchester",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Welche Tiere gehören zu den Katzen?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Tiere gehören zu den Katzen?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Fuchs",
-        "Correct": false,
-        "Comment": "Hund"
+        "text": "Fuchs",
+        "correct": false,
+        "comment": "Hund"
       },
       {
-        "Text": "Gepard",
-        "Correct": true,
-        "Comment": null
+        "text": "Gepard",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Hyäne",
-        "Correct": false,
-        "Comment": "Hund"
+        "text": "Hyäne",
+        "correct": false,
+        "comment": "Hund"
       },
       {
-        "Text": "Jaguar",
-        "Correct": true,
-        "Comment": null
+        "text": "Jaguar",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Leopard",
-        "Correct": true,
-        "Comment": null
+        "text": "Leopard",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Löwe",
-        "Correct": true,
-        "Comment": null
+        "text": "Löwe",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Luchs",
-        "Correct": true,
-        "Comment": null
+        "text": "Luchs",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Manul",
-        "Correct": true,
-        "Comment": null
+        "text": "Manul",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Mungo",
-        "Correct": false,
-        "Comment": "Marder"
+        "text": "Mungo",
+        "correct": false,
+        "comment": "Marder"
       },
       {
-        "Text": "Nebelparder",
-        "Correct": true,
-        "Comment": null
+        "text": "Nebelparder",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Ozelot",
-        "Correct": true,
-        "Comment": null
+        "text": "Ozelot",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Panther",
-        "Correct": true,
-        "Comment": null
+        "text": "Panther",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Puma",
-        "Correct": true,
-        "Comment": null
+        "text": "Puma",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Serval",
-        "Correct": true,
-        "Comment": null
+        "text": "Serval",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Tiger",
-        "Correct": true,
-        "Comment": null
+        "text": "Tiger",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Wombat",
-        "Correct": false,
-        "Comment": "Beuteltier, keine Katze"
+        "text": "Wombat",
+        "correct": false,
+        "comment": "Beuteltier, keine Katze"
       }
     ]
   },
   {
-    "Text": "Welches sind Straßen aus dem Original Monopoly-Spiel?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welches sind Straßen aus dem Original Monopoly-Spiel?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Badstraße",
-        "Correct": true,
-        "Comment": null
+        "text": "Badstraße",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Bismarckstraße",
-        "Correct": false,
-        "Comment": null
+        "text": "Bismarckstraße",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Elisenstraße",
-        "Correct": true,
-        "Comment": null
+        "text": "Elisenstraße",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Kaiserstraße",
-        "Correct": false,
-        "Comment": null
+        "text": "Kaiserstraße",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Lessingstraße",
-        "Correct": true,
-        "Comment": null
+        "text": "Lessingstraße",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Luisenstraße",
-        "Correct": false,
-        "Comment": null
+        "text": "Luisenstraße",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Museumsstraße",
-        "Correct": true,
-        "Comment": null
+        "text": "Museumsstraße",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Opernplatz",
-        "Correct": true,
-        "Comment": null
+        "text": "Opernplatz",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Pariser Platz",
-        "Correct": false,
-        "Comment": null
+        "text": "Pariser Platz",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Parkstraße",
-        "Correct": true,
-        "Comment": null
+        "text": "Parkstraße",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Poststraße",
-        "Correct": true,
-        "Comment": null
+        "text": "Poststraße",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Rathausstraße",
-        "Correct": true,
-        "Comment": null
+        "text": "Rathausstraße",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Schlossallee",
-        "Correct": true,
-        "Comment": null
+        "text": "Schlossallee",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Seestraße",
-        "Correct": true,
-        "Comment": null
+        "text": "Seestraße",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Turmstraße",
-        "Correct": true,
-        "Comment": null
+        "text": "Turmstraße",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Wiener Straße",
-        "Correct": true,
-        "Comment": null
+        "text": "Wiener Straße",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Was gehört zu Schleswig - Holstein?",
-    "Selected": true,
-    "Answers": [
+    "text": "Was gehört zu Schleswig - Holstein?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Bad Doberan",
-        "Correct": false,
-        "Comment": "Mecklenburg"
+        "text": "Bad Doberan",
+        "correct": false,
+        "comment": "Mecklenburg"
       },
       {
-        "Text": "Büsum",
-        "Correct": true,
-        "Comment": null
+        "text": "Büsum",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Cuxhaven",
-        "Correct": false,
-        "Comment": "Niedersachsen"
+        "text": "Cuxhaven",
+        "correct": false,
+        "comment": "Niedersachsen"
       },
       {
-        "Text": "Dagebüll",
-        "Correct": true,
-        "Comment": null
+        "text": "Dagebüll",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Dithmarschen",
-        "Correct": true,
-        "Comment": null
+        "text": "Dithmarschen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Eider",
-        "Correct": true,
-        "Comment": null
+        "text": "Eider",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Eutin",
-        "Correct": true,
-        "Comment": null
+        "text": "Eutin",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Fehmarn",
-        "Correct": true,
-        "Comment": null
+        "text": "Fehmarn",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Heide",
-        "Correct": true,
-        "Comment": null
+        "text": "Heide",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Helgoland",
-        "Correct": true,
-        "Comment": null
+        "text": "Helgoland",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Norderney",
-        "Correct": false,
-        "Comment": "Niedersachsen"
+        "text": "Norderney",
+        "correct": false,
+        "comment": "Niedersachsen"
       },
       {
-        "Text": "Plöner See",
-        "Correct": true,
-        "Comment": null
+        "text": "Plöner See",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Rendsburg",
-        "Correct": true,
-        "Comment": null
+        "text": "Rendsburg",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Schlei",
-        "Correct": true,
-        "Comment": null
+        "text": "Schlei",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Travemünde",
-        "Correct": true,
-        "Comment": null
+        "text": "Travemünde",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Wilhelmshaven",
-        "Correct": false,
-        "Comment": "Niedersachsen"
+        "text": "Wilhelmshaven",
+        "correct": false,
+        "comment": "Niedersachsen"
       }
     ]
   },
   {
-    "Text": "Welches sind Werke von Johann Wolfgang von Goethe?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welches sind Werke von Johann Wolfgang von Goethe?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Das Göttliche",
-        "Correct": true,
-        "Comment": null
+        "text": "Das Göttliche",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Der Kampf mit dem Drachen",
-        "Correct": false,
-        "Comment": "Schiller"
+        "text": "Der Kampf mit dem Drachen",
+        "correct": false,
+        "comment": "Schiller"
       },
       {
-        "Text": "Der König in Thule",
-        "Correct": true,
-        "Comment": null
+        "text": "Der König in Thule",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Der Rattenfänger",
-        "Correct": true,
-        "Comment": null
+        "text": "Der Rattenfänger",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Die Braut von Korinth",
-        "Correct": true,
-        "Comment": null
+        "text": "Die Braut von Korinth",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Die Grenadiere",
-        "Correct": false,
-        "Comment": "Heine"
+        "text": "Die Grenadiere",
+        "correct": false,
+        "comment": "Heine"
       },
       {
-        "Text": "Die Sommernacht",
-        "Correct": false,
-        "Comment": "Klopstock"
+        "text": "Die Sommernacht",
+        "correct": false,
+        "comment": "Klopstock"
       },
       {
-        "Text": "Egmont",
-        "Correct": true,
-        "Comment": null
+        "text": "Egmont",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Ein Sommer-nachtstraum",
-        "Correct": false,
-        "Comment": "Shakespeare"
+        "text": "Ein Sommer-nachtstraum",
+        "correct": false,
+        "comment": "Shakespeare"
       },
       {
-        "Text": "Erlkönig",
-        "Correct": true,
-        "Comment": null
+        "text": "Erlkönig",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Ganymed",
-        "Correct": true,
-        "Comment": null
+        "text": "Ganymed",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Hermann und Dorothea",
-        "Correct": true,
-        "Comment": null
+        "text": "Hermann und Dorothea",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Prometheus",
-        "Correct": true,
-        "Comment": null
+        "text": "Prometheus",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Reineke Fuchs",
-        "Correct": true,
-        "Comment": null
+        "text": "Reineke Fuchs",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Wandrers Nachtlied",
-        "Correct": true,
-        "Comment": null
+        "text": "Wandrers Nachtlied",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "West-östlicher Diwan",
-        "Correct": true,
-        "Comment": null
+        "text": "West-östlicher Diwan",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Welches sind britische Territorien (abhängige Gebiete)?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welches sind britische Territorien (abhängige Gebiete)?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Anguilla",
-        "Correct": true,
-        "Comment": null
+        "text": "Anguilla",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Bermuda",
-        "Correct": true,
-        "Comment": null
+        "text": "Bermuda",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Cayman Islands",
-        "Correct": true,
-        "Comment": null
+        "text": "Cayman Islands",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Falklandinseln",
-        "Correct": true,
-        "Comment": null
+        "text": "Falklandinseln",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Gibraltar",
-        "Correct": true,
-        "Comment": null
+        "text": "Gibraltar",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Guam",
-        "Correct": false,
-        "Comment": "USA"
+        "text": "Guam",
+        "correct": false,
+        "comment": "USA"
       },
       {
-        "Text": "Hongkong",
-        "Correct": false,
-        "Comment": "China"
+        "text": "Hongkong",
+        "correct": false,
+        "comment": "China"
       },
       {
-        "Text": "Jungferninseln",
-        "Correct": true,
-        "Comment": null
+        "text": "Jungferninseln",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Montserrat",
-        "Correct": true,
-        "Comment": null
+        "text": "Montserrat",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Neukaledonien",
-        "Correct": false,
-        "Comment": "Frankreich"
+        "text": "Neukaledonien",
+        "correct": false,
+        "comment": "Frankreich"
       },
       {
-        "Text": "Pitcairninseln",
-        "Correct": true,
-        "Comment": null
+        "text": "Pitcairninseln",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "St. Helena",
-        "Correct": true,
-        "Comment": null
+        "text": "St. Helena",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "St. Lucia",
-        "Correct": false,
-        "Comment": "selbständig"
+        "text": "St. Lucia",
+        "correct": false,
+        "comment": "selbständig"
       },
       {
-        "Text": "Süd-Georgien",
-        "Correct": true,
-        "Comment": null
+        "text": "Süd-Georgien",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Tschagos-Inseln",
-        "Correct": true,
-        "Comment": null
+        "text": "Tschagos-Inseln",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Turks- und Caicosinseln",
-        "Correct": true,
-        "Comment": null
+        "text": "Turks- und Caicosinseln",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Welches sind Bücher von Jules Verne?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welches sind Bücher von Jules Verne?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "20000 Meilen unter den Meeren",
-        "Correct": true,
-        "Comment": null
+        "text": "20000 Meilen unter den Meeren",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Das Karpatenschloss",
-        "Correct": true,
-        "Comment": null
+        "text": "Das Karpatenschloss",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Der Graf von Montechristo",
-        "Correct": false,
-        "Comment": "Dumas"
+        "text": "Der Graf von Montechristo",
+        "correct": false,
+        "comment": "Dumas"
       },
       {
-        "Text": "Der Kurier des Zaren",
-        "Correct": true,
-        "Comment": null
+        "text": "Der Kurier des Zaren",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Die Eissphinx",
-        "Correct": true,
-        "Comment": null
+        "text": "Die Eissphinx",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Die geheimnisvolle Insel",
-        "Correct": true,
-        "Comment": null
+        "text": "Die geheimnisvolle Insel",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Die Kinder des Kapitäns Grant",
-        "Correct": true,
-        "Comment": null
+        "text": "Die Kinder des Kapitäns Grant",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Die Zeitmaschine",
-        "Correct": false,
-        "Comment": "E.G. Wells"
+        "text": "Die Zeitmaschine",
+        "correct": false,
+        "comment": "E.G. Wells"
       },
       {
-        "Text": "Fünf Wochen im Ballon",
-        "Correct": true,
-        "Comment": null
+        "text": "Fünf Wochen im Ballon",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Metropolis",
-        "Correct": false,
-        "Comment": "Lang"
+        "text": "Metropolis",
+        "correct": false,
+        "comment": "Lang"
       },
       {
-        "Text": "Moby Dick",
-        "Correct": false,
-        "Comment": "Melville"
+        "text": "Moby Dick",
+        "correct": false,
+        "comment": "Melville"
       },
       {
-        "Text": "Reise um den Mond",
-        "Correct": true,
-        "Comment": null
+        "text": "Reise um den Mond",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Reise um die Erde in 80 Tagen",
-        "Correct": true,
-        "Comment": null
+        "text": "Reise um die Erde in 80 Tagen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Reise zum Mittelpunkt der Erde",
-        "Correct": true,
-        "Comment": null
+        "text": "Reise zum Mittelpunkt der Erde",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Von der Erde zum Mond",
-        "Correct": true,
-        "Comment": null
+        "text": "Von der Erde zum Mond",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Zwei Jahre Ferien",
-        "Correct": true,
-        "Comment": null
+        "text": "Zwei Jahre Ferien",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Wobei handelt es sich um ehemalige Kolonien des Deutschen Reiches?",
-    "Selected": true,
-    "Answers": [
+    "text": "Wobei handelt es sich um ehemalige Kolonien des Deutschen Reiches?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Angola",
-        "Correct": false,
-        "Comment": "Portugal"
+        "text": "Angola",
+        "correct": false,
+        "comment": "Portugal"
       },
       {
-        "Text": "Bismark-Archipel",
-        "Correct": true,
-        "Comment": null
+        "text": "Bismark-Archipel",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Burundi",
-        "Correct": true,
-        "Comment": null
+        "text": "Burundi",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Elfenbeinküste",
-        "Correct": false,
-        "Comment": "Frankreich"
+        "text": "Elfenbeinküste",
+        "correct": false,
+        "comment": "Frankreich"
       },
       {
-        "Text": "Franz-Josefs-Land",
-        "Correct": false,
-        "Comment": "Russland"
+        "text": "Franz-Josefs-Land",
+        "correct": false,
+        "comment": "Russland"
       },
       {
-        "Text": "Kamerun",
-        "Correct": true,
-        "Comment": null
+        "text": "Kamerun",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Karolinen",
-        "Correct": true,
-        "Comment": null
+        "text": "Karolinen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Kiautschu",
-        "Correct": true,
-        "Comment": null
+        "text": "Kiautschu",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Namibia",
-        "Correct": true,
-        "Comment": null
+        "text": "Namibia",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Nauru",
-        "Correct": true,
-        "Comment": null
+        "text": "Nauru",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Neuguinea",
-        "Correct": true,
-        "Comment": null
+        "text": "Neuguinea",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Palau",
-        "Correct": true,
-        "Comment": null
+        "text": "Palau",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Philippinen",
-        "Correct": false,
-        "Comment": "Spanien"
+        "text": "Philippinen",
+        "correct": false,
+        "comment": "Spanien"
       },
       {
-        "Text": "Samoa",
-        "Correct": true,
-        "Comment": null
+        "text": "Samoa",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Tanganjeka",
-        "Correct": true,
-        "Comment": null
+        "text": "Tanganjeka",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Togo",
-        "Correct": true,
-        "Comment": null
+        "text": "Togo",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Welche dieser deutschen Fußballspieler war Weltmeister?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche dieser deutschen Fußballspieler war Weltmeister?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Bernd Hölzenbein",
-        "Correct": true,
-        "Comment": null
+        "text": "Bernd Hölzenbein",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Berti Vogts",
-        "Correct": true,
-        "Comment": null
+        "text": "Berti Vogts",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Harald Schuhmacher",
-        "Correct": false,
-        "Comment": null
+        "text": "Harald Schuhmacher",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Horst Eckel",
-        "Correct": true,
-        "Comment": null
+        "text": "Horst Eckel",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Josef Maier",
-        "Correct": true,
-        "Comment": null
+        "text": "Josef Maier",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Jupp Posipal",
-        "Correct": true,
-        "Comment": null
+        "text": "Jupp Posipal",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Karl Mai",
-        "Correct": true,
-        "Comment": null
+        "text": "Karl Mai",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Klaus Augenthaler",
-        "Correct": true,
-        "Comment": null
+        "text": "Klaus Augenthaler",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Klaus Fischer",
-        "Correct": false,
-        "Comment": null
+        "text": "Klaus Fischer",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Matthias Sammer",
-        "Correct": false,
-        "Comment": null
+        "text": "Matthias Sammer",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Rainer Bonhof",
-        "Correct": true,
-        "Comment": null
+        "text": "Rainer Bonhof",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Rudi Völler",
-        "Correct": true,
-        "Comment": null
+        "text": "Rudi Völler",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Stefan Reuter",
-        "Correct": true,
-        "Comment": null
+        "text": "Stefan Reuter",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Thomas Häßler",
-        "Correct": true,
-        "Comment": null
+        "text": "Thomas Häßler",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Uwe Seeler",
-        "Correct": false,
-        "Comment": null
+        "text": "Uwe Seeler",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Werner Liebrich",
-        "Correct": true,
-        "Comment": null
+        "text": "Werner Liebrich",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Welches sind afrikanische Staaten?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welches sind afrikanische Staaten?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Botswana",
-        "Correct": true,
-        "Comment": null
+        "text": "Botswana",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Djibouti",
-        "Correct": true,
-        "Comment": null
+        "text": "Djibouti",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Ghana",
-        "Correct": true,
-        "Comment": null
+        "text": "Ghana",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Kapverden",
-        "Correct": true,
-        "Comment": null
+        "text": "Kapverden",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Kiribati",
-        "Correct": false,
-        "Comment": "Ozeanien"
+        "text": "Kiribati",
+        "correct": false,
+        "comment": "Ozeanien"
       },
       {
-        "Text": "Komoren",
-        "Correct": true,
-        "Comment": null
+        "text": "Komoren",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Lesotho",
-        "Correct": true,
-        "Comment": null
+        "text": "Lesotho",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Liberia",
-        "Correct": true,
-        "Comment": null
+        "text": "Liberia",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Malawi",
-        "Correct": true,
-        "Comment": null
+        "text": "Malawi",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Malediven",
-        "Correct": false,
-        "Comment": "Asien"
+        "text": "Malediven",
+        "correct": false,
+        "comment": "Asien"
       },
       {
-        "Text": "Mauritius",
-        "Correct": true,
-        "Comment": null
+        "text": "Mauritius",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Panama",
-        "Correct": false,
-        "Comment": "Mittelamerika"
+        "text": "Panama",
+        "correct": false,
+        "comment": "Mittelamerika"
       },
       {
-        "Text": "Ruanda",
-        "Correct": true,
-        "Comment": null
+        "text": "Ruanda",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Seychellen",
-        "Correct": true,
-        "Comment": null
+        "text": "Seychellen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Swasiland",
-        "Correct": true,
-        "Comment": null
+        "text": "Swasiland",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Vanuatu",
-        "Correct": false,
-        "Comment": "Ozeanien"
+        "text": "Vanuatu",
+        "correct": false,
+        "comment": "Ozeanien"
       }
     ]
   },
   {
-    "Text": "Welches sind Berliner Bauwerke?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welches sind Berliner Bauwerke?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Bauhaus Zentrum",
-        "Correct": false,
-        "Comment": "Dessau"
+        "text": "Bauhaus Zentrum",
+        "correct": false,
+        "comment": "Dessau"
       },
       {
-        "Text": "Brandenburger Tor",
-        "Correct": true,
-        "Comment": null
+        "text": "Brandenburger Tor",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Charlottenburger Schloss",
-        "Correct": true,
-        "Comment": null
+        "text": "Charlottenburger Schloss",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Deutsches Museum",
-        "Correct": false,
-        "Comment": "München"
+        "text": "Deutsches Museum",
+        "correct": false,
+        "comment": "München"
       },
       {
-        "Text": "Europa-Center",
-        "Correct": true,
-        "Comment": null
+        "text": "Europa-Center",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Fernsehturm am Alex",
-        "Correct": true,
-        "Comment": null
+        "text": "Fernsehturm am Alex",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Funkturm",
-        "Correct": true,
-        "Comment": null
+        "text": "Funkturm",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Luftbrücken-denkmal",
-        "Correct": true,
-        "Comment": null
+        "text": "Luftbrücken-denkmal",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Pergamon-Museum",
-        "Correct": true,
-        "Comment": null
+        "text": "Pergamon-Museum",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Reichstag",
-        "Correct": true,
-        "Comment": null
+        "text": "Reichstag",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Rotes Rathaus",
-        "Correct": true,
-        "Comment": null
+        "text": "Rotes Rathaus",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Schloß Sanssoussi",
-        "Correct": false,
-        "Comment": "Potsdam"
+        "text": "Schloß Sanssoussi",
+        "correct": false,
+        "comment": "Potsdam"
       },
       {
-        "Text": "Siegessäule",
-        "Correct": true,
-        "Comment": null
+        "text": "Siegessäule",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Sony-Plaza",
-        "Correct": true,
-        "Comment": null
+        "text": "Sony-Plaza",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Sowjet. Ehrenmahl",
-        "Correct": true,
-        "Comment": null
+        "text": "Sowjet. Ehrenmahl",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Zwinger",
-        "Correct": false,
-        "Comment": "Dresden"
+        "text": "Zwinger",
+        "correct": false,
+        "comment": "Dresden"
       }
     ]
   },
   {
-    "Text": "Welche Inseln liegen im Atlantischen Ozean?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Inseln liegen im Atlantischen Ozean?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Azoren",
-        "Correct": true,
-        "Comment": null
+        "text": "Azoren",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Bornholm",
-        "Correct": false,
-        "Comment": "Ostsee"
+        "text": "Bornholm",
+        "correct": false,
+        "comment": "Ostsee"
       },
       {
-        "Text": "Falklandinseln",
-        "Correct": true,
-        "Comment": null
+        "text": "Falklandinseln",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Färöer-inseln",
-        "Correct": true,
-        "Comment": null
+        "text": "Färöer-inseln",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Galapagos Inseln",
-        "Correct": false,
-        "Comment": "Pazifik"
+        "text": "Galapagos Inseln",
+        "correct": false,
+        "comment": "Pazifik"
       },
       {
-        "Text": "Hebriden",
-        "Correct": true,
-        "Comment": null
+        "text": "Hebriden",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Irland",
-        "Correct": true,
-        "Comment": null
+        "text": "Irland",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Island",
-        "Correct": true,
-        "Comment": null
+        "text": "Island",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Lofoten",
-        "Correct": true,
-        "Comment": null
+        "text": "Lofoten",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Madeira",
-        "Correct": true,
-        "Comment": null
+        "text": "Madeira",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Malta",
-        "Correct": false,
-        "Comment": "Mittelmeer"
+        "text": "Malta",
+        "correct": false,
+        "comment": "Mittelmeer"
       },
       {
-        "Text": "Neufundland",
-        "Correct": true,
-        "Comment": null
+        "text": "Neufundland",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Sansibar",
-        "Correct": false,
-        "Comment": "Indischer Ozean"
+        "text": "Sansibar",
+        "correct": false,
+        "comment": "Indischer Ozean"
       },
       {
-        "Text": "Sao Tome",
-        "Correct": true,
-        "Comment": null
+        "text": "Sao Tome",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "St. Helena",
-        "Correct": true,
-        "Comment": null
+        "text": "St. Helena",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Teneriffa",
-        "Correct": true,
-        "Comment": null
+        "text": "Teneriffa",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Welches sind Wirbeltiere?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welches sind Wirbeltiere?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Aal",
-        "Correct": true,
-        "Comment": null
+        "text": "Aal",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Blindschleiche",
-        "Correct": true,
-        "Comment": null
+        "text": "Blindschleiche",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Chamäleon",
-        "Correct": true,
-        "Comment": null
+        "text": "Chamäleon",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Frosch",
-        "Correct": true,
-        "Comment": null
+        "text": "Frosch",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Hai",
-        "Correct": true,
-        "Comment": null
+        "text": "Hai",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Kobra",
-        "Correct": true,
-        "Comment": null
+        "text": "Kobra",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Krebs",
-        "Correct": false,
-        "Comment": "Krebstiere"
+        "text": "Krebs",
+        "correct": false,
+        "comment": "Krebstiere"
       },
       {
-        "Text": "Pinguin",
-        "Correct": true,
-        "Comment": null
+        "text": "Pinguin",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Ratte",
-        "Correct": true,
-        "Comment": null
+        "text": "Ratte",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Regenwurm",
-        "Correct": false,
-        "Comment": "Würmer"
+        "text": "Regenwurm",
+        "correct": false,
+        "comment": "Würmer"
       },
       {
-        "Text": "Salamander",
-        "Correct": true,
-        "Comment": null
+        "text": "Salamander",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Schildkröte",
-        "Correct": true,
-        "Comment": null
+        "text": "Schildkröte",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Schnecke",
-        "Correct": false,
-        "Comment": "Weichtier"
+        "text": "Schnecke",
+        "correct": false,
+        "comment": "Weichtier"
       },
       {
-        "Text": "Skorpion",
-        "Correct": false,
-        "Comment": "Spinnen"
+        "text": "Skorpion",
+        "correct": false,
+        "comment": "Spinnen"
       },
       {
-        "Text": "Storch",
-        "Correct": true,
-        "Comment": null
+        "text": "Storch",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Unke",
-        "Correct": true,
-        "Comment": null
+        "text": "Unke",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Welches sind Opern?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welches sind Opern?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Aida",
-        "Correct": true,
-        "Comment": null
+        "text": "Aida",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Anatevka",
-        "Correct": false,
-        "Comment": "Musical"
+        "text": "Anatevka",
+        "correct": false,
+        "comment": "Musical"
       },
       {
-        "Text": "Carmen",
-        "Correct": true,
-        "Comment": null
+        "text": "Carmen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Carmina Burana",
-        "Correct": false,
-        "Comment": "Liedersammlung"
+        "text": "Carmina Burana",
+        "correct": false,
+        "comment": "Liedersammlung"
       },
       {
-        "Text": "Der Freischütz",
-        "Correct": true,
-        "Comment": null
+        "text": "Der Freischütz",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Der Rosenkavalier",
-        "Correct": true,
-        "Comment": null
+        "text": "Der Rosenkavalier",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Die lustigen Weiber von Windsor",
-        "Correct": true,
-        "Comment": null
+        "text": "Die lustigen Weiber von Windsor",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Die Zauberflöte",
-        "Correct": true,
-        "Comment": null
+        "text": "Die Zauberflöte",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Feuerwerk",
-        "Correct": false,
-        "Comment": "musikal. Komödie"
+        "text": "Feuerwerk",
+        "correct": false,
+        "comment": "musikal. Komödie"
       },
       {
-        "Text": "Fidelio",
-        "Correct": true,
-        "Comment": null
+        "text": "Fidelio",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Hänsel und Gretel",
-        "Correct": true,
-        "Comment": null
+        "text": "Hänsel und Gretel",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Lohengrin",
-        "Correct": true,
-        "Comment": null
+        "text": "Lohengrin",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Madame Butterfly",
-        "Correct": true,
-        "Comment": null
+        "text": "Madame Butterfly",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Pariser Leben",
-        "Correct": false,
-        "Comment": "Operrette"
+        "text": "Pariser Leben",
+        "correct": false,
+        "comment": "Operrette"
       },
       {
-        "Text": "Pique Dame",
-        "Correct": true,
-        "Comment": null
+        "text": "Pique Dame",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Porgy und Bess",
-        "Correct": true,
-        "Comment": null
+        "text": "Porgy und Bess",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Was gehört zu Spanien?",
-    "Selected": true,
-    "Answers": [
+    "text": "Was gehört zu Spanien?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Cadiz",
-        "Correct": true,
-        "Comment": null
+        "text": "Cadiz",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Ceuta",
-        "Correct": true,
-        "Comment": null
+        "text": "Ceuta",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Cordoba",
-        "Correct": true,
-        "Comment": null
+        "text": "Cordoba",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Cuzco",
-        "Correct": false,
-        "Comment": "Peru"
+        "text": "Cuzco",
+        "correct": false,
+        "comment": "Peru"
       },
       {
-        "Text": "Elche",
-        "Correct": true,
-        "Comment": null
+        "text": "Elche",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Faro",
-        "Correct": false,
-        "Comment": "Portugal"
+        "text": "Faro",
+        "correct": false,
+        "comment": "Portugal"
       },
       {
-        "Text": "Formentera",
-        "Correct": true,
-        "Comment": null
+        "text": "Formentera",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Ibiza",
-        "Correct": true,
-        "Comment": null
+        "text": "Ibiza",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Lanzarote",
-        "Correct": true,
-        "Comment": null
+        "text": "Lanzarote",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Leon",
-        "Correct": true,
-        "Comment": null
+        "text": "Leon",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Madeira",
-        "Correct": false,
-        "Comment": "Portugal"
+        "text": "Madeira",
+        "correct": false,
+        "comment": "Portugal"
       },
       {
-        "Text": "Malaga",
-        "Correct": true,
-        "Comment": null
+        "text": "Malaga",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Mellila",
-        "Correct": true,
-        "Comment": null
+        "text": "Mellila",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Mendoza",
-        "Correct": false,
-        "Comment": "Argentinien"
+        "text": "Mendoza",
+        "correct": false,
+        "comment": "Argentinien"
       },
       {
-        "Text": "San Sebastian",
-        "Correct": true,
-        "Comment": null
+        "text": "San Sebastian",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Vigo",
-        "Correct": true,
-        "Comment": null
+        "text": "Vigo",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Welches sind nordamerikanische Indianerstämme?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welches sind nordamerikanische Indianerstämme?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Apachen",
-        "Correct": true,
-        "Comment": null
+        "text": "Apachen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Cheyenne",
-        "Correct": true,
-        "Comment": null
+        "text": "Cheyenne",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Chiricahuas",
-        "Correct": true,
-        "Comment": null
+        "text": "Chiricahuas",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Irokesen",
-        "Correct": true,
-        "Comment": null
+        "text": "Irokesen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Kiowas",
-        "Correct": true,
-        "Comment": null
+        "text": "Kiowas",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Kreolen",
-        "Correct": false,
-        "Comment": "Karibik"
+        "text": "Kreolen",
+        "correct": false,
+        "comment": "Karibik"
       },
       {
-        "Text": "Maori",
-        "Correct": false,
-        "Comment": "Neuseeland"
+        "text": "Maori",
+        "correct": false,
+        "comment": "Neuseeland"
       },
       {
-        "Text": "Massai",
-        "Correct": false,
-        "Comment": "Ostafrika"
+        "text": "Massai",
+        "correct": false,
+        "comment": "Ostafrika"
       },
       {
-        "Text": "Maya",
-        "Correct": false,
-        "Comment": "Mittelamerika"
+        "text": "Maya",
+        "correct": false,
+        "comment": "Mittelamerika"
       },
       {
-        "Text": "Mohikaner",
-        "Correct": true,
-        "Comment": null
+        "text": "Mohikaner",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Navajo",
-        "Correct": true,
-        "Comment": null
+        "text": "Navajo",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Nez Perce",
-        "Correct": true,
-        "Comment": null
+        "text": "Nez Perce",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Schoschonen",
-        "Correct": true,
-        "Comment": null
+        "text": "Schoschonen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Seminole",
-        "Correct": true,
-        "Comment": null
+        "text": "Seminole",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Sioux",
-        "Correct": true,
-        "Comment": null
+        "text": "Sioux",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Ute",
-        "Correct": true,
-        "Comment": null
+        "text": "Ute",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Welches sind Gesamtsieger der Tour de France?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welches sind Gesamtsieger der Tour de France?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Bernard Hinault",
-        "Correct": true,
-        "Comment": null
+        "text": "Bernard Hinault",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Bjarne Rijs",
-        "Correct": true,
-        "Comment": null
+        "text": "Bjarne Rijs",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Eddy Merckx",
-        "Correct": true,
-        "Comment": null
+        "text": "Eddy Merckx",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Erich Zabel",
-        "Correct": false,
-        "Comment": "Grünes Trikot"
+        "text": "Erich Zabel",
+        "correct": false,
+        "comment": "Grünes Trikot"
       },
       {
-        "Text": "Fausto Coppi",
-        "Correct": true,
-        "Comment": null
+        "text": "Fausto Coppi",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Greg Lemond",
-        "Correct": true,
-        "Comment": null
+        "text": "Greg Lemond",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Jan Ullrich",
-        "Correct": true,
-        "Comment": null
+        "text": "Jan Ullrich",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Jaques Anquetil",
-        "Correct": true,
-        "Comment": null
+        "text": "Jaques Anquetil",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Lance Armstrong",
-        "Correct": true,
-        "Comment": null
+        "text": "Lance Armstrong",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Louison Bobet",
-        "Correct": true,
-        "Comment": null
+        "text": "Louison Bobet",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Marco Pantani",
-        "Correct": true,
-        "Comment": null
+        "text": "Marco Pantani",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Miquel Indurain",
-        "Correct": true,
-        "Comment": null
+        "text": "Miquel Indurain",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Olaf Ludwig",
-        "Correct": false,
-        "Comment": "Grünes Trikot"
+        "text": "Olaf Ludwig",
+        "correct": false,
+        "comment": "Grünes Trikot"
       },
       {
-        "Text": "Pedro Delgado",
-        "Correct": true,
-        "Comment": null
+        "text": "Pedro Delgado",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Raymond Poulidor",
-        "Correct": false,
-        "Comment": "mehrmals 2."
+        "text": "Raymond Poulidor",
+        "correct": false,
+        "comment": "mehrmals 2."
       },
       {
-        "Text": "Richard Virenque",
-        "Correct": false,
-        "Comment": "Bergwertung"
+        "text": "Richard Virenque",
+        "correct": false,
+        "comment": "Bergwertung"
       }
     ]
   },
   {
-    "Text": "Welche Städte liegen auf der Nordosthälfte der Weltkugel?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Städte liegen auf der Nordosthälfte der Weltkugel?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Aden",
-        "Correct": true,
-        "Comment": null
+        "text": "Aden",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Algier",
-        "Correct": true,
-        "Comment": null
+        "text": "Algier",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Barcelona",
-        "Correct": true,
-        "Comment": null
+        "text": "Barcelona",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Bordeaux",
-        "Correct": false,
-        "Comment": "Nordwest"
+        "text": "Bordeaux",
+        "correct": false,
+        "comment": "Nordwest"
       },
       {
-        "Text": "Casablanca",
-        "Correct": false,
-        "Comment": "Nordwest"
+        "text": "Casablanca",
+        "correct": false,
+        "comment": "Nordwest"
       },
       {
-        "Text": "Djakarta",
-        "Correct": false,
-        "Comment": "Südost"
+        "text": "Djakarta",
+        "correct": false,
+        "comment": "Südost"
       },
       {
-        "Text": "Frankfurt",
-        "Correct": true,
-        "Comment": null
+        "text": "Frankfurt",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Hongkong",
-        "Correct": true,
-        "Comment": null
+        "text": "Hongkong",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Kairo",
-        "Correct": true,
-        "Comment": null
+        "text": "Kairo",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Lissabon",
-        "Correct": false,
-        "Comment": "Nordwest"
+        "text": "Lissabon",
+        "correct": false,
+        "comment": "Nordwest"
       },
       {
-        "Text": "Manila",
-        "Correct": true,
-        "Comment": null
+        "text": "Manila",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Oslo",
-        "Correct": true,
-        "Comment": null
+        "text": "Oslo",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Paris",
-        "Correct": true,
-        "Comment": null
+        "text": "Paris",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Rom",
-        "Correct": true,
-        "Comment": null
+        "text": "Rom",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Singapur",
-        "Correct": true,
-        "Comment": null
+        "text": "Singapur",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Tunis",
-        "Correct": true,
-        "Comment": null
+        "text": "Tunis",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Welches sind Automarken?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welches sind Automarken?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Alfa Romeo",
-        "Correct": true,
-        "Comment": null
+        "text": "Alfa Romeo",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Chevrolet",
-        "Correct": true,
-        "Comment": null
+        "text": "Chevrolet",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Ferrari",
-        "Correct": true,
-        "Comment": null
+        "text": "Ferrari",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Havannah",
-        "Correct": false,
-        "Comment": "Zigarre"
+        "text": "Havannah",
+        "correct": false,
+        "comment": "Zigarre"
       },
       {
-        "Text": "Honda",
-        "Correct": true,
-        "Comment": null
+        "text": "Honda",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Lada",
-        "Correct": true,
-        "Comment": null
+        "text": "Lada",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Lamborghini",
-        "Correct": true,
-        "Comment": null
+        "text": "Lamborghini",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Maserati",
-        "Correct": true,
-        "Comment": null
+        "text": "Maserati",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "McLaren",
-        "Correct": false,
-        "Comment": "Rennstall"
+        "text": "McLaren",
+        "correct": false,
+        "comment": "Rennstall"
       },
       {
-        "Text": "Opel",
-        "Correct": true,
-        "Comment": null
+        "text": "Opel",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Punto",
-        "Correct": false,
-        "Comment": "Auto-Modell von FIAT"
+        "text": "Punto",
+        "correct": false,
+        "comment": "Auto-Modell von FIAT"
       },
       {
-        "Text": "Rolls Royce",
-        "Correct": true,
-        "Comment": null
+        "text": "Rolls Royce",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Seat",
-        "Correct": true,
-        "Comment": null
+        "text": "Seat",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Toyota",
-        "Correct": true,
-        "Comment": null
+        "text": "Toyota",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Volvo",
-        "Correct": true,
-        "Comment": null
+        "text": "Volvo",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Yamaha",
-        "Correct": false,
-        "Comment": "Motorrad"
+        "text": "Yamaha",
+        "correct": false,
+        "comment": "Motorrad"
       }
     ]
   },
   {
-    "Text": "Staaten mit monarch. Staatsoberhäuptern?",
-    "Selected": true,
-    "Answers": [
+    "text": "Staaten mit monarch. Staatsoberhäuptern?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Andorra",
-        "Correct": false,
-        "Comment": null
+        "text": "Andorra",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Belgien",
-        "Correct": true,
-        "Comment": null
+        "text": "Belgien",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Dänemark",
-        "Correct": true,
-        "Comment": null
+        "text": "Dänemark",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Finnland",
-        "Correct": false,
-        "Comment": null
+        "text": "Finnland",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Griechenland",
-        "Correct": false,
-        "Comment": null
+        "text": "Griechenland",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Großbritannien",
-        "Correct": true,
-        "Comment": null
+        "text": "Großbritannien",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Japan",
-        "Correct": true,
-        "Comment": null
+        "text": "Japan",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Kanada",
-        "Correct": true,
-        "Comment": null
+        "text": "Kanada",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Luxemburg",
-        "Correct": true,
-        "Comment": null
+        "text": "Luxemburg",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Monaco",
-        "Correct": true,
-        "Comment": null
+        "text": "Monaco",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Niederlande",
-        "Correct": true,
-        "Comment": null
+        "text": "Niederlande",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Norwegen",
-        "Correct": true,
-        "Comment": null
+        "text": "Norwegen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Österreich",
-        "Correct": false,
-        "Comment": null
+        "text": "Österreich",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Schweden",
-        "Correct": true,
-        "Comment": null
+        "text": "Schweden",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Spanien",
-        "Correct": true,
-        "Comment": null
+        "text": "Spanien",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Thailand",
-        "Correct": true,
-        "Comment": null
+        "text": "Thailand",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Welches sind Blasinstrumente?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welches sind Blasinstrumente?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Cello",
-        "Correct": false,
-        "Comment": "Saiteninstrument"
+        "text": "Cello",
+        "correct": false,
+        "comment": "Saiteninstrument"
       },
       {
-        "Text": "Cemballo",
-        "Correct": false,
-        "Comment": "Tasteninstrument"
+        "text": "Cemballo",
+        "correct": false,
+        "comment": "Tasteninstrument"
       },
       {
-        "Text": "Didgeridoo",
-        "Correct": true,
-        "Comment": null
+        "text": "Didgeridoo",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Dudelsack",
-        "Correct": true,
-        "Comment": "Sackpfeife, aerophones Blasinstrument"
+        "text": "Dudelsack",
+        "correct": true,
+        "comment": "Sackpfeife, aerophones Blasinstrument"
       },
       {
-        "Text": "Fagott",
-        "Correct": true,
-        "Comment": null
+        "text": "Fagott",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Klarinette",
-        "Correct": true,
-        "Comment": null
+        "text": "Klarinette",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Kornett",
-        "Correct": true,
-        "Comment": null
+        "text": "Kornett",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Lure",
-        "Correct": true,
-        "Comment": null
+        "text": "Lure",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Oboe",
-        "Correct": true,
-        "Comment": null
+        "text": "Oboe",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Okarina",
-        "Correct": true,
-        "Comment": null
+        "text": "Okarina",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Pikkolo",
-        "Correct": true,
-        "Comment": null
+        "text": "Pikkolo",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Rackett",
-        "Correct": true,
-        "Comment": null
+        "text": "Rackett",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Schalmei",
-        "Correct": true,
-        "Comment": null
+        "text": "Schalmei",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Serpent",
-        "Correct": true,
-        "Comment": null
+        "text": "Serpent",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Spinett",
-        "Correct": false,
-        "Comment": "Tasteninstrument"
+        "text": "Spinett",
+        "correct": false,
+        "comment": "Tasteninstrument"
       },
       {
-        "Text": "Tuba",
-        "Correct": true,
-        "Comment": null
+        "text": "Tuba",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Welches sind Städte in Rheinland-Pfalz?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welches sind Städte in Rheinland-Pfalz?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Bad Neuenahr",
-        "Correct": true,
-        "Comment": null
+        "text": "Bad Neuenahr",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Bingen",
-        "Correct": true,
-        "Comment": null
+        "text": "Bingen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Bitburg",
-        "Correct": true,
-        "Comment": null
+        "text": "Bitburg",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Idar-Oberstein",
-        "Correct": true,
-        "Comment": null
+        "text": "Idar-Oberstein",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Kaiserslautern",
-        "Correct": true,
-        "Comment": null
+        "text": "Kaiserslautern",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Koblenz",
-        "Correct": true,
-        "Comment": null
+        "text": "Koblenz",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Mainz",
-        "Correct": true,
-        "Comment": null
+        "text": "Mainz",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Mannheim",
-        "Correct": false,
-        "Comment": "Baden-Württemberg"
+        "text": "Mannheim",
+        "correct": false,
+        "comment": "Baden-Württemberg"
       },
       {
-        "Text": "Merzig",
-        "Correct": false,
-        "Comment": "Saarland"
+        "text": "Merzig",
+        "correct": false,
+        "comment": "Saarland"
       },
       {
-        "Text": "Pirmasens",
-        "Correct": true,
-        "Comment": null
+        "text": "Pirmasens",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Rüdesheim",
-        "Correct": false,
-        "Comment": "Hessen"
+        "text": "Rüdesheim",
+        "correct": false,
+        "comment": "Hessen"
       },
       {
-        "Text": "Saarburg",
-        "Correct": true,
-        "Comment": null
+        "text": "Saarburg",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Trier",
-        "Correct": true,
-        "Comment": null
+        "text": "Trier",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Wetzlar",
-        "Correct": false,
-        "Comment": "Hessen"
+        "text": "Wetzlar",
+        "correct": false,
+        "comment": "Hessen"
       },
       {
-        "Text": "Worms",
-        "Correct": true,
-        "Comment": null
+        "text": "Worms",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Zweibrücken",
-        "Correct": true,
-        "Comment": null
+        "text": "Zweibrücken",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Welche Motorradbezeichnungen gibt oder gab es?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Motorradbezeichnungen gibt oder gab es?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Adler",
-        "Correct": true,
-        "Comment": "deutsche Marke; u. a. MB 250"
+        "text": "Adler",
+        "correct": true,
+        "comment": "deutsche Marke; u. a. MB 250"
       },
       {
-        "Text": "Africa Twin",
-        "Correct": true,
-        "Comment": "Honda Africa Twin"
+        "text": "Africa Twin",
+        "correct": true,
+        "comment": "Honda Africa Twin"
       },
       {
-        "Text": "Bandit",
-        "Correct": true,
-        "Comment": "Suzuki"
+        "text": "Bandit",
+        "correct": true,
+        "comment": "Suzuki"
       },
       {
-        "Text": "Gold Wing",
-        "Correct": true,
-        "Comment": "Honda Gold Wing"
+        "text": "Gold Wing",
+        "correct": true,
+        "comment": "Honda Gold Wing"
       },
       {
-        "Text": "Güllepumpe",
-        "Correct": true,
-        "Comment": "Honda CX 500"
+        "text": "Güllepumpe",
+        "correct": true,
+        "comment": "Honda CX 500"
       },
       {
-        "Text": "Gummikuh",
-        "Correct": true,
-        "Comment": "alle BMW mit Boxer"
+        "text": "Gummikuh",
+        "correct": true,
+        "comment": "alle BMW mit Boxer"
       },
       {
-        "Text": "Intruder",
-        "Correct": true,
-        "Comment": "Suzuki"
+        "text": "Intruder",
+        "correct": true,
+        "comment": "Suzuki"
       },
       {
-        "Text": "Jaguar",
-        "Correct": false,
-        "Comment": null
+        "text": "Jaguar",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Mammut",
-        "Correct": true,
-        "Comment": "Münch Mammut"
+        "text": "Mammut",
+        "correct": true,
+        "comment": "Münch Mammut"
       },
       {
-        "Text": "Monster",
-        "Correct": true,
-        "Comment": "z.B. Ducati Monster 750"
+        "text": "Monster",
+        "correct": true,
+        "comment": "z.B. Ducati Monster 750"
       },
       {
-        "Text": "Puma",
-        "Correct": false,
-        "Comment": null
+        "text": "Puma",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Thunderbird",
-        "Correct": true,
-        "Comment": "Triumph Thunderbird Sport"
+        "text": "Thunderbird",
+        "correct": true,
+        "comment": "Triumph Thunderbird Sport"
       },
       {
-        "Text": "Tiger",
-        "Correct": true,
-        "Comment": "Triumph Tiger"
+        "text": "Tiger",
+        "correct": true,
+        "comment": "Triumph Tiger"
       },
       {
-        "Text": "Transalp",
-        "Correct": true,
-        "Comment": "Honda Transalp"
+        "text": "Transalp",
+        "correct": true,
+        "comment": "Honda Transalp"
       },
       {
-        "Text": "Wasserbüffel",
-        "Correct": true,
-        "Comment": "Spitzname der Suzuki GT 750"
+        "text": "Wasserbüffel",
+        "correct": true,
+        "comment": "Spitzname der Suzuki GT 750"
       },
       {
-        "Text": "Wonder",
-        "Correct": false,
-        "Comment": null
+        "text": "Wonder",
+        "correct": false,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Wer war/ist amerikanischer Präsident?",
-    "Selected": true,
-    "Answers": [
+    "text": "Wer war/ist amerikanischer Präsident?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Abraham Lincoln",
-        "Correct": true,
-        "Comment": "1861 - 1865"
+        "text": "Abraham Lincoln",
+        "correct": true,
+        "comment": "1861 - 1865"
       },
       {
-        "Text": "Arnold Schwarzenegger",
-        "Correct": false,
-        "Comment": null
+        "text": "Arnold Schwarzenegger",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Benjamin Harrison",
-        "Correct": true,
-        "Comment": "1889-1893"
+        "text": "Benjamin Harrison",
+        "correct": true,
+        "comment": "1889-1893"
       },
       {
-        "Text": "Bill Clinton",
-        "Correct": true,
-        "Comment": "1993-2001"
+        "text": "Bill Clinton",
+        "correct": true,
+        "comment": "1993-2001"
       },
       {
-        "Text": "Bill Gates",
-        "Correct": false,
-        "Comment": null
+        "text": "Bill Gates",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "George Bush",
-        "Correct": true,
-        "Comment": "1989-1993"
+        "text": "George Bush",
+        "correct": true,
+        "comment": "1989-1993"
       },
       {
-        "Text": "George Washington",
-        "Correct": true,
-        "Comment": "1789-1797"
+        "text": "George Washington",
+        "correct": true,
+        "comment": "1789-1797"
       },
       {
-        "Text": "Gerald Ford",
-        "Correct": true,
-        "Comment": "1974-1977"
+        "text": "Gerald Ford",
+        "correct": true,
+        "comment": "1974-1977"
       },
       {
-        "Text": "Harry Truman",
-        "Correct": true,
-        "Comment": "1945-1953"
+        "text": "Harry Truman",
+        "correct": true,
+        "comment": "1945-1953"
       },
       {
-        "Text": "Henry Fonda",
-        "Correct": false,
-        "Comment": null
+        "text": "Henry Fonda",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "John Carpenter",
-        "Correct": false,
-        "Comment": null
+        "text": "John Carpenter",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "John F. Kennedy",
-        "Correct": true,
-        "Comment": "1961-1963"
+        "text": "John F. Kennedy",
+        "correct": true,
+        "comment": "1961-1963"
       },
       {
-        "Text": "Lyndon Johnson",
-        "Correct": true,
-        "Comment": "1963-1969"
+        "text": "Lyndon Johnson",
+        "correct": true,
+        "comment": "1963-1969"
       },
       {
-        "Text": "Richard Nixon",
-        "Correct": true,
-        "Comment": "1969-1974"
+        "text": "Richard Nixon",
+        "correct": true,
+        "comment": "1969-1974"
       },
       {
-        "Text": "Ronald Reagan",
-        "Correct": true,
-        "Comment": "1981-1989"
+        "text": "Ronald Reagan",
+        "correct": true,
+        "comment": "1981-1989"
       },
       {
-        "Text": "Theodore Roosevelt",
-        "Correct": true,
-        "Comment": "1901-1909"
+        "text": "Theodore Roosevelt",
+        "correct": true,
+        "comment": "1901-1909"
       }
     ]
   },
   {
-    "Text": "Wer war bisher nur ein mal F1-Weltmeister?",
-    "Selected": true,
-    "Answers": [
+    "text": "Wer war bisher nur ein mal F1-Weltmeister?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Alain Prost",
-        "Correct": false,
-        "Comment": "1985, 1986, 1989, 1993"
+        "text": "Alain Prost",
+        "correct": false,
+        "comment": "1985, 1986, 1989, 1993"
       },
       {
-        "Text": "Alan Jones",
-        "Correct": true,
-        "Comment": null
+        "text": "Alan Jones",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Ayrton Senna",
-        "Correct": false,
-        "Comment": "1988, 1990, 1991"
+        "text": "Ayrton Senna",
+        "correct": false,
+        "comment": "1988, 1990, 1991"
       },
       {
-        "Text": "Damon Hill",
-        "Correct": true,
-        "Comment": null
+        "text": "Damon Hill",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Phil Hill",
-        "Correct": true,
-        "Comment": "Formel-1-Weltmeister 1961"
+        "text": "Phil Hill",
+        "correct": true,
+        "comment": "Formel-1-Weltmeister 1961"
       },
       {
-        "Text": "Jacques Villeneuve",
-        "Correct": true,
-        "Comment": null
+        "text": "Jacques Villeneuve",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "James Hunt",
-        "Correct": true,
-        "Comment": null
+        "text": "James Hunt",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Jochen Rindt",
-        "Correct": true,
-        "Comment": null
+        "text": "Jochen Rindt",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Jody Scheckter",
-        "Correct": true,
-        "Comment": null
+        "text": "Jody Scheckter",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "John Surtees",
-        "Correct": true,
-        "Comment": null
+        "text": "John Surtees",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Keke Rosberg",
-        "Correct": true,
-        "Comment": null
+        "text": "Keke Rosberg",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Mario Andretti",
-        "Correct": true,
-        "Comment": null
+        "text": "Mario Andretti",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Mika Häkkinen",
-        "Correct": false,
-        "Comment": "1998, 1999"
+        "text": "Mika Häkkinen",
+        "correct": false,
+        "comment": "1998, 1999"
       },
       {
-        "Text": "Mike Hawthorn",
-        "Correct": true,
-        "Comment": null
+        "text": "Mike Hawthorn",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Nelson Piquet",
-        "Correct": false,
-        "Comment": "1981, 1983, 1987"
+        "text": "Nelson Piquet",
+        "correct": false,
+        "comment": "1981, 1983, 1987"
       },
       {
-        "Text": "Nigel Mansell",
-        "Correct": true,
-        "Comment": null
+        "text": "Nigel Mansell",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Welcher Nationalspieler hat mehr Einsätze als Andreas Brehme (86)?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welcher Nationalspieler hat mehr Einsätze als Andreas Brehme (86)?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Andreas Köpke",
-        "Correct": false,
-        "Comment": null
+        "text": "Andreas Köpke",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Berti Vogts",
-        "Correct": true,
-        "Comment": null
+        "text": "Berti Vogts",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Franz Beckenbauer",
-        "Correct": true,
-        "Comment": null
+        "text": "Franz Beckenbauer",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Gerd Müller",
-        "Correct": false,
-        "Comment": null
+        "text": "Gerd Müller",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Hans-Jürgen Dörner",
-        "Correct": true,
-        "Comment": "100 (DDR)"
+        "text": "Hans-Jürgen Dörner",
+        "correct": true,
+        "comment": "100 (DDR)"
       },
       {
-        "Text": "Joachim Streich",
-        "Correct": true,
-        "Comment": "102 (DDR)"
+        "text": "Joachim Streich",
+        "correct": true,
+        "comment": "102 (DDR)"
       },
       {
-        "Text": "Jürgen Croy",
-        "Correct": true,
-        "Comment": "94 (DDR)"
+        "text": "Jürgen Croy",
+        "correct": true,
+        "comment": "94 (DDR)"
       },
       {
-        "Text": "Jürgen Klinsmann",
-        "Correct": true,
-        "Comment": null
+        "text": "Jürgen Klinsmann",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Jürgen Kohler",
-        "Correct": true,
-        "Comment": null
+        "text": "Jürgen Kohler",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Karl-Heinz Förster",
-        "Correct": false,
-        "Comment": null
+        "text": "Karl-Heinz Förster",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Lothar Matthäus",
-        "Correct": true,
-        "Comment": null
+        "text": "Lothar Matthäus",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Oliver Kahn",
-        "Correct": false,
-        "Comment": null
+        "text": "Oliver Kahn",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Rudi Völler",
-        "Correct": true,
-        "Comment": null
+        "text": "Rudi Völler",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Sepp Maier",
-        "Correct": true,
-        "Comment": null
+        "text": "Sepp Maier",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Thomas Häßler",
-        "Correct": true,
-        "Comment": null
+        "text": "Thomas Häßler",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Ulf Kirsten",
-        "Correct": true,
-        "Comment": "100 (49 DDR, 51 BRD)"
+        "text": "Ulf Kirsten",
+        "correct": true,
+        "comment": "100 (49 DDR, 51 BRD)"
       }
     ]
   },
   {
-    "Text": "Welches Lied ist von den Beatles?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welches Lied ist von den Beatles?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "A hard day's night",
-        "Correct": true,
-        "Comment": null
+        "text": "A hard day's night",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Get back",
-        "Correct": true,
-        "Comment": null
+        "text": "Get back",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Help",
-        "Correct": true,
-        "Comment": null
+        "text": "Help",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "I want to hold your Hand",
-        "Correct": true,
-        "Comment": null
+        "text": "I want to hold your Hand",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "In the army now",
-        "Correct": false,
-        "Comment": "Status Quo"
+        "text": "In the army now",
+        "correct": false,
+        "comment": "Status Quo"
       },
       {
-        "Text": "Lady Madonna",
-        "Correct": true,
-        "Comment": null
+        "text": "Lady Madonna",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Let it be",
-        "Correct": true,
-        "Comment": null
+        "text": "Let it be",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Nowhere man",
-        "Correct": true,
-        "Comment": null
+        "text": "Nowhere man",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "OB-LA-DI, OB-LA-DA",
-        "Correct": true,
-        "Comment": null
+        "text": "OB-LA-DI, OB-LA-DA",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "She loves you",
-        "Correct": true,
-        "Comment": null
+        "text": "She loves you",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Smoke on the water",
-        "Correct": false,
-        "Comment": "Deep Purple"
+        "text": "Smoke on the water",
+        "correct": false,
+        "comment": "Deep Purple"
       },
       {
-        "Text": "Waterloo",
-        "Correct": false,
-        "Comment": "Abba"
+        "text": "Waterloo",
+        "correct": false,
+        "comment": "Abba"
       },
       {
-        "Text": "We will rock you",
-        "Correct": false,
-        "Comment": "Queen"
+        "text": "We will rock you",
+        "correct": false,
+        "comment": "Queen"
       },
       {
-        "Text": "While my guitar gently weeps",
-        "Correct": true,
-        "Comment": null
+        "text": "While my guitar gently weeps",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Yellow submarine",
-        "Correct": true,
-        "Comment": null
+        "text": "Yellow submarine",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Yesterday",
-        "Correct": true,
-        "Comment": null
+        "text": "Yesterday",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Welches Auto gab oder gibt es nicht mit Wankelmotor?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welches Auto gab oder gibt es nicht mit Wankelmotor?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "NSU RO 80",
-        "Correct": true,
-        "Comment": null
+        "text": "NSU RO 80",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Aston Martin",
-        "Correct": false,
-        "Comment": null
+        "text": "Aston Martin",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Audi A2",
-        "Correct": false,
-        "Comment": null
+        "text": "Audi A2",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "BMW Z3",
-        "Correct": false,
-        "Comment": null
+        "text": "BMW Z3",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Citroen GS Birotor",
-        "Correct": true,
-        "Comment": null
+        "text": "Citroen GS Birotor",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Ford Capri",
-        "Correct": false,
-        "Comment": null
+        "text": "Ford Capri",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Ford Explorer",
-        "Correct": false,
-        "Comment": null
+        "text": "Ford Explorer",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Ford Ka",
-        "Correct": false,
-        "Comment": null
+        "text": "Ford Ka",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Mazda RX7",
-        "Correct": true,
-        "Comment": null
+        "text": "Mazda RX7",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Mazda RX8",
-        "Correct": true,
-        "Comment": null
+        "text": "Mazda RX8",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "NSU Prinz",
-        "Correct": false,
-        "Comment": null
+        "text": "NSU Prinz",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Opel Manta",
-        "Correct": false,
-        "Comment": null
+        "text": "Opel Manta",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Porsche 911",
-        "Correct": false,
-        "Comment": null
+        "text": "Porsche 911",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "VW K70",
-        "Correct": false,
-        "Comment": null
+        "text": "VW K70",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "VW Käfer",
-        "Correct": false,
-        "Comment": null
+        "text": "VW Käfer",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "VW New Beatle",
-        "Correct": false,
-        "Comment": null
+        "text": "VW New Beatle",
+        "correct": false,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Welche Autokennzeichen kommen aus Baden-Württemberg?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Autokennzeichen kommen aus Baden-Württemberg?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "BL",
-        "Correct": true,
-        "Comment": "Balingen"
+        "text": "BL",
+        "correct": true,
+        "comment": "Balingen"
       },
       {
-        "Text": "CW",
-        "Correct": true,
-        "Comment": "Calw"
+        "text": "CW",
+        "correct": true,
+        "comment": "Calw"
       },
       {
-        "Text": "EM",
-        "Correct": true,
-        "Comment": "Emmendingen"
+        "text": "EM",
+        "correct": true,
+        "comment": "Emmendingen"
       },
       {
-        "Text": "EMD",
-        "Correct": false,
-        "Comment": "Emden"
+        "text": "EMD",
+        "correct": false,
+        "comment": "Emden"
       },
       {
-        "Text": "GF",
-        "Correct": false,
-        "Comment": "Gifhorn"
+        "text": "GF",
+        "correct": false,
+        "comment": "Gifhorn"
       },
       {
-        "Text": "GP",
-        "Correct": true,
-        "Comment": "Göppingen"
+        "text": "GP",
+        "correct": true,
+        "comment": "Göppingen"
       },
       {
-        "Text": "HN",
-        "Correct": true,
-        "Comment": "Heilbronn"
+        "text": "HN",
+        "correct": true,
+        "comment": "Heilbronn"
       },
       {
-        "Text": "KN",
-        "Correct": true,
-        "Comment": "Konstanz"
+        "text": "KN",
+        "correct": true,
+        "comment": "Konstanz"
       },
       {
-        "Text": "KÜN",
-        "Correct": true,
-        "Comment": "Künzelsau"
+        "text": "KÜN",
+        "correct": true,
+        "comment": "Künzelsau"
       },
       {
-        "Text": "LB",
-        "Correct": true,
-        "Comment": "Ludwigsburg"
+        "text": "LB",
+        "correct": true,
+        "comment": "Ludwigsburg"
       },
       {
-        "Text": "MA",
-        "Correct": true,
-        "Comment": "Mannheim"
+        "text": "MA",
+        "correct": true,
+        "comment": "Mannheim"
       },
       {
-        "Text": "SDL",
-        "Correct": false,
-        "Comment": "Stendal"
+        "text": "SDL",
+        "correct": false,
+        "comment": "Stendal"
       },
       {
-        "Text": "SFA",
-        "Correct": false,
-        "Comment": "Soltau-Fallingbostel"
+        "text": "SFA",
+        "correct": false,
+        "comment": "Soltau-Fallingbostel"
       },
       {
-        "Text": "SHA",
-        "Correct": true,
-        "Comment": "Schwäbisch Hall"
+        "text": "SHA",
+        "correct": true,
+        "comment": "Schwäbisch Hall"
       },
       {
-        "Text": "UL",
-        "Correct": true,
-        "Comment": "Ulm"
+        "text": "UL",
+        "correct": true,
+        "comment": "Ulm"
       },
       {
-        "Text": "WN",
-        "Correct": true,
-        "Comment": "Rems-Murr-Kreis in Waiblingen"
+        "text": "WN",
+        "correct": true,
+        "comment": "Rems-Murr-Kreis in Waiblingen"
       }
     ]
   },
   {
-    "Text": "Welche Städte liegen südlicher als Freudenstadt?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Städte liegen südlicher als Freudenstadt?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Bombay",
-        "Correct": true,
-        "Comment": "Indien"
+        "text": "Bombay",
+        "correct": true,
+        "comment": "Indien"
       },
       {
-        "Text": "Budapest",
-        "Correct": true,
-        "Comment": "Ungarn"
+        "text": "Budapest",
+        "correct": true,
+        "comment": "Ungarn"
       },
       {
-        "Text": "Houston/Amerika",
-        "Correct": true,
-        "Comment": null
+        "text": "Houston/Amerika",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Lausanne",
-        "Correct": true,
-        "Comment": "Schweiz"
+        "text": "Lausanne",
+        "correct": true,
+        "comment": "Schweiz"
       },
       {
-        "Text": "Monterrey",
-        "Correct": true,
-        "Comment": "Mexico"
+        "text": "Monterrey",
+        "correct": true,
+        "comment": "Mexico"
       },
       {
-        "Text": "Montevideo",
-        "Correct": true,
-        "Comment": "Uruguay"
+        "text": "Montevideo",
+        "correct": true,
+        "comment": "Uruguay"
       },
       {
-        "Text": "München",
-        "Correct": true,
-        "Comment": null
+        "text": "München",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "New York",
-        "Correct": true,
-        "Comment": null
+        "text": "New York",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Paris",
-        "Correct": false,
-        "Comment": "Frankreich"
+        "text": "Paris",
+        "correct": false,
+        "comment": "Frankreich"
       },
       {
-        "Text": "Prag",
-        "Correct": false,
-        "Comment": "Tschechoslowakei"
+        "text": "Prag",
+        "correct": false,
+        "comment": "Tschechoslowakei"
       },
       {
-        "Text": "Reykjavik",
-        "Correct": false,
-        "Comment": "Island"
+        "text": "Reykjavik",
+        "correct": false,
+        "comment": "Island"
       },
       {
-        "Text": "Seoul",
-        "Correct": true,
-        "Comment": "Südkorea"
+        "text": "Seoul",
+        "correct": true,
+        "comment": "Südkorea"
       },
       {
-        "Text": "Sydney",
-        "Correct": true,
-        "Comment": "Australien"
+        "text": "Sydney",
+        "correct": true,
+        "comment": "Australien"
       },
       {
-        "Text": "Tokyo",
-        "Correct": true,
-        "Comment": "Japan"
+        "text": "Tokyo",
+        "correct": true,
+        "comment": "Japan"
       },
       {
-        "Text": "Warschau",
-        "Correct": false,
-        "Comment": "Polen"
+        "text": "Warschau",
+        "correct": false,
+        "comment": "Polen"
       },
       {
-        "Text": "Wien",
-        "Correct": true,
-        "Comment": "Österreich"
+        "text": "Wien",
+        "correct": true,
+        "comment": "Österreich"
       }
     ]
   },
   {
-    "Text": "Welche Gleichnisse gibt es im Lukas-Evangelium?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Gleichnisse gibt es im Lukas-Evangelium?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Arbeiter im Weinberg",
-        "Correct": false,
-        "Comment": "Mt 20, 1-6"
+        "text": "Arbeiter im Weinberg",
+        "correct": false,
+        "comment": "Mt 20, 1-6"
       },
       {
-        "Text": "Barmherziger Samariter",
-        "Correct": true,
-        "Comment": "Lk 10, 30-37"
+        "text": "Barmherziger Samariter",
+        "correct": true,
+        "comment": "Lk 10, 30-37"
       },
       {
-        "Text": "Bittender Freund",
-        "Correct": true,
-        "Comment": "Lk 11, 5-8"
+        "text": "Bittender Freund",
+        "correct": true,
+        "comment": "Lk 11, 5-8"
       },
       {
-        "Text": "Hausbau auf Sand/Fels",
-        "Correct": true,
-        "Comment": "Lk 6, 47-49"
+        "text": "Hausbau auf Sand/Fels",
+        "correct": true,
+        "comment": "Lk 6, 47-49"
       },
       {
-        "Text": "Reicher Kornbauer",
-        "Correct": true,
-        "Comment": "Lk 12, 16-21"
+        "text": "Reicher Kornbauer",
+        "correct": true,
+        "comment": "Lk 12, 16-21"
       },
       {
-        "Text": "Reicher Mann und armer Lazarus",
-        "Correct": true,
-        "Comment": "Lk 16, 19-31"
+        "text": "Reicher Mann und armer Lazarus",
+        "correct": true,
+        "comment": "Lk 16, 19-31"
       },
       {
-        "Text": "Sämann",
-        "Correct": true,
-        "Comment": "Lk 8, 5-8"
+        "text": "Sämann",
+        "correct": true,
+        "comment": "Lk 8, 5-8"
       },
       {
-        "Text": "Sauerteig",
-        "Correct": true,
-        "Comment": "Lk 13, 20f"
+        "text": "Sauerteig",
+        "correct": true,
+        "comment": "Lk 13, 20f"
       },
       {
-        "Text": "Schalksknecht",
-        "Correct": false,
-        "Comment": "Mt 18, 23-35"
+        "text": "Schalksknecht",
+        "correct": false,
+        "comment": "Mt 18, 23-35"
       },
       {
-        "Text": "Selbstwachsende Saat",
-        "Correct": false,
-        "Comment": "Mk 4, 26-29"
+        "text": "Selbstwachsende Saat",
+        "correct": false,
+        "comment": "Mk 4, 26-29"
       },
       {
-        "Text": "Senfkorn",
-        "Correct": true,
-        "Comment": "Lk 13, 18f"
+        "text": "Senfkorn",
+        "correct": true,
+        "comment": "Lk 13, 18f"
       },
       {
-        "Text": "Treuer und böser Knecht",
-        "Correct": true,
-        "Comment": "Lk 12, 42-46"
+        "text": "Treuer und böser Knecht",
+        "correct": true,
+        "comment": "Lk 12, 42-46"
       },
       {
-        "Text": "Unehrlicher Verwalter",
-        "Correct": true,
-        "Comment": "Lk 16, 1-8"
+        "text": "Unehrlicher Verwalter",
+        "correct": true,
+        "comment": "Lk 16, 1-8"
       },
       {
-        "Text": "Unkraut unter dem Weizen",
-        "Correct": false,
-        "Comment": "Mt 13, 24-30"
+        "text": "Unkraut unter dem Weizen",
+        "correct": false,
+        "comment": "Mt 13, 24-30"
       },
       {
-        "Text": "Verlorener Sohn",
-        "Correct": true,
-        "Comment": "Lk 15, 11-32"
+        "text": "Verlorener Sohn",
+        "correct": true,
+        "comment": "Lk 15, 11-32"
       },
       {
-        "Text": "Verlorenes Schaf",
-        "Correct": true,
-        "Comment": "Lk 15, 4-7"
+        "text": "Verlorenes Schaf",
+        "correct": true,
+        "comment": "Lk 15, 4-7"
       }
     ]
   },
   {
-    "Text": "Welche Obstsorte ist ein Apfel?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Obstsorte ist ein Apfel?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Alkmene",
-        "Correct": true,
-        "Comment": null
+        "text": "Alkmene",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Boskoop",
-        "Correct": true,
-        "Comment": null
+        "text": "Boskoop",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Elstar",
-        "Correct": true,
-        "Comment": null
+        "text": "Elstar",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Gala",
-        "Correct": true,
-        "Comment": null
+        "text": "Gala",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Gloster",
-        "Correct": true,
-        "Comment": null
+        "text": "Gloster",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Golden Delicious",
-        "Correct": true,
-        "Comment": null
+        "text": "Golden Delicious",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Goldparmäne",
-        "Correct": true,
-        "Comment": null
+        "text": "Goldparmäne",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Graf Althans",
-        "Correct": false,
-        "Comment": "Reneklode"
+        "text": "Graf Althans",
+        "correct": false,
+        "comment": "Reneklode"
       },
       {
-        "Text": "Grafensteiner",
-        "Correct": true,
-        "Comment": null
+        "text": "Grafensteiner",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Granny Smith",
-        "Correct": true,
-        "Comment": null
+        "text": "Granny Smith",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Gute Luise",
-        "Correct": false,
-        "Comment": "Birne"
+        "text": "Gute Luise",
+        "correct": false,
+        "comment": "Birne"
       },
       {
-        "Text": "Havelgold",
-        "Correct": true,
-        "Comment": null
+        "text": "Havelgold",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Idared",
-        "Correct": true,
-        "Comment": null
+        "text": "Idared",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Jonagold",
-        "Correct": true,
-        "Comment": null
+        "text": "Jonagold",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Roter Ellerstätter",
-        "Correct": false,
-        "Comment": "Pfirsich"
+        "text": "Roter Ellerstätter",
+        "correct": false,
+        "comment": "Pfirsich"
       },
       {
-        "Text": "Williams Christ",
-        "Correct": false,
-        "Comment": "Birne"
+        "text": "Williams Christ",
+        "correct": false,
+        "comment": "Birne"
       }
     ]
   },
   {
-    "Text": "Wer gehört zu den 12 Jüngern Jesu?",
-    "Selected": true,
-    "Answers": [
+    "text": "Wer gehört zu den 12 Jüngern Jesu?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Andreas",
-        "Correct": true,
-        "Comment": null
+        "text": "Andreas",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Bartholomäus",
-        "Correct": true,
-        "Comment": "oder Nathanael"
+        "text": "Bartholomäus",
+        "correct": true,
+        "comment": "oder Nathanael"
       },
       {
-        "Text": "Jakobus",
-        "Correct": true,
-        "Comment": null
+        "text": "Jakobus",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Jakobus",
-        "Correct": true,
-        "Comment": "Sohn des Alphäus"
+        "text": "Jakobus",
+        "correct": true,
+        "comment": "Sohn des Alphäus"
       },
       {
-        "Text": "Johannes",
-        "Correct": true,
-        "Comment": null
+        "text": "Johannes",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Judas",
-        "Correct": true,
-        "Comment": "Bruder des Jakobus"
+        "text": "Judas",
+        "correct": true,
+        "comment": "Bruder des Jakobus"
       },
       {
-        "Text": "Judas",
-        "Correct": true,
-        "Comment": "Judas Iskariot"
+        "text": "Judas",
+        "correct": true,
+        "comment": "Judas Iskariot"
       },
       {
-        "Text": "Lukas",
-        "Correct": false,
-        "Comment": null
+        "text": "Lukas",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Markus",
-        "Correct": false,
-        "Comment": null
+        "text": "Markus",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Matthäus",
-        "Correct": true,
-        "Comment": null
+        "text": "Matthäus",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Paulus",
-        "Correct": false,
-        "Comment": null
+        "text": "Paulus",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Petrus",
-        "Correct": true,
-        "Comment": "Simon Petrus"
+        "text": "Petrus",
+        "correct": true,
+        "comment": "Simon Petrus"
       },
       {
-        "Text": "Philippus",
-        "Correct": true,
-        "Comment": null
+        "text": "Philippus",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Simon",
-        "Correct": true,
-        "Comment": "genannt Zelotes"
+        "text": "Simon",
+        "correct": true,
+        "comment": "genannt Zelotes"
       },
       {
-        "Text": "Stephanus",
-        "Correct": false,
-        "Comment": null
+        "text": "Stephanus",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Thomas",
-        "Correct": true,
-        "Comment": null
+        "text": "Thomas",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Wer ist ein Prophet?",
-    "Selected": true,
-    "Answers": [
+    "text": "Wer ist ein Prophet?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Ahija",
-        "Correct": true,
-        "Comment": "1. Könige 11, 29"
+        "text": "Ahija",
+        "correct": true,
+        "comment": "1. Könige 11, 29"
       },
       {
-        "Text": "Asaf",
-        "Correct": false,
-        "Comment": "ein Dichter"
+        "text": "Asaf",
+        "correct": false,
+        "comment": "ein Dichter"
       },
       {
-        "Text": "Bileam",
-        "Correct": true,
-        "Comment": "4. Mose 22,5"
+        "text": "Bileam",
+        "correct": true,
+        "comment": "4. Mose 22,5"
       },
       {
-        "Text": "Datan",
-        "Correct": false,
-        "Comment": "berühmter Mann"
+        "text": "Datan",
+        "correct": false,
+        "comment": "berühmter Mann"
       },
       {
-        "Text": "Elia",
-        "Correct": true,
-        "Comment": "1. Könige 18,36"
+        "text": "Elia",
+        "correct": true,
+        "comment": "1. Könige 18,36"
       },
       {
-        "Text": "Gad",
-        "Correct": true,
-        "Comment": "1. Samuel 22,5"
+        "text": "Gad",
+        "correct": true,
+        "comment": "1. Samuel 22,5"
       },
       {
-        "Text": "Hosea",
-        "Correct": true,
-        "Comment": "Hosea 1,1"
+        "text": "Hosea",
+        "correct": true,
+        "comment": "Hosea 1,1"
       },
       {
-        "Text": "Iddo",
-        "Correct": true,
-        "Comment": "2. Chronik 13,22"
+        "text": "Iddo",
+        "correct": true,
+        "comment": "2. Chronik 13,22"
       },
       {
-        "Text": "Jakob",
-        "Correct": false,
-        "Comment": "ein Patriarch"
+        "text": "Jakob",
+        "correct": false,
+        "comment": "ein Patriarch"
       },
       {
-        "Text": "Johannes der Täufer",
-        "Correct": true,
-        "Comment": "Lukas 7,28"
+        "text": "Johannes der Täufer",
+        "correct": true,
+        "comment": "Lukas 7,28"
       },
       {
-        "Text": "Micha",
-        "Correct": true,
-        "Comment": "Jeremia 26, 18"
+        "text": "Micha",
+        "correct": true,
+        "comment": "Jeremia 26, 18"
       },
       {
-        "Text": "Obed",
-        "Correct": true,
-        "Comment": "2. Chronik 28,9"
+        "text": "Obed",
+        "correct": true,
+        "comment": "2. Chronik 28,9"
       },
       {
-        "Text": "Omri",
-        "Correct": false,
-        "Comment": "ein König"
+        "text": "Omri",
+        "correct": false,
+        "comment": "ein König"
       },
       {
-        "Text": "Sacharja",
-        "Correct": true,
-        "Comment": "Sacharja 1,1"
+        "text": "Sacharja",
+        "correct": true,
+        "comment": "Sacharja 1,1"
       },
       {
-        "Text": "Samuel",
-        "Correct": true,
-        "Comment": "1. Samuel 3,20"
+        "text": "Samuel",
+        "correct": true,
+        "comment": "1. Samuel 3,20"
       },
       {
-        "Text": "Zefanja",
-        "Correct": true,
-        "Comment": "Zefanja 1,1"
+        "text": "Zefanja",
+        "correct": true,
+        "comment": "Zefanja 1,1"
       }
     ]
   },
   {
-    "Text": "Städte in Sachsen",
-    "Selected": true,
-    "Answers": [
+    "text": "Städte in Sachsen",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Bautzen",
-        "Correct": true,
-        "Comment": null
+        "text": "Bautzen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Bitterfeld",
-        "Correct": false,
-        "Comment": "Sachsen-Anhalt"
+        "text": "Bitterfeld",
+        "correct": false,
+        "comment": "Sachsen-Anhalt"
       },
       {
-        "Text": "Chemnitz",
-        "Correct": true,
-        "Comment": null
+        "text": "Chemnitz",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Cottbus",
-        "Correct": false,
-        "Comment": "Brandenburg"
+        "text": "Cottbus",
+        "correct": false,
+        "comment": "Brandenburg"
       },
       {
-        "Text": "Dessau",
-        "Correct": false,
-        "Comment": "Sachsen-Anhalt"
+        "text": "Dessau",
+        "correct": false,
+        "comment": "Sachsen-Anhalt"
       },
       {
-        "Text": "Döbeln",
-        "Correct": true,
-        "Comment": null
+        "text": "Döbeln",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Görlitz",
-        "Correct": true,
-        "Comment": null
+        "text": "Görlitz",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Jena",
-        "Correct": false,
-        "Comment": "Thüringen"
+        "text": "Jena",
+        "correct": false,
+        "comment": "Thüringen"
       },
       {
-        "Text": "Leipzig",
-        "Correct": true,
-        "Comment": null
+        "text": "Leipzig",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Meißen",
-        "Correct": true,
-        "Comment": null
+        "text": "Meißen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Pirna",
-        "Correct": true,
-        "Comment": null
+        "text": "Pirna",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Plauen",
-        "Correct": true,
-        "Comment": null
+        "text": "Plauen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Riesa",
-        "Correct": true,
-        "Comment": null
+        "text": "Riesa",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Seifen",
-        "Correct": true,
-        "Comment": null
+        "text": "Seifen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Zittau",
-        "Correct": true,
-        "Comment": null
+        "text": "Zittau",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Zwickau",
-        "Correct": true,
-        "Comment": null
+        "text": "Zwickau",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Was befindet sich alles im Auto (PKW)?",
-    "Selected": true,
-    "Answers": [
+    "text": "Was befindet sich alles im Auto (PKW)?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "ABS",
-        "Correct": true,
-        "Comment": "Anti-Blockier-System"
+        "text": "ABS",
+        "correct": true,
+        "comment": "Anti-Blockier-System"
       },
       {
-        "Text": "Airbag",
-        "Correct": true,
-        "Comment": null
+        "text": "Airbag",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "ASD",
-        "Correct": true,
-        "Comment": "Automat. Sperr-Differential"
+        "text": "ASD",
+        "correct": true,
+        "comment": "Automat. Sperr-Differential"
       },
       {
-        "Text": "ASR",
-        "Correct": true,
-        "Comment": "Antriebs-Schlupf-Regelung"
+        "text": "ASR",
+        "correct": true,
+        "comment": "Antriebs-Schlupf-Regelung"
       },
       {
-        "Text": "ATC",
-        "Correct": false,
-        "Comment": "Air Traffic Controll"
+        "text": "ATC",
+        "correct": false,
+        "comment": "Air Traffic Controll"
       },
       {
-        "Text": "Dynamo",
-        "Correct": false,
-        "Comment": "Fahrrad"
+        "text": "Dynamo",
+        "correct": false,
+        "comment": "Fahrrad"
       },
       {
-        "Text": "Federbeine",
-        "Correct": true,
-        "Comment": null
+        "text": "Federbeine",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Katalysator",
-        "Correct": true,
-        "Comment": null
+        "text": "Katalysator",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Lambda Sonde",
-        "Correct": true,
-        "Comment": null
+        "text": "Lambda Sonde",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Navigationssystem",
-        "Correct": true,
-        "Comment": null
+        "text": "Navigationssystem",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Nockenwelle",
-        "Correct": true,
-        "Comment": null
+        "text": "Nockenwelle",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Querlenker",
-        "Correct": true,
-        "Comment": null
+        "text": "Querlenker",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Radar",
-        "Correct": false,
-        "Comment": "Schiff/Flugzeug"
+        "text": "Radar",
+        "correct": false,
+        "comment": "Schiff/Flugzeug"
       },
       {
-        "Text": "Rotor",
-        "Correct": false,
-        "Comment": "Hubschrauber"
+        "text": "Rotor",
+        "correct": false,
+        "comment": "Hubschrauber"
       },
       {
-        "Text": "Traktionskontrolle",
-        "Correct": true,
-        "Comment": null
+        "text": "Traktionskontrolle",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Zylinder",
-        "Correct": true,
-        "Comment": null
+        "text": "Zylinder",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Welche Bauwerke sind höher als der Kölner Dom (160m)?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Bauwerke sind höher als der Kölner Dom (160m)?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Cheopspyramide",
-        "Correct": false,
-        "Comment": "137m"
+        "text": "Cheopspyramide",
+        "correct": false,
+        "comment": "137m"
       },
       {
-        "Text": "CN Tower Toronto",
-        "Correct": true,
-        "Comment": "559m"
+        "text": "CN Tower Toronto",
+        "correct": true,
+        "comment": "559m"
       },
       {
-        "Text": "Eiffelturm",
-        "Correct": true,
-        "Comment": "300m"
+        "text": "Eiffelturm",
+        "correct": true,
+        "comment": "300m"
       },
       {
-        "Text": "Empire State Building",
-        "Correct": true,
-        "Comment": "448m"
+        "text": "Empire State Building",
+        "correct": true,
+        "comment": "448m"
       },
       {
-        "Text": "Fernsehturm Alexanderplatz",
-        "Correct": true,
-        "Comment": "362m"
+        "text": "Fernsehturm Alexanderplatz",
+        "correct": true,
+        "comment": "362m"
       },
       {
-        "Text": "Fernsehturm München",
-        "Correct": true,
-        "Comment": "290m"
+        "text": "Fernsehturm München",
+        "correct": true,
+        "comment": "290m"
       },
       {
-        "Text": "Golden Gate Bridge",
-        "Correct": true,
-        "Comment": "259m"
+        "text": "Golden Gate Bridge",
+        "correct": true,
+        "comment": "259m"
       },
       {
-        "Text": "Hamburger Michel",
-        "Correct": false,
-        "Comment": "133m"
+        "text": "Hamburger Michel",
+        "correct": false,
+        "comment": "133m"
       },
       {
-        "Text": "Hooverdamm (Staumauer)",
-        "Correct": true,
-        "Comment": "224m"
+        "text": "Hooverdamm (Staumauer)",
+        "correct": true,
+        "comment": "224m"
       },
       {
-        "Text": "Hotel Burj Al Arab",
-        "Correct": true,
-        "Comment": "321m"
+        "text": "Hotel Burj Al Arab",
+        "correct": true,
+        "comment": "321m"
       },
       {
-        "Text": "Petersdom Rom",
-        "Correct": false,
-        "Comment": "138m"
+        "text": "Petersdom Rom",
+        "correct": false,
+        "comment": "138m"
       },
       {
-        "Text": "Petronas Towers",
-        "Correct": true,
-        "Comment": "452m"
+        "text": "Petronas Towers",
+        "correct": true,
+        "comment": "452m"
       },
       {
-        "Text": "Schiefer Turm Pisa",
-        "Correct": false,
-        "Comment": "54m"
+        "text": "Schiefer Turm Pisa",
+        "correct": false,
+        "comment": "54m"
       },
       {
-        "Text": "Sears Tower",
-        "Correct": true,
-        "Comment": "443m"
+        "text": "Sears Tower",
+        "correct": true,
+        "comment": "443m"
       },
       {
-        "Text": "Stuttgarter Fernsehturm",
-        "Correct": true,
-        "Comment": "214m"
+        "text": "Stuttgarter Fernsehturm",
+        "correct": true,
+        "comment": "214m"
       },
       {
-        "Text": "Ulmer Münster",
-        "Correct": true,
-        "Comment": "162m"
+        "text": "Ulmer Münster",
+        "correct": true,
+        "comment": "162m"
       }
     ]
   },
   {
-    "Text": "Welches technische Gerät wurde vor 1769 (Dampfmaschine) erfunden?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welches technische Gerät wurde vor 1769 (Dampfmaschine) erfunden?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Alkohol-thermometer",
-        "Correct": true,
-        "Comment": "1730"
+        "text": "Alkohol-thermometer",
+        "correct": true,
+        "comment": "1730"
       },
       {
-        "Text": "Blitzableiter",
-        "Correct": true,
-        "Comment": null
+        "text": "Blitzableiter",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Buchdruck",
-        "Correct": true,
-        "Comment": null
+        "text": "Buchdruck",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Dampfkochtopf & Sicherheitsventil",
-        "Correct": true,
-        "Comment": "1664"
+        "text": "Dampfkochtopf & Sicherheitsventil",
+        "correct": true,
+        "comment": "1664"
       },
       {
-        "Text": "Dampfschiff",
-        "Correct": false,
-        "Comment": "1798"
+        "text": "Dampfschiff",
+        "correct": false,
+        "comment": "1798"
       },
       {
-        "Text": "Fernrohr",
-        "Correct": true,
-        "Comment": null
+        "text": "Fernrohr",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Gewindeschneide-maschine",
-        "Correct": true,
-        "Comment": "1568"
+        "text": "Gewindeschneide-maschine",
+        "correct": true,
+        "comment": "1568"
       },
       {
-        "Text": "Heißluftballon",
-        "Correct": false,
-        "Comment": "1782"
+        "text": "Heißluftballon",
+        "correct": false,
+        "comment": "1782"
       },
       {
-        "Text": "Kolbenluftpumpe",
-        "Correct": true,
-        "Comment": "1650"
+        "text": "Kolbenluftpumpe",
+        "correct": true,
+        "comment": "1650"
       },
       {
-        "Text": "mechanischer Webstuhl",
-        "Correct": false,
-        "Comment": "1785"
+        "text": "mechanischer Webstuhl",
+        "correct": false,
+        "comment": "1785"
       },
       {
-        "Text": "Mikroskop",
-        "Correct": true,
-        "Comment": null
+        "text": "Mikroskop",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Taschenuhr (Nürnberger Ei)",
-        "Correct": true,
-        "Comment": "Peter Henlein, ca. 1510"
+        "text": "Taschenuhr (Nürnberger Ei)",
+        "correct": true,
+        "comment": "Peter Henlein, ca. 1510"
       },
       {
-        "Text": "Quecksilber-barometer",
-        "Correct": true,
-        "Comment": "1643"
+        "text": "Quecksilber-barometer",
+        "correct": true,
+        "comment": "1643"
       },
       {
-        "Text": "Quecksilber-thermometer",
-        "Correct": true,
-        "Comment": "1718"
+        "text": "Quecksilber-thermometer",
+        "correct": true,
+        "comment": "1718"
       },
       {
-        "Text": "Rechenmaschine",
-        "Correct": true,
-        "Comment": "1642"
+        "text": "Rechenmaschine",
+        "correct": true,
+        "comment": "1642"
       },
       {
-        "Text": "Telegraf",
-        "Correct": false,
-        "Comment": null
+        "text": "Telegraf",
+        "correct": false,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Sänger/-innen die den Grand Prix Eurovision de la Chanson gewannen.",
-    "Selected": true,
-    "Answers": [
+    "text": "Sänger/-innen die den Grand Prix Eurovision de la Chanson gewannen.",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Abba",
-        "Correct": true,
-        "Comment": null
+        "text": "Abba",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Al Bano & Romina Power",
-        "Correct": false,
-        "Comment": null
+        "text": "Al Bano & Romina Power",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Brotherhood of Man",
-        "Correct": true,
-        "Comment": null
+        "text": "Brotherhood of Man",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Celine Dion",
-        "Correct": true,
-        "Comment": null
+        "text": "Celine Dion",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Cliff Richard",
-        "Correct": false,
-        "Comment": null
+        "text": "Cliff Richard",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Corry Brokken",
-        "Correct": true,
-        "Comment": null
+        "text": "Corry Brokken",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Gilbert Becaud",
-        "Correct": false,
-        "Comment": null
+        "text": "Gilbert Becaud",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Johnny Logan",
-        "Correct": true,
-        "Comment": null
+        "text": "Johnny Logan",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Karel Gott",
-        "Correct": false,
-        "Comment": null
+        "text": "Karel Gott",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Lys Assia",
-        "Correct": true,
-        "Comment": null
+        "text": "Lys Assia",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Nicole",
-        "Correct": true,
-        "Comment": null
+        "text": "Nicole",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Olsson Brothers",
-        "Correct": true,
-        "Comment": null
+        "text": "Olsson Brothers",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Sandie Shaw",
-        "Correct": true,
-        "Comment": null
+        "text": "Sandie Shaw",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Toto Cutugno",
-        "Correct": true,
-        "Comment": null
+        "text": "Toto Cutugno",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Udo Jürgens",
-        "Correct": true,
-        "Comment": null
+        "text": "Udo Jürgens",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Vicky Leandros",
-        "Correct": true,
-        "Comment": null
+        "text": "Vicky Leandros",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Filme bei den Alfred Hitchcock Regie führte",
-    "Selected": true,
-    "Answers": [
+    "text": "Filme bei den Alfred Hitchcock Regie führte",
+    "selected": true,
+    "answers": [
       {
-        "Text": "39 Stufen",
-        "Correct": true,
-        "Comment": null
+        "text": "39 Stufen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Bei Anruf Mord",
-        "Correct": true,
-        "Comment": null
+        "text": "Bei Anruf Mord",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Das Fenster zum Hof",
-        "Correct": true,
-        "Comment": null
+        "text": "Das Fenster zum Hof",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Der Auslandskorrespondent",
-        "Correct": true,
-        "Comment": "deutscher Titel von \"Foreign Correspondent\" (1940)"
+        "text": "Der Auslandskorrespondent",
+        "correct": true,
+        "comment": "deutscher Titel von \"Foreign Correspondent\" (1940)"
       },
       {
-        "Text": "Der dritte Mann",
-        "Correct": false,
-        "Comment": "Carol Reed"
+        "text": "Der dritte Mann",
+        "correct": false,
+        "comment": "Carol Reed"
       },
       {
-        "Text": "Der Hexer",
-        "Correct": false,
-        "Comment": null
+        "text": "Der Hexer",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Der Mann der zuviel wußte",
-        "Correct": true,
-        "Comment": null
+        "text": "Der Mann der zuviel wußte",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Der unsichtbare Dritte",
-        "Correct": true,
-        "Comment": null
+        "text": "Der unsichtbare Dritte",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Die Vögel",
-        "Correct": true,
-        "Comment": null
+        "text": "Die Vögel",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Frenzy",
-        "Correct": true,
-        "Comment": null
+        "text": "Frenzy",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Marnie",
-        "Correct": true,
-        "Comment": null
+        "text": "Marnie",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Psycho",
-        "Correct": true,
-        "Comment": null
+        "text": "Psycho",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Topas",
-        "Correct": true,
-        "Comment": null
+        "text": "Topas",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Tote schlafen fest",
-        "Correct": false,
-        "Comment": "Howard Hawks"
+        "text": "Tote schlafen fest",
+        "correct": false,
+        "comment": "Howard Hawks"
       },
       {
-        "Text": "Über den Dächern von Nizza",
-        "Correct": true,
-        "Comment": null
+        "text": "Über den Dächern von Nizza",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Vertigo",
-        "Correct": true,
-        "Comment": null
+        "text": "Vertigo",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Welche Tiere sind Reptilien?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Tiere sind Reptilien?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Alligator",
-        "Correct": true,
-        "Comment": null
+        "text": "Alligator",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Blindschleiche",
-        "Correct": true,
-        "Comment": null
+        "text": "Blindschleiche",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Chamäleon",
-        "Correct": true,
-        "Comment": null
+        "text": "Chamäleon",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Flugdrache",
-        "Correct": true,
-        "Comment": null
+        "text": "Flugdrache",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Gilatier",
-        "Correct": true,
-        "Comment": null
+        "text": "Gilatier",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Klapperschlange",
-        "Correct": true,
-        "Comment": null
+        "text": "Klapperschlange",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Krokodil",
-        "Correct": true,
-        "Comment": null
+        "text": "Krokodil",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Leguan",
-        "Correct": true,
-        "Comment": null
+        "text": "Leguan",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Maulwurf",
-        "Correct": false,
-        "Comment": "Säugetier"
+        "text": "Maulwurf",
+        "correct": false,
+        "comment": "Säugetier"
       },
       {
-        "Text": "Meerechse",
-        "Correct": true,
-        "Comment": null
+        "text": "Meerechse",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Natter",
-        "Correct": true,
-        "Comment": null
+        "text": "Natter",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Regenwurm",
-        "Correct": false,
-        "Comment": "Wirbellose"
+        "text": "Regenwurm",
+        "correct": false,
+        "comment": "Wirbellose"
       },
       {
-        "Text": "Salamander",
-        "Correct": false,
-        "Comment": "Amphibien"
+        "text": "Salamander",
+        "correct": false,
+        "comment": "Amphibien"
       },
       {
-        "Text": "Schildkröte",
-        "Correct": true,
-        "Comment": null
+        "text": "Schildkröte",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Schnabeltier",
-        "Correct": false,
-        "Comment": "Säugetier"
+        "text": "Schnabeltier",
+        "correct": false,
+        "comment": "Säugetier"
       },
       {
-        "Text": "Waran",
-        "Correct": true,
-        "Comment": null
+        "text": "Waran",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Welche Vereine waren bereits DFB-Pokalsieger?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Vereine waren bereits DFB-Pokalsieger?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Bayer 04 Leverkusen",
-        "Correct": true,
-        "Comment": null
+        "text": "Bayer 04 Leverkusen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Dresdner SC",
-        "Correct": true,
-        "Comment": "1940, 1941"
+        "text": "Dresdner SC",
+        "correct": true,
+        "comment": "1940, 1941"
       },
       {
-        "Text": "Fortuna Düsseldorf",
-        "Correct": true,
-        "Comment": "1979, 1980"
+        "text": "Fortuna Düsseldorf",
+        "correct": true,
+        "comment": "1979, 1980"
       },
       {
-        "Text": "Hertha BSC Berlin",
-        "Correct": false,
-        "Comment": null
+        "text": "Hertha BSC Berlin",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Karlsruher SC",
-        "Correct": true,
-        "Comment": null
+        "text": "Karlsruher SC",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "KFC Uerdingen",
-        "Correct": true,
-        "Comment": null
+        "text": "KFC Uerdingen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Kickers Offenbach",
-        "Correct": true,
-        "Comment": null
+        "text": "Kickers Offenbach",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "MSV Duisburg",
-        "Correct": false,
-        "Comment": null
+        "text": "MSV Duisburg",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Rapid Wien",
-        "Correct": true,
-        "Comment": null
+        "text": "Rapid Wien",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Rot-Weiß Essen",
-        "Correct": true,
-        "Comment": null
+        "text": "Rot-Weiß Essen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Schwarz-Weiß Essen",
-        "Correct": true,
-        "Comment": null
+        "text": "Schwarz-Weiß Essen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "SV Hannover 96",
-        "Correct": true,
-        "Comment": null
+        "text": "SV Hannover 96",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "SV Waldhof Mannheim",
-        "Correct": false,
-        "Comment": null
+        "text": "SV Waldhof Mannheim",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "TSV 1860 München",
-        "Correct": true,
-        "Comment": null
+        "text": "TSV 1860 München",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "VfB Leipzig",
-        "Correct": true,
-        "Comment": null
+        "text": "VfB Leipzig",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "VfL Bochum",
-        "Correct": false,
-        "Comment": null
+        "text": "VfL Bochum",
+        "correct": false,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "In welchen Städten fanden Olympische Sommerspiele Stadt?",
-    "Selected": true,
-    "Answers": [
+    "text": "In welchen Städten fanden Olympische Sommerspiele Stadt?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Amsterdam",
-        "Correct": true,
-        "Comment": null
+        "text": "Amsterdam",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Antwerpen",
-        "Correct": true,
-        "Comment": null
+        "text": "Antwerpen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Barcelona",
-        "Correct": true,
-        "Comment": null
+        "text": "Barcelona",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Buenos Aires",
-        "Correct": false,
-        "Comment": null
+        "text": "Buenos Aires",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Helsinki",
-        "Correct": true,
-        "Comment": null
+        "text": "Helsinki",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Kopenhagen",
-        "Correct": false,
-        "Comment": null
+        "text": "Kopenhagen",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "London",
-        "Correct": true,
-        "Comment": "1908, 1948"
+        "text": "London",
+        "correct": true,
+        "comment": "1908, 1948"
       },
       {
-        "Text": "Melbourne",
-        "Correct": true,
-        "Comment": null
+        "text": "Melbourne",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Mexiko City",
-        "Correct": true,
-        "Comment": null
+        "text": "Mexiko City",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Montreal",
-        "Correct": true,
-        "Comment": null
+        "text": "Montreal",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "New York",
-        "Correct": false,
-        "Comment": null
+        "text": "New York",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Rom",
-        "Correct": true,
-        "Comment": null
+        "text": "Rom",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "St. Louis",
-        "Correct": true,
-        "Comment": null
+        "text": "St. Louis",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Stockholm",
-        "Correct": true,
-        "Comment": null
+        "text": "Stockholm",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Tokio",
-        "Correct": true,
-        "Comment": null
+        "text": "Tokio",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Wien",
-        "Correct": false,
-        "Comment": null
+        "text": "Wien",
+        "correct": false,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Welche Städte liegen in Mecklenburg-Vorpommern?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Städte liegen in Mecklenburg-Vorpommern?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Anklam",
-        "Correct": true,
-        "Comment": null
+        "text": "Anklam",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Bad Doberan",
-        "Correct": true,
-        "Comment": null
+        "text": "Bad Doberan",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Greifswald",
-        "Correct": true,
-        "Comment": null
+        "text": "Greifswald",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Güstrow",
-        "Correct": true,
-        "Comment": null
+        "text": "Güstrow",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Neubrandenburg",
-        "Correct": true,
-        "Comment": null
+        "text": "Neubrandenburg",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Neustrelitz",
-        "Correct": true,
-        "Comment": null
+        "text": "Neustrelitz",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Oranienburg",
-        "Correct": false,
-        "Comment": "Brandenburg"
+        "text": "Oranienburg",
+        "correct": false,
+        "comment": "Brandenburg"
       },
       {
-        "Text": "Parchim",
-        "Correct": true,
-        "Comment": null
+        "text": "Parchim",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Prenzlau",
-        "Correct": true,
-        "Comment": null
+        "text": "Prenzlau",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Ratzeburg",
-        "Correct": false,
-        "Comment": "Schleswig-Holstein"
+        "text": "Ratzeburg",
+        "correct": false,
+        "comment": "Schleswig-Holstein"
       },
       {
-        "Text": "Rostock",
-        "Correct": true,
-        "Comment": null
+        "text": "Rostock",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Schwerin",
-        "Correct": true,
-        "Comment": null
+        "text": "Schwerin",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Stendal",
-        "Correct": false,
-        "Comment": "Sachsen-Anhalt"
+        "text": "Stendal",
+        "correct": false,
+        "comment": "Sachsen-Anhalt"
       },
       {
-        "Text": "Stettin",
-        "Correct": false,
-        "Comment": "Polen"
+        "text": "Stettin",
+        "correct": false,
+        "comment": "Polen"
       },
       {
-        "Text": "Stralsund",
-        "Correct": true,
-        "Comment": null
+        "text": "Stralsund",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Wismar",
-        "Correct": true,
-        "Comment": null
+        "text": "Wismar",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "In welchen Orten fanden Olympische Winterspiele statt?",
-    "Selected": true,
-    "Answers": [
+    "text": "In welchen Orten fanden Olympische Winterspiele statt?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Berchtesgaden",
-        "Correct": false,
-        "Comment": null
+        "text": "Berchtesgaden",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Calgary",
-        "Correct": true,
-        "Comment": null
+        "text": "Calgary",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Chamonix",
-        "Correct": true,
-        "Comment": null
+        "text": "Chamonix",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Cortina d`Ampezzo",
-        "Correct": true,
-        "Comment": null
+        "text": "Cortina d`Ampezzo",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Denver",
-        "Correct": false,
-        "Comment": null
+        "text": "Denver",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Grenoble",
-        "Correct": true,
-        "Comment": null
+        "text": "Grenoble",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Grindelwald",
-        "Correct": false,
-        "Comment": null
+        "text": "Grindelwald",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Innsbruck",
-        "Correct": true,
-        "Comment": "1964, 1976"
+        "text": "Innsbruck",
+        "correct": true,
+        "comment": "1964, 1976"
       },
       {
-        "Text": "Lahti",
-        "Correct": false,
-        "Comment": null
+        "text": "Lahti",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Lillehammer",
-        "Correct": true,
-        "Comment": null
+        "text": "Lillehammer",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Nagano",
-        "Correct": true,
-        "Comment": null
+        "text": "Nagano",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Oslo",
-        "Correct": true,
-        "Comment": null
+        "text": "Oslo",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Sapporro",
-        "Correct": true,
-        "Comment": null
+        "text": "Sapporro",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Sarajewo",
-        "Correct": true,
-        "Comment": null
+        "text": "Sarajewo",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Squaw Valley",
-        "Correct": true,
-        "Comment": null
+        "text": "Squaw Valley",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "St. Moritz",
-        "Correct": true,
-        "Comment": "1928, 1948"
+        "text": "St. Moritz",
+        "correct": true,
+        "comment": "1928, 1948"
       }
     ]
   },
   {
-    "Text": "Welche davon sind Edelgase?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche davon sind Edelgase?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Stickstoff",
-        "Correct": false,
-        "Comment": null
+        "text": "Stickstoff",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Helium",
-        "Correct": true,
-        "Comment": null
+        "text": "Helium",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Jod",
-        "Correct": false,
-        "Comment": null
+        "text": "Jod",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Xenon",
-        "Correct": true,
-        "Comment": null
+        "text": "Xenon",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Argon",
-        "Correct": true,
-        "Comment": null
+        "text": "Argon",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Chlor",
-        "Correct": false,
-        "Comment": null
+        "text": "Chlor",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Kohlenstoff",
-        "Correct": false,
-        "Comment": null
+        "text": "Kohlenstoff",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Schwefel",
-        "Correct": false,
-        "Comment": null
+        "text": "Schwefel",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Wasserstoff",
-        "Correct": false,
-        "Comment": null
+        "text": "Wasserstoff",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Sauerstoff",
-        "Correct": false,
-        "Comment": null
+        "text": "Sauerstoff",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Oganesson",
-        "Correct": true,
-        "Comment": null
+        "text": "Oganesson",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Radon",
-        "Correct": true,
-        "Comment": null
+        "text": "Radon",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Fluor",
-        "Correct": false,
-        "Comment": null
+        "text": "Fluor",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Neon",
-        "Correct": true,
-        "Comment": null
+        "text": "Neon",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Brom",
-        "Correct": false,
-        "Comment": null
+        "text": "Brom",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Krypton",
-        "Correct": true,
-        "Comment": null
+        "text": "Krypton",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Welche Zahlen sind Primzahlen (unter 50)?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Zahlen sind Primzahlen (unter 50)?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "34",
-        "Correct": false,
-        "Comment": null
+        "text": "34",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "11",
-        "Correct": true,
-        "Comment": null
+        "text": "11",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "5",
-        "Correct": true,
-        "Comment": null
+        "text": "5",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "8",
-        "Correct": false,
-        "Comment": null
+        "text": "8",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "47",
-        "Correct": true,
-        "Comment": null
+        "text": "47",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "48",
-        "Correct": false,
-        "Comment": null
+        "text": "48",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "41",
-        "Correct": true,
-        "Comment": null
+        "text": "41",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "13",
-        "Correct": true,
-        "Comment": null
+        "text": "13",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "46",
-        "Correct": false,
-        "Comment": null
+        "text": "46",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "23",
-        "Correct": true,
-        "Comment": null
+        "text": "23",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "42",
-        "Correct": false,
-        "Comment": null
+        "text": "42",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "7",
-        "Correct": true,
-        "Comment": null
+        "text": "7",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "19",
-        "Correct": true,
-        "Comment": null
+        "text": "19",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "3",
-        "Correct": true,
-        "Comment": null
+        "text": "3",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "29",
-        "Correct": true,
-        "Comment": null
+        "text": "29",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "40",
-        "Correct": false,
-        "Comment": null
+        "text": "40",
+        "correct": false,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Welche sind chemische Elemente (keine Verbindungen)?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche sind chemische Elemente (keine Verbindungen)?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Neon",
-        "Correct": true,
-        "Comment": null
+        "text": "Neon",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Methan",
-        "Correct": false,
-        "Comment": null
+        "text": "Methan",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Ethanol",
-        "Correct": false,
-        "Comment": null
+        "text": "Ethanol",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Ammoniak",
-        "Correct": false,
-        "Comment": null
+        "text": "Ammoniak",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Schwefelsäure",
-        "Correct": false,
-        "Comment": null
+        "text": "Schwefelsäure",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Argon",
-        "Correct": true,
-        "Comment": null
+        "text": "Argon",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Wasser",
-        "Correct": false,
-        "Comment": null
+        "text": "Wasser",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Zucker",
-        "Correct": false,
-        "Comment": null
+        "text": "Zucker",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Platin",
-        "Correct": true,
-        "Comment": null
+        "text": "Platin",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Gold",
-        "Correct": true,
-        "Comment": null
+        "text": "Gold",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Kohlendioxid",
-        "Correct": false,
-        "Comment": null
+        "text": "Kohlendioxid",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Uran",
-        "Correct": true,
-        "Comment": null
+        "text": "Uran",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Kalk",
-        "Correct": false,
-        "Comment": null
+        "text": "Kalk",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Zink",
-        "Correct": true,
-        "Comment": null
+        "text": "Zink",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Calcium",
-        "Correct": true,
-        "Comment": null
+        "text": "Calcium",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Kalium",
-        "Correct": true,
-        "Comment": null
+        "text": "Kalium",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Welche Städte sind Hauptstädte von EU-Ländern?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Städte sind Hauptstädte von EU-Ländern?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Salzburg",
-        "Correct": false,
-        "Comment": null
+        "text": "Salzburg",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Warschau",
-        "Correct": true,
-        "Comment": null
+        "text": "Warschau",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Vilnius",
-        "Correct": true,
-        "Comment": null
+        "text": "Vilnius",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Mailand",
-        "Correct": false,
-        "Comment": null
+        "text": "Mailand",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Athen",
-        "Correct": true,
-        "Comment": null
+        "text": "Athen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "München",
-        "Correct": false,
-        "Comment": null
+        "text": "München",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Krakau",
-        "Correct": false,
-        "Comment": null
+        "text": "Krakau",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Riga",
-        "Correct": true,
-        "Comment": null
+        "text": "Riga",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Bremen",
-        "Correct": false,
-        "Comment": null
+        "text": "Bremen",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Antwerpen",
-        "Correct": false,
-        "Comment": null
+        "text": "Antwerpen",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Budapest",
-        "Correct": true,
-        "Comment": null
+        "text": "Budapest",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Szczecin",
-        "Correct": false,
-        "Comment": null
+        "text": "Szczecin",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Helsinki",
-        "Correct": true,
-        "Comment": null
+        "text": "Helsinki",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Tallinn",
-        "Correct": true,
-        "Comment": null
+        "text": "Tallinn",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Porto",
-        "Correct": false,
-        "Comment": null
+        "text": "Porto",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Brüssel",
-        "Correct": true,
-        "Comment": null
+        "text": "Brüssel",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Welche davon sind Programmiersprachen?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche davon sind Programmiersprachen?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Laravel",
-        "Correct": false,
-        "Comment": null
+        "text": "Laravel",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Julia",
-        "Correct": true,
-        "Comment": null
+        "text": "Julia",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "NumPy",
-        "Correct": false,
-        "Comment": null
+        "text": "NumPy",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Ruby",
-        "Correct": true,
-        "Comment": null
+        "text": "Ruby",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "C",
-        "Correct": true,
-        "Comment": null
+        "text": "C",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Unity",
-        "Correct": false,
-        "Comment": null
+        "text": "Unity",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Swift",
-        "Correct": true,
-        "Comment": null
+        "text": "Swift",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Java",
-        "Correct": true,
-        "Comment": null
+        "text": "Java",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Django",
-        "Correct": false,
-        "Comment": null
+        "text": "Django",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "TensorFlow",
-        "Correct": false,
-        "Comment": null
+        "text": "TensorFlow",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Go",
-        "Correct": true,
-        "Comment": null
+        "text": "Go",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "C#",
-        "Correct": true,
-        "Comment": null
+        "text": "C#",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "React",
-        "Correct": false,
-        "Comment": null
+        "text": "React",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Kotlin",
-        "Correct": true,
-        "Comment": null
+        "text": "Kotlin",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Spring",
-        "Correct": false,
-        "Comment": null
+        "text": "Spring",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Flask",
-        "Correct": false,
-        "Comment": null
+        "text": "Flask",
+        "correct": false,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Welche sind Planeten im Sonnensystem?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche sind Planeten im Sonnensystem?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Eris",
-        "Correct": false,
-        "Comment": null
+        "text": "Eris",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Mars",
-        "Correct": true,
-        "Comment": null
+        "text": "Mars",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Saturn",
-        "Correct": true,
-        "Comment": null
+        "text": "Saturn",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Europa",
-        "Correct": false,
-        "Comment": null
+        "text": "Europa",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Venus",
-        "Correct": true,
-        "Comment": null
+        "text": "Venus",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Kallisto",
-        "Correct": false,
-        "Comment": null
+        "text": "Kallisto",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Io",
-        "Correct": false,
-        "Comment": null
+        "text": "Io",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Titan",
-        "Correct": false,
-        "Comment": null
+        "text": "Titan",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Ceres",
-        "Correct": false,
-        "Comment": null
+        "text": "Ceres",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Jupiter",
-        "Correct": true,
-        "Comment": null
+        "text": "Jupiter",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Uranus",
-        "Correct": true,
-        "Comment": null
+        "text": "Uranus",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Ganymed",
-        "Correct": false,
-        "Comment": null
+        "text": "Ganymed",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Merkur",
-        "Correct": true,
-        "Comment": null
+        "text": "Merkur",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Pluto",
-        "Correct": false,
-        "Comment": null
+        "text": "Pluto",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Neptun",
-        "Correct": true,
-        "Comment": null
+        "text": "Neptun",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Erde",
-        "Correct": true,
-        "Comment": null
+        "text": "Erde",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Welche Bezeichnungen sind menschliche Knochen?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Bezeichnungen sind menschliche Knochen?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Alveole",
-        "Correct": false,
-        "Comment": null
+        "text": "Alveole",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Axon",
-        "Correct": false,
-        "Comment": null
+        "text": "Axon",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Femur",
-        "Correct": true,
-        "Comment": null
+        "text": "Femur",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Radius",
-        "Correct": true,
-        "Comment": null
+        "text": "Radius",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Tibia",
-        "Correct": true,
-        "Comment": null
+        "text": "Tibia",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Neuron",
-        "Correct": false,
-        "Comment": null
+        "text": "Neuron",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Sternum",
-        "Correct": true,
-        "Comment": null
+        "text": "Sternum",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Mandibula",
-        "Correct": true,
-        "Comment": null
+        "text": "Mandibula",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Patella",
-        "Correct": true,
-        "Comment": null
+        "text": "Patella",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Dendrit",
-        "Correct": false,
-        "Comment": null
+        "text": "Dendrit",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Sarkomer",
-        "Correct": false,
-        "Comment": null
+        "text": "Sarkomer",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Scapula",
-        "Correct": true,
-        "Comment": null
+        "text": "Scapula",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Insulin",
-        "Correct": false,
-        "Comment": null
+        "text": "Insulin",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Retina",
-        "Correct": false,
-        "Comment": null
+        "text": "Retina",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Nephron",
-        "Correct": false,
-        "Comment": null
+        "text": "Nephron",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Clavicula",
-        "Correct": true,
-        "Comment": null
+        "text": "Clavicula",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Welche sind Alkalimetalle?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche sind Alkalimetalle?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Francium",
-        "Correct": true,
-        "Comment": null
+        "text": "Francium",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Silicium",
-        "Correct": false,
-        "Comment": null
+        "text": "Silicium",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Titan",
-        "Correct": false,
-        "Comment": null
+        "text": "Titan",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Blei",
-        "Correct": false,
-        "Comment": null
+        "text": "Blei",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Aluminium",
-        "Correct": false,
-        "Comment": null
+        "text": "Aluminium",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Zinn",
-        "Correct": false,
-        "Comment": null
+        "text": "Zinn",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Chrom",
-        "Correct": false,
-        "Comment": null
+        "text": "Chrom",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Natrium",
-        "Correct": true,
-        "Comment": null
+        "text": "Natrium",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Lithium",
-        "Correct": true,
-        "Comment": null
+        "text": "Lithium",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Magnesium",
-        "Correct": false,
-        "Comment": null
+        "text": "Magnesium",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Cäsium",
-        "Correct": true,
-        "Comment": null
+        "text": "Cäsium",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Rubidium",
-        "Correct": true,
-        "Comment": null
+        "text": "Rubidium",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Kalium",
-        "Correct": true,
-        "Comment": null
+        "text": "Kalium",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Barium",
-        "Correct": false,
-        "Comment": null
+        "text": "Barium",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Calcium",
-        "Correct": false,
-        "Comment": null
+        "text": "Calcium",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Calcium",
-        "Correct": false,
-        "Comment": "Erdalkalimetall"
+        "text": "Calcium",
+        "correct": false,
+        "comment": "Erdalkalimetall"
       }
     ]
   },
   {
-    "Text": "Welche sind Halogene?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche sind Halogene?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Sauerstoff",
-        "Correct": false,
-        "Comment": null
+        "text": "Sauerstoff",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Schwefel",
-        "Correct": false,
-        "Comment": null
+        "text": "Schwefel",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Neon",
-        "Correct": false,
-        "Comment": null
+        "text": "Neon",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Tenness",
-        "Correct": true,
-        "Comment": null
+        "text": "Tenness",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Selen",
-        "Correct": false,
-        "Comment": null
+        "text": "Selen",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Argon",
-        "Correct": false,
-        "Comment": null
+        "text": "Argon",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Kohlenstoff",
-        "Correct": false,
-        "Comment": null
+        "text": "Kohlenstoff",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Astat",
-        "Correct": true,
-        "Comment": null
+        "text": "Astat",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Fluor",
-        "Correct": true,
-        "Comment": null
+        "text": "Fluor",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Chlor",
-        "Correct": true,
-        "Comment": null
+        "text": "Chlor",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Stickstoff",
-        "Correct": false,
-        "Comment": null
+        "text": "Stickstoff",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Iod",
-        "Correct": true,
-        "Comment": null
+        "text": "Iod",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Brom",
-        "Correct": true,
-        "Comment": null
+        "text": "Brom",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Stickstoff",
-        "Correct": false,
-        "Comment": null
+        "text": "Stickstoff",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Schwefel",
-        "Correct": false,
-        "Comment": null
+        "text": "Schwefel",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Argon",
-        "Correct": false,
-        "Comment": "Edelgas"
+        "text": "Argon",
+        "correct": false,
+        "comment": "Edelgas"
       }
     ]
   },
   {
-    "Text": "Welche Tiere sind Säugetiere?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Tiere sind Säugetiere?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Krokodil",
-        "Correct": false,
-        "Comment": null
+        "text": "Krokodil",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Biene",
-        "Correct": false,
-        "Comment": null
+        "text": "Biene",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Känguru",
-        "Correct": true,
-        "Comment": null
+        "text": "Känguru",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Orang-Utan",
-        "Correct": true,
-        "Comment": null
+        "text": "Orang-Utan",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Giraffe",
-        "Correct": true,
-        "Comment": null
+        "text": "Giraffe",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Forelle",
-        "Correct": false,
-        "Comment": null
+        "text": "Forelle",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Krake",
-        "Correct": false,
-        "Comment": null
+        "text": "Krake",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Fledermaus",
-        "Correct": true,
-        "Comment": null
+        "text": "Fledermaus",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Faultier",
-        "Correct": true,
-        "Comment": null
+        "text": "Faultier",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Robbe",
-        "Correct": true,
-        "Comment": null
+        "text": "Robbe",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Adler",
-        "Correct": false,
-        "Comment": null
+        "text": "Adler",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Wal",
-        "Correct": true,
-        "Comment": null
+        "text": "Wal",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Frosch",
-        "Correct": false,
-        "Comment": null
+        "text": "Frosch",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Delfin",
-        "Correct": true,
-        "Comment": null
+        "text": "Delfin",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Hummer",
-        "Correct": false,
-        "Comment": null
+        "text": "Hummer",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Komodowaran",
-        "Correct": false,
-        "Comment": "Reptil"
+        "text": "Komodowaran",
+        "correct": false,
+        "comment": "Reptil"
       }
     ]
   },
   {
-    "Text": "Welche Länder liegen vollständig in Südamerika?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Länder liegen vollständig in Südamerika?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Guatemala",
-        "Correct": false,
-        "Comment": null
+        "text": "Guatemala",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Peru",
-        "Correct": true,
-        "Comment": null
+        "text": "Peru",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Bolivien",
-        "Correct": true,
-        "Comment": null
+        "text": "Bolivien",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Uruguay",
-        "Correct": true,
-        "Comment": null
+        "text": "Uruguay",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Ecuador",
-        "Correct": true,
-        "Comment": null
+        "text": "Ecuador",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Guyana",
-        "Correct": true,
-        "Comment": null
+        "text": "Guyana",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Argentinien",
-        "Correct": true,
-        "Comment": null
+        "text": "Argentinien",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Belize",
-        "Correct": false,
-        "Comment": null
+        "text": "Belize",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Mexiko",
-        "Correct": false,
-        "Comment": null
+        "text": "Mexiko",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Costa Rica",
-        "Correct": false,
-        "Comment": null
+        "text": "Costa Rica",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Paraguay",
-        "Correct": true,
-        "Comment": null
+        "text": "Paraguay",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Chile",
-        "Correct": true,
-        "Comment": null
+        "text": "Chile",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Honduras",
-        "Correct": false,
-        "Comment": null
+        "text": "Honduras",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Panama",
-        "Correct": false,
-        "Comment": null
+        "text": "Panama",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Nicaragua",
-        "Correct": false,
-        "Comment": null
+        "text": "Nicaragua",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Panama",
-        "Correct": false,
-        "Comment": "Mittelamerika"
+        "text": "Panama",
+        "correct": false,
+        "comment": "Mittelamerika"
       }
     ]
   },
   {
-    "Text": "Welche Zahlen sind Quadratzahlen?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Zahlen sind Quadratzahlen?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "1",
-        "Correct": true,
-        "Comment": null
+        "text": "1",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "100",
-        "Correct": true,
-        "Comment": null
+        "text": "100",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "36",
-        "Correct": true,
-        "Comment": null
+        "text": "36",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "25",
-        "Correct": true,
-        "Comment": null
+        "text": "25",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "6",
-        "Correct": false,
-        "Comment": null
+        "text": "6",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "2",
-        "Correct": false,
-        "Comment": null
+        "text": "2",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "12",
-        "Correct": false,
-        "Comment": null
+        "text": "12",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "49",
-        "Correct": true,
-        "Comment": null
+        "text": "49",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "16",
-        "Correct": true,
-        "Comment": null
+        "text": "16",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "8",
-        "Correct": false,
-        "Comment": null
+        "text": "8",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "5",
-        "Correct": false,
-        "Comment": null
+        "text": "5",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "48",
-        "Correct": false,
-        "Comment": null
+        "text": "48",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "81",
-        "Correct": true,
-        "Comment": null
+        "text": "81",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "3",
-        "Correct": false,
-        "Comment": null
+        "text": "3",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "9",
-        "Correct": true,
-        "Comment": null
+        "text": "9",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "24",
-        "Correct": false,
-        "Comment": null
+        "text": "24",
+        "correct": false,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Welche sind deutsche Bundesländer?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche sind deutsche Bundesländer?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Berlin",
-        "Correct": true,
-        "Comment": null
+        "text": "Berlin",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Lothringen",
-        "Correct": false,
-        "Comment": null
+        "text": "Lothringen",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Lombardei",
-        "Correct": false,
-        "Comment": null
+        "text": "Lombardei",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Bremen",
-        "Correct": true,
-        "Comment": null
+        "text": "Bremen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Brandenburg",
-        "Correct": true,
-        "Comment": null
+        "text": "Brandenburg",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Flandern",
-        "Correct": false,
-        "Comment": null
+        "text": "Flandern",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Kärnten",
-        "Correct": false,
-        "Comment": null
+        "text": "Kärnten",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Burgund",
-        "Correct": false,
-        "Comment": null
+        "text": "Burgund",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Bayern",
-        "Correct": true,
-        "Comment": null
+        "text": "Bayern",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Saarland",
-        "Correct": true,
-        "Comment": null
+        "text": "Saarland",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Niedersachsen",
-        "Correct": true,
-        "Comment": null
+        "text": "Niedersachsen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Tirol",
-        "Correct": false,
-        "Comment": null
+        "text": "Tirol",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Mecklenburg-Vorpommern",
-        "Correct": true,
-        "Comment": null
+        "text": "Mecklenburg-Vorpommern",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Elsass",
-        "Correct": false,
-        "Comment": null
+        "text": "Elsass",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Baden-Württemberg",
-        "Correct": true,
-        "Comment": null
+        "text": "Baden-Württemberg",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Mallorca",
-        "Correct": false,
-        "Comment": "Spanische Insel"
+        "text": "Mallorca",
+        "correct": false,
+        "comment": "Spanische Insel"
       }
     ]
   },
   {
-    "Text": "Welche Flüsse münden in die Nordsee?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Flüsse münden in die Nordsee?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Po",
-        "Correct": false,
-        "Comment": null
+        "text": "Po",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Donau",
-        "Correct": false,
-        "Comment": null
+        "text": "Donau",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Weser",
-        "Correct": true,
-        "Comment": null
+        "text": "Weser",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Tiber",
-        "Correct": false,
-        "Comment": null
+        "text": "Tiber",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Seine",
-        "Correct": false,
-        "Comment": null
+        "text": "Seine",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Elbe",
-        "Correct": true,
-        "Comment": null
+        "text": "Elbe",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Rhone",
-        "Correct": false,
-        "Comment": null
+        "text": "Rhone",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Dnepr",
-        "Correct": false,
-        "Comment": null
+        "text": "Dnepr",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Schelde",
-        "Correct": true,
-        "Comment": null
+        "text": "Schelde",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Ems",
-        "Correct": true,
-        "Comment": null
+        "text": "Ems",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Weichsel",
-        "Correct": false,
-        "Comment": null
+        "text": "Weichsel",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Themse",
-        "Correct": true,
-        "Comment": null
+        "text": "Themse",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Rhein",
-        "Correct": true,
-        "Comment": null
+        "text": "Rhein",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Donau",
-        "Correct": false,
-        "Comment": "Mündet ins Schwarze Meer"
+        "text": "Donau",
+        "correct": false,
+        "comment": "Mündet ins Schwarze Meer"
       },
       {
-        "Text": "Oder",
-        "Correct": false,
-        "Comment": "Mündet in die Ostsee"
+        "text": "Oder",
+        "correct": false,
+        "comment": "Mündet in die Ostsee"
       },
       {
-        "Text": "Main",
-        "Correct": false,
-        "Comment": "Mündet in den Rhein"
+        "text": "Main",
+        "correct": false,
+        "comment": "Mündet in den Rhein"
       }
     ]
   },
   {
-    "Text": "Welche Gebirge liegen in Deutschland?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Gebirge liegen in Deutschland?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Erzgebirge",
-        "Correct": true,
-        "Comment": null
+        "text": "Erzgebirge",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Harz",
-        "Correct": true,
-        "Comment": null
+        "text": "Harz",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Fichtelgebirge",
-        "Correct": true,
-        "Comment": null
+        "text": "Fichtelgebirge",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Pyrenäen",
-        "Correct": false,
-        "Comment": null
+        "text": "Pyrenäen",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Spessart",
-        "Correct": true,
-        "Comment": null
+        "text": "Spessart",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Bayerischer Wald",
-        "Correct": true,
-        "Comment": null
+        "text": "Bayerischer Wald",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Balkan",
-        "Correct": false,
-        "Comment": null
+        "text": "Balkan",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Anden",
-        "Correct": false,
-        "Comment": null
+        "text": "Anden",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Karpaten",
-        "Correct": false,
-        "Comment": null
+        "text": "Karpaten",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Himalaya",
-        "Correct": false,
-        "Comment": null
+        "text": "Himalaya",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Hunsrück",
-        "Correct": true,
-        "Comment": null
+        "text": "Hunsrück",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Eifel",
-        "Correct": true,
-        "Comment": null
+        "text": "Eifel",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Thüringer Wald",
-        "Correct": true,
-        "Comment": null
+        "text": "Thüringer Wald",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Apennin",
-        "Correct": false,
-        "Comment": null
+        "text": "Apennin",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Vogesen",
-        "Correct": false,
-        "Comment": "Frankreich"
+        "text": "Vogesen",
+        "correct": false,
+        "comment": "Frankreich"
       },
       {
-        "Text": "Karpaten",
-        "Correct": false,
-        "Comment": "Mittel-/Osteuropa"
+        "text": "Karpaten",
+        "correct": false,
+        "comment": "Mittel-/Osteuropa"
       }
     ]
   },
   {
-    "Text": "Welche sind Inselstaaten?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche sind Inselstaaten?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Neuseeland",
-        "Correct": true,
-        "Comment": null
+        "text": "Neuseeland",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Frankreich",
-        "Correct": false,
-        "Comment": null
+        "text": "Frankreich",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Deutschland",
-        "Correct": false,
-        "Comment": null
+        "text": "Deutschland",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Barbados",
-        "Correct": true,
-        "Comment": null
+        "text": "Barbados",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Dänemark",
-        "Correct": false,
-        "Comment": null
+        "text": "Dänemark",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Philippinen",
-        "Correct": true,
-        "Comment": null
+        "text": "Philippinen",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Spanien",
-        "Correct": false,
-        "Comment": null
+        "text": "Spanien",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Mexiko",
-        "Correct": false,
-        "Comment": null
+        "text": "Mexiko",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Bahamas",
-        "Correct": true,
-        "Comment": null
+        "text": "Bahamas",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Türkei",
-        "Correct": false,
-        "Comment": null
+        "text": "Türkei",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Japan",
-        "Correct": true,
-        "Comment": null
+        "text": "Japan",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Madagaskar",
-        "Correct": true,
-        "Comment": null
+        "text": "Madagaskar",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Kanada",
-        "Correct": false,
-        "Comment": null
+        "text": "Kanada",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "USA",
-        "Correct": false,
-        "Comment": null
+        "text": "USA",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Indonesien",
-        "Correct": true,
-        "Comment": null
+        "text": "Indonesien",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Sri Lanka",
-        "Correct": true,
-        "Comment": null
+        "text": "Sri Lanka",
+        "correct": true,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Welche davon sind Betriebssysteme?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche davon sind Betriebssysteme?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Unity",
-        "Correct": false,
-        "Comment": null
+        "text": "Unity",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "MySQL",
-        "Correct": false,
-        "Comment": null
+        "text": "MySQL",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Photoshop",
-        "Correct": false,
-        "Comment": null
+        "text": "Photoshop",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Node.js",
-        "Correct": false,
-        "Comment": null
+        "text": "Node.js",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "NetBSD",
-        "Correct": true,
-        "Comment": null
+        "text": "NetBSD",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Word",
-        "Correct": false,
-        "Comment": null
+        "text": "Word",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "ChromeOS",
-        "Correct": true,
-        "Comment": null
+        "text": "ChromeOS",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "React",
-        "Correct": false,
-        "Comment": null
+        "text": "React",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "OpenBSD",
-        "Correct": true,
-        "Comment": null
+        "text": "OpenBSD",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Windows",
-        "Correct": true,
-        "Comment": null
+        "text": "Windows",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "iOS",
-        "Correct": true,
-        "Comment": null
+        "text": "iOS",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "FreeBSD",
-        "Correct": true,
-        "Comment": null
+        "text": "FreeBSD",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Linux",
-        "Correct": true,
-        "Comment": null
+        "text": "Linux",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "PostgreSQL",
-        "Correct": false,
-        "Comment": null
+        "text": "PostgreSQL",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "macOS",
-        "Correct": true,
-        "Comment": null
+        "text": "macOS",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Qt",
-        "Correct": false,
-        "Comment": null
+        "text": "Qt",
+        "correct": false,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Welche sind romanische Sprachen?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche sind romanische Sprachen?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Dänisch",
-        "Correct": false,
-        "Comment": null
+        "text": "Dänisch",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Portugiesisch",
-        "Correct": true,
-        "Comment": null
+        "text": "Portugiesisch",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Englisch",
-        "Correct": false,
-        "Comment": null
+        "text": "Englisch",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Okzitanisch",
-        "Correct": true,
-        "Comment": null
+        "text": "Okzitanisch",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Tschechisch",
-        "Correct": false,
-        "Comment": null
+        "text": "Tschechisch",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Rumänisch",
-        "Correct": true,
-        "Comment": null
+        "text": "Rumänisch",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Deutsch",
-        "Correct": false,
-        "Comment": null
+        "text": "Deutsch",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Schwedisch",
-        "Correct": false,
-        "Comment": null
+        "text": "Schwedisch",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Spanisch",
-        "Correct": true,
-        "Comment": null
+        "text": "Spanisch",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Niederländisch",
-        "Correct": false,
-        "Comment": null
+        "text": "Niederländisch",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Katalanisch",
-        "Correct": true,
-        "Comment": null
+        "text": "Katalanisch",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Galicisch",
-        "Correct": true,
-        "Comment": null
+        "text": "Galicisch",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Polnisch",
-        "Correct": false,
-        "Comment": null
+        "text": "Polnisch",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Italienisch",
-        "Correct": true,
-        "Comment": null
+        "text": "Italienisch",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Französisch",
-        "Correct": true,
-        "Comment": null
+        "text": "Französisch",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Gälisch",
-        "Correct": false,
-        "Comment": "Keltische Sprache"
+        "text": "Gälisch",
+        "correct": false,
+        "comment": "Keltische Sprache"
       }
     ]
   },
   {
-    "Text": "Welche Größen sind SI-Basiseinheiten?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Größen sind SI-Basiseinheiten?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Kilogramm",
-        "Correct": true,
-        "Comment": null
+        "text": "Kilogramm",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Newton",
-        "Correct": false,
-        "Comment": null
+        "text": "Newton",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Hertz",
-        "Correct": false,
-        "Comment": null
+        "text": "Hertz",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Mol",
-        "Correct": true,
-        "Comment": null
+        "text": "Mol",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Lux",
-        "Correct": false,
-        "Comment": null
+        "text": "Lux",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Volt",
-        "Correct": false,
-        "Comment": null
+        "text": "Volt",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Sekunde",
-        "Correct": true,
-        "Comment": null
+        "text": "Sekunde",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Ampere",
-        "Correct": true,
-        "Comment": null
+        "text": "Ampere",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Candela",
-        "Correct": true,
-        "Comment": null
+        "text": "Candela",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Joule",
-        "Correct": false,
-        "Comment": null
+        "text": "Joule",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Pascal",
-        "Correct": false,
-        "Comment": null
+        "text": "Pascal",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Meter",
-        "Correct": true,
-        "Comment": null
+        "text": "Meter",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Kelvin",
-        "Correct": true,
-        "Comment": null
+        "text": "Kelvin",
+        "correct": true,
+        "comment": null
       },
       {
-        "Text": "Watt",
-        "Correct": false,
-        "Comment": null
+        "text": "Watt",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Lumen",
-        "Correct": false,
-        "Comment": null
+        "text": "Lumen",
+        "correct": false,
+        "comment": null
       },
       {
-        "Text": "Ohm",
-        "Correct": false,
-        "Comment": null
+        "text": "Ohm",
+        "correct": false,
+        "comment": null
       }
     ]
   },
   {
-    "Text": "Welche europäischen Länder sind Binnenstaaten (kein Zugang zum Meer)?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche europäischen Länder sind Binnenstaaten (kein Zugang zum Meer)?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Albanien",
-        "Correct": false,
-        "Comment": "Adria-/Ionische Küste"
+        "text": "Albanien",
+        "correct": false,
+        "comment": "Adria-/Ionische Küste"
       },
       {
-        "Text": "Tschechien",
-        "Correct": true,
-        "Comment": "Mitteleuropa; kein Meer"
+        "text": "Tschechien",
+        "correct": true,
+        "comment": "Mitteleuropa; kein Meer"
       },
       {
-        "Text": "Serbien",
-        "Correct": true,
-        "Comment": "Balkan; Donau statt Meer"
+        "text": "Serbien",
+        "correct": true,
+        "comment": "Balkan; Donau statt Meer"
       },
       {
-        "Text": "Andorra",
-        "Correct": true,
-        "Comment": "Pyrenäen; zwischen Spanien/Frankreich"
+        "text": "Andorra",
+        "correct": true,
+        "comment": "Pyrenäen; zwischen Spanien/Frankreich"
       },
       {
-        "Text": "Luxemburg",
-        "Correct": true,
-        "Comment": "Westeuropa; kein Meer"
+        "text": "Luxemburg",
+        "correct": true,
+        "comment": "Westeuropa; kein Meer"
       },
       {
-        "Text": "Slowakei",
-        "Correct": true,
-        "Comment": "Mitteleuropa; kein Meer"
+        "text": "Slowakei",
+        "correct": true,
+        "comment": "Mitteleuropa; kein Meer"
       },
       {
-        "Text": "Moldau (Moldova)",
-        "Correct": true,
-        "Comment": "Zwischen Rumänien/Ukraine"
+        "text": "Moldau (Moldova)",
+        "correct": true,
+        "comment": "Zwischen Rumänien/Ukraine"
       },
       {
-        "Text": "Österreich",
-        "Correct": true,
-        "Comment": "Binnenstaat seit 1918"
+        "text": "Österreich",
+        "correct": true,
+        "comment": "Binnenstaat seit 1918"
       },
       {
-        "Text": "Vatikanstadt",
-        "Correct": true,
-        "Comment": "Enklave in Rom"
+        "text": "Vatikanstadt",
+        "correct": true,
+        "comment": "Enklave in Rom"
       },
       {
-        "Text": "Nordmazedonien",
-        "Correct": true,
-        "Comment": "Balkan; kein Meer"
+        "text": "Nordmazedonien",
+        "correct": true,
+        "comment": "Balkan; kein Meer"
       },
       {
-        "Text": "Belarus",
-        "Correct": true,
-        "Comment": "Osteuropa; kein Meer"
+        "text": "Belarus",
+        "correct": true,
+        "comment": "Osteuropa; kein Meer"
       },
       {
-        "Text": "San Marino",
-        "Correct": true,
-        "Comment": "Enklave in Italien"
+        "text": "San Marino",
+        "correct": true,
+        "comment": "Enklave in Italien"
       },
       {
-        "Text": "Ungarn",
-        "Correct": true,
-        "Comment": "Karpatenbecken; Balaton ≠ Meer"
+        "text": "Ungarn",
+        "correct": true,
+        "comment": "Karpatenbecken; Balaton ≠ Meer"
       },
       {
-        "Text": "Liechtenstein",
-        "Correct": true,
-        "Comment": "Alpen; zwischen CH/AT"
+        "text": "Liechtenstein",
+        "correct": true,
+        "comment": "Alpen; zwischen CH/AT"
       },
       {
-        "Text": "Schweiz",
-        "Correct": true,
-        "Comment": "Alpen; Binnenstaat"
+        "text": "Schweiz",
+        "correct": true,
+        "comment": "Alpen; Binnenstaat"
       },
       {
-        "Text": "Bosnien und Herzegowina",
-        "Correct": false,
-        "Comment": "Küstenstreifen bei Neum (Adria)"
+        "text": "Bosnien und Herzegowina",
+        "correct": false,
+        "comment": "Küstenstreifen bei Neum (Adria)"
       }
     ]
   },
   {
-    "Text": "Welche Komponisten waren Zeitgenossen von Mozart (1756–1791)?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Komponisten waren Zeitgenossen von Mozart (1756–1791)?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Giovanni Paisiello",
-        "Correct": true,
-        "Comment": "1740–1816"
+        "text": "Giovanni Paisiello",
+        "correct": true,
+        "comment": "1740–1816"
       },
       {
-        "Text": "Johannes Brahms",
-        "Correct": false,
-        "Comment": "1833–1897 (spätromantisch)"
+        "text": "Johannes Brahms",
+        "correct": false,
+        "comment": "1833–1897 (spätromantisch)"
       },
       {
-        "Text": "Gustav Mahler",
-        "Correct": false,
-        "Comment": "1860–1911 (spätromantisch)"
+        "text": "Gustav Mahler",
+        "correct": false,
+        "comment": "1860–1911 (spätromantisch)"
       },
       {
-        "Text": "Michael Haydn",
-        "Correct": true,
-        "Comment": "1737–1806"
+        "text": "Michael Haydn",
+        "correct": true,
+        "comment": "1737–1806"
       },
       {
-        "Text": "Christoph Willibald Gluck",
-        "Correct": true,
-        "Comment": "1714–1787"
+        "text": "Christoph Willibald Gluck",
+        "correct": true,
+        "comment": "1714–1787"
       },
       {
-        "Text": "Johann Nepomuk Hummel",
-        "Correct": true,
-        "Comment": "1778–1837"
+        "text": "Johann Nepomuk Hummel",
+        "correct": true,
+        "comment": "1778–1837"
       },
       {
-        "Text": "Richard Wagner",
-        "Correct": false,
-        "Comment": "1813–1883 (später)"
+        "text": "Richard Wagner",
+        "correct": false,
+        "comment": "1813–1883 (später)"
       },
       {
-        "Text": "Ludwig van Beethoven",
-        "Correct": true,
-        "Comment": "1770–1827"
+        "text": "Ludwig van Beethoven",
+        "correct": true,
+        "comment": "1770–1827"
       },
       {
-        "Text": "Carl Philipp Emanuel Bach",
-        "Correct": true,
-        "Comment": "1714–1788"
+        "text": "Carl Philipp Emanuel Bach",
+        "correct": true,
+        "comment": "1714–1788"
       },
       {
-        "Text": "Carl Ditters von Dittersdorf",
-        "Correct": true,
-        "Comment": "1739–1799"
+        "text": "Carl Ditters von Dittersdorf",
+        "correct": true,
+        "comment": "1739–1799"
       },
       {
-        "Text": "Joseph Haydn",
-        "Correct": true,
-        "Comment": "1732–1809"
+        "text": "Joseph Haydn",
+        "correct": true,
+        "comment": "1732–1809"
       },
       {
-        "Text": "Luigi Boccherini",
-        "Correct": true,
-        "Comment": "1743–1805"
+        "text": "Luigi Boccherini",
+        "correct": true,
+        "comment": "1743–1805"
       },
       {
-        "Text": "Muzio Clementi",
-        "Correct": true,
-        "Comment": "1752–1832"
+        "text": "Muzio Clementi",
+        "correct": true,
+        "comment": "1752–1832"
       },
       {
-        "Text": "Frédéric Chopin",
-        "Correct": false,
-        "Comment": "1810–1849 (Romantik)"
+        "text": "Frédéric Chopin",
+        "correct": false,
+        "comment": "1810–1849 (Romantik)"
       },
       {
-        "Text": "Franz Schubert",
-        "Correct": false,
-        "Comment": "1797–1828 (nach Mozart)"
+        "text": "Franz Schubert",
+        "correct": false,
+        "comment": "1797–1828 (nach Mozart)"
       },
       {
-        "Text": "Antonio Salieri",
-        "Correct": true,
-        "Comment": "1750–1825"
+        "text": "Antonio Salieri",
+        "correct": true,
+        "comment": "1750–1825"
       }
     ]
   },
   {
-    "Text": "Welche Wörter im Deutschen sind Lehnwörter aus dem Französischen?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Wörter im Deutschen sind Lehnwörter aus dem Französischen?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Friseur",
-        "Correct": true,
-        "Comment": "frz. friseur"
+        "text": "Friseur",
+        "correct": true,
+        "comment": "frz. friseur"
       },
       {
-        "Text": "Boulevard",
-        "Correct": true,
-        "Comment": "frz. boulevard"
+        "text": "Boulevard",
+        "correct": true,
+        "comment": "frz. boulevard"
       },
       {
-        "Text": "Parfum",
-        "Correct": true,
-        "Comment": "frz. parfum"
+        "text": "Parfum",
+        "correct": true,
+        "comment": "frz. parfum"
       },
       {
-        "Text": "Büro",
-        "Correct": true,
-        "Comment": "frz. bureau → Büro"
+        "text": "Büro",
+        "correct": true,
+        "comment": "frz. bureau → Büro"
       },
       {
-        "Text": "Garage",
-        "Correct": true,
-        "Comment": "frz. garage"
+        "text": "Garage",
+        "correct": true,
+        "comment": "frz. garage"
       },
       {
-        "Text": "Engagement",
-        "Correct": true,
-        "Comment": "frz. engagement"
+        "text": "Engagement",
+        "correct": true,
+        "comment": "frz. engagement"
       },
       {
-        "Text": "Kindergarten",
-        "Correct": false,
-        "Comment": "deutsch (ins Englische entlehnt)"
+        "text": "Kindergarten",
+        "correct": false,
+        "comment": "deutsch (ins Englische entlehnt)"
       },
       {
-        "Text": "Toilette",
-        "Correct": true,
-        "Comment": "frz. toilette"
+        "text": "Toilette",
+        "correct": true,
+        "comment": "frz. toilette"
       },
       {
-        "Text": "Mannschaft",
-        "Correct": false,
-        "Comment": "deutsch"
+        "text": "Mannschaft",
+        "correct": false,
+        "comment": "deutsch"
       },
       {
-        "Text": "Niveau",
-        "Correct": true,
-        "Comment": "frz. niveau"
+        "text": "Niveau",
+        "correct": true,
+        "comment": "frz. niveau"
       },
       {
-        "Text": "Portemonnaie",
-        "Correct": true,
-        "Comment": "frz. porte-monnaie"
+        "text": "Portemonnaie",
+        "correct": true,
+        "comment": "frz. porte-monnaie"
       },
       {
-        "Text": "Etage",
-        "Correct": true,
-        "Comment": "frz. étage"
+        "text": "Etage",
+        "correct": true,
+        "comment": "frz. étage"
       },
       {
-        "Text": "Restaurant",
-        "Correct": true,
-        "Comment": "frz. restaurant"
+        "text": "Restaurant",
+        "correct": true,
+        "comment": "frz. restaurant"
       },
       {
-        "Text": "Chauffeur",
-        "Correct": true,
-        "Comment": "frz. chauffeur"
+        "text": "Chauffeur",
+        "correct": true,
+        "comment": "frz. chauffeur"
       },
       {
-        "Text": "Handschuh",
-        "Correct": false,
-        "Comment": "deutsch; Handschuh"
+        "text": "Handschuh",
+        "correct": false,
+        "comment": "deutsch; Handschuh"
       },
       {
-        "Text": "Wochenende",
-        "Correct": false,
-        "Comment": "deutsch"
+        "text": "Wochenende",
+        "correct": false,
+        "comment": "deutsch"
       }
     ]
   },
   {
-    "Text": "Welche Literaturwerke sind Dramen (keine Romane/Novellen)?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Literaturwerke sind Dramen (keine Romane/Novellen)?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Die Physiker",
-        "Correct": true,
-        "Comment": "Dürrenmatt; Drama"
+        "text": "Die Physiker",
+        "correct": true,
+        "comment": "Dürrenmatt; Drama"
       },
       {
-        "Text": "Michael Kohlhaas",
-        "Correct": false,
-        "Comment": "Kleist; Novelle"
+        "text": "Michael Kohlhaas",
+        "correct": false,
+        "comment": "Kleist; Novelle"
       },
       {
-        "Text": "Buddenbrooks",
-        "Correct": false,
-        "Comment": "Thomas Mann; Roman"
+        "text": "Buddenbrooks",
+        "correct": false,
+        "comment": "Thomas Mann; Roman"
       },
       {
-        "Text": "Der Process/Prozess",
-        "Correct": false,
-        "Comment": "Kafka; Roman"
+        "text": "Der Process/Prozess",
+        "correct": false,
+        "comment": "Kafka; Roman"
       },
       {
-        "Text": "Der Steppenwolf",
-        "Correct": false,
-        "Comment": "Hesse; Roman"
+        "text": "Der Steppenwolf",
+        "correct": false,
+        "comment": "Hesse; Roman"
       },
       {
-        "Text": "Die Leiden des jungen Werther",
-        "Correct": false,
-        "Comment": "Goethe; Briefroman"
+        "text": "Die Leiden des jungen Werther",
+        "correct": false,
+        "comment": "Goethe; Briefroman"
       },
       {
-        "Text": "Maria Stuart",
-        "Correct": true,
-        "Comment": "Schiller; Drama"
+        "text": "Maria Stuart",
+        "correct": true,
+        "comment": "Schiller; Drama"
       },
       {
-        "Text": "Woyzeck",
-        "Correct": true,
-        "Comment": "Büchner; Drama"
+        "text": "Woyzeck",
+        "correct": true,
+        "comment": "Büchner; Drama"
       },
       {
-        "Text": "Cassandra",
-        "Correct": false,
-        "Comment": "Christa Wolf; Roman"
+        "text": "Cassandra",
+        "correct": false,
+        "comment": "Christa Wolf; Roman"
       },
       {
-        "Text": "Der zerbrochne Krug",
-        "Correct": true,
-        "Comment": "Kleist; Drama"
+        "text": "Der zerbrochne Krug",
+        "correct": true,
+        "comment": "Kleist; Drama"
       },
       {
-        "Text": "Iphigenie auf Tauris",
-        "Correct": true,
-        "Comment": "Goethe; Drama"
+        "text": "Iphigenie auf Tauris",
+        "correct": true,
+        "comment": "Goethe; Drama"
       },
       {
-        "Text": "Der Besuch der alten Dame",
-        "Correct": true,
-        "Comment": "Dürrenmatt; Drama"
+        "text": "Der Besuch der alten Dame",
+        "correct": true,
+        "comment": "Dürrenmatt; Drama"
       },
       {
-        "Text": "Effi Briest",
-        "Correct": false,
-        "Comment": "Fontane; Roman"
+        "text": "Effi Briest",
+        "correct": false,
+        "comment": "Fontane; Roman"
       },
       {
-        "Text": "Die Verwandlung",
-        "Correct": false,
-        "Comment": "Kafka; Novelle"
+        "text": "Die Verwandlung",
+        "correct": false,
+        "comment": "Kafka; Novelle"
       },
       {
-        "Text": "Nathan der Weise",
-        "Correct": true,
-        "Comment": "Lessing; Drama"
+        "text": "Nathan der Weise",
+        "correct": true,
+        "comment": "Lessing; Drama"
       },
       {
-        "Text": "Faust",
-        "Correct": true,
-        "Comment": "Goethe; Drama"
+        "text": "Faust",
+        "correct": true,
+        "comment": "Goethe; Drama"
       }
     ]
   },
   {
-    "Text": "Welche Städte sind Hauptstädte deutscher Bundesländer?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Städte sind Hauptstädte deutscher Bundesländer?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Dresden",
-        "Correct": true,
-        "Comment": "Sachsen"
+        "text": "Dresden",
+        "correct": true,
+        "comment": "Sachsen"
       },
       {
-        "Text": "München",
-        "Correct": true,
-        "Comment": "Bayern"
+        "text": "München",
+        "correct": true,
+        "comment": "Bayern"
       },
       {
-        "Text": "Saarbrücken",
-        "Correct": true,
-        "Comment": "Saarland"
+        "text": "Saarbrücken",
+        "correct": true,
+        "comment": "Saarland"
       },
       {
-        "Text": "Potsdam",
-        "Correct": true,
-        "Comment": "Brandenburg"
+        "text": "Potsdam",
+        "correct": true,
+        "comment": "Brandenburg"
       },
       {
-        "Text": "Kiel",
-        "Correct": true,
-        "Comment": "Schleswig-Holstein"
+        "text": "Kiel",
+        "correct": true,
+        "comment": "Schleswig-Holstein"
       },
       {
-        "Text": "Wiesbaden",
-        "Correct": true,
-        "Comment": "Hessen"
+        "text": "Wiesbaden",
+        "correct": true,
+        "comment": "Hessen"
       },
       {
-        "Text": "Magdeburg",
-        "Correct": true,
-        "Comment": "Sachsen-Anhalt"
+        "text": "Magdeburg",
+        "correct": true,
+        "comment": "Sachsen-Anhalt"
       },
       {
-        "Text": "Schwerin",
-        "Correct": true,
-        "Comment": "Mecklenburg-Vorpommern"
+        "text": "Schwerin",
+        "correct": true,
+        "comment": "Mecklenburg-Vorpommern"
       },
       {
-        "Text": "Stuttgart",
-        "Correct": true,
-        "Comment": "Baden-Württemberg"
+        "text": "Stuttgart",
+        "correct": true,
+        "comment": "Baden-Württemberg"
       },
       {
-        "Text": "Köln",
-        "Correct": false,
-        "Comment": "NRW-Hauptstadt ist Düsseldorf"
+        "text": "Köln",
+        "correct": false,
+        "comment": "NRW-Hauptstadt ist Düsseldorf"
       },
       {
-        "Text": "Hannover",
-        "Correct": true,
-        "Comment": "Niedersachsen"
+        "text": "Hannover",
+        "correct": true,
+        "comment": "Niedersachsen"
       },
       {
-        "Text": "Berlin",
-        "Correct": true,
-        "Comment": "Stadtstaat/Bundeshauptstadt"
+        "text": "Berlin",
+        "correct": true,
+        "comment": "Stadtstaat/Bundeshauptstadt"
       },
       {
-        "Text": "Mainz",
-        "Correct": true,
-        "Comment": "Rheinland-Pfalz"
+        "text": "Mainz",
+        "correct": true,
+        "comment": "Rheinland-Pfalz"
       },
       {
-        "Text": "Düsseldorf",
-        "Correct": true,
-        "Comment": "Nordrhein-Westfalen"
+        "text": "Düsseldorf",
+        "correct": true,
+        "comment": "Nordrhein-Westfalen"
       },
       {
-        "Text": "Erfurt",
-        "Correct": true,
-        "Comment": "Thüringen"
+        "text": "Erfurt",
+        "correct": true,
+        "comment": "Thüringen"
       },
       {
-        "Text": "Nürnberg",
-        "Correct": false,
-        "Comment": "Bayern-Hauptstadt ist München"
+        "text": "Nürnberg",
+        "correct": false,
+        "comment": "Bayern-Hauptstadt ist München"
       }
     ]
   },
   {
-    "Text": "Welche Länder waren Gründungsmitglieder der EWG (Römische Verträge 1957)?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Länder waren Gründungsmitglieder der EWG (Römische Verträge 1957)?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Niederlande",
-        "Correct": true,
-        "Comment": "seit 1957"
+        "text": "Niederlande",
+        "correct": true,
+        "comment": "seit 1957"
       },
       {
-        "Text": "Norwegen",
-        "Correct": false,
-        "Comment": "nie beigetreten"
+        "text": "Norwegen",
+        "correct": false,
+        "comment": "nie beigetreten"
       },
       {
-        "Text": "Frankreich",
-        "Correct": true,
-        "Comment": "seit 1957"
+        "text": "Frankreich",
+        "correct": true,
+        "comment": "seit 1957"
       },
       {
-        "Text": "Schweden",
-        "Correct": false,
-        "Comment": "Beitritt 1995"
+        "text": "Schweden",
+        "correct": false,
+        "comment": "Beitritt 1995"
       },
       {
-        "Text": "Spanien",
-        "Correct": false,
-        "Comment": "Beitritt 1986"
+        "text": "Spanien",
+        "correct": false,
+        "comment": "Beitritt 1986"
       },
       {
-        "Text": "Dänemark",
-        "Correct": false,
-        "Comment": "Beitritt 1973"
+        "text": "Dänemark",
+        "correct": false,
+        "comment": "Beitritt 1973"
       },
       {
-        "Text": "Luxemburg",
-        "Correct": true,
-        "Comment": "seit 1957"
+        "text": "Luxemburg",
+        "correct": true,
+        "comment": "seit 1957"
       },
       {
-        "Text": "Griechenland",
-        "Correct": false,
-        "Comment": "Beitritt 1981"
+        "text": "Griechenland",
+        "correct": false,
+        "comment": "Beitritt 1981"
       },
       {
-        "Text": "Polen",
-        "Correct": false,
-        "Comment": "Beitritt 2004"
+        "text": "Polen",
+        "correct": false,
+        "comment": "Beitritt 2004"
       },
       {
-        "Text": "Irland",
-        "Correct": false,
-        "Comment": "Beitritt 1973"
+        "text": "Irland",
+        "correct": false,
+        "comment": "Beitritt 1973"
       },
       {
-        "Text": "Italien",
-        "Correct": true,
-        "Comment": "seit 1957"
+        "text": "Italien",
+        "correct": true,
+        "comment": "seit 1957"
       },
       {
-        "Text": "Belgien",
-        "Correct": true,
-        "Comment": "seit 1957"
+        "text": "Belgien",
+        "correct": true,
+        "comment": "seit 1957"
       },
       {
-        "Text": "Österreich",
-        "Correct": false,
-        "Comment": "Beitritt 1995"
+        "text": "Österreich",
+        "correct": false,
+        "comment": "Beitritt 1995"
       },
       {
-        "Text": "Bundesrepublik Deutschland",
-        "Correct": true,
-        "Comment": "seit 1957"
+        "text": "Bundesrepublik Deutschland",
+        "correct": true,
+        "comment": "seit 1957"
       },
       {
-        "Text": "Vereinigtes Königreich",
-        "Correct": false,
-        "Comment": "Beitritt 1973"
+        "text": "Vereinigtes Königreich",
+        "correct": false,
+        "comment": "Beitritt 1973"
       },
       {
-        "Text": "Portugal",
-        "Correct": false,
-        "Comment": "Beitritt 1986"
+        "text": "Portugal",
+        "correct": false,
+        "comment": "Beitritt 1986"
       }
     ]
   },
   {
-    "Text": "Welche Inseln gehören politisch zu Italien?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Inseln gehören politisch zu Italien?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "La Maddalena",
-        "Correct": true,
-        "Comment": "Sardinien-Archipel"
+        "text": "La Maddalena",
+        "correct": true,
+        "comment": "Sardinien-Archipel"
       },
       {
-        "Text": "Ischia",
-        "Correct": true,
-        "Comment": "Golf von Neapel"
+        "text": "Ischia",
+        "correct": true,
+        "comment": "Golf von Neapel"
       },
       {
-        "Text": "Korfu",
-        "Correct": false,
-        "Comment": "Griechenland"
+        "text": "Korfu",
+        "correct": false,
+        "comment": "Griechenland"
       },
       {
-        "Text": "Capri",
-        "Correct": true,
-        "Comment": "bei Neapel"
+        "text": "Capri",
+        "correct": true,
+        "comment": "bei Neapel"
       },
       {
-        "Text": "Elba",
-        "Correct": true,
-        "Comment": "Toskana"
+        "text": "Elba",
+        "correct": true,
+        "comment": "Toskana"
       },
       {
-        "Text": "Linosa",
-        "Correct": true,
-        "Comment": "Pelagische Inseln"
+        "text": "Linosa",
+        "correct": true,
+        "comment": "Pelagische Inseln"
       },
       {
-        "Text": "Vulcano",
-        "Correct": true,
-        "Comment": "Äolische Inseln"
+        "text": "Vulcano",
+        "correct": true,
+        "comment": "Äolische Inseln"
       },
       {
-        "Text": "Lampedusa",
-        "Correct": true,
-        "Comment": "Pelagische Inseln"
+        "text": "Lampedusa",
+        "correct": true,
+        "comment": "Pelagische Inseln"
       },
       {
-        "Text": "Lipari",
-        "Correct": true,
-        "Comment": "Äolische Inseln"
+        "text": "Lipari",
+        "correct": true,
+        "comment": "Äolische Inseln"
       },
       {
-        "Text": "Sardinien",
-        "Correct": true,
-        "Comment": "Italien; zweitgrößte"
+        "text": "Sardinien",
+        "correct": true,
+        "comment": "Italien; zweitgrößte"
       },
       {
-        "Text": "Stromboli",
-        "Correct": true,
-        "Comment": "Äolische Inseln"
+        "text": "Stromboli",
+        "correct": true,
+        "comment": "Äolische Inseln"
       },
       {
-        "Text": "Pantelleria",
-        "Correct": true,
-        "Comment": "zwischen Sizilien/Tunesien"
+        "text": "Pantelleria",
+        "correct": true,
+        "comment": "zwischen Sizilien/Tunesien"
       },
       {
-        "Text": "Giglio",
-        "Correct": true,
-        "Comment": "Toskana"
+        "text": "Giglio",
+        "correct": true,
+        "comment": "Toskana"
       },
       {
-        "Text": "Korsika",
-        "Correct": false,
-        "Comment": "Frankreich"
+        "text": "Korsika",
+        "correct": false,
+        "comment": "Frankreich"
       },
       {
-        "Text": "Sizilien",
-        "Correct": true,
-        "Comment": "Italien; größte Mittelmeerinsel"
+        "text": "Sizilien",
+        "correct": true,
+        "comment": "Italien; größte Mittelmeerinsel"
       },
       {
-        "Text": "Procida",
-        "Correct": true,
-        "Comment": "bei Neapel"
+        "text": "Procida",
+        "correct": true,
+        "comment": "bei Neapel"
       }
     ]
   },
   {
-    "Text": "Welche Gemälde/Werke gehören zum Barock?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Gemälde/Werke gehören zum Barock?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Guernica (Picasso)",
-        "Correct": false,
-        "Comment": "1937; Kubismus"
+        "text": "Guernica (Picasso)",
+        "correct": false,
+        "comment": "1937; Kubismus"
       },
       {
-        "Text": "Die Anatomie des Dr. Tulp (Rembrandt)",
-        "Correct": true,
-        "Comment": "1632; Barock"
+        "text": "Die Anatomie des Dr. Tulp (Rembrandt)",
+        "correct": true,
+        "comment": "1632; Barock"
       },
       {
-        "Text": "Allegorie der Malerei (Vermeer)",
-        "Correct": true,
-        "Comment": "ca. 1666–68; Barock"
+        "text": "Allegorie der Malerei (Vermeer)",
+        "correct": true,
+        "comment": "ca. 1666–68; Barock"
       },
       {
-        "Text": "Mädchen mit dem Perlenohrring (Vermeer)",
-        "Correct": true,
-        "Comment": "ca. 1665; Barock"
+        "text": "Mädchen mit dem Perlenohrring (Vermeer)",
+        "correct": true,
+        "comment": "ca. 1665; Barock"
       },
       {
-        "Text": "Die Schule von Athen (Raffael)",
-        "Correct": false,
-        "Comment": "1510/11; Hochrenaissance"
+        "text": "Die Schule von Athen (Raffael)",
+        "correct": false,
+        "comment": "1510/11; Hochrenaissance"
       },
       {
-        "Text": "Judith enthauptet Holofernes (Caravaggio)",
-        "Correct": true,
-        "Comment": "ca. 1599; Frühbarock"
+        "text": "Judith enthauptet Holofernes (Caravaggio)",
+        "correct": true,
+        "comment": "ca. 1599; Frühbarock"
       },
       {
-        "Text": "Die Nachtwache (Rembrandt)",
-        "Correct": true,
-        "Comment": "1642; Barock/Niederländ. Goldenes Zeitalter"
+        "text": "Die Nachtwache (Rembrandt)",
+        "correct": true,
+        "comment": "1642; Barock/Niederländ. Goldenes Zeitalter"
       },
       {
-        "Text": "Die große Welle von Kanagawa (Hokusai)",
-        "Correct": false,
-        "Comment": "1830er; Ukiyo-e"
+        "text": "Die große Welle von Kanagawa (Hokusai)",
+        "correct": false,
+        "comment": "1830er; Ukiyo-e"
       },
       {
-        "Text": "Campbell’s Soup Cans (Warhol)",
-        "Correct": false,
-        "Comment": "1962; Pop-Art"
+        "text": "Campbell’s Soup Cans (Warhol)",
+        "correct": false,
+        "comment": "1962; Pop-Art"
       },
       {
-        "Text": "Die Geburt der Venus (Botticelli)",
-        "Correct": false,
-        "Comment": "1480er; Renaissance"
+        "text": "Die Geburt der Venus (Botticelli)",
+        "correct": false,
+        "comment": "1480er; Renaissance"
       },
       {
-        "Text": "Impression, Sonnenaufgang (Monet)",
-        "Correct": false,
-        "Comment": "1872; Impressionismus"
+        "text": "Impression, Sonnenaufgang (Monet)",
+        "correct": false,
+        "comment": "1872; Impressionismus"
       },
       {
-        "Text": "Berufung des hl. Matthäus (Caravaggio)",
-        "Correct": true,
-        "Comment": "1599–1600; Barock"
+        "text": "Berufung des hl. Matthäus (Caravaggio)",
+        "correct": true,
+        "comment": "1599–1600; Barock"
       },
       {
-        "Text": "Las Meninas (Velázquez)",
-        "Correct": true,
-        "Comment": "1656; spanischer Barock"
+        "text": "Las Meninas (Velázquez)",
+        "correct": true,
+        "comment": "1656; spanischer Barock"
       },
       {
-        "Text": "Der Schrei (Munch)",
-        "Correct": false,
-        "Comment": "1893; Expressionismus"
+        "text": "Der Schrei (Munch)",
+        "correct": false,
+        "comment": "1893; Expressionismus"
       },
       {
-        "Text": "Die Ekstase der hl. Teresa (Bernini)",
-        "Correct": true,
-        "Comment": "1652; Skulptur, römischer Barock"
+        "text": "Die Ekstase der hl. Teresa (Bernini)",
+        "correct": true,
+        "comment": "1652; Skulptur, römischer Barock"
       },
       {
-        "Text": "Die Schule von Athen (Raffael)",
-        "Correct": false,
-        "Comment": "1510/11; Hochrenaissance"
+        "text": "Die Schule von Athen (Raffael)",
+        "correct": false,
+        "comment": "1510/11; Hochrenaissance"
       }
     ]
   },
   {
-    "Text": "Welche Autor:innen erhielten den Literaturnobelpreis?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Autor:innen erhielten den Literaturnobelpreis?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Hermann Hesse",
-        "Correct": true,
-        "Comment": "1946"
+        "text": "Hermann Hesse",
+        "correct": true,
+        "comment": "1946"
       },
       {
-        "Text": "Thomas Mann",
-        "Correct": true,
-        "Comment": "1929"
+        "text": "Thomas Mann",
+        "correct": true,
+        "comment": "1929"
       },
       {
-        "Text": "Orhan Pamuk",
-        "Correct": true,
-        "Comment": "2006"
+        "text": "Orhan Pamuk",
+        "correct": true,
+        "comment": "2006"
       },
       {
-        "Text": "James Joyce",
-        "Correct": false,
-        "Comment": "nie ausgezeichnet"
+        "text": "James Joyce",
+        "correct": false,
+        "comment": "nie ausgezeichnet"
       },
       {
-        "Text": "Heinrich Böll",
-        "Correct": true,
-        "Comment": "1972"
+        "text": "Heinrich Böll",
+        "correct": true,
+        "comment": "1972"
       },
       {
-        "Text": "Albert Camus",
-        "Correct": true,
-        "Comment": "1957"
+        "text": "Albert Camus",
+        "correct": true,
+        "comment": "1957"
       },
       {
-        "Text": "Günter Grass",
-        "Correct": true,
-        "Comment": "1999"
+        "text": "Günter Grass",
+        "correct": true,
+        "comment": "1999"
       },
       {
-        "Text": "Bob Dylan",
-        "Correct": true,
-        "Comment": "2016"
+        "text": "Bob Dylan",
+        "correct": true,
+        "comment": "2016"
       },
       {
-        "Text": "Kazuo Ishiguro",
-        "Correct": true,
-        "Comment": "2017"
+        "text": "Kazuo Ishiguro",
+        "correct": true,
+        "comment": "2017"
       },
       {
-        "Text": "Jorge Luis Borges",
-        "Correct": false,
-        "Comment": "nie ausgezeichnet"
+        "text": "Jorge Luis Borges",
+        "correct": false,
+        "comment": "nie ausgezeichnet"
       },
       {
-        "Text": "Virginia Woolf",
-        "Correct": false,
-        "Comment": "nie ausgezeichnet"
+        "text": "Virginia Woolf",
+        "correct": false,
+        "comment": "nie ausgezeichnet"
       },
       {
-        "Text": "Samuel Beckett",
-        "Correct": true,
-        "Comment": "1969"
+        "text": "Samuel Beckett",
+        "correct": true,
+        "comment": "1969"
       },
       {
-        "Text": "Pablo Neruda",
-        "Correct": true,
-        "Comment": "1971"
+        "text": "Pablo Neruda",
+        "correct": true,
+        "comment": "1971"
       },
       {
-        "Text": "Olga Tokarczuk",
-        "Correct": true,
-        "Comment": "2018"
+        "text": "Olga Tokarczuk",
+        "correct": true,
+        "comment": "2018"
       },
       {
-        "Text": "Leo Tolstoi",
-        "Correct": false,
-        "Comment": "nie ausgezeichnet"
+        "text": "Leo Tolstoi",
+        "correct": false,
+        "comment": "nie ausgezeichnet"
       },
       {
-        "Text": "Gabriel García Márquez",
-        "Correct": true,
-        "Comment": "1982"
+        "text": "Gabriel García Márquez",
+        "correct": true,
+        "comment": "1982"
       }
     ]
   },
   {
-    "Text": "Welche Erfindungen stammen aus dem D-A-CH-Raum (Deutschland/Österreich/Schweiz)?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Erfindungen stammen aus dem D-A-CH-Raum (Deutschland/Österreich/Schweiz)?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Plexiglas (PMMA)",
-        "Correct": true,
-        "Comment": "1933; Röhm (DE)"
+        "text": "Plexiglas (PMMA)",
+        "correct": true,
+        "comment": "1933; Röhm (DE)"
       },
       {
-        "Text": "Velcro (Klettband)",
-        "Correct": true,
-        "Comment": "1941 von George de Mestral (Schweiz)"
+        "text": "Velcro (Klettband)",
+        "correct": true,
+        "comment": "1941 von George de Mestral (Schweiz)"
       },
       {
-        "Text": "Kaffeefilter",
-        "Correct": true,
-        "Comment": "1908; Melitta Bentz (DE)"
+        "text": "Kaffeefilter",
+        "correct": true,
+        "comment": "1908; Melitta Bentz (DE)"
       },
       {
-        "Text": "Teflon",
-        "Correct": false,
-        "Comment": "1938; Plunkett (USA)"
+        "text": "Teflon",
+        "correct": false,
+        "comment": "1938; Plunkett (USA)"
       },
       {
-        "Text": "Dübel (Nylondübel)",
-        "Correct": true,
-        "Comment": "1958; Artur Fischer (DE)"
+        "text": "Dübel (Nylondübel)",
+        "correct": true,
+        "comment": "1958; Artur Fischer (DE)"
       },
       {
-        "Text": "Dieselmotor",
-        "Correct": true,
-        "Comment": "1897; Rudolf Diesel (DE)"
+        "text": "Dieselmotor",
+        "correct": true,
+        "comment": "1897; Rudolf Diesel (DE)"
       },
       {
-        "Text": "Jeans",
-        "Correct": false,
-        "Comment": "Levi Strauss (USA)"
+        "text": "Jeans",
+        "correct": false,
+        "comment": "Levi Strauss (USA)"
       },
       {
-        "Text": "Laser",
-        "Correct": false,
-        "Comment": "1960; Maiman (USA)"
+        "text": "Laser",
+        "correct": false,
+        "comment": "1960; Maiman (USA)"
       },
       {
-        "Text": "Kugelschreiber",
-        "Correct": false,
-        "Comment": "László Bíró (AR/HU)"
+        "text": "Kugelschreiber",
+        "correct": false,
+        "comment": "László Bíró (AR/HU)"
       },
       {
-        "Text": "MP3-Verfahren",
-        "Correct": true,
-        "Comment": "1990er; Fraunhofer IIS (DE)"
+        "text": "MP3-Verfahren",
+        "correct": true,
+        "comment": "1990er; Fraunhofer IIS (DE)"
       },
       {
-        "Text": "Post-it",
-        "Correct": false,
-        "Comment": "3M (USA)"
+        "text": "Post-it",
+        "correct": false,
+        "comment": "3M (USA)"
       },
       {
-        "Text": "Aspirin",
-        "Correct": true,
-        "Comment": "1897; Bayer (DE)"
+        "text": "Aspirin",
+        "correct": true,
+        "comment": "1897; Bayer (DE)"
       },
       {
-        "Text": "Quarzarmbanduhr",
-        "Correct": true,
-        "Comment": "1967 Prototyp; Neuchâtel (CH)"
+        "text": "Quarzarmbanduhr",
+        "correct": true,
+        "comment": "1967 Prototyp; Neuchâtel (CH)"
       },
       {
-        "Text": "Dynamit",
-        "Correct": false,
-        "Comment": "1867; Alfred Nobel (SE)"
+        "text": "Dynamit",
+        "correct": false,
+        "comment": "1867; Alfred Nobel (SE)"
       },
       {
-        "Text": "Glühbirne",
-        "Correct": false,
-        "Comment": "Edison / Swan (USA / UK)"
+        "text": "Glühbirne",
+        "correct": false,
+        "comment": "Edison / Swan (USA / UK)"
       },
       {
-        "Text": "Telefon",
-        "Correct": false,
-        "Comment": "Bell / Meucci (USA)"
+        "text": "Telefon",
+        "correct": false,
+        "comment": "Bell / Meucci (USA)"
       }
     ]
   },
   {
-    "Text": "Wer von diesen Personen nutzte ein Pseudonym?",
-    "Selected": true,
-    "Answers": [
+    "text": "Wer von diesen Personen nutzte ein Pseudonym?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Mark Twain",
-        "Correct": true,
-        "Comment": "Samuel Langhorne Clemens"
+        "text": "Mark Twain",
+        "correct": true,
+        "comment": "Samuel Langhorne Clemens"
       },
       {
-        "Text": "Thomas Mann",
-        "Correct": false,
-        "Comment": "eigener Name"
+        "text": "Thomas Mann",
+        "correct": false,
+        "comment": "eigener Name"
       },
       {
-        "Text": "Voltaire",
-        "Correct": true,
-        "Comment": "François-Marie Arouet"
+        "text": "Voltaire",
+        "correct": true,
+        "comment": "François-Marie Arouet"
       },
       {
-        "Text": "George Orwell",
-        "Correct": true,
-        "Comment": "Eric Arthur Blair"
+        "text": "George Orwell",
+        "correct": true,
+        "comment": "Eric Arthur Blair"
       },
       {
-        "Text": "Ernest Hemingway",
-        "Correct": false,
-        "Comment": "eigener Name"
+        "text": "Ernest Hemingway",
+        "correct": false,
+        "comment": "eigener Name"
       },
       {
-        "Text": "Ringelnatz",
-        "Correct": true,
-        "Comment": "Hans Bötticher"
+        "text": "Ringelnatz",
+        "correct": true,
+        "comment": "Hans Bötticher"
       },
       {
-        "Text": "Alexandre Dumas",
-        "Correct": false,
-        "Comment": "eigener Name"
+        "text": "Alexandre Dumas",
+        "correct": false,
+        "comment": "eigener Name"
       },
       {
-        "Text": "Novalis",
-        "Correct": true,
-        "Comment": "Georg Philipp Friedrich von Hardenberg"
+        "text": "Novalis",
+        "correct": true,
+        "comment": "Georg Philipp Friedrich von Hardenberg"
       },
       {
-        "Text": "Lewis Carroll",
-        "Correct": true,
-        "Comment": "Charles Lutwidge Dodgson"
+        "text": "Lewis Carroll",
+        "correct": true,
+        "comment": "Charles Lutwidge Dodgson"
       },
       {
-        "Text": "Virginia Woolf",
-        "Correct": false,
-        "Comment": "eigener Name"
+        "text": "Virginia Woolf",
+        "correct": false,
+        "comment": "eigener Name"
       },
       {
-        "Text": "Molière",
-        "Correct": true,
-        "Comment": "Jean-Baptiste Poquelin"
+        "text": "Molière",
+        "correct": true,
+        "comment": "Jean-Baptiste Poquelin"
       },
       {
-        "Text": "Leo Tolstoi",
-        "Correct": false,
-        "Comment": "eigener Name"
+        "text": "Leo Tolstoi",
+        "correct": false,
+        "comment": "eigener Name"
       },
       {
-        "Text": "Saki",
-        "Correct": true,
-        "Comment": "Hector Hugh Munro"
+        "text": "Saki",
+        "correct": true,
+        "comment": "Hector Hugh Munro"
       },
       {
-        "Text": "Friedrich Schiller",
-        "Correct": false,
-        "Comment": "eigener Name"
+        "text": "Friedrich Schiller",
+        "correct": false,
+        "comment": "eigener Name"
       },
       {
-        "Text": "Stan Lee",
-        "Correct": true,
-        "Comment": "Stanley Martin Lieber"
+        "text": "Stan Lee",
+        "correct": true,
+        "comment": "Stanley Martin Lieber"
       },
       {
-        "Text": "Arthur Conan Doyle",
-        "Correct": false,
-        "Comment": "eigener Name"
+        "text": "Arthur Conan Doyle",
+        "correct": false,
+        "comment": "eigener Name"
       }
     ]
   },
   {
-    "Text": "Welche der folgenden physikalischen Experimente wurden vor 1900 durchgeführt?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche der folgenden physikalischen Experimente wurden vor 1900 durchgeführt?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Michelson–Morley-Experiment",
-        "Correct": true,
-        "Comment": "1887"
+        "text": "Michelson–Morley-Experiment",
+        "correct": true,
+        "comment": "1887"
       },
       {
-        "Text": "Stern–Gerlach-Experiment",
-        "Correct": false,
-        "Comment": "1922"
+        "text": "Stern–Gerlach-Experiment",
+        "correct": false,
+        "comment": "1922"
       },
       {
-        "Text": "Cavendish-Experiment (Dichte der Erde/Gravitationskonstante)",
-        "Correct": true,
-        "Comment": "1797–98"
+        "text": "Cavendish-Experiment (Dichte der Erde/Gravitationskonstante)",
+        "correct": true,
+        "comment": "1797–98"
       },
       {
-        "Text": "Rutherford-Streuversuch (Goldfolie)",
-        "Correct": false,
-        "Comment": "1909"
+        "text": "Rutherford-Streuversuch (Goldfolie)",
+        "correct": false,
+        "comment": "1909"
       },
       {
-        "Text": "Youngs Doppelspalt",
-        "Correct": true,
-        "Comment": "1801"
+        "text": "Youngs Doppelspalt",
+        "correct": true,
+        "comment": "1801"
       },
       {
-        "Text": "Millikans Öltröpfchen-Experiment",
-        "Correct": false,
-        "Comment": "1909–1911"
+        "text": "Millikans Öltröpfchen-Experiment",
+        "correct": false,
+        "comment": "1909–1911"
       },
       {
-        "Text": "Fizeau: Lichtgeschwindigkeit im Wasser",
-        "Correct": true,
-        "Comment": "1849"
+        "text": "Fizeau: Lichtgeschwindigkeit im Wasser",
+        "correct": true,
+        "comment": "1849"
       },
       {
-        "Text": "Foucaults Pendel",
-        "Correct": true,
-        "Comment": "1851"
+        "text": "Foucaults Pendel",
+        "correct": true,
+        "comment": "1851"
       },
       {
-        "Text": "Faraday: elektromagnetische Induktion",
-        "Correct": true,
-        "Comment": "1831"
+        "text": "Faraday: elektromagnetische Induktion",
+        "correct": true,
+        "comment": "1831"
       },
       {
-        "Text": "Oersted: Magnetnadel und Strom",
-        "Correct": true,
-        "Comment": "1820"
+        "text": "Oersted: Magnetnadel und Strom",
+        "correct": true,
+        "comment": "1820"
       },
       {
-        "Text": "Hertz: Nachweis elektromagnetischer Wellen",
-        "Correct": true,
-        "Comment": "1886–88"
+        "text": "Hertz: Nachweis elektromagnetischer Wellen",
+        "correct": true,
+        "comment": "1886–88"
       },
       {
-        "Text": "Davisson–Germer-Experiment",
-        "Correct": false,
-        "Comment": "1927"
+        "text": "Davisson–Germer-Experiment",
+        "correct": false,
+        "comment": "1927"
       },
       {
-        "Text": "Franck–Hertz-Experiment",
-        "Correct": false,
-        "Comment": "1914"
+        "text": "Franck–Hertz-Experiment",
+        "correct": false,
+        "comment": "1914"
       },
       {
-        "Text": "Joules Paddelrad-Versuch (Mechanik→Wärme)",
-        "Correct": true,
-        "Comment": "1840er"
+        "text": "Joules Paddelrad-Versuch (Mechanik→Wärme)",
+        "correct": true,
+        "comment": "1840er"
       },
       {
-        "Text": "Michelson–Gale-Experiment",
-        "Correct": false,
-        "Comment": "1925"
+        "text": "Michelson–Gale-Experiment",
+        "correct": false,
+        "comment": "1925"
       },
       {
-        "Text": "Galileis schiefe Ebene/Fallgesetze",
-        "Correct": true,
-        "Comment": "ca. 1600er"
+        "text": "Galileis schiefe Ebene/Fallgesetze",
+        "correct": true,
+        "comment": "ca. 1600er"
       }
     ]
   },
   {
-    "Text": "Diese Himmelskörper wurden erst teleskopisch entdeckt (nicht schon in der Antike bekannt) – welche?",
-    "Selected": true,
-    "Answers": [
+    "text": "Diese Himmelskörper wurden erst teleskopisch entdeckt (nicht schon in der Antike bekannt) – welche?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Uranus",
-        "Correct": true,
-        "Comment": "1781; Herschel"
+        "text": "Uranus",
+        "correct": true,
+        "comment": "1781; Herschel"
       },
       {
-        "Text": "Neptun",
-        "Correct": true,
-        "Comment": "1846; Galle/Le Verrier"
+        "text": "Neptun",
+        "correct": true,
+        "comment": "1846; Galle/Le Verrier"
       },
       {
-        "Text": "Pluto",
-        "Correct": true,
-        "Comment": "1930; Tombaugh"
+        "text": "Pluto",
+        "correct": true,
+        "comment": "1930; Tombaugh"
       },
       {
-        "Text": "Ceres",
-        "Correct": true,
-        "Comment": "1801; Piazzi"
+        "text": "Ceres",
+        "correct": true,
+        "comment": "1801; Piazzi"
       },
       {
-        "Text": "Pallas",
-        "Correct": true,
-        "Comment": "1802; Olbers"
+        "text": "Pallas",
+        "correct": true,
+        "comment": "1802; Olbers"
       },
       {
-        "Text": "Vesta",
-        "Correct": true,
-        "Comment": "1807; Olbers"
+        "text": "Vesta",
+        "correct": true,
+        "comment": "1807; Olbers"
       },
       {
-        "Text": "Ganymed (Jupitermond)",
-        "Correct": true,
-        "Comment": "1610; Galilei"
+        "text": "Ganymed (Jupitermond)",
+        "correct": true,
+        "comment": "1610; Galilei"
       },
       {
-        "Text": "Titan (Saturnmond)",
-        "Correct": true,
-        "Comment": "1655; Huygens"
+        "text": "Titan (Saturnmond)",
+        "correct": true,
+        "comment": "1655; Huygens"
       },
       {
-        "Text": "Triton (Neptunmond)",
-        "Correct": true,
-        "Comment": "1846; Lassell"
+        "text": "Triton (Neptunmond)",
+        "correct": true,
+        "comment": "1846; Lassell"
       },
       {
-        "Text": "Callisto (Jupitermond)",
-        "Correct": true,
-        "Comment": "1610; Galilei"
+        "text": "Callisto (Jupitermond)",
+        "correct": true,
+        "comment": "1610; Galilei"
       },
       {
-        "Text": "Merkur",
-        "Correct": false,
-        "Comment": "seit der Antike bekannt (nackt sichtbar)"
+        "text": "Merkur",
+        "correct": false,
+        "comment": "seit der Antike bekannt (nackt sichtbar)"
       },
       {
-        "Text": "Venus",
-        "Correct": false,
-        "Comment": "seit der Antike bekannt (nackt sichtbar)"
+        "text": "Venus",
+        "correct": false,
+        "comment": "seit der Antike bekannt (nackt sichtbar)"
       },
       {
-        "Text": "Mars",
-        "Correct": false,
-        "Comment": "seit der Antike bekannt (nackt sichtbar)"
+        "text": "Mars",
+        "correct": false,
+        "comment": "seit der Antike bekannt (nackt sichtbar)"
       },
       {
-        "Text": "Jupiter",
-        "Correct": false,
-        "Comment": "seit der Antike bekannt (nackt sichtbar)"
+        "text": "Jupiter",
+        "correct": false,
+        "comment": "seit der Antike bekannt (nackt sichtbar)"
       },
       {
-        "Text": "Saturn",
-        "Correct": false,
-        "Comment": "seit der Antike bekannt (nackt sichtbar)"
+        "text": "Saturn",
+        "correct": false,
+        "comment": "seit der Antike bekannt (nackt sichtbar)"
       },
       {
-        "Text": "Sirius",
-        "Correct": false,
-        "Comment": "seit der Antike bekannt (Stern)"
+        "text": "Sirius",
+        "correct": false,
+        "comment": "seit der Antike bekannt (Stern)"
       }
     ]
   },
   {
-    "Text": "In die Donau münden – direkt oder über Nebenflüsse: Welche davon?",
-    "Selected": true,
-    "Answers": [
+    "text": "In die Donau münden – direkt oder über Nebenflüsse: Welche davon?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Inn",
-        "Correct": true,
-        "Comment": "Nebenfluss; mündet bei Passau"
+        "text": "Inn",
+        "correct": true,
+        "comment": "Nebenfluss; mündet bei Passau"
       },
       {
-        "Text": "Isar",
-        "Correct": true,
-        "Comment": "Nebenfluss; mündet bei Deggendorf"
+        "text": "Isar",
+        "correct": true,
+        "comment": "Nebenfluss; mündet bei Deggendorf"
       },
       {
-        "Text": "Lech",
-        "Correct": true,
-        "Comment": "Nebenfluss; mündet bei Donauwörth"
+        "text": "Lech",
+        "correct": true,
+        "comment": "Nebenfluss; mündet bei Donauwörth"
       },
       {
-        "Text": "Iller",
-        "Correct": true,
-        "Comment": "Nebenfluss; mündet bei Ulm"
+        "text": "Iller",
+        "correct": true,
+        "comment": "Nebenfluss; mündet bei Ulm"
       },
       {
-        "Text": "Altmühl",
-        "Correct": true,
-        "Comment": "Nebenfluss; mündet bei Kelheim"
+        "text": "Altmühl",
+        "correct": true,
+        "comment": "Nebenfluss; mündet bei Kelheim"
       },
       {
-        "Text": "Naab",
-        "Correct": true,
-        "Comment": "Nebenfluss; mündet bei Regensburg"
+        "text": "Naab",
+        "correct": true,
+        "comment": "Nebenfluss; mündet bei Regensburg"
       },
       {
-        "Text": "March (Morava)",
-        "Correct": true,
-        "Comment": "Nebenfluss; mündet bei Bratislava"
+        "text": "March (Morava)",
+        "correct": true,
+        "comment": "Nebenfluss; mündet bei Bratislava"
       },
       {
-        "Text": "Sava",
-        "Correct": true,
-        "Comment": "Nebenfluss; mündet in Belgrad"
+        "text": "Sava",
+        "correct": true,
+        "comment": "Nebenfluss; mündet in Belgrad"
       },
       {
-        "Text": "Drau (Drava)",
-        "Correct": true,
-        "Comment": "Nebenfluss; mündet in Kroatien"
+        "text": "Drau (Drava)",
+        "correct": true,
+        "comment": "Nebenfluss; mündet in Kroatien"
       },
       {
-        "Text": "Theiß (Tisza)",
-        "Correct": true,
-        "Comment": "Nebenfluss; mündet bei Titel (RS)"
+        "text": "Theiß (Tisza)",
+        "correct": true,
+        "comment": "Nebenfluss; mündet bei Titel (RS)"
       },
       {
-        "Text": "Pruth (Prut)",
-        "Correct": true,
-        "Comment": "Nebenfluss; mündet nahe Galati"
+        "text": "Pruth (Prut)",
+        "correct": true,
+        "comment": "Nebenfluss; mündet nahe Galati"
       },
       {
-        "Text": "Alt (Olt)",
-        "Correct": true,
-        "Comment": "Nebenfluss; mündet in Rumänien"
+        "text": "Alt (Olt)",
+        "correct": true,
+        "comment": "Nebenfluss; mündet in Rumänien"
       },
       {
-        "Text": "Rhein",
-        "Correct": false,
-        "Comment": "Nordsee; nicht Donau"
+        "text": "Rhein",
+        "correct": false,
+        "comment": "Nordsee; nicht Donau"
       },
       {
-        "Text": "Elbe",
-        "Correct": false,
-        "Comment": "Nordsee; nicht Donau"
+        "text": "Elbe",
+        "correct": false,
+        "comment": "Nordsee; nicht Donau"
       },
       {
-        "Text": "Oder",
-        "Correct": false,
-        "Comment": "Ostsee; nicht Donau"
+        "text": "Oder",
+        "correct": false,
+        "comment": "Ostsee; nicht Donau"
       },
       {
-        "Text": "Po",
-        "Correct": false,
-        "Comment": "Adria; nicht Donau"
+        "text": "Po",
+        "correct": false,
+        "comment": "Adria; nicht Donau"
       }
     ]
   },
   {
-    "Text": "Aus der Sammlung der Brüder Grimm: Welche Märchen gehören dazu?",
-    "Selected": true,
-    "Answers": [
+    "text": "Aus der Sammlung der Brüder Grimm: Welche Märchen gehören dazu?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Hänsel und Gretel",
-        "Correct": true,
-        "Comment": "Grimm, KHM"
+        "text": "Hänsel und Gretel",
+        "correct": true,
+        "comment": "Grimm, KHM"
       },
       {
-        "Text": "Rotkäppchen",
-        "Correct": true,
-        "Comment": "Grimm, KHM"
+        "text": "Rotkäppchen",
+        "correct": true,
+        "comment": "Grimm, KHM"
       },
       {
-        "Text": "Schneewittchen",
-        "Correct": true,
-        "Comment": "Grimm, KHM"
+        "text": "Schneewittchen",
+        "correct": true,
+        "comment": "Grimm, KHM"
       },
       {
-        "Text": "Aschenputtel",
-        "Correct": true,
-        "Comment": "Grimm, KHM"
+        "text": "Aschenputtel",
+        "correct": true,
+        "comment": "Grimm, KHM"
       },
       {
-        "Text": "Dornröschen",
-        "Correct": true,
-        "Comment": "Grimm, KHM"
+        "text": "Dornröschen",
+        "correct": true,
+        "comment": "Grimm, KHM"
       },
       {
-        "Text": "Der Froschkönig",
-        "Correct": true,
-        "Comment": "Grimm, KHM"
+        "text": "Der Froschkönig",
+        "correct": true,
+        "comment": "Grimm, KHM"
       },
       {
-        "Text": "Die Bremer Stadtmusikanten",
-        "Correct": true,
-        "Comment": "Grimm, KHM"
+        "text": "Die Bremer Stadtmusikanten",
+        "correct": true,
+        "comment": "Grimm, KHM"
       },
       {
-        "Text": "Frau Holle",
-        "Correct": true,
-        "Comment": "Grimm, KHM"
+        "text": "Frau Holle",
+        "correct": true,
+        "comment": "Grimm, KHM"
       },
       {
-        "Text": "Der Wolf und die sieben Geißlein",
-        "Correct": true,
-        "Comment": "Grimm, KHM"
+        "text": "Der Wolf und die sieben Geißlein",
+        "correct": true,
+        "comment": "Grimm, KHM"
       },
       {
-        "Text": "Rumpelstilzchen",
-        "Correct": true,
-        "Comment": "Grimm, KHM"
+        "text": "Rumpelstilzchen",
+        "correct": true,
+        "comment": "Grimm, KHM"
       },
       {
-        "Text": "Die kleine Meerjungfrau",
-        "Correct": false,
-        "Comment": "Andersen"
+        "text": "Die kleine Meerjungfrau",
+        "correct": false,
+        "comment": "Andersen"
       },
       {
-        "Text": "Pinocchio",
-        "Correct": false,
-        "Comment": "Collodi"
+        "text": "Pinocchio",
+        "correct": false,
+        "comment": "Collodi"
       },
       {
-        "Text": "Peter Pan",
-        "Correct": false,
-        "Comment": "Barrie"
+        "text": "Peter Pan",
+        "correct": false,
+        "comment": "Barrie"
       },
       {
-        "Text": "Pippi Langstrumpf",
-        "Correct": false,
-        "Comment": "Lindgren"
+        "text": "Pippi Langstrumpf",
+        "correct": false,
+        "comment": "Lindgren"
       },
       {
-        "Text": "Der Zauberer von Oz",
-        "Correct": false,
-        "Comment": "L. Frank Baum"
+        "text": "Der Zauberer von Oz",
+        "correct": false,
+        "comment": "L. Frank Baum"
       },
       {
-        "Text": "Alice im Wunderland",
-        "Correct": false,
-        "Comment": "Lewis Carroll"
+        "text": "Alice im Wunderland",
+        "correct": false,
+        "comment": "Lewis Carroll"
       }
     ]
   },
   {
-    "Text": "Als aktiv geltende Vulkane: Welche treffen zu?",
-    "Selected": true,
-    "Answers": [
+    "text": "Als aktiv geltende Vulkane: Welche treffen zu?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Ätna",
-        "Correct": true,
-        "Comment": "Italien; häufig aktiv"
+        "text": "Ätna",
+        "correct": true,
+        "comment": "Italien; häufig aktiv"
       },
       {
-        "Text": "Stromboli",
-        "Correct": true,
-        "Comment": "Italien; daueraktiv"
+        "text": "Stromboli",
+        "correct": true,
+        "comment": "Italien; daueraktiv"
       },
       {
-        "Text": "Vesuv",
-        "Correct": true,
-        "Comment": "Italien; letzte Eruption 1944"
+        "text": "Vesuv",
+        "correct": true,
+        "comment": "Italien; letzte Eruption 1944"
       },
       {
-        "Text": "Kīlauea",
-        "Correct": true,
-        "Comment": "Hawaii; sehr aktiv"
+        "text": "Kīlauea",
+        "correct": true,
+        "comment": "Hawaii; sehr aktiv"
       },
       {
-        "Text": "Mauna Loa",
-        "Correct": true,
-        "Comment": "Hawaii; Ausbruch 2022"
+        "text": "Mauna Loa",
+        "correct": true,
+        "comment": "Hawaii; Ausbruch 2022"
       },
       {
-        "Text": "Sakurajima",
-        "Correct": true,
-        "Comment": "Japan; häufige Eruptionen"
+        "text": "Sakurajima",
+        "correct": true,
+        "comment": "Japan; häufige Eruptionen"
       },
       {
-        "Text": "Popocatépetl",
-        "Correct": true,
-        "Comment": "Mexiko; aktiv"
+        "text": "Popocatépetl",
+        "correct": true,
+        "comment": "Mexiko; aktiv"
       },
       {
-        "Text": "Eyjafjallajökull",
-        "Correct": true,
-        "Comment": "Island; Ausbruch 2010"
+        "text": "Eyjafjallajökull",
+        "correct": true,
+        "comment": "Island; Ausbruch 2010"
       },
       {
-        "Text": "Mount St. Helens",
-        "Correct": true,
-        "Comment": "USA; 1980, 2004–08"
+        "text": "Mount St. Helens",
+        "correct": true,
+        "comment": "USA; 1980, 2004–08"
       },
       {
-        "Text": "Fuego",
-        "Correct": true,
-        "Comment": "Guatemala; aktiv"
+        "text": "Fuego",
+        "correct": true,
+        "comment": "Guatemala; aktiv"
       },
       {
-        "Text": "Kilimandscharo",
-        "Correct": false,
-        "Comment": "ruhend/erloschen"
+        "text": "Kilimandscharo",
+        "correct": false,
+        "comment": "ruhend/erloschen"
       },
       {
-        "Text": "Mount Everest",
-        "Correct": false,
-        "Comment": "kein Vulkan"
+        "text": "Mount Everest",
+        "correct": false,
+        "comment": "kein Vulkan"
       },
       {
-        "Text": "Uluru (Ayers Rock)",
-        "Correct": false,
-        "Comment": "kein Vulkan"
+        "text": "Uluru (Ayers Rock)",
+        "correct": false,
+        "comment": "kein Vulkan"
       },
       {
-        "Text": "Zugspitze",
-        "Correct": false,
-        "Comment": "kein Vulkan"
+        "text": "Zugspitze",
+        "correct": false,
+        "comment": "kein Vulkan"
       },
       {
-        "Text": "Aconcagua",
-        "Correct": false,
-        "Comment": "kein Vulkan"
+        "text": "Aconcagua",
+        "correct": false,
+        "comment": "kein Vulkan"
       },
       {
-        "Text": "Ben Nevis",
-        "Correct": false,
-        "Comment": "kein Vulkan"
+        "text": "Ben Nevis",
+        "correct": false,
+        "comment": "kein Vulkan"
       }
     ]
   },
   {
-    "Text": "Wer komponierte im Zwölftonstil (Dodekaphonie)?",
-    "Selected": true,
-    "Answers": [
+    "text": "Wer komponierte im Zwölftonstil (Dodekaphonie)?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Arnold Schönberg",
-        "Correct": true,
-        "Comment": "Begründer; 1920er"
+        "text": "Arnold Schönberg",
+        "correct": true,
+        "comment": "Begründer; 1920er"
       },
       {
-        "Text": "Anton Webern",
-        "Correct": true,
-        "Comment": "Zweite Wiener Schule"
+        "text": "Anton Webern",
+        "correct": true,
+        "comment": "Zweite Wiener Schule"
       },
       {
-        "Text": "Alban Berg",
-        "Correct": true,
-        "Comment": "Zweite Wiener Schule"
+        "text": "Alban Berg",
+        "correct": true,
+        "comment": "Zweite Wiener Schule"
       },
       {
-        "Text": "Ernst Krenek",
-        "Correct": true,
-        "Comment": "ab späten 1920ern"
+        "text": "Ernst Krenek",
+        "correct": true,
+        "comment": "ab späten 1920ern"
       },
       {
-        "Text": "Luigi Dallapiccola",
-        "Correct": true,
-        "Comment": "ital. Dodekaphonie"
+        "text": "Luigi Dallapiccola",
+        "correct": true,
+        "comment": "ital. Dodekaphonie"
       },
       {
-        "Text": "Milton Babbitt",
-        "Correct": true,
-        "Comment": "US-Serialismus"
+        "text": "Milton Babbitt",
+        "correct": true,
+        "comment": "US-Serialismus"
       },
       {
-        "Text": "Igor Strawinsky",
-        "Correct": true,
-        "Comment": "späte Phase seriell"
+        "text": "Igor Strawinsky",
+        "correct": true,
+        "comment": "späte Phase seriell"
       },
       {
-        "Text": "Pierre Boulez",
-        "Correct": true,
-        "Comment": "Serialismus"
+        "text": "Pierre Boulez",
+        "correct": true,
+        "comment": "Serialismus"
       },
       {
-        "Text": "Johann Sebastian Bach",
-        "Correct": false,
-        "Comment": "Barock; nicht dodekaphon"
+        "text": "Johann Sebastian Bach",
+        "correct": false,
+        "comment": "Barock; nicht dodekaphon"
       },
       {
-        "Text": "Giuseppe Verdi",
-        "Correct": false,
-        "Comment": "Oper des 19. Jh."
+        "text": "Giuseppe Verdi",
+        "correct": false,
+        "comment": "Oper des 19. Jh."
       },
       {
-        "Text": "Richard Strauss",
-        "Correct": false,
-        "Comment": "Spätromantik; nicht dodekaphon"
+        "text": "Richard Strauss",
+        "correct": false,
+        "comment": "Spätromantik; nicht dodekaphon"
       },
       {
-        "Text": "Sergei Rachmaninow",
-        "Correct": false,
-        "Comment": "Spätromantik"
+        "text": "Sergei Rachmaninow",
+        "correct": false,
+        "comment": "Spätromantik"
       },
       {
-        "Text": "Pjotr Iljitsch Tschaikowski",
-        "Correct": false,
-        "Comment": "Romantik"
+        "text": "Pjotr Iljitsch Tschaikowski",
+        "correct": false,
+        "comment": "Romantik"
       },
       {
-        "Text": "Edward Elgar",
-        "Correct": false,
-        "Comment": "Spätromantik"
+        "text": "Edward Elgar",
+        "correct": false,
+        "comment": "Spätromantik"
       },
       {
-        "Text": "Claude Debussy",
-        "Correct": false,
-        "Comment": "Impressionismus"
+        "text": "Claude Debussy",
+        "correct": false,
+        "comment": "Impressionismus"
       },
       {
-        "Text": "Jean Sibelius",
-        "Correct": false,
-        "Comment": "Spätromantik/Moderne"
+        "text": "Jean Sibelius",
+        "correct": false,
+        "comment": "Spätromantik/Moderne"
       }
     ]
   },
   {
-    "Text": "UNESCO-Welterbe in Deutschland: Welche Stätten sind gelistet?",
-    "Selected": true,
-    "Answers": [
+    "text": "UNESCO-Welterbe in Deutschland: Welche Stätten sind gelistet?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Kölner Dom",
-        "Correct": true,
-        "Comment": "seit 1996"
+        "text": "Kölner Dom",
+        "correct": true,
+        "comment": "seit 1996"
       },
       {
-        "Text": "Speyerer Dom",
-        "Correct": true,
-        "Comment": "seit 1981"
+        "text": "Speyerer Dom",
+        "correct": true,
+        "comment": "seit 1981"
       },
       {
-        "Text": "Residenz Würzburg",
-        "Correct": true,
-        "Comment": "seit 1981"
+        "text": "Residenz Würzburg",
+        "correct": true,
+        "comment": "seit 1981"
       },
       {
-        "Text": "Schlösser Augustusburg und Falkenlust (Brühl)",
-        "Correct": true,
-        "Comment": "seit 1984"
+        "text": "Schlösser Augustusburg und Falkenlust (Brühl)",
+        "correct": true,
+        "comment": "seit 1984"
       },
       {
-        "Text": "Museumsinsel Berlin",
-        "Correct": true,
-        "Comment": "seit 1999"
+        "text": "Museumsinsel Berlin",
+        "correct": true,
+        "comment": "seit 1999"
       },
       {
-        "Text": "Bauhaus (Weimar/Dessau/Bernau)",
-        "Correct": true,
-        "Comment": "seit 1996/2017 erweitert"
+        "text": "Bauhaus (Weimar/Dessau/Bernau)",
+        "correct": true,
+        "comment": "seit 1996/2017 erweitert"
       },
       {
-        "Text": "Wartburg",
-        "Correct": true,
-        "Comment": "seit 1999"
+        "text": "Wartburg",
+        "correct": true,
+        "comment": "seit 1999"
       },
       {
-        "Text": "Altstadt von Bamberg",
-        "Correct": true,
-        "Comment": "seit 1993"
+        "text": "Altstadt von Bamberg",
+        "correct": true,
+        "comment": "seit 1993"
       },
       {
-        "Text": "Altstadt von Lübeck",
-        "Correct": true,
-        "Comment": "seit 1987"
+        "text": "Altstadt von Lübeck",
+        "correct": true,
+        "comment": "seit 1987"
       },
       {
-        "Text": "Völklinger Hütte",
-        "Correct": true,
-        "Comment": "seit 1994"
+        "text": "Völklinger Hütte",
+        "correct": true,
+        "comment": "seit 1994"
       },
       {
-        "Text": "Oberes Mittelrheintal",
-        "Correct": true,
-        "Comment": "seit 2002"
+        "text": "Oberes Mittelrheintal",
+        "correct": true,
+        "comment": "seit 2002"
       },
       {
-        "Text": "Zeche Zollverein (Essen)",
-        "Correct": true,
-        "Comment": "seit 2001"
+        "text": "Zeche Zollverein (Essen)",
+        "correct": true,
+        "comment": "seit 2001"
       },
       {
-        "Text": "Neuschwanstein",
-        "Correct": false,
-        "Comment": "nicht eingetragen"
+        "text": "Neuschwanstein",
+        "correct": false,
+        "comment": "nicht eingetragen"
       },
       {
-        "Text": "Brandenburger Tor",
-        "Correct": false,
-        "Comment": "kein eigener WH-Eintrag"
+        "text": "Brandenburger Tor",
+        "correct": false,
+        "comment": "kein eigener WH-Eintrag"
       },
       {
-        "Text": "Elbphilharmonie",
-        "Correct": false,
-        "Comment": "kein WH-Status"
+        "text": "Elbphilharmonie",
+        "correct": false,
+        "comment": "kein WH-Status"
       },
       {
-        "Text": "Allianz Arena",
-        "Correct": false,
-        "Comment": "kein WH-Status"
+        "text": "Allianz Arena",
+        "correct": false,
+        "comment": "kein WH-Status"
       }
     ]
   },
   {
-    "Text": "Athen 1896: Welche Sportarten waren im Programm der ersten modernen Olympischen Spiele?",
-    "Selected": true,
-    "Answers": [
+    "text": "Athen 1896: Welche Sportarten waren im Programm der ersten modernen Olympischen Spiele?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Leichtathletik",
-        "Correct": true,
-        "Comment": "1896"
+        "text": "Leichtathletik",
+        "correct": true,
+        "comment": "1896"
       },
       {
-        "Text": "Radsport",
-        "Correct": true,
-        "Comment": "1896"
+        "text": "Radsport",
+        "correct": true,
+        "comment": "1896"
       },
       {
-        "Text": "Fechten",
-        "Correct": true,
-        "Comment": "1896"
+        "text": "Fechten",
+        "correct": true,
+        "comment": "1896"
       },
       {
-        "Text": "Turnen",
-        "Correct": true,
-        "Comment": "1896"
+        "text": "Turnen",
+        "correct": true,
+        "comment": "1896"
       },
       {
-        "Text": "Schießen",
-        "Correct": true,
-        "Comment": "1896"
+        "text": "Schießen",
+        "correct": true,
+        "comment": "1896"
       },
       {
-        "Text": "Schwimmen",
-        "Correct": true,
-        "Comment": "1896"
+        "text": "Schwimmen",
+        "correct": true,
+        "comment": "1896"
       },
       {
-        "Text": "Tennis",
-        "Correct": true,
-        "Comment": "1896"
+        "text": "Tennis",
+        "correct": true,
+        "comment": "1896"
       },
       {
-        "Text": "Gewichtheben",
-        "Correct": true,
-        "Comment": "1896"
+        "text": "Gewichtheben",
+        "correct": true,
+        "comment": "1896"
       },
       {
-        "Text": "Ringen (griechisch-römisch)",
-        "Correct": true,
-        "Comment": "1896"
+        "text": "Ringen (griechisch-römisch)",
+        "correct": true,
+        "comment": "1896"
       },
       {
-        "Text": "Fußball",
-        "Correct": false,
-        "Comment": "nicht 1896"
+        "text": "Fußball",
+        "correct": false,
+        "comment": "nicht 1896"
       },
       {
-        "Text": "Boxen",
-        "Correct": false,
-        "Comment": "erst 1904"
+        "text": "Boxen",
+        "correct": false,
+        "comment": "erst 1904"
       },
       {
-        "Text": "Rugby",
-        "Correct": false,
-        "Comment": "erst 1900"
+        "text": "Rugby",
+        "correct": false,
+        "comment": "erst 1900"
       },
       {
-        "Text": "Basketball",
-        "Correct": false,
-        "Comment": "erst 1936"
+        "text": "Basketball",
+        "correct": false,
+        "comment": "erst 1936"
       },
       {
-        "Text": "Eishockey",
-        "Correct": false,
-        "Comment": "Winterspiele; nicht 1896"
+        "text": "Eishockey",
+        "correct": false,
+        "comment": "Winterspiele; nicht 1896"
       },
       {
-        "Text": "Rudern",
-        "Correct": false,
-        "Comment": "1896 abgesagt (Wetter)"
+        "text": "Rudern",
+        "correct": false,
+        "comment": "1896 abgesagt (Wetter)"
       },
       {
-        "Text": "Segeln",
-        "Correct": false,
-        "Comment": "1896 abgesagt"
+        "text": "Segeln",
+        "correct": false,
+        "comment": "1896 abgesagt"
       }
     ]
   },
   {
-    "Text": "Aus der Antike stammende Philosophiebegriffe: Welche gehören dazu?",
-    "Selected": true,
-    "Answers": [
+    "text": "Aus der Antike stammende Philosophiebegriffe: Welche gehören dazu?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Stoizismus",
-        "Correct": true,
-        "Comment": "antik (Stoa)"
+        "text": "Stoizismus",
+        "correct": true,
+        "comment": "antik (Stoa)"
       },
       {
-        "Text": "Skepsis (Pyrrhonismus)",
-        "Correct": true,
-        "Comment": "antik"
+        "text": "Skepsis (Pyrrhonismus)",
+        "correct": true,
+        "comment": "antik"
       },
       {
-        "Text": "Eudaimonia",
-        "Correct": true,
-        "Comment": "antik (Aristoteles)"
+        "text": "Eudaimonia",
+        "correct": true,
+        "comment": "antik (Aristoteles)"
       },
       {
-        "Text": "Arete (Tugend)",
-        "Correct": true,
-        "Comment": "antik"
+        "text": "Arete (Tugend)",
+        "correct": true,
+        "comment": "antik"
       },
       {
-        "Text": "Logos",
-        "Correct": true,
-        "Comment": "antik (Heraklit, Stoa)"
+        "text": "Logos",
+        "correct": true,
+        "comment": "antik (Heraklit, Stoa)"
       },
       {
-        "Text": "Dialektik",
-        "Correct": true,
-        "Comment": "antik (Platon)"
+        "text": "Dialektik",
+        "correct": true,
+        "comment": "antik (Platon)"
       },
       {
-        "Text": "Atomismus",
-        "Correct": true,
-        "Comment": "antik (Demokrit/Epikur)"
+        "text": "Atomismus",
+        "correct": true,
+        "comment": "antik (Demokrit/Epikur)"
       },
       {
-        "Text": "Katharsis",
-        "Correct": true,
-        "Comment": "antik (Aristoteles)"
+        "text": "Katharsis",
+        "correct": true,
+        "comment": "antik (Aristoteles)"
       },
       {
-        "Text": "Eidos/Idee (Form)",
-        "Correct": true,
-        "Comment": "antik (Platon)"
+        "text": "Eidos/Idee (Form)",
+        "correct": true,
+        "comment": "antik (Platon)"
       },
       {
-        "Text": "Hedonismus",
-        "Correct": true,
-        "Comment": "antik (Epikur)"
+        "text": "Hedonismus",
+        "correct": true,
+        "comment": "antik (Epikur)"
       },
       {
-        "Text": "Kategorischer Imperativ",
-        "Correct": false,
-        "Comment": "Kant; Neuzeit"
+        "text": "Kategorischer Imperativ",
+        "correct": false,
+        "comment": "Kant; Neuzeit"
       },
       {
-        "Text": "Utilitarismus",
-        "Correct": false,
-        "Comment": "Bentham/Mill; Neuzeit"
+        "text": "Utilitarismus",
+        "correct": false,
+        "comment": "Bentham/Mill; Neuzeit"
       },
       {
-        "Text": "Existentialismus",
-        "Correct": false,
-        "Comment": "20. Jh."
+        "text": "Existentialismus",
+        "correct": false,
+        "comment": "20. Jh."
       },
       {
-        "Text": "Phänomenologie",
-        "Correct": false,
-        "Comment": "Husserl; 20. Jh."
+        "text": "Phänomenologie",
+        "correct": false,
+        "comment": "Husserl; 20. Jh."
       },
       {
-        "Text": "Dialektischer Materialismus",
-        "Correct": false,
-        "Comment": "19.–20. Jh."
+        "text": "Dialektischer Materialismus",
+        "correct": false,
+        "comment": "19.–20. Jh."
       },
       {
-        "Text": "Positivismus",
-        "Correct": false,
-        "Comment": "Comte; 19. Jh."
+        "text": "Positivismus",
+        "correct": false,
+        "comment": "Comte; 19. Jh."
       }
     ]
   },
   {
-    "Text": "Zählen diese Sprachen zur indogermanischen Sprachfamilie?",
-    "Selected": true,
-    "Answers": [
+    "text": "Zählen diese Sprachen zur indogermanischen Sprachfamilie?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Deutsch",
-        "Correct": true,
-        "Comment": "IE: germanisch"
+        "text": "Deutsch",
+        "correct": true,
+        "comment": "IE: germanisch"
       },
       {
-        "Text": "Finnisch",
-        "Correct": false,
-        "Comment": "nicht IE: uralisch"
+        "text": "Finnisch",
+        "correct": false,
+        "comment": "nicht IE: uralisch"
       },
       {
-        "Text": "Türkisch",
-        "Correct": false,
-        "Comment": "nicht IE: turksprachig"
+        "text": "Türkisch",
+        "correct": false,
+        "comment": "nicht IE: turksprachig"
       },
       {
-        "Text": "Englisch",
-        "Correct": true,
-        "Comment": "IE: germanisch"
+        "text": "Englisch",
+        "correct": true,
+        "comment": "IE: germanisch"
       },
       {
-        "Text": "Russisch",
-        "Correct": true,
-        "Comment": "IE: slawisch"
+        "text": "Russisch",
+        "correct": true,
+        "comment": "IE: slawisch"
       },
       {
-        "Text": "Arabisch",
-        "Correct": false,
-        "Comment": "nicht IE: afroasiatisch"
+        "text": "Arabisch",
+        "correct": false,
+        "comment": "nicht IE: afroasiatisch"
       },
       {
-        "Text": "Polnisch",
-        "Correct": true,
-        "Comment": "IE: slawisch"
+        "text": "Polnisch",
+        "correct": true,
+        "comment": "IE: slawisch"
       },
       {
-        "Text": "Ungarisch",
-        "Correct": false,
-        "Comment": "nicht IE: uralisch"
+        "text": "Ungarisch",
+        "correct": false,
+        "comment": "nicht IE: uralisch"
       },
       {
-        "Text": "Griechisch",
-        "Correct": true,
-        "Comment": "IE: eigene Gruppe"
+        "text": "Griechisch",
+        "correct": true,
+        "comment": "IE: eigene Gruppe"
       },
       {
-        "Text": "Persisch (Farsi)",
-        "Correct": true,
-        "Comment": "IE: iranisch"
+        "text": "Persisch (Farsi)",
+        "correct": true,
+        "comment": "IE: iranisch"
       },
       {
-        "Text": "Hindi",
-        "Correct": true,
-        "Comment": "IE: indoarisch"
+        "text": "Hindi",
+        "correct": true,
+        "comment": "IE: indoarisch"
       },
       {
-        "Text": "Bengalisch",
-        "Correct": true,
-        "Comment": "IE: indoarisch"
+        "text": "Bengalisch",
+        "correct": true,
+        "comment": "IE: indoarisch"
       },
       {
-        "Text": "Armenisch",
-        "Correct": true,
-        "Comment": "IE: eigene Gruppe"
+        "text": "Armenisch",
+        "correct": true,
+        "comment": "IE: eigene Gruppe"
       },
       {
-        "Text": "Albanisch",
-        "Correct": true,
-        "Comment": "IE: eigene Gruppe"
+        "text": "Albanisch",
+        "correct": true,
+        "comment": "IE: eigene Gruppe"
       },
       {
-        "Text": "Walisisch",
-        "Correct": true,
-        "Comment": "IE: keltisch"
+        "text": "Walisisch",
+        "correct": true,
+        "comment": "IE: keltisch"
       },
       {
-        "Text": "Baskisch",
-        "Correct": false,
-        "Comment": "nicht IE: isolat"
+        "text": "Baskisch",
+        "correct": false,
+        "comment": "nicht IE: isolat"
       }
     ]
   },
   {
-    "Text": "Welche Ereignisse fallen in Europa in die Jahre 1989/1990?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Ereignisse fallen in Europa in die Jahre 1989/1990?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Fall der Berliner Mauer",
-        "Correct": true,
-        "Comment": "9. Nov 1989"
+        "text": "Fall der Berliner Mauer",
+        "correct": true,
+        "comment": "9. Nov 1989"
       },
       {
-        "Text": "Samtene Revolution (ČSSR)",
-        "Correct": true,
-        "Comment": "Nov/Dez 1989"
+        "text": "Samtene Revolution (ČSSR)",
+        "correct": true,
+        "comment": "Nov/Dez 1989"
       },
       {
-        "Text": "Rumänische Revolution",
-        "Correct": true,
-        "Comment": "Dez 1989"
+        "text": "Rumänische Revolution",
+        "correct": true,
+        "comment": "Dez 1989"
       },
       {
-        "Text": "Deutsche Einheit",
-        "Correct": true,
-        "Comment": "3. Okt 1990"
+        "text": "Deutsche Einheit",
+        "correct": true,
+        "comment": "3. Okt 1990"
       },
       {
-        "Text": "Zwei-plus-Vier-Vertrag",
-        "Correct": true,
-        "Comment": "Sept 1990"
+        "text": "Zwei-plus-Vier-Vertrag",
+        "correct": true,
+        "comment": "Sept 1990"
       },
       {
-        "Text": "Ungarn öffnet Grenze (Paneurop. Picknick)",
-        "Correct": true,
-        "Comment": "Aug 1989"
+        "text": "Ungarn öffnet Grenze (Paneurop. Picknick)",
+        "correct": true,
+        "comment": "Aug 1989"
       },
       {
-        "Text": "Baltischer Weg (Menschenkette)",
-        "Correct": true,
-        "Comment": "23. Aug 1989"
+        "text": "Baltischer Weg (Menschenkette)",
+        "correct": true,
+        "comment": "23. Aug 1989"
       },
       {
-        "Text": "Teilfreie Wahlen in Polen",
-        "Correct": true,
-        "Comment": "Juni 1989"
+        "text": "Teilfreie Wahlen in Polen",
+        "correct": true,
+        "comment": "Juni 1989"
       },
       {
-        "Text": "Václav Havel wird Präsident",
-        "Correct": true,
-        "Comment": "Dez 1989"
+        "text": "Václav Havel wird Präsident",
+        "correct": true,
+        "comment": "Dez 1989"
       },
       {
-        "Text": "Litauen erklärt Unabhängigkeit",
-        "Correct": true,
-        "Comment": "11. März 1990"
+        "text": "Litauen erklärt Unabhängigkeit",
+        "correct": true,
+        "comment": "11. März 1990"
       },
       {
-        "Text": "Auflösung des Warschauer Pakts",
-        "Correct": false,
-        "Comment": "1991"
+        "text": "Auflösung des Warschauer Pakts",
+        "correct": false,
+        "comment": "1991"
       },
       {
-        "Text": "Vertrag von Maastricht",
-        "Correct": false,
-        "Comment": "1992"
+        "text": "Vertrag von Maastricht",
+        "correct": false,
+        "comment": "1992"
       },
       {
-        "Text": "Euro-Einführung",
-        "Correct": false,
-        "Comment": "1999/2002"
+        "text": "Euro-Einführung",
+        "correct": false,
+        "comment": "1999/2002"
       },
       {
-        "Text": "Beginn der Jugoslawienkriege",
-        "Correct": false,
-        "Comment": "1991"
+        "text": "Beginn der Jugoslawienkriege",
+        "correct": false,
+        "comment": "1991"
       },
       {
-        "Text": "Tschernobyl-Katastrophe",
-        "Correct": false,
-        "Comment": "1986"
+        "text": "Tschernobyl-Katastrophe",
+        "correct": false,
+        "comment": "1986"
       },
       {
-        "Text": "Brexit-Referendum",
-        "Correct": false,
-        "Comment": "2016"
+        "text": "Brexit-Referendum",
+        "correct": false,
+        "comment": "2016"
       }
     ]
   },
   {
-    "Text": "Wer gab berühmten mathematischen Sätzen seinen Namen?",
-    "Selected": true,
-    "Answers": [
+    "text": "Wer gab berühmten mathematischen Sätzen seinen Namen?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Pythagoras",
-        "Correct": true,
-        "Comment": "Satz des Pythagoras"
+        "text": "Pythagoras",
+        "correct": true,
+        "comment": "Satz des Pythagoras"
       },
       {
-        "Text": "Fermat",
-        "Correct": true,
-        "Comment": "Fermats letzter Satz"
+        "text": "Fermat",
+        "correct": true,
+        "comment": "Fermats letzter Satz"
       },
       {
-        "Text": "Gauss",
-        "Correct": true,
-        "Comment": "Gaußscher Integralsatz u. a."
+        "text": "Gauss",
+        "correct": true,
+        "comment": "Gaußscher Integralsatz u. a."
       },
       {
-        "Text": "Green",
-        "Correct": true,
-        "Comment": "Greenscher Satz"
+        "text": "Green",
+        "correct": true,
+        "comment": "Greenscher Satz"
       },
       {
-        "Text": "Stokes",
-        "Correct": true,
-        "Comment": "Stokesscher Satz"
+        "text": "Stokes",
+        "correct": true,
+        "comment": "Stokesscher Satz"
       },
       {
-        "Text": "Cauchy",
-        "Correct": true,
-        "Comment": "Sätze von Cauchy"
+        "text": "Cauchy",
+        "correct": true,
+        "comment": "Sätze von Cauchy"
       },
       {
-        "Text": "Lagrange",
-        "Correct": true,
-        "Comment": "Satz von Lagrange"
+        "text": "Lagrange",
+        "correct": true,
+        "comment": "Satz von Lagrange"
       },
       {
-        "Text": "Bayes",
-        "Correct": true,
-        "Comment": "Satz von Bayes"
+        "text": "Bayes",
+        "correct": true,
+        "comment": "Satz von Bayes"
       },
       {
-        "Text": "Noether",
-        "Correct": true,
-        "Comment": "Noethers Theorem"
+        "text": "Noether",
+        "correct": true,
+        "comment": "Noethers Theorem"
       },
       {
-        "Text": "Euler",
-        "Correct": true,
-        "Comment": "Eulerscher Polyedersatz u. a."
+        "text": "Euler",
+        "correct": true,
+        "comment": "Eulerscher Polyedersatz u. a."
       },
       {
-        "Text": "Cantor",
-        "Correct": true,
-        "Comment": "Cantors Satz"
+        "text": "Cantor",
+        "correct": true,
+        "comment": "Cantors Satz"
       },
       {
-        "Text": "Gödel",
-        "Correct": true,
-        "Comment": "Unvollständigkeitssätze"
+        "text": "Gödel",
+        "correct": true,
+        "comment": "Unvollständigkeitssätze"
       },
       {
-        "Text": "Faraday",
-        "Correct": false,
-        "Comment": "Physiker; kein eponymes Mathe-Theorem"
+        "text": "Faraday",
+        "correct": false,
+        "comment": "Physiker; kein eponymes Mathe-Theorem"
       },
       {
-        "Text": "Darwin",
-        "Correct": false,
-        "Comment": "Biologe"
+        "text": "Darwin",
+        "correct": false,
+        "comment": "Biologe"
       },
       {
-        "Text": "Mendelejew",
-        "Correct": false,
-        "Comment": "Chemiker"
+        "text": "Mendelejew",
+        "correct": false,
+        "comment": "Chemiker"
       },
       {
-        "Text": "Pasteur",
-        "Correct": false,
-        "Comment": "Chemiker/Mikrobiologe"
+        "text": "Pasteur",
+        "correct": false,
+        "comment": "Chemiker/Mikrobiologe"
       }
     ]
   },
   {
-    "Text": "Aus Giuseppe Verdis Feder – welche Operntitel gehören dazu?",
-    "Selected": true,
-    "Answers": [
+    "text": "Aus Giuseppe Verdis Feder – welche Operntitel gehören dazu?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Aida",
-        "Correct": true,
-        "Comment": "1871"
+        "text": "Aida",
+        "correct": true,
+        "comment": "1871"
       },
       {
-        "Text": "La Traviata",
-        "Correct": true,
-        "Comment": "1853"
+        "text": "La Traviata",
+        "correct": true,
+        "comment": "1853"
       },
       {
-        "Text": "Rigoletto",
-        "Correct": true,
-        "Comment": "1851"
+        "text": "Rigoletto",
+        "correct": true,
+        "comment": "1851"
       },
       {
-        "Text": "Il Trovatore",
-        "Correct": true,
-        "Comment": "1853"
+        "text": "Il Trovatore",
+        "correct": true,
+        "comment": "1853"
       },
       {
-        "Text": "Nabucco",
-        "Correct": true,
-        "Comment": "1842"
+        "text": "Nabucco",
+        "correct": true,
+        "comment": "1842"
       },
       {
-        "Text": "Otello",
-        "Correct": true,
-        "Comment": "1887"
+        "text": "Otello",
+        "correct": true,
+        "comment": "1887"
       },
       {
-        "Text": "Falstaff",
-        "Correct": true,
-        "Comment": "1893"
+        "text": "Falstaff",
+        "correct": true,
+        "comment": "1893"
       },
       {
-        "Text": "Macbeth",
-        "Correct": true,
-        "Comment": "1847/65"
+        "text": "Macbeth",
+        "correct": true,
+        "comment": "1847/65"
       },
       {
-        "Text": "Don Carlos",
-        "Correct": true,
-        "Comment": "1867"
+        "text": "Don Carlos",
+        "correct": true,
+        "comment": "1867"
       },
       {
-        "Text": "Un ballo in maschera",
-        "Correct": true,
-        "Comment": "1859"
+        "text": "Un ballo in maschera",
+        "correct": true,
+        "comment": "1859"
       },
       {
-        "Text": "Simon Boccanegra",
-        "Correct": true,
-        "Comment": "1857/81"
+        "text": "Simon Boccanegra",
+        "correct": true,
+        "comment": "1857/81"
       },
       {
-        "Text": "Luisa Miller",
-        "Correct": true,
-        "Comment": "1849"
+        "text": "Luisa Miller",
+        "correct": true,
+        "comment": "1849"
       },
       {
-        "Text": "Carmen",
-        "Correct": false,
-        "Comment": "Bizet"
+        "text": "Carmen",
+        "correct": false,
+        "comment": "Bizet"
       },
       {
-        "Text": "Tosca",
-        "Correct": false,
-        "Comment": "Puccini"
+        "text": "Tosca",
+        "correct": false,
+        "comment": "Puccini"
       },
       {
-        "Text": "Die Zauberflöte",
-        "Correct": false,
-        "Comment": "Mozart"
+        "text": "Die Zauberflöte",
+        "correct": false,
+        "comment": "Mozart"
       },
       {
-        "Text": "Der Barbier von Sevilla",
-        "Correct": false,
-        "Comment": "Rossini"
+        "text": "Der Barbier von Sevilla",
+        "correct": false,
+        "comment": "Rossini"
       }
     ]
   },
   {
-    "Text": "Hinter dem „Eisernen Vorhang“: Welche Städte lagen bis 1989 im Ostblock?",
-    "Selected": true,
-    "Answers": [
+    "text": "Hinter dem „Eisernen Vorhang“: Welche Städte lagen bis 1989 im Ostblock?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Ost-Berlin",
-        "Correct": true,
-        "Comment": "DDR"
+        "text": "Ost-Berlin",
+        "correct": true,
+        "comment": "DDR"
       },
       {
-        "Text": "Prag",
-        "Correct": true,
-        "Comment": "ČSSR"
+        "text": "Prag",
+        "correct": true,
+        "comment": "ČSSR"
       },
       {
-        "Text": "Warschau",
-        "Correct": true,
-        "Comment": "Polen"
+        "text": "Warschau",
+        "correct": true,
+        "comment": "Polen"
       },
       {
-        "Text": "Budapest",
-        "Correct": true,
-        "Comment": "Ungarn"
+        "text": "Budapest",
+        "correct": true,
+        "comment": "Ungarn"
       },
       {
-        "Text": "Bukarest",
-        "Correct": true,
-        "Comment": "Rumänien"
+        "text": "Bukarest",
+        "correct": true,
+        "comment": "Rumänien"
       },
       {
-        "Text": "Sofia",
-        "Correct": true,
-        "Comment": "Bulgarien"
+        "text": "Sofia",
+        "correct": true,
+        "comment": "Bulgarien"
       },
       {
-        "Text": "Leipzig",
-        "Correct": true,
-        "Comment": "DDR"
+        "text": "Leipzig",
+        "correct": true,
+        "comment": "DDR"
       },
       {
-        "Text": "Dresden",
-        "Correct": true,
-        "Comment": "DDR"
+        "text": "Dresden",
+        "correct": true,
+        "comment": "DDR"
       },
       {
-        "Text": "Leningrad",
-        "Correct": true,
-        "Comment": "UdSSR; heute St. Petersburg"
+        "text": "Leningrad",
+        "correct": true,
+        "comment": "UdSSR; heute St. Petersburg"
       },
       {
-        "Text": "Kiew (Kyiv)",
-        "Correct": true,
-        "Comment": "UdSSR; heute Ukraine"
+        "text": "Kiew (Kyiv)",
+        "correct": true,
+        "comment": "UdSSR; heute Ukraine"
       },
       {
-        "Text": "Riga",
-        "Correct": true,
-        "Comment": "UdSSR; heute Lettland"
+        "text": "Riga",
+        "correct": true,
+        "comment": "UdSSR; heute Lettland"
       },
       {
-        "Text": "Vilnius",
-        "Correct": true,
-        "Comment": "UdSSR; heute Litauen"
+        "text": "Vilnius",
+        "correct": true,
+        "comment": "UdSSR; heute Litauen"
       },
       {
-        "Text": "Bonn",
-        "Correct": false,
-        "Comment": "BRD (West)"
+        "text": "Bonn",
+        "correct": false,
+        "comment": "BRD (West)"
       },
       {
-        "Text": "Paris",
-        "Correct": false,
-        "Comment": "Frankreich (West)"
+        "text": "Paris",
+        "correct": false,
+        "comment": "Frankreich (West)"
       },
       {
-        "Text": "München",
-        "Correct": false,
-        "Comment": "BRD (West)"
+        "text": "München",
+        "correct": false,
+        "comment": "BRD (West)"
       },
       {
-        "Text": "Wien",
-        "Correct": false,
-        "Comment": "neutral/West"
+        "text": "Wien",
+        "correct": false,
+        "comment": "neutral/West"
       }
     ]
   },
   {
-    "Text": "Zwischen 1600 und 1800 entwickelt oder maßgeblich eingeführt – welche Messgeräte/Instrumente?",
-    "Selected": true,
-    "Answers": [
+    "text": "Zwischen 1600 und 1800 entwickelt oder maßgeblich eingeführt – welche Messgeräte/Instrumente?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Fernrohr (Teleskop)",
-        "Correct": true,
-        "Comment": "ab 1608"
+        "text": "Fernrohr (Teleskop)",
+        "correct": true,
+        "comment": "ab 1608"
       },
       {
-        "Text": "Mikroskop",
-        "Correct": true,
-        "Comment": "frühes 17. Jh."
+        "text": "Mikroskop",
+        "correct": true,
+        "comment": "frühes 17. Jh."
       },
       {
-        "Text": "Barometer",
-        "Correct": true,
-        "Comment": "Torricelli 1643"
+        "text": "Barometer",
+        "correct": true,
+        "comment": "Torricelli 1643"
       },
       {
-        "Text": "Quecksilberthermometer",
-        "Correct": true,
-        "Comment": "Fahrenheit 1714"
+        "text": "Quecksilberthermometer",
+        "correct": true,
+        "comment": "Fahrenheit 1714"
       },
       {
-        "Text": "Pendeluhr",
-        "Correct": true,
-        "Comment": "Huygens 1656"
+        "text": "Pendeluhr",
+        "correct": true,
+        "comment": "Huygens 1656"
       },
       {
-        "Text": "Luftpumpe (Vakuumpumpe)",
-        "Correct": true,
-        "Comment": "Boyle/Hooke 1650er"
+        "text": "Luftpumpe (Vakuumpumpe)",
+        "correct": true,
+        "comment": "Boyle/Hooke 1650er"
       },
       {
-        "Text": "Sextant",
-        "Correct": true,
-        "Comment": "1757"
+        "text": "Sextant",
+        "correct": true,
+        "comment": "1757"
       },
       {
-        "Text": "Marinechronometer",
-        "Correct": true,
-        "Comment": "Harrison 1760er"
+        "text": "Marinechronometer",
+        "correct": true,
+        "comment": "Harrison 1760er"
       },
       {
-        "Text": "Leydener Flasche",
-        "Correct": true,
-        "Comment": "1745/46"
+        "text": "Leydener Flasche",
+        "correct": true,
+        "comment": "1745/46"
       },
       {
-        "Text": "Goldblatt-Elektroskop",
-        "Correct": true,
-        "Comment": "Bennet 1787"
+        "text": "Goldblatt-Elektroskop",
+        "correct": true,
+        "comment": "Bennet 1787"
       },
       {
-        "Text": "Atwoods Fallmaschine",
-        "Correct": true,
-        "Comment": "1784"
+        "text": "Atwoods Fallmaschine",
+        "correct": true,
+        "comment": "1784"
       },
       {
-        "Text": "Voltasche Säule",
-        "Correct": true,
-        "Comment": "1800"
+        "text": "Voltasche Säule",
+        "correct": true,
+        "comment": "1800"
       },
       {
-        "Text": "Galvanometer",
-        "Correct": false,
-        "Comment": "ab 1820"
+        "text": "Galvanometer",
+        "correct": false,
+        "comment": "ab 1820"
       },
       {
-        "Text": "Elektrischer Telegraph",
-        "Correct": false,
-        "Comment": "1830er"
+        "text": "Elektrischer Telegraph",
+        "correct": false,
+        "comment": "1830er"
       },
       {
-        "Text": "Fotografie (Daguerreotypie)",
-        "Correct": false,
-        "Comment": "1839"
+        "text": "Fotografie (Daguerreotypie)",
+        "correct": false,
+        "comment": "1839"
       },
       {
-        "Text": "Dynamo (Generator)",
-        "Correct": false,
-        "Comment": "1860er"
+        "text": "Dynamo (Generator)",
+        "correct": false,
+        "comment": "1860er"
       }
     ]
   },
   {
-    "Text": "Wer gehörte dem Warschauer Pakt an?",
-    "Selected": true,
-    "Answers": [
+    "text": "Wer gehörte dem Warschauer Pakt an?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "UdSSR",
-        "Correct": true,
-        "Comment": "Mitglied ab 1955"
+        "text": "UdSSR",
+        "correct": true,
+        "comment": "Mitglied ab 1955"
       },
       {
-        "Text": "Polen",
-        "Correct": true,
-        "Comment": "Mitglied ab 1955"
+        "text": "Polen",
+        "correct": true,
+        "comment": "Mitglied ab 1955"
       },
       {
-        "Text": "DDR",
-        "Correct": true,
-        "Comment": "Mitglied ab 1955"
+        "text": "DDR",
+        "correct": true,
+        "comment": "Mitglied ab 1955"
       },
       {
-        "Text": "Tschechoslowakei",
-        "Correct": true,
-        "Comment": "Mitglied ab 1955"
+        "text": "Tschechoslowakei",
+        "correct": true,
+        "comment": "Mitglied ab 1955"
       },
       {
-        "Text": "Ungarn",
-        "Correct": true,
-        "Comment": "Mitglied ab 1955"
+        "text": "Ungarn",
+        "correct": true,
+        "comment": "Mitglied ab 1955"
       },
       {
-        "Text": "Rumänien",
-        "Correct": true,
-        "Comment": "Mitglied ab 1955"
+        "text": "Rumänien",
+        "correct": true,
+        "comment": "Mitglied ab 1955"
       },
       {
-        "Text": "Bulgarien",
-        "Correct": true,
-        "Comment": "Mitglied ab 1955"
+        "text": "Bulgarien",
+        "correct": true,
+        "comment": "Mitglied ab 1955"
       },
       {
-        "Text": "Albanien",
-        "Correct": true,
-        "Comment": "1955–1968"
+        "text": "Albanien",
+        "correct": true,
+        "comment": "1955–1968"
       },
       {
-        "Text": "Jugoslawien",
-        "Correct": false,
-        "Comment": "kein Mitglied"
+        "text": "Jugoslawien",
+        "correct": false,
+        "comment": "kein Mitglied"
       },
       {
-        "Text": "Österreich",
-        "Correct": false,
-        "Comment": "neutral; kein Mitglied"
+        "text": "Österreich",
+        "correct": false,
+        "comment": "neutral; kein Mitglied"
       },
       {
-        "Text": "Finnland",
-        "Correct": false,
-        "Comment": "kein Mitglied"
+        "text": "Finnland",
+        "correct": false,
+        "comment": "kein Mitglied"
       },
       {
-        "Text": "Norwegen",
-        "Correct": false,
-        "Comment": "NATO; kein Mitglied"
+        "text": "Norwegen",
+        "correct": false,
+        "comment": "NATO; kein Mitglied"
       },
       {
-        "Text": "Griechenland",
-        "Correct": false,
-        "Comment": "NATO; kein Mitglied"
+        "text": "Griechenland",
+        "correct": false,
+        "comment": "NATO; kein Mitglied"
       },
       {
-        "Text": "Türkei",
-        "Correct": false,
-        "Comment": "NATO; kein Mitglied"
+        "text": "Türkei",
+        "correct": false,
+        "comment": "NATO; kein Mitglied"
       },
       {
-        "Text": "Spanien",
-        "Correct": false,
-        "Comment": "kein Mitglied"
+        "text": "Spanien",
+        "correct": false,
+        "comment": "kein Mitglied"
       },
       {
-        "Text": "China (VR China)",
-        "Correct": false,
-        "Comment": "kein Mitglied"
+        "text": "China (VR China)",
+        "correct": false,
+        "comment": "kein Mitglied"
       }
     ]
   },
   {
-    "Text": "An der Ostseeküste gelegen – welche Städte trifft das zu?",
-    "Selected": true,
-    "Answers": [
+    "text": "An der Ostseeküste gelegen – welche Städte trifft das zu?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Lübeck",
-        "Correct": true,
-        "Comment": "DE; Ostsee"
+        "text": "Lübeck",
+        "correct": true,
+        "comment": "DE; Ostsee"
       },
       {
-        "Text": "Rostock",
-        "Correct": true,
-        "Comment": "DE; Ostsee"
+        "text": "Rostock",
+        "correct": true,
+        "comment": "DE; Ostsee"
       },
       {
-        "Text": "Kiel",
-        "Correct": true,
-        "Comment": "DE; Ostsee"
+        "text": "Kiel",
+        "correct": true,
+        "comment": "DE; Ostsee"
       },
       {
-        "Text": "Gdańsk (Danzig)",
-        "Correct": true,
-        "Comment": "PL; Ostsee"
+        "text": "Gdańsk (Danzig)",
+        "correct": true,
+        "comment": "PL; Ostsee"
       },
       {
-        "Text": "Gdynia",
-        "Correct": true,
-        "Comment": "PL; Ostsee"
+        "text": "Gdynia",
+        "correct": true,
+        "comment": "PL; Ostsee"
       },
       {
-        "Text": "Kaliningrad",
-        "Correct": true,
-        "Comment": "RU; Ostsee"
+        "text": "Kaliningrad",
+        "correct": true,
+        "comment": "RU; Ostsee"
       },
       {
-        "Text": "Klaipėda",
-        "Correct": true,
-        "Comment": "LT; Ostsee"
+        "text": "Klaipėda",
+        "correct": true,
+        "comment": "LT; Ostsee"
       },
       {
-        "Text": "Riga",
-        "Correct": true,
-        "Comment": "LV; Ostsee"
+        "text": "Riga",
+        "correct": true,
+        "comment": "LV; Ostsee"
       },
       {
-        "Text": "Tallinn",
-        "Correct": true,
-        "Comment": "EE; Ostsee"
+        "text": "Tallinn",
+        "correct": true,
+        "comment": "EE; Ostsee"
       },
       {
-        "Text": "Sankt Petersburg",
-        "Correct": true,
-        "Comment": "RU; Finnischer Meerbusen"
+        "text": "Sankt Petersburg",
+        "correct": true,
+        "comment": "RU; Finnischer Meerbusen"
       },
       {
-        "Text": "Turku",
-        "Correct": true,
-        "Comment": "FI; Ostsee"
+        "text": "Turku",
+        "correct": true,
+        "comment": "FI; Ostsee"
       },
       {
-        "Text": "Stralsund",
-        "Correct": true,
-        "Comment": "DE; Ostsee"
+        "text": "Stralsund",
+        "correct": true,
+        "comment": "DE; Ostsee"
       },
       {
-        "Text": "Hamburg",
-        "Correct": false,
-        "Comment": "Elbe/Nordsee"
+        "text": "Hamburg",
+        "correct": false,
+        "comment": "Elbe/Nordsee"
       },
       {
-        "Text": "Amsterdam",
-        "Correct": false,
-        "Comment": "Nordsee"
+        "text": "Amsterdam",
+        "correct": false,
+        "comment": "Nordsee"
       },
       {
-        "Text": "Oslo",
-        "Correct": false,
-        "Comment": "Oslofjord/Skagerrak"
+        "text": "Oslo",
+        "correct": false,
+        "comment": "Oslofjord/Skagerrak"
       },
       {
-        "Text": "Bergen",
-        "Correct": false,
-        "Comment": "Atlantik/Nordsee"
+        "text": "Bergen",
+        "correct": false,
+        "comment": "Atlantik/Nordsee"
       }
     ]
   },
   {
-    "Text": "Von Shakespeare – welche Titel sind tatsächlich seine Stücke?",
-    "Selected": true,
-    "Answers": [
+    "text": "Von Shakespeare – welche Titel sind tatsächlich seine Stücke?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Hamlet",
-        "Correct": true,
-        "Comment": "Tragödie"
+        "text": "Hamlet",
+        "correct": true,
+        "comment": "Tragödie"
       },
       {
-        "Text": "Macbeth",
-        "Correct": true,
-        "Comment": "Tragödie"
+        "text": "Macbeth",
+        "correct": true,
+        "comment": "Tragödie"
       },
       {
-        "Text": "Othello",
-        "Correct": true,
-        "Comment": "Tragödie"
+        "text": "Othello",
+        "correct": true,
+        "comment": "Tragödie"
       },
       {
-        "Text": "König Lear",
-        "Correct": true,
-        "Comment": "Tragödie"
+        "text": "König Lear",
+        "correct": true,
+        "comment": "Tragödie"
       },
       {
-        "Text": "Romeo und Julia",
-        "Correct": true,
-        "Comment": "Tragödie"
+        "text": "Romeo und Julia",
+        "correct": true,
+        "comment": "Tragödie"
       },
       {
-        "Text": "Der Sturm (The Tempest)",
-        "Correct": true,
-        "Comment": "Romanze/Spätwerk"
+        "text": "Der Sturm (The Tempest)",
+        "correct": true,
+        "comment": "Romanze/Spätwerk"
       },
       {
-        "Text": "Ein Sommernachtstraum",
-        "Correct": true,
-        "Comment": "Komödie"
+        "text": "Ein Sommernachtstraum",
+        "correct": true,
+        "comment": "Komödie"
       },
       {
-        "Text": "Viel Lärm um Nichts",
-        "Correct": true,
-        "Comment": "Komödie"
+        "text": "Viel Lärm um Nichts",
+        "correct": true,
+        "comment": "Komödie"
       },
       {
-        "Text": "Was ihr wollt (Twelfth Night)",
-        "Correct": true,
-        "Comment": "Komödie"
+        "text": "Was ihr wollt (Twelfth Night)",
+        "correct": true,
+        "comment": "Komödie"
       },
       {
-        "Text": "Julius Cäsar",
-        "Correct": true,
-        "Comment": "Tragödie"
+        "text": "Julius Cäsar",
+        "correct": true,
+        "comment": "Tragödie"
       },
       {
-        "Text": "Faust",
-        "Correct": false,
-        "Comment": "Goethe"
+        "text": "Faust",
+        "correct": false,
+        "comment": "Goethe"
       },
       {
-        "Text": "Der eingebildete Kranke",
-        "Correct": false,
-        "Comment": "Molière"
+        "text": "Der eingebildete Kranke",
+        "correct": false,
+        "comment": "Molière"
       },
       {
-        "Text": "Warten auf Godot",
-        "Correct": false,
-        "Comment": "Beckett"
+        "text": "Warten auf Godot",
+        "correct": false,
+        "comment": "Beckett"
       },
       {
-        "Text": "Drei Schwestern",
-        "Correct": false,
-        "Comment": "Tschechow"
+        "text": "Drei Schwestern",
+        "correct": false,
+        "comment": "Tschechow"
       },
       {
-        "Text": "Die Physiker",
-        "Correct": false,
-        "Comment": "Dürrenmatt"
+        "text": "Die Physiker",
+        "correct": false,
+        "comment": "Dürrenmatt"
       },
       {
-        "Text": "Die Zauberflöte",
-        "Correct": false,
-        "Comment": "Mozart (Oper)"
+        "text": "Die Zauberflöte",
+        "correct": false,
+        "comment": "Mozart (Oper)"
       }
     ]
   },
   {
-    "Text": "Welche Staaten zählen zu den Alpenländern (im Bereich des Alpenbogens)?",
-    "Selected": true,
-    "Answers": [
+    "text": "Welche Staaten zählen zu den Alpenländern (im Bereich des Alpenbogens)?",
+    "selected": true,
+    "answers": [
       {
-        "Text": "Österreich",
-        "Correct": true,
-        "Comment": "Alpenstaat"
+        "text": "Österreich",
+        "correct": true,
+        "comment": "Alpenstaat"
       },
       {
-        "Text": "Deutschland",
-        "Correct": true,
-        "Comment": "Alpenanteil (Bayern)"
+        "text": "Deutschland",
+        "correct": true,
+        "comment": "Alpenanteil (Bayern)"
       },
       {
-        "Text": "Frankreich",
-        "Correct": true,
-        "Comment": "Alpenstaat"
+        "text": "Frankreich",
+        "correct": true,
+        "comment": "Alpenstaat"
       },
       {
-        "Text": "Italien",
-        "Correct": true,
-        "Comment": "Alpenstaat"
+        "text": "Italien",
+        "correct": true,
+        "comment": "Alpenstaat"
       },
       {
-        "Text": "Schweiz",
-        "Correct": true,
-        "Comment": "Alpenstaat"
+        "text": "Schweiz",
+        "correct": true,
+        "comment": "Alpenstaat"
       },
       {
-        "Text": "Slowenien",
-        "Correct": true,
-        "Comment": "Alpenstaat"
+        "text": "Slowenien",
+        "correct": true,
+        "comment": "Alpenstaat"
       },
       {
-        "Text": "Liechtenstein",
-        "Correct": true,
-        "Comment": "Alpenstaat"
+        "text": "Liechtenstein",
+        "correct": true,
+        "comment": "Alpenstaat"
       },
       {
-        "Text": "Monaco",
-        "Correct": true,
-        "Comment": "Maritime Alpen; Kleinstaat"
+        "text": "Monaco",
+        "correct": true,
+        "comment": "Maritime Alpen; Kleinstaat"
       },
       {
-        "Text": "Spanien",
-        "Correct": false,
-        "Comment": "Pyrenäen, nicht Alpen"
+        "text": "Spanien",
+        "correct": false,
+        "comment": "Pyrenäen, nicht Alpen"
       },
       {
-        "Text": "Polen",
-        "Correct": false,
-        "Comment": "Karpaten, nicht Alpen"
+        "text": "Polen",
+        "correct": false,
+        "comment": "Karpaten, nicht Alpen"
       },
       {
-        "Text": "Tschechien",
-        "Correct": false,
-        "Comment": "keine Alpen"
+        "text": "Tschechien",
+        "correct": false,
+        "comment": "keine Alpen"
       },
       {
-        "Text": "Ungarn",
-        "Correct": false,
-        "Comment": "keine Alpen"
+        "text": "Ungarn",
+        "correct": false,
+        "comment": "keine Alpen"
       },
       {
-        "Text": "Kroatien",
-        "Correct": false,
-        "Comment": "Dinariden; nicht Alpen"
+        "text": "Kroatien",
+        "correct": false,
+        "comment": "Dinariden; nicht Alpen"
       },
       {
-        "Text": "Slowakei",
-        "Correct": false,
-        "Comment": "Karpaten; nicht Alpen"
+        "text": "Slowakei",
+        "correct": false,
+        "comment": "Karpaten; nicht Alpen"
       },
       {
-        "Text": "Serbien",
-        "Correct": false,
-        "Comment": "keine Alpen"
+        "text": "Serbien",
+        "correct": false,
+        "comment": "keine Alpen"
       },
       {
-        "Text": "Belgien",
-        "Correct": false,
-        "Comment": "keine Alpen"
+        "text": "Belgien",
+        "correct": false,
+        "comment": "keine Alpen"
       }
     ]
   }

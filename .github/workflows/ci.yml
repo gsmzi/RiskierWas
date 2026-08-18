@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Verify generated question data
+        shell: pwsh
+        run: ./scripts/Sync-QuestionData.ps1 -Check
+      - name: Build
+        run: dotnet build RiskierWas.sln --configuration Release -warnaserror
+      - name: Test desktop core
+        run: dotnet test RiskierWas.sln --configuration Release --no-build
+      - name: Test browser core
+        run: node --test web/tests/core.test.js
+      - name: Audit NuGet dependencies
+        run: dotnet list RiskierWas.sln package --vulnerable --include-transitive

@@ -1,5 +1,7 @@
 using System;
+using System.IO;
 using Avalonia;
+using RiskierWas.Services;
 
 namespace RiskierWas
 {
@@ -12,7 +14,8 @@ namespace RiskierWas
             {
                 try
                 {
-                    System.IO.File.WriteAllText("crash.log", e.ExceptionObject?.ToString() ?? "Unknown crash");
+                    AppDataPaths.EnsureUserDataDirectory();
+                    File.WriteAllText(AppDataPaths.CrashLogPath, e.ExceptionObject?.ToString() ?? "Unknown crash");
                 }
                 catch { }
             };

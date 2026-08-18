@@ -75,6 +75,7 @@
               <input type="file" id="load-questions-input" accept=".json" style="display:none;">
             </label>
             <button id="open-editor-btn" class="btn btn-secondary">Frageneditor öffnen</button>
+            <button id="reset-questions-btn" class="btn btn-secondary">Standardfragen wiederherstellen</button>
           </div>
 
           <p class="hint-text">(Standard: Vorinstallierte Fragenbasis)</p>
@@ -94,7 +95,7 @@
         <div class="footer-attribution">
           nach einer tollen Excel-Makro-Vorlage von Thommes Volz programmiert von Matthias Zimmer, ChatGPT und Gemini
         </div>
-        <div class="footer-version">Version 1.5 – 18.08.2026 (Web)</div>
+        <div class="footer-version">Version 1.6 – 18.08.2026 (Web)</div>
       </footer>
     </section>
 
@@ -195,9 +196,9 @@
         <div class="card editor-list-card">
           <div class="editor-list-header">
             <h4>Fragen (Häkchen = im nächsten Spiel - Speichern!)</h4>
-            <input type="text" id="editor-search-input" placeholder="🔍 Frage suchen…" class="search-input">
+            <input type="text" id="editor-search-input" placeholder="🔍 Frage suchen…" class="search-input" aria-label="Fragen durchsuchen">
           </div>
-          <div id="editor-questions-list" class="questions-scroll-list">
+          <div id="editor-questions-list" class="questions-scroll-list" role="listbox" aria-label="Fragen">
             <!-- Question list items -->
           </div>
         </div>
@@ -205,7 +206,7 @@
         <!-- Right: Question Details -->
         <div class="card editor-detail-card">
           <div id="editor-detail-container" class="detail-content">
-            <h3 class="detail-title">Fragetext</h3>
+            <label class="detail-title" for="edit-question-text">Fragetext</label>
             <textarea id="edit-question-text" rows="3" class="custom-textarea" placeholder="Fragetext eingeben..."></textarea>
 
             <h3 class="detail-title answers-title">Antworten</h3>
@@ -222,8 +223,8 @@
     </section>
 
     <!-- ==================== MODAL DIALOG ==================== -->
-    <div id="modal-backdrop" class="modal-backdrop hidden">
-      <div class="modal-dialog">
+    <div id="modal-backdrop" class="modal-backdrop hidden" aria-hidden="true">
+      <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-message">
         <h3 id="modal-title" class="modal-title">Titel</h3>
         <p id="modal-message" class="modal-message">Nachricht</p>
         <div class="modal-actions">
@@ -234,11 +235,12 @@
     </div>
 
     <!-- Toast Notification -->
-    <div id="toast" class="toast hidden">Gespeichert</div>
+    <div id="toast" class="toast hidden" role="status" aria-live="polite">Gespeichert</div>
 
   </div>
 
   <!-- Pre-bundled questions for offline opening without server -->
+  <script src="core.js"></script>
   <script src="questions-data.js"></script>
   <script src="app.js"></script>
 </body>

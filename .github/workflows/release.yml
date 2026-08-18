@@ -1,0 +1,101 @@
+name: Build release artifacts
+
+on:
+  workflow_dispatch:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: read
+
+jobs:
+  macos:
+    runs-on: macos-latest
+    strategy:
+      matrix:
+        runtime: [osx-arm64, osx-x64]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+      - name: Import Developer ID certificate
+        env:
+          CERTIFICATE_P12: ${{ secrets.MACOS_CERTIFICATE_P12 }}
+          CERTIFICATE_PASSWORD: ${{ secrets.MACOS_CERTIFICATE_PASSWORD }}
+          KEYCHAIN_PASSWORD: ${{ secrets.MACOS_KEYCHAIN_PASSWORD }}
+        run: |
+          if [[ -z "$CERTIFICATE_P12" ]]; then
+            echo "No Developer ID certificate configured; using an ad-hoc signature."
+            exit 0
+          fi
+          certificate_path="$RUNNER_TEMP/developer-id.p12"
+          keychain_path="$RUNNER_TEMP/riskierwas.keychain-db"
+          echo "$CERTIFICATE_P12" | base64 -D > "$certificate_path"
+          security create-keychain -p "$KEYCHAIN_PASSWORD" "$keychain_path"
+          security set-keychain-settings -lut 21600 "$keychain_path"
+          security unlock-keychain -p "$KEYCHAIN_PASSWORD" "$keychain_path"
+          security import "$certificate_path" -P "$CERTIFICATE_PASSWORD" -A -t cert -f pkcs12 -k "$keychain_path"
+          security list-keychain -d user -s "$keychain_path"
+          security set-key-partition-list -S apple-tool:,apple: -s -k "$KEYCHAIN_PASSWORD" "$keychain_path"
+      - name: Publish
+        run: dotnet publish RiskierWas.csproj -c Release -r ${{ matrix.runtime }} --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -o artifacts/publish/${{ matrix.runtime }}
+      - name: Package, sign and optionally notarize
+        env:
+          CODESIGN_IDENTITY: ${{ secrets.MACOS_CODESIGN_IDENTITY }}
+          APPLE_ID: ${{ secrets.APPLE_ID }}
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+          APPLE_APP_PASSWORD: ${{ secrets.APPLE_APP_PASSWORD }}
+        run: |
+          if [[ -z "$CODESIGN_IDENTITY" ]]; then export CODESIGN_IDENTITY="-"; fi
+          version="$(dotnet msbuild RiskierWas.csproj -getProperty:Version -nologo)"
+          chmod +x scripts/package-macos.sh
+          scripts/package-macos.sh artifacts/publish/${{ matrix.runtime }} artifacts/release ${{ matrix.runtime }} "$version"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: RiskierWas-${{ matrix.runtime }}
+          path: artifacts/release/RiskierWas-${{ matrix.runtime }}.zip
+
+  windows-and-web:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+      - name: Publish Windows
+        run: dotnet publish RiskierWas.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -o artifacts/windows
+      - name: Synchronize web data
+        shell: pwsh
+        run: ./scripts/Sync-QuestionData.ps1
+      - name: Package Windows and web
+        shell: pwsh
+        run: |
+          Compress-Archive -Path artifacts/windows/* -DestinationPath artifacts/RiskierWas-win-x64.zip
+          Compress-Archive -Path web/index.html,web/styles.css,web/core.js,web/questions-data.js,web/app.js,web/favicon.ico,web/assets -DestinationPath artifacts/RiskierWas-web.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: RiskierWas-win-x64
+          path: artifacts/RiskierWas-win-x64.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: RiskierWas-web
+          path: artifacts/RiskierWas-web.zip
+
+  linux:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+      - name: Publish Linux
+        run: dotnet publish RiskierWas.csproj -c Release -r linux-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -o artifacts/linux
+      - name: Package Linux
+        run: |
+          chmod 755 artifacts/linux/RiskierWas
+          tar -C artifacts/linux -czf "$GITHUB_WORKSPACE/artifacts/RiskierWas-linux-x64.tar.gz" .
+      - uses: actions/upload-artifact@v4
+        with:
+          name: RiskierWas-linux-x64
+          path: artifacts/RiskierWas-linux-x64.tar.gz
