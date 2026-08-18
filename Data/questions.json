@@ -1,7 +1,7 @@
 [
   {
     "Text": "Welche Erfindungen kannte Otto Graf von Bismarck (gestorben 1897)?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Aspirin",
@@ -87,7 +87,7 @@
   },
   {
     "Text": "Welches Material ist bei 1500°C flüssig?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Aluminium",
@@ -168,92 +168,6 @@
         "Text": "Stahl",
         "Correct": true,
         "Comment": "1450 °C"
-      }
-    ]
-  },
-  {
-    "Text": "Welche Persönlichkeiten arbeiten unter Pseudonym?",
-    "Selected": false,
-    "Answers": [
-      {
-        "Text": "Franz von Assisi",
-        "Correct": true,
-        "Comment": "Giovanni Francesco Bernardone"
-      },
-      {
-        "Text": "Abraham a Santa Clara",
-        "Correct": true,
-        "Comment": "Hans Ulrich Mengerle"
-      },
-      {
-        "Text": "Alexandre Dumas",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Maxim Gorki",
-        "Correct": true,
-        "Comment": "Alexei Maximowitsch Peschkow"
-      },
-      {
-        "Text": "Ernest Hemingway",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Jack London",
-        "Correct": true,
-        "Comment": "John Griffith"
-      },
-      {
-        "Text": "Gerhardus Mercator",
-        "Correct": true,
-        "Comment": "Gerhard Kremer"
-      },
-      {
-        "Text": "Molière",
-        "Correct": true,
-        "Comment": "Jean Baptiste Poquelin"
-      },
-      {
-        "Text": "George Orwell",
-        "Correct": true,
-        "Comment": "Eric Arthur Blair"
-      },
-      {
-        "Text": "Philippus Aureolis Paracelsus",
-        "Correct": true,
-        "Comment": "Theophrastus Bombastus von Hohenheim"
-      },
-      {
-        "Text": "Joachim Ringelnatz",
-        "Correct": true,
-        "Comment": "Hans Bötticher"
-      },
-      {
-        "Text": "Erasmus von Rotterdam",
-        "Correct": true,
-        "Comment": "Gerhard Gerhards"
-      },
-      {
-        "Text": "Robert Louis Stevenson",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Kurt Tucholsky",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Mark Twain",
-        "Correct": true,
-        "Comment": "Samuel Laghorne Clemens"
-      },
-      {
-        "Text": "Voltaire",
-        "Correct": true,
-        "Comment": "Francois-Maire Arouet"
       }
     ]
   },
@@ -517,7 +431,7 @@
   },
   {
     "Text": "Welche Pflanzen sind nach Deutschland „eingewandert“?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Apfel",
@@ -598,92 +512,6 @@
         "Text": "Weizen",
         "Correct": true,
         "Comment": "Asien"
-      }
-    ]
-  },
-  {
-    "Text": "Wer spielt aktuell beim VfB Stuttgart?",
-    "Selected": false,
-    "Answers": [
-      {
-        "Text": "Alexander Nübel",
-        "Correct": true,
-        "Comment": "Stand: 08/2025 – VfB-Kader 2024/25"
-      },
-      {
-        "Text": "Dennis Seimen",
-        "Correct": true,
-        "Comment": ""
-      },
-      {
-        "Text": "Fabian Bredlow",
-        "Correct": true,
-        "Comment": "Stand: 08/2025 – VfB-Kader 2024/25"
-      },
-      {
-        "Text": "Pascal Stenzel",
-        "Correct": true,
-        "Comment": "Stand: 08/2025 – VfB-Kader 2024/25"
-      },
-      {
-        "Text": "Josha Vagnoman",
-        "Correct": true,
-        "Comment": "Stand: 08/2025 – VfB-Kader 2024/25"
-      },
-      {
-        "Text": "Maximilian Mittelstädt",
-        "Correct": true,
-        "Comment": "Stand: 08/2025 – VfB-Kader 2024/25"
-      },
-      {
-        "Text": "Dan-Axel Zagadou",
-        "Correct": true,
-        "Comment": "Stand: 08/2025 – VfB-Kader 2024/25"
-      },
-      {
-        "Text": "Jeff Chabot",
-        "Correct": true,
-        "Comment": "Stand: 08/2025 – VfB-Kader 2024/25"
-      },
-      {
-        "Text": "Leonidas Stergiou",
-        "Correct": true,
-        "Comment": "Stand: 08/2025 – VfB-Kader 2024/25"
-      },
-      {
-        "Text": "Enzo Millot",
-        "Correct": false,
-        "Comment": "Abgang August 2025"
-      },
-      {
-        "Text": "Angelo Stiller",
-        "Correct": true,
-        "Comment": "Stand: 08/2025 – VfB-Kader 2024/25"
-      },
-      {
-        "Text": "Atakan Karazor",
-        "Correct": true,
-        "Comment": "Stand: 08/2025 – VfB-Kader 2024/25"
-      },
-      {
-        "Text": "Chris Führich",
-        "Correct": true,
-        "Comment": "Stand: 08/2025 – VfB-Kader 2024/25"
-      },
-      {
-        "Text": "Wahid Faghir",
-        "Correct": true,
-        "Comment": "Abgang Juli 25"
-      },
-      {
-        "Text": "Yannik Keitel",
-        "Correct": true,
-        "Comment": "Stand: 08/2025 – VfB-Kader 2024/25"
-      },
-      {
-        "Text": "Deniz Undav",
-        "Correct": true,
-        "Comment": "Stand: 08/2025 – VfB-Kader 2024/25"
       }
     ]
   },
@@ -774,94 +602,8 @@
     ]
   },
   {
-    "Text": "Siegerinnen beim Filderstädter Tennis Grand Prix seit 1978",
-    "Selected": false,
-    "Answers": [
-      {
-        "Text": "Martina Hingis",
-        "Correct": true,
-        "Comment": "1996, 1997, 1999, 2000"
-      },
-      {
-        "Text": "Anke Huber",
-        "Correct": true,
-        "Comment": "1991 + 1994"
-      },
-      {
-        "Text": "Gabriela Sabatini",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Hanna Mandlikova",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Iva Majoli",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Justine Henin",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Kim Clijsters",
-        "Correct": true,
-        "Comment": "2002 + 2003"
-      },
-      {
-        "Text": "Lindsay Davenport",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Martina Navratilova",
-        "Correct": true,
-        "Comment": "insgesamt 6 mal!"
-      },
-      {
-        "Text": "Mary Joe Fernandez",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Mary Pierce",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Natasha Zvereva",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Pam Shriver",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Sandrine Testude",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Steffie Graf",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Tracy Austin",
-        "Correct": true,
-        "Comment": "1978 - 1981"
-      }
-    ]
-  },
-  {
     "Text": "In welchen Staatsflaggen ist die Farbe \"Rot\" enthalten?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Afghanistan",
@@ -947,7 +689,7 @@
   },
   {
     "Text": "Städte mit weniger als 550.000 Einwohnern",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Bielefeld",
@@ -1033,7 +775,7 @@
   },
   {
     "Text": "Länder mit mehr als 5 Millionen angemeldeten PKW´s",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Australien",
@@ -1119,7 +861,7 @@
   },
   {
     "Text": "Personen die zur Zeit Mose lebten (persönlicher Kontakt)",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Aaron",
@@ -1205,7 +947,7 @@
   },
   {
     "Text": "Frauen zur Zeit des Neuen Testamentes",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Berenike",
@@ -1291,7 +1033,7 @@
   },
   {
     "Text": "Welche der folgenden Bücher des AT kündigen den Messias an?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "1. Mose",
@@ -1377,7 +1119,7 @@
   },
   {
     "Text": "Welche Namen gehören zu Volksgruppen?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Angolonen",
@@ -1463,7 +1205,7 @@
   },
   {
     "Text": "Welche der folgenden Städte sind Hauptstädte?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Amsterdam",
@@ -1548,94 +1290,8 @@
     ]
   },
   {
-    "Text": "Welche Länder sind kleiner als Deutschland (357.022 km²)?",
-    "Selected": false,
-    "Answers": [
-      {
-        "Text": "Angola",
-        "Correct": false,
-        "Comment": "1.246.700 km²"
-      },
-      {
-        "Text": "Griechenland",
-        "Correct": true,
-        "Comment": "131.957 km²"
-      },
-      {
-        "Text": "Großbritannien",
-        "Correct": true,
-        "Comment": "242.900 km²"
-      },
-      {
-        "Text": "Israel",
-        "Correct": true,
-        "Comment": "20.991 km²"
-      },
-      {
-        "Text": "Jemen",
-        "Correct": false,
-        "Comment": "536.869 km²"
-      },
-      {
-        "Text": "Kasachstan",
-        "Correct": false,
-        "Comment": "2.717.300 km²"
-      },
-      {
-        "Text": "Kuwait",
-        "Correct": true,
-        "Comment": "17.818 km²"
-      },
-      {
-        "Text": "Laos",
-        "Correct": true,
-        "Comment": "236.800 km²"
-      },
-      {
-        "Text": "Neuseeland",
-        "Correct": true,
-        "Comment": "270.534 km²"
-      },
-      {
-        "Text": "Österreich",
-        "Correct": true,
-        "Comment": "83.858 km²"
-      },
-      {
-        "Text": "Polen",
-        "Correct": true,
-        "Comment": "312.685 km²"
-      },
-      {
-        "Text": "Senegal",
-        "Correct": true,
-        "Comment": "196.722 km²"
-      },
-      {
-        "Text": "Singapur",
-        "Correct": true,
-        "Comment": "648 km²"
-      },
-      {
-        "Text": "Tunesien",
-        "Correct": true,
-        "Comment": "163.610 km²"
-      },
-      {
-        "Text": "Uruguay",
-        "Correct": true,
-        "Comment": "175.016 km²"
-      },
-      {
-        "Text": "Venezuela",
-        "Correct": false,
-        "Comment": "912.050 km²"
-      }
-    ]
-  },
-  {
     "Text": "Was fand in der Welt vor dem Jahr 1000 n. Chr. statt?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "1. Germanische Völkerwanderung",
@@ -1721,7 +1377,7 @@
   },
   {
     "Text": "Was fand in Deutschland zwischen 1970 und 1980 statt?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Ausbürgerung von Nina Hagen/Wolf Biermann",
@@ -1807,7 +1463,7 @@
   },
   {
     "Text": "Welche Flüsse fließen in Deutschland?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Aa",
@@ -1978,180 +1634,8 @@
     ]
   },
   {
-    "Text": "Welche Länder waren bei der Fußball-WM 1998 dabei?",
-    "Selected": false,
-    "Answers": [
-      {
-        "Text": "Argentinien",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Belgien",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Bulgarien",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Chile",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Indien",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Iran",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Kamerun",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Kroatien",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Marokko",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Mexiko",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Nigeria",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Norwegen",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Portugal",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Schweden",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Ukraine",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Ungarn",
-        "Correct": false,
-        "Comment": null
-      }
-    ]
-  },
-  {
-    "Text": "Welche Serien laufen auf RTL (2003)?",
-    "Selected": false,
-    "Answers": [
-      {
-        "Text": "Abschnitt 40",
-        "Correct": true,
-        "Comment": "RTL"
-      },
-      {
-        "Text": "Alarm für Cobra 11",
-        "Correct": true,
-        "Comment": "RTL"
-      },
-      {
-        "Text": "Bernd's Hexe",
-        "Correct": true,
-        "Comment": "RTL"
-      },
-      {
-        "Text": "Der Bachelor",
-        "Correct": true,
-        "Comment": "RTL"
-      },
-      {
-        "Text": "Die Nanny",
-        "Correct": false,
-        "Comment": "VOX"
-      },
-      {
-        "Text": "Großstadtrevier",
-        "Correct": false,
-        "Comment": "ARD"
-      },
-      {
-        "Text": "Hinter Gittern",
-        "Correct": true,
-        "Comment": "RTL"
-      },
-      {
-        "Text": "K11 - Kommissare im Einsatz",
-        "Correct": false,
-        "Comment": "SAT 1"
-      },
-      {
-        "Text": "Marienhof",
-        "Correct": false,
-        "Comment": "ARD"
-      },
-      {
-        "Text": "Mein Leben und ich",
-        "Correct": true,
-        "Comment": "RTL"
-      },
-      {
-        "Text": "Nikola",
-        "Correct": true,
-        "Comment": "RTL"
-      },
-      {
-        "Text": "Rettungsflieger",
-        "Correct": false,
-        "Comment": "ZDF"
-      },
-      {
-        "Text": "Ritas Welt",
-        "Correct": true,
-        "Comment": "RTL"
-      },
-      {
-        "Text": "Siska",
-        "Correct": false,
-        "Comment": "ZDF"
-      },
-      {
-        "Text": "SK Kölsch",
-        "Correct": false,
-        "Comment": "SAT 1"
-      },
-      {
-        "Text": "Unter uns",
-        "Correct": true,
-        "Comment": "RTL"
-      }
-    ]
-  },
-  {
     "Text": "Welche Titel gehören zu Krimi-Serien?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Alphateam",
@@ -2323,7 +1807,7 @@
   },
   {
     "Text": "Welche Flüsse sind länger als der Yukon-River (3.185 km)?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Amazonas",
@@ -2409,7 +1893,7 @@
   },
   {
     "Text": "Welche Alpenpässe gehen teilweise über 2.500 m ü. d. M. hinaus?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Albulapass (Tiefencastel-La Punt)",
@@ -2495,7 +1979,7 @@
   },
   {
     "Text": "Welcher Baum kann in Deutschland ausgewachsen größer als 26 m werden?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Bergahorn",
@@ -2667,7 +2151,7 @@
   },
   {
     "Text": "Welches Tier ist leichter als ein Rothirsch (230 kg)?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Braunbär",
@@ -2839,7 +2323,7 @@
   },
   {
     "Text": "Welches Vogelei wiegt mehr als 50 g?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Birkhuhn",
@@ -2925,7 +2409,7 @@
   },
   {
     "Text": "Welches Insekt fliegt schneller als 2 m pro Sekunde?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Eintagsfliege",
@@ -3096,94 +2580,8 @@
     ]
   },
   {
-    "Text": "Welches technische Gerät wurde vor 1752 (Blitzableiter) erfunden?",
-    "Selected": false,
-    "Answers": [
-      {
-        "Text": "Alkohol-thermometer",
-        "Correct": true,
-        "Comment": "1730"
-      },
-      {
-        "Text": "Dampfkochtopf & Sicherheitsventil",
-        "Correct": true,
-        "Comment": "1664"
-      },
-      {
-        "Text": "Dampfschiff",
-        "Correct": false,
-        "Comment": "1798"
-      },
-      {
-        "Text": "elektrisches Relais",
-        "Correct": false,
-        "Comment": "1834"
-      },
-      {
-        "Text": "Elektromagnet",
-        "Correct": false,
-        "Comment": "1825"
-      },
-      {
-        "Text": "Gewindeschneide-maschine",
-        "Correct": true,
-        "Comment": "1568"
-      },
-      {
-        "Text": "Heißluftballon",
-        "Correct": false,
-        "Comment": "1782"
-      },
-      {
-        "Text": "Heißvulkanisation",
-        "Correct": false,
-        "Comment": "1839"
-      },
-      {
-        "Text": "hydraulische Presse",
-        "Correct": false,
-        "Comment": "1795"
-      },
-      {
-        "Text": "Kolbenluftpumpe",
-        "Correct": true,
-        "Comment": "1650"
-      },
-      {
-        "Text": "mechanischer Webstuhl",
-        "Correct": false,
-        "Comment": "1785"
-      },
-      {
-        "Text": "Nähmaschine",
-        "Correct": false,
-        "Comment": "1755"
-      },
-      {
-        "Text": "Quecksilber-barometer",
-        "Correct": true,
-        "Comment": "1643"
-      },
-      {
-        "Text": "Quecksilber-thermometer",
-        "Correct": true,
-        "Comment": "1718"
-      },
-      {
-        "Text": "Rechenmaschine (Addit./Subtrakt.)",
-        "Correct": true,
-        "Comment": "1642"
-      },
-      {
-        "Text": "Rechenmaschine (Multipl./Division)",
-        "Correct": true,
-        "Comment": "1671"
-      }
-    ]
-  },
-  {
     "Text": "Welche Komponisten gehören zur Romantik (1820-1910)?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Albert Lortzing",
@@ -3268,94 +2666,8 @@
     ]
   },
   {
-    "Text": "Weltweit erfolgreichere Filme als Armageddon (554 Mio. $)(bis 10/2000)",
-    "Selected": false,
-    "Answers": [
-      {
-        "Text": "Basic Instinct",
-        "Correct": false,
-        "Comment": "352 Mio. $"
-      },
-      {
-        "Text": "Der mit dem Wolf tanzt",
-        "Correct": false,
-        "Comment": "424 Mio. $"
-      },
-      {
-        "Text": "Der Soldat James Ryan",
-        "Correct": false,
-        "Comment": "479 Mio. $"
-      },
-      {
-        "Text": "Die Rückkehr der Jedi-Ritter",
-        "Correct": false,
-        "Comment": "470 Mio. $"
-      },
-      {
-        "Text": "Die vergessene Welt: Jurassic Park (Teil 2)",
-        "Correct": true,
-        "Comment": "614 Mio. $"
-      },
-      {
-        "Text": "E.T. - Der Außerirdische",
-        "Correct": true,
-        "Comment": "705 Mio. $"
-      },
-      {
-        "Text": "Indiana Jones und der letzte Kreuzzug",
-        "Correct": false,
-        "Comment": "494 Mio. $"
-      },
-      {
-        "Text": "Jurassic Park",
-        "Correct": true,
-        "Comment": "919 Mio. $"
-      },
-      {
-        "Text": "König der Löwen",
-        "Correct": true,
-        "Comment": "766 Mio. $"
-      },
-      {
-        "Text": "Men in Black",
-        "Correct": true,
-        "Comment": "586 Mio. $"
-      },
-      {
-        "Text": "Mission Impossible II",
-        "Correct": false,
-        "Comment": "521 Mio. $"
-      },
-      {
-        "Text": "Notting Hill",
-        "Correct": false,
-        "Comment": "363 Mio. $"
-      },
-      {
-        "Text": "Star Wars Epis. 1 - Dunkle Bedrohung",
-        "Correct": true,
-        "Comment": "923 Mio. $"
-      },
-      {
-        "Text": "The Matrix",
-        "Correct": false,
-        "Comment": "456 Mio. $"
-      },
-      {
-        "Text": "The Sixt Sense",
-        "Correct": true,
-        "Comment": "661 Mio. $"
-      },
-      {
-        "Text": "Titanic",
-        "Correct": true,
-        "Comment": "1835 Mio. $"
-      }
-    ]
-  },
-  {
     "Text": "deutsche Filme seit 1985 mit mehr als 4 Mio. Kinobesuchern",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Asterix und Obelix gegen Cäsar",
@@ -3441,7 +2753,7 @@
   },
   {
     "Text": "Wer war Oscarpreisträger \"Hauptdarsteller\" 1980-1999?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Brad Pitt",
@@ -3527,7 +2839,7 @@
   },
   {
     "Text": "Wer war Oscarpreisträgerin \"Hauptdarstellerin\" 1980-1999?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Diane Keaton",
@@ -3613,7 +2925,7 @@
   },
   {
     "Text": "Welche Länder sind kleiner als 100.000 km²?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Belgien",
@@ -3699,7 +3011,7 @@
   },
   {
     "Text": "Welche Länder haben im Währungsnamen \"Dollar\"?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Australien",
@@ -3784,94 +3096,8 @@
     ]
   },
   {
-    "Text": "Welche Vereine spielen in der 1. Fußball-Bundesliga?",
-    "Selected": false,
-    "Answers": [
-      {
-        "Text": "Hamburger SV",
-        "Correct": false,
-        "Comment": "Stand: Saison 2024/25"
-      },
-      {
-        "Text": "Union Berlin",
-        "Correct": true,
-        "Comment": "Stand: Saison 2024/25"
-      },
-      {
-        "Text": "1. FC Nürnberg",
-        "Correct": false,
-        "Comment": "Stand: Saison 2024/25"
-      },
-      {
-        "Text": "Werder Bremen",
-        "Correct": true,
-        "Comment": "Stand: Saison 2024/25"
-      },
-      {
-        "Text": "Hannover 96",
-        "Correct": false,
-        "Comment": "Stand: Saison 2024/25"
-      },
-      {
-        "Text": "FC Augsburg",
-        "Correct": true,
-        "Comment": "Stand: Saison 2024/25"
-      },
-      {
-        "Text": "Karlsruher SC",
-        "Correct": false,
-        "Comment": "Stand: Saison 2024/25"
-      },
-      {
-        "Text": "1. FC Köln",
-        "Correct": false,
-        "Comment": "Stand: Saison 2024/25"
-      },
-      {
-        "Text": "Borussia Dortmund",
-        "Correct": true,
-        "Comment": "Stand: Saison 2024/25"
-      },
-      {
-        "Text": "Arminia Bielefeld",
-        "Correct": false,
-        "Comment": "Stand: Saison 2024/25"
-      },
-      {
-        "Text": "Fortuna Düsseldorf",
-        "Correct": false,
-        "Comment": "Stand: Saison 2024/25"
-      },
-      {
-        "Text": "Bayer Leverkusen",
-        "Correct": true,
-        "Comment": "Stand: Saison 2024/25"
-      },
-      {
-        "Text": "VfB Stuttgart",
-        "Correct": true,
-        "Comment": "Stand: Saison 2024/25"
-      },
-      {
-        "Text": "VfL Bochum",
-        "Correct": true,
-        "Comment": "Stand: Saison 2024/25"
-      },
-      {
-        "Text": "Rasenball Leipzig",
-        "Correct": true,
-        "Comment": "Stand: Saison 2024/25"
-      },
-      {
-        "Text": "Eintracht Frankfurt",
-        "Correct": true,
-        "Comment": "Stand: Saison 2024/25"
-      }
-    ]
-  },
-  {
     "Text": "Welche Berge gehören zu den Alpen?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Col du Gallibier",
@@ -3957,7 +3183,7 @@
   },
   {
     "Text": "Welches sind bekannte Kriegsschauplätze aus dem 2.Weltkrieg?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Ardennen",
@@ -4043,7 +3269,7 @@
   },
   {
     "Text": "Wobei handelt es sich um James Bond Filme?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Der Hauch des Todes",
@@ -4129,7 +3355,7 @@
   },
   {
     "Text": "Welches sind Schlager und Songs der 60er Jahre?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "In the Summertime",
@@ -4215,7 +3441,7 @@
   },
   {
     "Text": "Welche Städte liegen in Baden-Württemberg?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Aalen",
@@ -4301,7 +3527,7 @@
   },
   {
     "Text": "Welche Vereine gewannen bisher den Europapokal der Landesmeister?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "FC Barcelona",
@@ -4387,7 +3613,7 @@
   },
   {
     "Text": "Welches sind US-Bundesstaaten?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Alaska",
@@ -4473,7 +3699,7 @@
   },
   {
     "Text": "Wobei handelt es sich um deutsche Olympiasieger?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Armin Harry",
@@ -4559,7 +3785,7 @@
   },
   {
     "Text": "Wobei handelt es sich um Nobelpreisträger?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Albert Einstein",
@@ -4645,7 +3871,7 @@
   },
   {
     "Text": "Welches sind deutsche Bundespräsidenten und -kanzler?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Franz Josef Strauß",
@@ -4731,7 +3957,7 @@
   },
   {
     "Text": "Welches sind Werke von Friedrich von Schiller?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Der Handschuh",
@@ -4817,7 +4043,7 @@
   },
   {
     "Text": "Was gehört zu Italien?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Ajaccio",
@@ -4903,7 +4129,7 @@
   },
   {
     "Text": "Welche dieser Personen stammen aus dem Alten Testament",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Aaron",
@@ -4989,7 +4215,7 @@
   },
   {
     "Text": "Welche Titel stammen aus Karl May`s gesammelten Werken?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Am Jenseits",
@@ -5075,7 +4301,7 @@
   },
   {
     "Text": "Wobei handelt es sich um Figuren von Walt Disney?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "A-Hörnchen",
@@ -5161,7 +4387,7 @@
   },
   {
     "Text": "Wobei handelt es sich um Edelsteine?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Achat",
@@ -5247,7 +4473,7 @@
   },
   {
     "Text": "Wobei handelt es sich um Nadelbäume?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Affenbrotbaum",
@@ -5333,7 +4559,7 @@
   },
   {
     "Text": "Wobei handelt es sich um Lieder aus Musicals?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "American Dream",
@@ -5418,94 +4644,8 @@
     ]
   },
   {
-    "Text": "Wobei handelt es sich um Märchen der Gebrüder Grimm?",
-    "Selected": false,
-    "Answers": [
-      {
-        "Text": "Aschenputtel",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Das häßliche Entlein",
-        "Correct": false,
-        "Comment": "Hans-Christian Andersen"
-      },
-      {
-        "Text": "Das tapfere Schneiderlein",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Der Fischer und seine Frau",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Der Froschkönig",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Der gestiefelte Kater",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Die formme Helene",
-        "Correct": false,
-        "Comment": "Wilhelm Busch"
-      },
-      {
-        "Text": "Die sieben Schwaben",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Dornröschen",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Hase und Igel",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "König Drosselbart",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Rumpelstilzchen",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Schneewittchen",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Sindbad, der Seefahrer",
-        "Correct": false,
-        "Comment": "1001 Nacht"
-      },
-      {
-        "Text": "Sternthaler",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Zwerg Nase",
-        "Correct": false,
-        "Comment": "Wilhelm Hauff"
-      }
-    ]
-  },
-  {
     "Text": "Welche Personen sind Zeitgenossen von Martin Luther? (1483-1546)",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Albrecht Dürer",
@@ -5591,7 +4731,7 @@
   },
   {
     "Text": "Wobei handelt es sich um Sportarten der Olymp. Sommerspiele (2012)?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Badminton",
@@ -5676,94 +4816,8 @@
     ]
   },
   {
-    "Text": "Welches sind Hits der Beatles?",
-    "Selected": false,
-    "Answers": [
-      {
-        "Text": "All you need is love",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Back in the USSR",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Get back",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Help",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Let it be",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Massachusetts",
-        "Correct": false,
-        "Comment": "Bee Gees"
-      },
-      {
-        "Text": "Mull of Kentyre",
-        "Correct": false,
-        "Comment": "Wings-Song (Paul McCartney nach den Beatles)"
-      },
-      {
-        "Text": "Ob la di, Ob la da",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Penny Lane",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Rock`n Roll Music",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Satisfaction",
-        "Correct": false,
-        "Comment": "Rolling Stones"
-      },
-      {
-        "Text": "She loves you",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "The Ferry cross the Mercy",
-        "Correct": false,
-        "Comment": "Gerry and the Peacemakers"
-      },
-      {
-        "Text": "Yellow Submarine",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Yesterday",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Yesterday Man",
-        "Correct": false,
-        "Comment": "Chris Andrews"
-      }
-    ]
-  },
-  {
     "Text": "Was sind Nebenflüsse des Rheins?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Aare",
@@ -5935,7 +4989,7 @@
   },
   {
     "Text": "Wobei handelt es sich um Kompositionen von W.A. Mozart?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Ave verum",
@@ -6016,92 +5070,6 @@
         "Text": "Nabucco",
         "Correct": false,
         "Comment": "Verdi"
-      }
-    ]
-  },
-  {
-    "Text": "Bei welchen Zahlen handelt es sich um Primzahlen?",
-    "Selected": false,
-    "Answers": [
-      {
-        "Text": "2",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "21",
-        "Correct": false,
-        "Comment": "3x7"
-      },
-      {
-        "Text": "53",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "89",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "107",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "109",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "111",
-        "Correct": false,
-        "Comment": "37x3"
-      },
-      {
-        "Text": "113",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "117",
-        "Correct": false,
-        "Comment": "13x9"
-      },
-      {
-        "Text": "127",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "129",
-        "Correct": false,
-        "Comment": "43x3"
-      },
-      {
-        "Text": "131",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "139",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "143",
-        "Correct": false,
-        "Comment": "11 × 13"
-      },
-      {
-        "Text": "151",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "173",
-        "Correct": true,
-        "Comment": null
       }
     ]
   },
@@ -6193,7 +5161,7 @@
   },
   {
     "Text": "Bei welchen Personen handelt es sich um griechische Götter?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Apollon",
@@ -6279,7 +5247,7 @@
   },
   {
     "Text": "Welche Staaten waren Veranstalter von Fußballweltmeisterschaften?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Spanien",
@@ -6364,94 +5332,8 @@
     ]
   },
   {
-    "Text": "Welches sind Staaten ohne Meeresküste?",
-    "Selected": false,
-    "Answers": [
-      {
-        "Text": "Bolivien",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Burkina Faso",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Georgien",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Mali",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Mongolei",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Nepal",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Niger",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Paraguay",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Ruanda",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Sambia",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Slowenien",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Sudan",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Tschad",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Tschechien",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Ungarn",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Uruguay",
-        "Correct": false,
-        "Comment": null
-      }
-    ]
-  },
-  {
     "Text": "Was gehört zu einem Computer?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Browser",
@@ -6537,7 +5419,7 @@
   },
   {
     "Text": "Welches sind radioaktive Elemente?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Americium",
@@ -6623,7 +5505,7 @@
   },
   {
     "Text": "Was sind Stück- oder Zählmaße?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Ballen",
@@ -6709,7 +5591,7 @@
   },
   {
     "Text": "Wo ist es am 24.12. 12:00 Uhr, wenn es auch in Bruchsal 12:00 Uhr ist?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Algier",
@@ -6795,7 +5677,7 @@
   },
   {
     "Text": "In welchen Ländern zahlt man mit Euro?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Andorra",
@@ -6881,7 +5763,7 @@
   },
   {
     "Text": "Was gehört zu Thüringen?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Arnstadt",
@@ -6967,7 +5849,7 @@
   },
   {
     "Text": "Welches sind berühmte Maler?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Albrecht Dürer",
@@ -7053,7 +5935,7 @@
   },
   {
     "Text": "Welche Vereine waren bisher schon einmal Dt. Fußballmeister?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Bayer 04 Leverkusen",
@@ -7139,7 +6021,7 @@
   },
   {
     "Text": "Was sind Nebenflüsse der Donau?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Altmühl",
@@ -7225,7 +6107,7 @@
   },
   {
     "Text": "Was gehört zu Großbritannien?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Canterbury",
@@ -7397,7 +6279,7 @@
   },
   {
     "Text": "Welches sind Straßen aus dem Original Monopoly-Spiel?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Badstraße",
@@ -7569,7 +6451,7 @@
   },
   {
     "Text": "Welches sind Werke von Johann Wolfgang von Goethe?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Das Göttliche",
@@ -7655,7 +6537,7 @@
   },
   {
     "Text": "Welches sind britische Territorien (abhängige Gebiete)?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Anguilla",
@@ -7741,7 +6623,7 @@
   },
   {
     "Text": "Welches sind Bücher von Jules Verne?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "20000 Meilen unter den Meeren",
@@ -7827,7 +6709,7 @@
   },
   {
     "Text": "Wobei handelt es sich um ehemalige Kolonien des Deutschen Reiches?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Angola",
@@ -7913,7 +6795,7 @@
   },
   {
     "Text": "Welche dieser deutschen Fußballspieler war Weltmeister?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Bernd Hölzenbein",
@@ -7999,7 +6881,7 @@
   },
   {
     "Text": "Welches sind afrikanische Staaten?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Botswana",
@@ -8085,7 +6967,7 @@
   },
   {
     "Text": "Welches sind Berliner Bauwerke?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Bauhaus Zentrum",
@@ -8343,7 +7225,7 @@
   },
   {
     "Text": "Welches sind Opern?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Aida",
@@ -8429,7 +7311,7 @@
   },
   {
     "Text": "Was gehört zu Spanien?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Cadiz",
@@ -8515,7 +7397,7 @@
   },
   {
     "Text": "Welches sind nordamerikanische Indianerstämme?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Apachen",
@@ -8601,7 +7483,7 @@
   },
   {
     "Text": "Welches sind Gesamtsieger der Tour de France?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Bernard Hinault",
@@ -8687,7 +7569,7 @@
   },
   {
     "Text": "Welche Städte liegen auf der Nordosthälfte der Weltkugel?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Aden",
@@ -8773,7 +7655,7 @@
   },
   {
     "Text": "Welches sind Automarken?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Alfa Romeo",
@@ -8859,7 +7741,7 @@
   },
   {
     "Text": "Staaten mit monarch. Staatsoberhäuptern?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Andorra",
@@ -8945,7 +7827,7 @@
   },
   {
     "Text": "Welches sind Blasinstrumente?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Cello",
@@ -9031,7 +7913,7 @@
   },
   {
     "Text": "Welches sind Städte in Rheinland-Pfalz?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Bad Neuenahr",
@@ -9117,7 +7999,7 @@
   },
   {
     "Text": "Welche Motorradbezeichnungen gibt oder gab es?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Adler",
@@ -9289,7 +8171,7 @@
   },
   {
     "Text": "Wer war bisher nur ein mal F1-Weltmeister?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Alain Prost",
@@ -9374,94 +8256,8 @@
     ]
   },
   {
-    "Text": "Wer hat schon die Tour de France gewonnen?",
-    "Selected": false,
-    "Answers": [
-      {
-        "Text": "Alexander Vinokurov",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Bernard Hinault",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Didi Thurau",
-        "Correct": false,
-        "Comment": "führte 1977, gewann die Gesamtwertung aber nie"
-      },
-      {
-        "Text": "Eddy Merckx",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Fausto Coppi",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Ferdi Kübler",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Greg LeMond",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Jan Ulrich",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Jaques Anquetil",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Joop Zoetemelk",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Joseba Beloki",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Lance Armstrong",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Louison Bobet",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Miguel Indurain",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Raymond Poulidor",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Rudi Altig",
-        "Correct": false,
-        "Comment": null
-      }
-    ]
-  },
-  {
     "Text": "Welcher Nationalspieler hat mehr Einsätze als Andreas Brehme (86)?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Andreas Köpke",
@@ -9546,94 +8342,8 @@
     ]
   },
   {
-    "Text": "Mit welchem Handy kann man keine Fotos machen?",
-    "Selected": false,
-    "Answers": [
-      {
-        "Text": "Alcatel One Touch 535",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "LG G5400",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Motorola V300",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Motorola v66i",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Nokia 3100",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Nokia 3410",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Sagem MY X-3",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Samsung SGH N500",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Samsung SGH X100",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Samsung SGH-E700",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Siemens A50",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Siemens C25",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Siemens C55",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Siemens ST55",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Sony Ericson T610",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Sony Ericson Z200",
-        "Correct": true,
-        "Comment": null
-      }
-    ]
-  },
-  {
     "Text": "Welches Lied ist von den Beatles?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "A hard day's night",
@@ -9719,86 +8429,86 @@
   },
   {
     "Text": "Welches Auto gab oder gibt es nicht mit Wankelmotor?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "NSU RO 80",
-        "Correct": false,
+        "Correct": true,
         "Comment": null
       },
       {
         "Text": "Aston Martin",
-        "Correct": true,
+        "Correct": false,
         "Comment": null
       },
       {
         "Text": "Audi A2",
-        "Correct": true,
+        "Correct": false,
         "Comment": null
       },
       {
         "Text": "BMW Z3",
-        "Correct": true,
+        "Correct": false,
         "Comment": null
       },
       {
         "Text": "Citroen GS Birotor",
-        "Correct": false,
+        "Correct": true,
         "Comment": null
       },
       {
         "Text": "Ford Capri",
-        "Correct": true,
+        "Correct": false,
         "Comment": null
       },
       {
         "Text": "Ford Explorer",
-        "Correct": true,
+        "Correct": false,
         "Comment": null
       },
       {
         "Text": "Ford Ka",
-        "Correct": true,
+        "Correct": false,
         "Comment": null
       },
       {
         "Text": "Mazda RX7",
-        "Correct": false,
+        "Correct": true,
         "Comment": null
       },
       {
         "Text": "Mazda RX8",
-        "Correct": false,
+        "Correct": true,
         "Comment": null
       },
       {
         "Text": "NSU Prinz",
-        "Correct": true,
+        "Correct": false,
         "Comment": null
       },
       {
         "Text": "Opel Manta",
-        "Correct": true,
+        "Correct": false,
         "Comment": null
       },
       {
         "Text": "Porsche 911",
-        "Correct": true,
+        "Correct": false,
         "Comment": null
       },
       {
         "Text": "VW K70",
-        "Correct": true,
+        "Correct": false,
         "Comment": null
       },
       {
         "Text": "VW Käfer",
-        "Correct": true,
+        "Correct": false,
         "Comment": null
       },
       {
         "Text": "VW New Beatle",
-        "Correct": true,
+        "Correct": false,
         "Comment": null
       }
     ]
@@ -9891,7 +8601,7 @@
   },
   {
     "Text": "Welche Städte liegen südlicher als Freudenstadt?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Bombay",
@@ -9977,7 +8687,7 @@
   },
   {
     "Text": "Welche Gleichnisse gibt es im Lukas-Evangelium?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Arbeiter im Weinberg",
@@ -10063,7 +8773,7 @@
   },
   {
     "Text": "Welche Obstsorte ist ein Apfel?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Alkmene",
@@ -10149,7 +8859,7 @@
   },
   {
     "Text": "Wer gehört zu den 12 Jüngern Jesu?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Andreas",
@@ -10235,7 +8945,7 @@
   },
   {
     "Text": "Wer ist ein Prophet?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Ahija",
@@ -10321,7 +9031,7 @@
   },
   {
     "Text": "Städte in Sachsen",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Bautzen",
@@ -10407,7 +9117,7 @@
   },
   {
     "Text": "Was befindet sich alles im Auto (PKW)?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "ABS",
@@ -10493,7 +9203,7 @@
   },
   {
     "Text": "Welche Bauwerke sind höher als der Kölner Dom (160m)?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Cheopspyramide",
@@ -10579,7 +9289,7 @@
   },
   {
     "Text": "Welches technische Gerät wurde vor 1769 (Dampfmaschine) erfunden?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Alkohol-thermometer",
@@ -10637,9 +9347,9 @@
         "Comment": null
       },
       {
-        "Text": "Nähmaschine",
+        "Text": "Taschenuhr (Nürnberger Ei)",
         "Correct": true,
-        "Comment": "1755"
+        "Comment": "Peter Henlein, ca. 1510"
       },
       {
         "Text": "Quecksilber-barometer",
@@ -10665,7 +9375,7 @@
   },
   {
     "Text": "Sänger/-innen die den Grand Prix Eurovision de la Chanson gewannen.",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Abba",
@@ -10751,7 +9461,7 @@
   },
   {
     "Text": "Filme bei den Alfred Hitchcock Regie führte",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "39 Stufen",
@@ -10837,7 +9547,7 @@
   },
   {
     "Text": "Welche Tiere sind Reptilien?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Alligator",
@@ -10923,7 +9633,7 @@
   },
   {
     "Text": "Welche Vereine waren bereits DFB-Pokalsieger?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Bayer 04 Leverkusen",
@@ -11009,7 +9719,7 @@
   },
   {
     "Text": "In welchen Städten fanden Olympische Sommerspiele Stadt?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Amsterdam",
@@ -11095,7 +9805,7 @@
   },
   {
     "Text": "Welche Städte liegen in Mecklenburg-Vorpommern?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Anklam",
@@ -11181,7 +9891,7 @@
   },
   {
     "Text": "In welchen Orten fanden Olympische Winterspiele statt?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Berchtesgaden",
@@ -11353,7 +10063,7 @@
   },
   {
     "Text": "Welche Zahlen sind Primzahlen (unter 50)?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "34",
@@ -11433,178 +10143,6 @@
       {
         "Text": "40",
         "Correct": false,
-        "Comment": null
-      }
-    ]
-  },
-  {
-    "Text": "Welche europäischen Staaten haben keinen Zugang zum Meer?",
-    "Selected": false,
-    "Answers": [
-      {
-        "Text": "Luxemburg",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Montenegro",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Albanien",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Belgien",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Andorra",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Serbien",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Griechenland",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Finnland",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Slowakei",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Slowenien",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Belarus",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Österreich",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Moldau",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Kroatien",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Kosovo",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Lettland",
-        "Correct": false,
-        "Comment": null
-      }
-    ]
-  },
-  {
-    "Text": "Welche Werke sind Shakespeare-Dramen?",
-    "Selected": false,
-    "Answers": [
-      {
-        "Text": "Der Steppenwolf",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Iphigenie auf Tauris",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Wie es euch gefällt",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Der zerbrochne Krug",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Viel Lärm um nichts",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Der Sturm",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Othello",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Die Räuber",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Leonce und Lena",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Hamlet",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Der Besuch der alten Dame",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Faust",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Julius Cäsar",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Wilhelm Tell",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Macbeth",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Ein Sommernachtstraum",
-        "Correct": true,
         "Comment": null
       }
     ]
@@ -11697,7 +10235,7 @@
   },
   {
     "Text": "Welche Städte sind Hauptstädte von EU-Ländern?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Salzburg",
@@ -11783,7 +10321,7 @@
   },
   {
     "Text": "Welche davon sind Programmiersprachen?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Laravel",
@@ -11869,7 +10407,7 @@
   },
   {
     "Text": "Welche sind Planeten im Sonnensystem?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Eris",
@@ -11955,7 +10493,7 @@
   },
   {
     "Text": "Welche Bezeichnungen sind menschliche Knochen?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Alveole",
@@ -12040,82 +10578,6 @@
     ]
   },
   {
-    "Text": "Welche sind logische Operatoren?",
-    "Selected": true,
-    "Answers": [
-      {
-        "Text": "OR",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "AND",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "FILTER",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "MAP",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "XNOR",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "TRANSPOSE",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "NOT",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "PLOT",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "GROUP BY",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "REDUCE",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "XOR",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "JOIN",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "NOR",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "NAND",
-        "Correct": true,
-        "Comment": null
-      }
-    ]
-  },
-  {
     "Text": "Welche sind Alkalimetalle?",
     "Selected": true,
     "Answers": [
@@ -12193,12 +10655,17 @@
         "Text": "Calcium",
         "Correct": false,
         "Comment": null
+      },
+      {
+        "Text": "Calcium",
+        "Correct": false,
+        "Comment": "Erdalkalimetall"
       }
     ]
   },
   {
     "Text": "Welche sind Halogene?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Sauerstoff",
@@ -12264,12 +10731,27 @@
         "Text": "Brom",
         "Correct": true,
         "Comment": null
+      },
+      {
+        "Text": "Stickstoff",
+        "Correct": false,
+        "Comment": null
+      },
+      {
+        "Text": "Schwefel",
+        "Correct": false,
+        "Comment": null
+      },
+      {
+        "Text": "Argon",
+        "Correct": false,
+        "Comment": "Edelgas"
       }
     ]
   },
   {
     "Text": "Welche Tiere sind Säugetiere?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Krokodil",
@@ -12345,12 +10827,17 @@
         "Text": "Hummer",
         "Correct": false,
         "Comment": null
+      },
+      {
+        "Text": "Komodowaran",
+        "Correct": false,
+        "Comment": "Reptil"
       }
     ]
   },
   {
     "Text": "Welche Länder liegen vollständig in Südamerika?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Guatemala",
@@ -12426,73 +10913,17 @@
         "Text": "Nicaragua",
         "Correct": false,
         "Comment": null
-      }
-    ]
-  },
-  {
-    "Text": "Welche sind Primärfarben der additiven Farbmischung?",
-    "Selected": false,
-    "Answers": [
+      },
       {
-        "Text": "Weiß",
+        "Text": "Panama",
         "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Magenta",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Orange",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Rot",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Cyan",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Pink",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Blau",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Lila",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Grün",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Gelb",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Schwarz",
-        "Correct": false,
-        "Comment": null
+        "Comment": "Mittelamerika"
       }
     ]
   },
   {
     "Text": "Welche Zahlen sind Quadratzahlen?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "1",
@@ -12577,69 +11008,8 @@
     ]
   },
   {
-    "Text": "Welche sind Vierecke?",
-    "Selected": false,
-    "Answers": [
-      {
-        "Text": "Drachen",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Rechteck",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Sechseck",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Trapez",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Parallelogramm",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Fünfeck",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Raute",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Kreis",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Dreieck",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Ellipse",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Quadrat",
-        "Correct": true,
-        "Comment": null
-      }
-    ]
-  },
-  {
     "Text": "Welche sind deutsche Bundesländer?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Berlin",
@@ -12715,12 +11085,17 @@
         "Text": "Baden-Württemberg",
         "Correct": true,
         "Comment": null
+      },
+      {
+        "Text": "Mallorca",
+        "Correct": false,
+        "Comment": "Spanische Insel"
       }
     ]
   },
   {
     "Text": "Welche Flüsse münden in die Nordsee?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Po",
@@ -12786,12 +11161,27 @@
         "Text": "Rhein",
         "Correct": true,
         "Comment": null
+      },
+      {
+        "Text": "Donau",
+        "Correct": false,
+        "Comment": "Mündet ins Schwarze Meer"
+      },
+      {
+        "Text": "Oder",
+        "Correct": false,
+        "Comment": "Mündet in die Ostsee"
+      },
+      {
+        "Text": "Main",
+        "Correct": false,
+        "Comment": "Mündet in den Rhein"
       }
     ]
   },
   {
     "Text": "Welche Gebirge liegen in Deutschland?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Erzgebirge",
@@ -12862,12 +11252,22 @@
         "Text": "Apennin",
         "Correct": false,
         "Comment": null
+      },
+      {
+        "Text": "Vogesen",
+        "Correct": false,
+        "Comment": "Frankreich"
+      },
+      {
+        "Text": "Karpaten",
+        "Correct": false,
+        "Comment": "Mittel-/Osteuropa"
       }
     ]
   },
   {
     "Text": "Welche sind Inselstaaten?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Neuseeland",
@@ -12953,7 +11353,7 @@
   },
   {
     "Text": "Welche davon sind Betriebssysteme?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Unity",
@@ -13038,751 +11438,8 @@
     ]
   },
   {
-    "Text": "Welche sind relationale Datenbanksysteme?",
-    "Selected": false,
-    "Answers": [
-      {
-        "Text": "Elasticsearch",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "SQLite",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Cassandra",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Firebase",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "MySQL",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Microsoft SQL Server",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "MongoDB",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Neo4j",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Oracle Database",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Redis",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "PostgreSQL",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "MariaDB",
-        "Correct": true,
-        "Comment": null
-      }
-    ]
-  },
-  {
-    "Text": "Welche HTTP-Statuscodes stehen für Fehler?",
-    "Selected": false,
-    "Answers": [
-      {
-        "Text": "403",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "501",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "302",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "408",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "200",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "202",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "400",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "307",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "301",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "304",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "502",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "201",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "410",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "204",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "405",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "404",
-        "Correct": true,
-        "Comment": null
-      }
-    ]
-  },
-  {
-    "Text": "Welche Dateiformate sind verlustfrei komprimierend?",
-    "Selected": false,
-    "Answers": [
-      {
-        "Text": "7Z",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "PNG",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "JPEG",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "ZIP",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "GZIP",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "RAR",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "OGG Vorbis",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "HEIC",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "FLAC",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "MP3",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "ALAC",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "AAC",
-        "Correct": false,
-        "Comment": null
-      }
-    ]
-  },
-  {
-    "Text": "Welche sind Programmiersprachen der JVM?",
-    "Selected": false,
-    "Answers": [
-      {
-        "Text": "Groovy",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Rust",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Swift",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Kotlin",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "C#",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Java",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Scala",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Clojure",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Haskell",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Objective-C",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Go",
-        "Correct": false,
-        "Comment": null
-      }
-    ]
-  },
-  {
-    "Text": "Welche Vitamine sind fettlöslich?",
-    "Selected": false,
-    "Answers": [
-      {
-        "Text": "B1",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "B9",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "K",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "B2",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "B5",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "B12",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "D",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "C",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "B3",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "E",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "A",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "B7",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "B6",
-        "Correct": false,
-        "Comment": null
-      }
-    ]
-  },
-  {
-    "Text": "Welche Organellen kommen in Pflanzenzellen vor (nicht in Tierzellen)?",
-    "Selected": false,
-    "Answers": [
-      {
-        "Text": "Endoplasmatisches Retikulum",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Zellsaftvakuole",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Golgi-Apparat",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Lysosomen",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Zellwand",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Chloroplasten",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Zentriolen",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Mitochondrien",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Ribosomen",
-        "Correct": false,
-        "Comment": null
-      }
-    ]
-  },
-  {
-    "Text": "Welche Hormone werden im Pankreas gebildet?",
-    "Selected": false,
-    "Answers": [
-      {
-        "Text": "Adrenalin",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Testosteron",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Thyroxin",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Somatostatin",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Östrogen",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Insulin",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Glukagon",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Cortisol",
-        "Correct": false,
-        "Comment": null
-      }
-    ]
-  },
-  {
-    "Text": "Welche Bakterienformen gibt es?",
-    "Selected": false,
-    "Answers": [
-      {
-        "Text": "Zygoten",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Spirillen",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Vibrionen",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Alveolen",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Myofibrillen",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Kokken",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Neuriten",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Stäbchen",
-        "Correct": true,
-        "Comment": null
-      }
-    ]
-  },
-  {
-    "Text": "Welche Blutgruppen gibt es im AB0-System?",
-    "Selected": false,
-    "Answers": [
-      {
-        "Text": "D",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "E",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "0",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "A",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "F",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "AB",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "C",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "B",
-        "Correct": true,
-        "Comment": null
-      }
-    ]
-  },
-  {
-    "Text": "Welche Komponisten gehören zur Wiener Klassik?",
-    "Selected": false,
-    "Answers": [
-      {
-        "Text": "Richard Wagner",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Ludwig van Beethoven",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Johann Sebastian Bach",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Joseph Haydn",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Felix Mendelssohn",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Johannes Brahms",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Franz Schubert",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Wolfgang Amadeus Mozart",
-        "Correct": true,
-        "Comment": null
-      }
-    ]
-  },
-  {
-    "Text": "Welche Gemälde stammen von Leonardo da Vinci?",
-    "Selected": false,
-    "Answers": [
-      {
-        "Text": "Sternennacht",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Mona Lisa",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Das Abendmahl",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Dame mit Hermelin",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Der Schrei",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Die Nachtwache",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Verkündigung",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Guernica",
-        "Correct": false,
-        "Comment": null
-      }
-    ]
-  },
-  {
-    "Text": "Welche sind Gedichtformen?",
-    "Selected": false,
-    "Answers": [
-      {
-        "Text": "Roman",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Essay",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Limerick",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Ode",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Elegie",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Ballade",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Sonett",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Tragödie",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Haiku",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Novelle",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Fabel",
-        "Correct": false,
-        "Comment": null
-      }
-    ]
-  },
-  {
-    "Text": "Welche Instrumente gehören zur Streicherfamilie?",
-    "Selected": false,
-    "Answers": [
-      {
-        "Text": "Flöte",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Klavier",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Violine",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Trompete",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Kontrabass",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Posaune",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Cello",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Viola",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Klarinette",
-        "Correct": false,
-        "Comment": null
-      }
-    ]
-  },
-  {
     "Text": "Welche sind romanische Sprachen?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Dänisch",
@@ -13858,12 +11515,17 @@
         "Text": "Französisch",
         "Correct": true,
         "Comment": null
+      },
+      {
+        "Text": "Gälisch",
+        "Correct": false,
+        "Comment": "Keltische Sprache"
       }
     ]
   },
   {
     "Text": "Welche Größen sind SI-Basiseinheiten?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Kilogramm",
@@ -13948,298 +11610,8 @@
     ]
   },
   {
-    "Text": "Welche Kräfte sind Grundkräfte der Physik?",
-    "Selected": false,
-    "Answers": [
-      {
-        "Text": "Elektromagnetismus",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Federkraft",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Zentrifugalkraft",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Schwache Wechselwirkung",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Reibung",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Auftrieb",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Gravitation",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Starke Wechselwirkung",
-        "Correct": true,
-        "Comment": null
-      }
-    ]
-  },
-  {
-    "Text": "Welche sind Energieformen?",
-    "Selected": false,
-    "Answers": [
-      {
-        "Text": "Druck",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Strahlungsenergie",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Geschwindigkeit",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Kernenergie",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "kinetische Energie",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Temperatur",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "potentielle Energie",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "thermische Energie",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "elektrische Energie",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "chemische Energie",
-        "Correct": true,
-        "Comment": null
-      }
-    ]
-  },
-  {
-    "Text": "Welche Werkstoffe sind Metalle?",
-    "Selected": false,
-    "Answers": [
-      {
-        "Text": "Aluminium",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Magnesium",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Chrom",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Eisen",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Kohlenstofffaser",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Glas",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Quarz",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Zink",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Keramik",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Nickel",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Quecksilber",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Kupfer",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Polyethylen",
-        "Correct": false,
-        "Comment": null
-      }
-    ]
-  },
-  {
-    "Text": "Welche sind platonische Körper?",
-    "Selected": false,
-    "Answers": [
-      {
-        "Text": "Kegel",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Würfel",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Tetraeder",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Zylinder",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Dodekaeder",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Oktaeder",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Ikosaeder",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "beliebige Pyramide",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Prisma",
-        "Correct": false,
-        "Comment": null
-      }
-    ]
-  },
-  {
-    "Text": "Welche sind Kontinente der Erde?",
-    "Selected": false,
-    "Answers": [
-      {
-        "Text": "Südamerika",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Eurasien",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Nordamerika",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Atlantis",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Europa",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Arabische Halbinsel",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Antarktika",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Asien",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Australien/Ozeanien",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Afrika",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Skandinavien",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Mittelamerika",
-        "Correct": false,
-        "Comment": null
-      }
-    ]
-  },
-  {
     "Text": "Welche europäischen Länder sind Binnenstaaten (kein Zugang zum Meer)?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Albanien",
@@ -14324,94 +11696,8 @@
     ]
   },
   {
-    "Text": "Welche chemischen Elemente wurden im 20. Jahrhundert entdeckt?",
-    "Selected": false,
-    "Answers": [
-      {
-        "Text": "Americium",
-        "Correct": true,
-        "Comment": "1944 (Seaborg u. a.)"
-      },
-      {
-        "Text": "Mendelevium",
-        "Correct": true,
-        "Comment": "1955 (Ghiorso u. a.)"
-      },
-      {
-        "Text": "Rhenium",
-        "Correct": true,
-        "Comment": "1925 (Noddack u. a.)"
-      },
-      {
-        "Text": "Astat",
-        "Correct": true,
-        "Comment": "1940 (Corson/MacKenzie/Segrè)"
-      },
-      {
-        "Text": "Nobelium",
-        "Correct": true,
-        "Comment": "1957–59 (Dubna/Berkeley)"
-      },
-      {
-        "Text": "Fermium",
-        "Correct": true,
-        "Comment": "1952 (Ivy Mike-Debris)"
-      },
-      {
-        "Text": "Einsteinium",
-        "Correct": true,
-        "Comment": "1952 (Ivy Mike-Debris)"
-      },
-      {
-        "Text": "Berkelium",
-        "Correct": true,
-        "Comment": "1949 (Thompson u. a.)"
-      },
-      {
-        "Text": "Plutonium",
-        "Correct": true,
-        "Comment": "1940 (Seaborg u. a.)"
-      },
-      {
-        "Text": "Californium",
-        "Correct": true,
-        "Comment": "1950 (Thompson u. a.)"
-      },
-      {
-        "Text": "Technetium",
-        "Correct": true,
-        "Comment": "1937 (Perrier/Segrè)"
-      },
-      {
-        "Text": "Francium",
-        "Correct": true,
-        "Comment": "1939 (Perey)"
-      },
-      {
-        "Text": "Promethium",
-        "Correct": true,
-        "Comment": "1945 (Marinsky, Glendenin, Coryell)"
-      },
-      {
-        "Text": "Neptunium",
-        "Correct": true,
-        "Comment": "1940 (McMillan/Abelson)"
-      },
-      {
-        "Text": "Curium",
-        "Correct": true,
-        "Comment": "1944 (Seaborg u. a.)"
-      },
-      {
-        "Text": "Lawrencium",
-        "Correct": true,
-        "Comment": "1961 (Ghiorso u. a.)"
-      }
-    ]
-  },
-  {
     "Text": "Welche Komponisten waren Zeitgenossen von Mozart (1756–1791)?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Giovanni Paisiello",
@@ -14497,7 +11783,7 @@
   },
   {
     "Text": "Welche Wörter im Deutschen sind Lehnwörter aus dem Französischen?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Friseur",
@@ -14583,7 +11869,7 @@
   },
   {
     "Text": "Welche Literaturwerke sind Dramen (keine Romane/Novellen)?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Die Physiker",
@@ -14669,7 +11955,7 @@
   },
   {
     "Text": "Welche Städte sind Hauptstädte deutscher Bundesländer?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Dresden",
@@ -14755,7 +12041,7 @@
   },
   {
     "Text": "Welche Länder waren Gründungsmitglieder der EWG (Römische Verträge 1957)?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Niederlande",
@@ -14841,7 +12127,7 @@
   },
   {
     "Text": "Welche Inseln gehören politisch zu Italien?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "La Maddalena",
@@ -14927,7 +12213,7 @@
   },
   {
     "Text": "Welche Gemälde/Werke gehören zum Barock?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Guernica (Picasso)",
@@ -15013,7 +12299,7 @@
   },
   {
     "Text": "Welche Autor:innen erhielten den Literaturnobelpreis?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Hermann Hesse",
@@ -15099,7 +12385,7 @@
   },
   {
     "Text": "Welche Erfindungen stammen aus dem D-A-CH-Raum (Deutschland/Österreich/Schweiz)?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Plexiglas (PMMA)",
@@ -15170,12 +12456,22 @@
         "Text": "Dynamit",
         "Correct": false,
         "Comment": "1867; Alfred Nobel (SE)"
+      },
+      {
+        "Text": "Glühbirne",
+        "Correct": false,
+        "Comment": "Edison / Swan (USA / UK)"
+      },
+      {
+        "Text": "Telefon",
+        "Correct": false,
+        "Comment": "Bell / Meucci (USA)"
       }
     ]
   },
   {
     "Text": "Wer von diesen Personen nutzte ein Pseudonym?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Mark Twain",
@@ -15261,7 +12557,7 @@
   },
   {
     "Text": "Welche der folgenden physikalischen Experimente wurden vor 1900 durchgeführt?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Michelson–Morley-Experiment",
@@ -15347,7 +12643,7 @@
   },
   {
     "Text": "Diese Himmelskörper wurden erst teleskopisch entdeckt (nicht schon in der Antike bekannt) – welche?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Uranus",
@@ -15433,7 +12729,7 @@
   },
   {
     "Text": "In die Donau münden – direkt oder über Nebenflüsse: Welche davon?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Inn",
@@ -15519,7 +12815,7 @@
   },
   {
     "Text": "Aus der Sammlung der Brüder Grimm: Welche Märchen gehören dazu?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Hänsel und Gretel",
@@ -15605,7 +12901,7 @@
   },
   {
     "Text": "Als aktiv geltende Vulkane: Welche treffen zu?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Ätna",
@@ -15691,7 +12987,7 @@
   },
   {
     "Text": "Wer komponierte im Zwölftonstil (Dodekaphonie)?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Arnold Schönberg",
@@ -15777,7 +13073,7 @@
   },
   {
     "Text": "UNESCO-Welterbe in Deutschland: Welche Stätten sind gelistet?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Kölner Dom",
@@ -15863,7 +13159,7 @@
   },
   {
     "Text": "Athen 1896: Welche Sportarten waren im Programm der ersten modernen Olympischen Spiele?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Leichtathletik",
@@ -15949,7 +13245,7 @@
   },
   {
     "Text": "Aus der Antike stammende Philosophiebegriffe: Welche gehören dazu?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Stoizismus",
@@ -16035,7 +13331,7 @@
   },
   {
     "Text": "Zählen diese Sprachen zur indogermanischen Sprachfamilie?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Deutsch",
@@ -16121,7 +13417,7 @@
   },
   {
     "Text": "Welche Ereignisse fallen in Europa in die Jahre 1989/1990?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Fall der Berliner Mauer",
@@ -16207,7 +13503,7 @@
   },
   {
     "Text": "Wer gab berühmten mathematischen Sätzen seinen Namen?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Pythagoras",
@@ -16293,7 +13589,7 @@
   },
   {
     "Text": "Aus Giuseppe Verdis Feder – welche Operntitel gehören dazu?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Aida",
@@ -16379,7 +13675,7 @@
   },
   {
     "Text": "Hinter dem „Eisernen Vorhang“: Welche Städte lagen bis 1989 im Ostblock?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Ost-Berlin",
@@ -16465,7 +13761,7 @@
   },
   {
     "Text": "Zwischen 1600 und 1800 entwickelt oder maßgeblich eingeführt – welche Messgeräte/Instrumente?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Fernrohr (Teleskop)",
@@ -16551,7 +13847,7 @@
   },
   {
     "Text": "Wer gehörte dem Warschauer Pakt an?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "UdSSR",
@@ -16637,7 +13933,7 @@
   },
   {
     "Text": "An der Ostseeküste gelegen – welche Städte trifft das zu?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Lübeck",
@@ -16723,7 +14019,7 @@
   },
   {
     "Text": "Von Shakespeare – welche Titel sind tatsächlich seine Stücke?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Hamlet",
@@ -16809,7 +14105,7 @@
   },
   {
     "Text": "Welche Staaten zählen zu den Alpenländern (im Bereich des Alpenbogens)?",
-    "Selected": false,
+    "Selected": true,
     "Answers": [
       {
         "Text": "Österreich",
