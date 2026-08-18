@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.5] - 2026-08-18
+### Added
+- Vollwertige Browser-Version (`web/`) hinzugefügt – ohne Installation und ohne Abhängigkeiten auf allen Geräten (Mac, Windows, iPad, iPhone, Android) spielbar.
+- Versionshinweis und Danksagung aktualisiert (Matthias Zimmer, ChatGPT und Gemini).
+
 ## [1.4] - 2026-08-16
 ### Added
 - Portierung auf Avalonia UI – läuft nun plattformübergreifend nativ auf macOS (Apple Silicon & Intel), Windows und Linux.

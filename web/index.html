@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Riskier was!</title>
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app" class="app-container">
+    
+    <!-- ==================== START VIEW ==================== -->
+    <section id="start-view" class="view active">
+      <!-- Header / Rules -->
+      <div class="card header-card">
+        <div class="header-grid">
+          <div class="logo-container">
+            <img src="assets/logo.png" alt="Riskier was! Logo" class="logo-img">
+          </div>
+          <div class="rules-container">
+            <h2 class="rules-title">So funktioniert eine Runde</h2>
+            <div class="rules-text">
+              <p>Das <strong>aktive Team</strong> deckt nacheinander Antworten auf.</p>
+              <p>Punktewert: <strong>50, 100, 150, …</strong> (steigt pro richtiger Antwort um +50).</p>
+              <p><strong>Falsche Antwort:</strong> Alle <strong>Punkte der aktuellen Runde</strong> verfallen, der Zug wechselt. Der Punktewert bleibt unverändert.</p>
+              <p><strong>Weitergeben:</strong> Rundenpunkte werden dem Konto gutgeschrieben (ohne Risiko), Zug wechselt.</p>
+              <p><strong>Auto-Aufdecken:</strong> Wenn alle richtigen oder alle falschen Antworten offen sind.</p>
+              <p class="rules-sub">Anzeige im Spiel: <strong>Punkte aktuelle Runde</strong> (Risiko) &amp; <strong>Nächste richtige Antwort</strong> (aktueller Punktewert).</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Content (Teams left, Questions/Editor right) -->
+      <div class="start-content-grid">
+        <!-- Teams Column -->
+        <div class="start-col">
+          <h3 class="section-title">Teams</h3>
+          <div class="form-row">
+            <label for="team-count-select">Anzahl:</label>
+            <select id="team-count-select" class="custom-select">
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+            </select>
+          </div>
+
+          <div id="teams-inputs-container" class="teams-list">
+            <!-- Dynamically populated team inputs -->
+          </div>
+
+          <div class="form-row decay-row">
+            <label class="checkbox-label">
+              <input type="checkbox" id="point-decay-checkbox">
+              <span>Punkteverfall: -10% alle</span>
+            </label>
+            <input type="number" id="point-decay-seconds" min="1" max="60" value="10" class="num-input">
+            <span>s</span>
+          </div>
+
+          <div class="start-btn-row">
+            <button id="start-game-btn" class="btn btn-primary btn-large">Spiel starten</button>
+          </div>
+        </div>
+
+        <!-- Questions / Editor Column -->
+        <div class="start-col">
+          <h3 class="section-title">Fragen</h3>
+          <div id="questions-status" class="status-badge">✔ Fragen geladen</div>
+          
+          <div class="btn-group-vertical">
+            <label class="btn btn-secondary file-upload-btn">
+              📁 Fragen laden…
+              <input type="file" id="load-questions-input" accept=".json" style="display:none;">
+            </label>
+            <button id="open-editor-btn" class="btn btn-secondary">Frageneditor öffnen</button>
+          </div>
+
+          <p class="hint-text">(Standard: Vorinstallierte Fragenbasis)</p>
+
+          <div class="card info-box">
+            <h4>Frageneditor – Kurzinfo</h4>
+            <p>Mit dem Häkchen wählst du Fragen aus, die im nächsten Spiel verwendet werden.</p>
+            <p>„Alle abwählen“ setzt alle Häkchen aus; „20 zufällige Fragen“ setzt Häkchen bei 20 zufälligen.</p>
+            <p>„Neue Frage“ / „Frage löschen“: Fragenbestand anpassen; Antworten rechts bearbeiten (max. 16).</p>
+            <p>„Speichern“ sichert im Browser; „Speichern unter…“ exportiert als JSON-Datei.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <footer class="app-footer">
+        <div class="footer-attribution">
+          nach einer tollen Excel-Makro-Vorlage von Thommes Volz programmiert von Matthias Zimmer, ChatGPT und Gemini
+        </div>
+        <div class="footer-version">Version 1.5 – 18.08.2026 (Web)</div>
+      </footer>
+    </section>
+
+    <!-- ==================== GAME VIEW ==================== -->
+    <section id="game-view" class="view">
+      <!-- Top Status Bar -->
+      <div class="game-top-bar">
+        <div class="game-stats-row">
+          <!-- Teams score cards -->
+          <div id="game-teams-container" class="game-teams-list">
+            <!-- Dynamically populated teams -->
+          </div>
+
+          <!-- Tile: Nächste richtige Antwort -->
+          <div class="card stat-tile">
+            <div class="stat-label">Nächste richtige Antwort:</div>
+            <div id="next-points-display" class="stat-value text-green">50</div>
+            <div id="decay-progress-bar-container" class="decay-bar-wrap">
+              <div id="decay-progress-bar" class="decay-bar-fill"></div>
+            </div>
+          </div>
+
+          <!-- Tile: Punkte aktuelle Runde -->
+          <div class="card stat-tile">
+            <div class="stat-label">Punkte aktuelle Runde:</div>
+            <div id="round-points-display" class="stat-value">0</div>
+          </div>
+
+          <!-- Tile: Verbleibend -->
+          <div class="card stat-tile stat-tile-counters">
+            <div class="counter-item text-green">
+              <span class="symbol">✔</span>
+              <span id="remaining-correct-display">0</span>
+            </div>
+            <div class="counter-item text-red">
+              <span class="symbol">✖</span>
+              <span id="remaining-wrong-display">0</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Zoom buttons -->
+        <div class="zoom-controls">
+          <button id="zoom-out-btn" class="btn btn-icon" title="Schrift verkleinern">A−</button>
+          <button id="zoom-in-btn" class="btn btn-icon" title="Schrift vergrößern">A+</button>
+        </div>
+      </div>
+
+      <!-- Question Card -->
+      <div class="card question-card">
+        <div id="question-text-display" class="question-text">Fragetext</div>
+      </div>
+
+      <!-- Answers Grid (4x4) -->
+      <div class="card answers-grid-card">
+        <div id="answers-grid" class="answers-grid">
+          <!-- 16 answer buttons generated dynamically -->
+        </div>
+      </div>
+
+      <!-- Game Footer Controls -->
+      <div class="game-bottom-bar">
+        <div class="game-info-line">
+          <div id="info-line-text" class="info-text">Richtig 0/0 | Falsch 0 | Runde: 0 | Aktuelle Antwort wert: 50</div>
+          <div class="info-round-score">Punkte aktuelle Runde: <strong id="info-round-points">0</strong></div>
+        </div>
+
+        <div class="game-actions">
+          <button id="decay-pause-btn" class="btn btn-secondary">Pause</button>
+          <button id="pass-turn-btn" class="btn btn-blue">Weitergeben</button>
+          <button id="next-question-btn" class="btn btn-green">Nächste Frage</button>
+          <button id="back-to-start-btn" class="btn btn-secondary">Zurück</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EDITOR VIEW ==================== -->
+    <section id="editor-view" class="view">
+      <!-- Toolbar -->
+      <div class="editor-toolbar">
+        <button id="editor-back-btn" class="btn btn-secondary">← Zurück</button>
+        <button id="editor-deselect-all-btn" class="btn btn-secondary">Alle abwählen</button>
+        <button id="editor-random-20-btn" class="btn btn-secondary">20 zufällige Fragen wählen</button>
+        
+        <label class="checkbox-label">
+          <input type="checkbox" id="editor-filter-selected">
+          <span>Nur ausgewählte zeigen</span>
+        </label>
+
+        <button id="editor-save-btn" class="btn btn-blue">Speichern</button>
+        <button id="editor-export-btn" class="btn btn-secondary">Speichern unter…</button>
+        <button id="editor-add-question-btn" class="btn btn-green">Neue Frage erstellen</button>
+      </div>
+
+      <!-- 2 Columns Layout -->
+      <div class="editor-layout">
+        <!-- Left: Questions List -->
+        <div class="card editor-list-card">
+          <div class="editor-list-header">
+            <h4>Fragen (Häkchen = im nächsten Spiel - Speichern!)</h4>
+            <input type="text" id="editor-search-input" placeholder="🔍 Frage suchen…" class="search-input">
+          </div>
+          <div id="editor-questions-list" class="questions-scroll-list">
+            <!-- Question list items -->
+          </div>
+        </div>
+
+        <!-- Right: Question Details -->
+        <div class="card editor-detail-card">
+          <div id="editor-detail-container" class="detail-content">
+            <h3 class="detail-title">Fragetext</h3>
+            <textarea id="edit-question-text" rows="3" class="custom-textarea" placeholder="Fragetext eingeben..."></textarea>
+
+            <h3 class="detail-title answers-title">Antworten</h3>
+            <div id="edit-answers-list" class="edit-answers-list">
+              <!-- Edit answer rows -->
+            </div>
+
+            <div class="add-answer-row">
+              <button id="edit-add-answer-btn" class="btn btn-secondary">+ Antwort hinzufügen</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== MODAL DIALOG ==================== -->
+    <div id="modal-backdrop" class="modal-backdrop hidden">
+      <div class="modal-dialog">
+        <h3 id="modal-title" class="modal-title">Titel</h3>
+        <p id="modal-message" class="modal-message">Nachricht</p>
+        <div class="modal-actions">
+          <button id="modal-cancel-btn" class="btn btn-secondary">Abbrechen</button>
+          <button id="modal-ok-btn" class="btn btn-blue">OK</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast hidden">Gespeichert</div>
+
+  </div>
+
+  <!-- Pre-bundled questions for offline opening without server -->
+  <script src="questions-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

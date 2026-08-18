@@ -1,37 +1,40 @@
-# Riskier was! (Avalonia UI, .NET 8 – Cross-Platform)
+# Riskier was! (Web & Desktop – Cross-Platform)
 
-*Riskier was!* ist ein Quiz- und Partyspiel, basierend auf Avalonia UI und .NET 8. Es läuft plattformübergreifend nativ auf **macOS (Apple Silicon & Intel)**, **Windows** und **Linux**.
+*Riskier was!* ist ein Quiz- und Partyspiel. Es kann **direkt im Browser** (auf jedem Mac, PC, Tablet, Smartphone) ohne Installation gespielt werden oder als **native Desktop-App** (macOS, Windows, Linux via .NET 8 / Avalonia UI).
 
 ---
 
-## Voraussetzungen
+## 🌐 1. Browser-Version (Zero Installation)
+Die Browser-Version befindet sich im Ordner [`web/`](file:///c:/Users/m-zim/Git/RiskierWas/web/):
+
+- **Lokal spielen:** Einfach einen Doppelklick auf [`web/index.html`](file:///c:/Users/m-zim/Git/RiskierWas/web/index.html) machen – öffnet sofort in Safari, Chrome, Edge oder Firefox.
+- **Online über GitHub Pages:** Den Ordner `web/` bzw. das Repository auf GitHub Pages aktivieren, um das Spiel weltweit über einen Web-Link (z. B. `https://gsmzi.github.io/RiskierWas/`) spielbar zu machen.
+
+---
+
+## 💻 2. Desktop-Version (.NET 8 & Avalonia UI)
+
+### Voraussetzungen
 - [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0) (oder neuer).
 
----
-
-## Starten (Entwicklung)
-Führen Sie im Projektverzeichnis aus:
+### Starten (Entwicklung)
 ```bash
 dotnet run
 ```
-- Die App lädt automatisch `Data/questions.json` neben der Anwendung, falls vorhanden.
-- Alternativ können Sie über den Startbildschirm eine beliebige JSON-Datei auswählen.
 
----
+### Veröffentlichen (Standalone / Native Builds)
 
-## Veröffentlichen (Standalone / Native Builds)
-
-### Für macOS (Apple Silicon: M1 / M2 / M3 / M4)
+#### Für macOS (Apple Silicon: M1 / M2 / M3 / M4)
 ```bash
 dotnet publish -c Release -r osx-arm64 --self-contained true -p:PublishSingleFile=true
 ```
 
-### Für macOS (Intel)
+#### Für macOS (Intel)
 ```bash
 dotnet publish -c Release -r osx-x64 --self-contained true -p:PublishSingleFile=true
 ```
 
-### Für Windows (x64)
+#### Für Windows (x64)
 ```bash
 dotnet publish -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true
 ```
@@ -67,4 +70,4 @@ dotnet publish -c Release -r win-x64 --self-contained true -p:PublishSingleFile=
 
 ## Danksagung
 - Nach einer tollen Excel-Makro-Vorlage von Thommes Volz mit superkreativen Fragen.
-- Programmiert von Matthias Zimmer.
+- Programmiert von Matthias Zimmer, ChatGPT und Gemini.

@@ -136,7 +136,7 @@
 
         <!-- Fußzeile: Hinweis zur Urheberschaft und Versionsinfo -->
         <Grid Grid.Row="2" Margin="0,8,0,0">
-            <TextBlock Text="nach einer tollen Excel-Makro-Vorlage von Thommes Volz programmiert von Matthias Zimmer + ChatGPT"
+            <TextBlock Text="nach einer tollen Excel-Makro-Vorlage von Thommes Volz programmiert von Matthias Zimmer, ChatGPT und Gemini"
                        Foreground="Gray"
                        HorizontalAlignment="Center"
                        FontSize="12"
@@ -146,7 +146,7 @@
                        HorizontalAlignment="Right"
                        VerticalAlignment="Bottom"
                        Margin="0,0,4,0"
-                       Text="Version 1.4 – 16.08.2026"/>
+                       Text="Version 1.5 – 18.08.2026"/>
         </Grid>
     </Grid>
 </UserControl>
