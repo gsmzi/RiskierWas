@@ -113,7 +113,7 @@
                         Command="{Binding OpenEditorCommand}"
                         Padding="12,8" Width="220" Margin="0,4,0,0"/>
 
-                <TextBlock Text="(Standard: Data/questions.json neben der App)"
+                <TextBlock Text="(Standardfragen enthalten; eigene Änderungen im Benutzerprofil)"
                            Foreground="Gray" Margin="0,4,0,0"/>
 
                 <!-- Anleitung zum Editor -->
@@ -128,7 +128,7 @@
                         <TextBlock Foreground="White" TextWrapping="Wrap"
                                    Text="„Neue Frage“ / „Frage löschen“: Fragenbestand anpassen; Antworten rechts bearbeiten (max. 16)."/>
                         <TextBlock Foreground="White" TextWrapping="Wrap"
-                                   Text="„Speichern“ schreibt nach Data/questions.json; „Speichern unter…“ exportiert die aktuelle Liste."/>
+                                   Text="„Speichern“ sichert im Benutzerprofil; „Speichern unter…“ exportiert die aktuelle Liste."/>
                     </StackPanel>
                 </Border>
             </StackPanel>
@@ -146,7 +146,7 @@
                        HorizontalAlignment="Right"
                        VerticalAlignment="Bottom"
                        Margin="0,0,4,0"
-                       Text="Version 1.5 – 18.08.2026"/>
+                       Text="Version 1.6 – 18.08.2026"/>
         </Grid>
     </Grid>
 </UserControl>

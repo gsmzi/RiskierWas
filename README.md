@@ -1,47 +1,57 @@
-# Riskier was! (Web & Desktop – Cross-Platform)
+# Riskier was! 1.6
 
-*Riskier was!* ist ein Quiz- und Partyspiel. Es kann **direkt im Browser** (auf jedem Mac, PC, Tablet, Smartphone) ohne Installation gespielt werden oder als **native Desktop-App** (macOS, Windows, Linux via .NET 8 / Avalonia UI).
+*Riskier was!* ist ein Quiz- und Partyspiel für Browser, Windows, macOS und Linux. Die Desktop-App verwendet .NET 8 und Avalonia UI; die Browser-Version hat keine externen Laufzeitabhängigkeiten.
 
----
+## Browser-Version
 
-## 🌐 1. Browser-Version (Zero Installation)
-Die Browser-Version befindet sich im Ordner [`web/`](file:///c:/Users/m-zim/Git/RiskierWas/web/):
+Die Anwendung liegt unter [web/](web/). [web/index.html](web/index.html) kann direkt geöffnet oder über einen statischen Webserver beziehungsweise GitHub Pages bereitgestellt werden. Die mitgelieferten Fragen funktionieren auch beim direkten Offline-Start.
 
-- **Lokal spielen:** Einfach einen Doppelklick auf [`web/index.html`](file:///c:/Users/m-zim/Git/RiskierWas/web/index.html) machen – öffnet sofort in Safari, Chrome, Edge oder Firefox.
-- **Online über GitHub Pages:** Den Ordner `web/` bzw. das Repository auf GitHub Pages aktivieren, um das Spiel weltweit über einen Web-Link (z. B. `https://gsmzi.github.io/RiskierWas/`) spielbar zu machen.
+Eigene Änderungen werden versioniert im Browser gespeichert. „Standardfragen wiederherstellen“ entfernt die lokale Anpassung und lädt wieder den ausgelieferten Katalog.
 
----
+## Desktop-Version entwickeln
 
-## 💻 2. Desktop-Version (.NET 8 & Avalonia UI)
+Voraussetzung ist das .NET 8 SDK oder neuer.
 
-### Voraussetzungen
-- [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0) (oder neuer).
-
-### Starten (Entwicklung)
 ```bash
-dotnet run
+dotnet restore RiskierWas.sln
+dotnet run --project RiskierWas.csproj
 ```
 
-### Veröffentlichen (Standalone / Native Builds)
+Eigene Fragen und `crash.log` liegen im plattformspezifischen lokalen Anwendungsdatenverzeichnis `RiskierWas`. Der unveränderliche Ausgangskatalog bleibt unter `Data/questions.json` Bestandteil der Anwendung.
 
-#### Für macOS (Apple Silicon: M1 / M2 / M3 / M4)
+## Tests und Qualitätsprüfungen
+
 ```bash
-dotnet publish -c Release -r osx-arm64 --self-contained true -p:PublishSingleFile=true
+dotnet test RiskierWas.sln -c Release
+node --test web/tests/core.test.js
+pwsh scripts/Sync-QuestionData.ps1 -Check
+dotnet list RiskierWas.csproj package --vulnerable --include-transitive
 ```
 
-#### Für macOS (Intel)
-```bash
-dotnet publish -c Release -r osx-x64 --self-contained true -p:PublishSingleFile=true
-```
+Der CI-Workflow führt Build, C#-Tests, Browser-Kerntests, Datensynchronisierung und NuGet-Sicherheitsprüfung aus.
 
-#### Für Windows (x64)
-```bash
-dotnet publish -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true
-```
+## Release-Artefakte
 
----
+Der Workflow „Build release artifacts“ erstellt:
 
-## Format der Fragen (JSON)
+- Windows x64, selbstenthalten
+- Linux x64, selbstenthalten
+- macOS Apple Silicon (`osx-arm64`)
+- macOS Intel (`osx-x64`)
+- Browser-ZIP
+
+Die macOS-Artefakte werden auf einem macOS-Runner als `.app` paketiert. Dabei werden die Ausführungsrechte gesetzt, das Bundle geprüft und mit `ditto` archiviert. Ohne konfigurierte Apple-Zugangsdaten entsteht eine Ad-hoc-Signatur für interne Tests. Für reguläre Distribution können folgende Repository-Secrets gesetzt werden:
+
+- `MACOS_CERTIFICATE_P12`, `MACOS_CERTIFICATE_PASSWORD`, `MACOS_KEYCHAIN_PASSWORD`
+- `MACOS_CODESIGN_IDENTITY`
+- `APPLE_ID`, `APPLE_TEAM_ID`, `APPLE_APP_PASSWORD`
+
+Sind alle Werte vorhanden, signiert der Workflow mit der Developer ID und notarisiert das Archiv.
+
+## Fragenformat
+
+Das kanonische JSON-Format verwendet camelCase:
+
 ```json
 [
   {
@@ -49,25 +59,31 @@ dotnet publish -c Release -r win-x64 --self-contained true -p:PublishSingleFile=
     "selected": true,
     "answers": [
       { "text": "Antwort A", "correct": true, "comment": "optional" },
-      { "text": "Antwort B", "correct": false, "comment": "optional" }
+      { "text": "Antwort B", "correct": false, "comment": null }
     ]
   }
 ]
 ```
 
----
+Beim Import werden zur Rückwärtskompatibilität auch `Text`, `Selected`, `Answers`, `Correct` und `Comment` akzeptiert. Jede Frage muss einen Text, 1 bis 16 nichtleere Antworten sowie mindestens eine richtige und eine falsche Antwort enthalten.
 
-## Spielregeln & Hinweise
-- **Punkte:** +50 pro richtiger Antwort (50, 100, 150, ...).
-- **Falsche Antwort:** Alle Punkte der aktuellen Runde verfallen, der Zug wechselt zum nächsten Team. Der aktuelle Punktewert bleibt bestehen.
-- **Weitergeben:** Die in der aktuellen Runde erspielten Punkte werden auf das Teamkonto verbucht und der Zug wechselt ohne Risiko.
-- **Option Punkteverfall:** -10% alle 10 Sekunden (einstellbar auf dem Startbildschirm mit Live-Fortschrittsbalken und Pause-Taste).
-- **Automatisches Aufdecken:** Sobald alle richtigen **oder** alle falschen Antworten aufgedeckt wurden.
-- **Editor:** Fragen links auswählen, Text und Antworten rechts bearbeiten; Export über „Speichern unter…“.
-- **Schriftgröße:** Über die Zoom-Tasten (A− / A+) im Spiel jederzeit anpassbar.
+`Data/questions.json` ist die einzige gepflegte Quelle für den ausgelieferten Katalog. Nach Änderungen erzeugt
 
----
+```powershell
+pwsh scripts/Sync-QuestionData.ps1
+```
+
+die Offline-Browserdatei `web/questions-data.js` neu.
+
+## Spielregeln
+
+- Richtige Antworten bringen 50, 100, 150, … Punkte.
+- Bei einer falschen Antwort verfallen die Punkte der aktuellen Runde, der aktuelle Antwortwert bleibt bestehen und der Zug wechselt.
+- „Weitergeben“ schreibt die Rundenpunkte gut und wechselt ohne Risiko zum nächsten Team.
+- Optional sinkt der aktuelle Antwortwert in einem einstellbaren Intervall um 10 %. Die Pause bewahrt die verbleibende Zeit.
+- Sobald alle richtigen oder alle falschen Antworten aufgedeckt sind, werden die übrigen Antworten automatisch angezeigt.
+- Die Schriftgröße kann während des Spiels angepasst werden.
 
 ## Danksagung
-- Nach einer tollen Excel-Makro-Vorlage von Thommes Volz mit superkreativen Fragen.
-- Programmiert von Matthias Zimmer, ChatGPT und Gemini.
+
+Nach einer Excel-Makro-Vorlage von Thommes Volz. Programmiert von Matthias Zimmer, ChatGPT und Gemini.

@@ -1,10 +1,13 @@
 /**
  * Riskier was! - Browser Version (Vanilla JS)
- * Version 1.5 – 18.08.2026
+ * Version 1.6 – 18.08.2026
  */
 
 (function () {
   'use strict';
+
+  const core = window.RiskierWasCore;
+  if (!core) throw new Error('RiskierWasCore konnte nicht geladen werden.');
 
   // ==================== STATE ====================
   const state = {
@@ -24,6 +27,8 @@
     pointDecaySeconds: 10,
     decayPaused: false,
     decayStartTime: null,
+    decayRemainingMs: null,
+    decayRemainingAtResumeMs: null,
     decayIntervalId: null,
     decayAnimFrameId: null,
     
@@ -42,7 +47,8 @@
     // Editor State
     editorFilterSelected: false,
     editorSearchQuery: '',
-    selectedEditorQuestion: null
+    selectedEditorQuestion: null,
+    defaultQuestions: []
   };
 
   // ==================== DOM ELEMENTS ====================
@@ -61,6 +67,7 @@
     questionsStatus: document.getElementById('questions-status'),
     loadQuestionsInput: document.getElementById('load-questions-input'),
     openEditorBtn: document.getElementById('open-editor-btn'),
+    resetQuestionsBtn: document.getElementById('reset-questions-btn'),
 
     // Game View
     gameTeamsContainer: document.getElementById('game-teams-container'),
@@ -113,11 +120,23 @@
   }
 
   function loadQuestionsInitial() {
-    // 1. Try LocalStorage
-    const saved = localStorage.getItem('riskierwas_questions');
+    try {
+      state.defaultQuestions = core.normalizeQuestions(window.DEFAULT_QUESTIONS || []);
+    } catch (error) {
+      console.error('Invalid bundled questions', error);
+      state.defaultQuestions = [];
+    }
+
+    // 1. Try versioned LocalStorage, then migrate the legacy entry.
+    let saved = null;
+    try {
+      saved = localStorage.getItem('riskierwas_questions_v2') || localStorage.getItem('riskierwas_questions');
+    } catch (error) {
+      console.warn('Browser storage is unavailable', error);
+    }
     if (saved) {
       try {
-        state.questions = JSON.parse(saved);
+        state.questions = core.normalizeQuestions(JSON.parse(saved));
         updateQuestionsStatus();
         return;
       } catch (e) {
@@ -125,24 +144,13 @@
       }
     }
 
-    // 2. Try window.DEFAULT_QUESTIONS (pre-bundled script)
-    if (window.DEFAULT_QUESTIONS && Array.isArray(window.DEFAULT_QUESTIONS) && window.DEFAULT_QUESTIONS.length > 0) {
-      state.questions = JSON.parse(JSON.stringify(window.DEFAULT_QUESTIONS));
+    // 2. Use the bundled, offline-capable question catalog.
+    if (state.defaultQuestions.length > 0) {
+      state.questions = core.normalizeQuestions(core.serializeQuestions(state.defaultQuestions));
       updateQuestionsStatus();
-      return;
+    } else {
+      updateQuestionsStatus();
     }
-
-    // 3. Fallback: fetch questions.json
-    fetch('questions.json')
-      .then(res => res.json())
-      .then(data => {
-        state.questions = data;
-        updateQuestionsStatus();
-      })
-      .catch(err => {
-        console.warn('Could not fetch questions.json (may be offline / local file without bundle)', err);
-        updateQuestionsStatus();
-      });
   }
 
   function updateQuestionsStatus() {
@@ -158,6 +166,7 @@
       dom.startGameBtn.disabled = true;
       dom.openEditorBtn.disabled = true;
     }
+    dom.resetQuestionsBtn.disabled = state.defaultQuestions.length === 0;
   }
 
   // ==================== NAVIGATION ====================
@@ -179,11 +188,17 @@
     for (let i = 0; i < count; i++) {
       const row = document.createElement('div');
       row.className = 'team-input-row';
-      row.innerHTML = `
-        <span class="team-label">Name:</span>
-        <input type="text" class="team-name-input" data-index="${i}" value="${state.teams[i].name}">
-      `;
-      const input = row.querySelector('input');
+      const label = document.createElement('label');
+      const input = document.createElement('input');
+      input.id = `team-name-${i}`;
+      input.type = 'text';
+      input.className = 'team-name-input';
+      input.dataset.index = String(i);
+      input.value = state.teams[i].name;
+      label.className = 'team-label';
+      label.htmlFor = input.id;
+      label.textContent = 'Name:';
+      row.append(label, input);
       input.addEventListener('input', (e) => {
         state.teams[i].name = e.target.value || `Team ${i + 1}`;
       });
@@ -216,8 +231,7 @@
     // Filter selected questions
     let selected = state.questions.filter(q => q.Selected !== false);
     if (selected.length === 0) {
-      state.questions.forEach(q => q.Selected = true);
-      selected = state.questions;
+      selected = [...state.questions];
     }
     state.activeQuestionList = selected;
     state.questionIndex = -1;
@@ -282,6 +296,8 @@
     answers.forEach((ans, idx) => {
       const btn = document.createElement('button');
       btn.className = `answer-btn ${ans.Revealed ? 'revealed ' + (ans.Correct ? 'correct' : 'wrong') : ''}`;
+      btn.disabled = Boolean(ans.Revealed);
+      btn.setAttribute('aria-label', ans.Revealed ? `${ans.Text}: ${ans.Correct ? 'richtig' : 'falsch'}` : ans.Text);
       
       const symbol = ans.Correct ? '✔' : '✖';
       const text = ans.Correct ? 'Richtig' : 'Falsch';
@@ -323,56 +339,33 @@
 
     stopDecayTimer();
 
-    answer.Revealed = true;
     const currentTeam = state.activeTeams[state.activeTeamIndex];
+    const result = core.resolveAnswer(state.currentQuestion, index, currentTeam, state.nextPoints, state.baseNextPoints);
+    if (!result) return;
+    state.nextPoints = result.nextPoints;
+    state.baseNextPoints = result.baseNextPoints;
 
-    if (answer.Correct) {
-      if (currentTeam) {
-        currentTeam.pendingScore += state.nextPoints;
-      }
-      state.baseNextPoints += 50;
-      state.nextPoints = state.baseNextPoints;
-    } else {
-      // Falsch: Rundenpunkte verfallen, Zugwechsel
-      if (currentTeam) {
-        currentTeam.pendingScore = 0;
-      }
-      state.nextPoints = state.baseNextPoints;
-      passTurn();
+    if (result.shouldPassTurn) {
+      passTurn(!result.questionCompleted);
       return;
     }
-
-    autoRevealIfDone();
-    startDecayTimer();
+    if (!result.questionCompleted) startDecayTimer(true);
     renderGameUI();
   }
 
-  function autoRevealIfDone() {
-    if (!state.currentQuestion || !state.currentQuestion.Answers) return;
-    const answers = state.currentQuestion.Answers;
-    const noCorrectLeft = answers.every(a => !a.Correct || a.Revealed);
-    const noWrongLeft = answers.every(a => a.Correct || a.Revealed);
-
-    if (noCorrectLeft || noWrongLeft) {
-      answers.forEach(a => a.Revealed = true);
-    }
-  }
-
-  function passTurn() {
-    stopDecayTimer();
+  function passTurn(restartTimer = state.currentQuestion && !core.isCompleted(state.currentQuestion)) {
+    stopDecayTimer(true);
     bankCurrentTeamScore();
 
     if (state.activeTeams.length > 0) {
       state.activeTeamIndex = (state.activeTeamIndex + 1) % state.activeTeams.length;
     }
-    state.nextPoints = state.baseNextPoints;
-
-    startDecayTimer();
+    if (restartTimer) startDecayTimer(true);
     renderGameUI();
   }
 
   function nextQuestion() {
-    stopDecayTimer();
+    stopDecayTimer(true);
     bankCurrentTeamScore();
 
     if (state.activeQuestionList.length === 0) {
@@ -384,30 +377,12 @@
     state.questionIndex = (state.questionIndex + 1) % state.activeQuestionList.length;
     const sourceQ = state.activeQuestionList[state.questionIndex];
     
-    // Deep clone question so in-game reveals don't alter master list permanently
-    state.currentQuestion = {
-      Text: sourceQ.Text,
-      Selected: sourceQ.Selected,
-      Answers: (sourceQ.Answers || []).map(a => ({
-        Text: a.Text,
-        Correct: a.Correct,
-        Comment: a.Comment,
-        Revealed: false
-      }))
-    };
-
-    // Shuffle answers (Fisher-Yates)
-    for (let i = state.currentQuestion.Answers.length - 1; i > 0; i--) {
-      const j = Math.floor(Math.random() * (i + 1));
-      const temp = state.currentQuestion.Answers[i];
-      state.currentQuestion.Answers[i] = state.currentQuestion.Answers[j];
-      state.currentQuestion.Answers[j] = temp;
-    }
+    state.currentQuestion = core.createGameQuestion(sourceQ);
 
     state.baseNextPoints = 50;
     state.nextPoints = 50;
 
-    startDecayTimer();
+    startDecayTimer(true);
     renderGameUI();
   }
 
@@ -420,50 +395,67 @@
   }
 
   // ==================== DECAY TIMER ====================
-  function startDecayTimer() {
+  function startDecayTimer(reset = true) {
     if (!state.enablePointDecay || state.decayPaused) return;
 
-    stopDecayTimer();
-    state.decayStartTime = Date.now();
-    dom.decayProgressBar.style.width = '100%';
-
+    clearDecayHandles();
     const intervalMs = state.pointDecaySeconds * 1000;
+    if (reset || state.decayRemainingMs == null) state.decayRemainingMs = intervalMs;
+    state.decayRemainingAtResumeMs = state.decayRemainingMs;
+    state.decayStartTime = Date.now();
+    dom.decayProgressBar.style.width = `${Math.max(0, state.decayRemainingMs / intervalMs * 100)}%`;
 
-    state.decayIntervalId = setInterval(() => {
+    state.decayIntervalId = setTimeout(() => {
       state.nextPoints = Math.max(1, Math.ceil(state.nextPoints * 0.9));
-      state.decayStartTime = Date.now();
+      state.decayRemainingMs = intervalMs;
+      startDecayTimer(false);
       renderGameUI();
-    }, intervalMs);
+    }, state.decayRemainingMs);
 
     function updateProgress() {
       if (!state.decayStartTime || state.decayPaused) return;
       const elapsed = Date.now() - state.decayStartTime;
-      const remainingPct = Math.max(0, 100 - (elapsed / intervalMs) * 100);
+      const remaining = Math.max(0, state.decayRemainingAtResumeMs - elapsed);
+      const remainingPct = remaining / intervalMs * 100;
       dom.decayProgressBar.style.width = `${remainingPct}%`;
       state.decayAnimFrameId = requestAnimationFrame(updateProgress);
     }
     state.decayAnimFrameId = requestAnimationFrame(updateProgress);
   }
 
-  function stopDecayTimer() {
+  function clearDecayHandles() {
     if (state.decayIntervalId) {
-      clearInterval(state.decayIntervalId);
+      clearTimeout(state.decayIntervalId);
       state.decayIntervalId = null;
     }
     if (state.decayAnimFrameId) {
       cancelAnimationFrame(state.decayAnimFrameId);
       state.decayAnimFrameId = null;
     }
-    dom.decayProgressBar.style.width = '0%';
+  }
+
+  function stopDecayTimer(reset = true) {
+    clearDecayHandles();
+    if (reset) {
+      state.decayRemainingMs = state.pointDecaySeconds * 1000;
+      dom.decayProgressBar.style.width = '0%';
+    }
+  }
+
+  function pauseDecayTimer() {
+    if (state.decayStartTime != null && state.decayRemainingAtResumeMs != null) {
+      state.decayRemainingMs = Math.max(0, state.decayRemainingAtResumeMs - (Date.now() - state.decayStartTime));
+    }
+    clearDecayHandles();
   }
 
   function toggleDecayPause() {
     if (state.decayPaused) {
       state.decayPaused = false;
-      startDecayTimer();
+      startDecayTimer(false);
     } else {
+      pauseDecayTimer();
       state.decayPaused = true;
-      stopDecayTimer();
     }
     renderGameUI();
   }
@@ -501,6 +493,9 @@
 
       const item = document.createElement('div');
       item.className = `question-list-item ${isSelected ? 'selected-item' : ''}`;
+      item.tabIndex = 0;
+      item.setAttribute('role', 'option');
+      item.setAttribute('aria-selected', String(isSelected));
       item.innerHTML = `
         <input type="checkbox" class="q-select-checkbox" ${q.Selected !== false ? 'checked' : ''} title="Im Spiel verwenden">
         <button class="btn btn-secondary q-order-btn q-up-btn" title="Nach oben">↑</button>
@@ -510,10 +505,19 @@
       `;
 
       // Select row
-      item.addEventListener('click', (e) => {
-        if (e.target.tagName === 'BUTTON' || e.target.tagName === 'INPUT') return;
+      const selectItem = () => {
         state.selectedEditorQuestion = q;
         renderEditor();
+      };
+      item.addEventListener('click', (e) => {
+        if (e.target.tagName === 'BUTTON' || e.target.tagName === 'INPUT') return;
+        selectItem();
+      });
+      item.addEventListener('keydown', (event) => {
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
+          selectItem();
+        }
       });
 
       // Checkbox
@@ -584,8 +588,8 @@
       row.className = 'edit-answer-row';
       row.innerHTML = `
         <div class="edit-answer-inputs">
-          <input type="text" class="custom-input ans-text-input" placeholder="Antworttext" value="${escapeHtml(ans.Text || '')}">
-          <input type="text" class="custom-input ans-comment-input" placeholder="Kommentar (optional)" value="${escapeHtml(ans.Comment || '')}">
+          <input type="text" class="custom-input ans-text-input" aria-label="Antwort ${idx + 1}" placeholder="Antworttext" value="${escapeHtml(ans.Text || '')}">
+          <input type="text" class="custom-input ans-comment-input" aria-label="Kommentar zu Antwort ${idx + 1}" placeholder="Kommentar (optional)" value="${escapeHtml(ans.Comment || '')}">
         </div>
         <label class="checkbox-label">
           <input type="checkbox" class="ans-correct-checkbox" ${ans.Correct ? 'checked' : ''}>
@@ -642,7 +646,8 @@
 
   function saveQuestionsToStorage() {
     try {
-      localStorage.setItem('riskierwas_questions', JSON.stringify(state.questions));
+      const normalized = core.normalizeQuestions(core.serializeQuestions(state.questions));
+      localStorage.setItem('riskierwas_questions_v2', JSON.stringify({ schemaVersion: 1, questions: core.serializeQuestions(normalized) }));
       showToast('Fragen erfolgreich im Browser gespeichert!');
       updateQuestionsStatus();
     } catch (e) {
@@ -651,17 +656,22 @@
   }
 
   function exportQuestionsToJson() {
-    const jsonStr = JSON.stringify(state.questions, null, 2);
-    const blob = new Blob([jsonStr], { type: 'application/json' });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement('a');
-    a.href = url;
-    a.download = 'questions.json';
-    document.body.appendChild(a);
-    a.click();
-    document.body.removeChild(a);
-    URL.revokeObjectURL(url);
-    showToast('Datei heruntergeladen: questions.json');
+    try {
+      const normalized = core.normalizeQuestions(core.serializeQuestions(state.questions));
+      const jsonStr = JSON.stringify(core.serializeQuestions(normalized), null, 2);
+      const blob = new Blob([jsonStr], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'questions.json';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast('Datei heruntergeladen: questions.json');
+    } catch (error) {
+      showModal('Ungültige Fragen', error.message);
+    }
   }
 
   function selectRandom20() {
@@ -689,21 +699,36 @@
 
   // ==================== MODAL & TOAST ====================
   let modalConfirmCallback = null;
+  let modalPreviousFocus = null;
+
+  function openModal() {
+    modalPreviousFocus = document.activeElement;
+    dom.modalBackdrop.classList.remove('hidden');
+    dom.modalBackdrop.setAttribute('aria-hidden', 'false');
+    dom.modalOkBtn.focus();
+  }
+
+  function closeModal() {
+    dom.modalBackdrop.classList.add('hidden');
+    dom.modalBackdrop.setAttribute('aria-hidden', 'true');
+    modalConfirmCallback = null;
+    if (modalPreviousFocus && typeof modalPreviousFocus.focus === 'function') modalPreviousFocus.focus();
+  }
 
   function showConfirm(title, message, onOk) {
     dom.modalTitle.textContent = title;
     dom.modalMessage.textContent = message;
     dom.modalCancelBtn.style.display = 'inline-flex';
-    dom.modalBackdrop.classList.remove('hidden');
     modalConfirmCallback = onOk;
+    openModal();
   }
 
   function showModal(title, message) {
     dom.modalTitle.textContent = title;
     dom.modalMessage.textContent = message;
     dom.modalCancelBtn.style.display = 'none';
-    dom.modalBackdrop.classList.remove('hidden');
     modalConfirmCallback = null;
+    openModal();
   }
 
   function showToast(message) {
@@ -722,11 +747,30 @@
       renderStartTeamInputs();
     });
 
+    dom.pointDecayCheckbox.addEventListener('change', (event) => {
+      dom.pointDecaySeconds.disabled = !event.target.checked;
+    });
+    dom.pointDecaySeconds.disabled = !dom.pointDecayCheckbox.checked;
+
     dom.startGameBtn.addEventListener('click', startGame);
 
     dom.openEditorBtn.addEventListener('click', () => {
       state.selectedEditorQuestion = state.questions[0] || null;
       switchView('editor');
+    });
+
+    dom.resetQuestionsBtn.addEventListener('click', () => {
+      showConfirm('Standardfragen wiederherstellen', 'Eigene Änderungen im Browser werden durch die mitgelieferten Fragen ersetzt.', () => {
+        try {
+          state.questions = core.normalizeQuestions(core.serializeQuestions(state.defaultQuestions));
+          localStorage.removeItem('riskierwas_questions_v2');
+          localStorage.removeItem('riskierwas_questions');
+          updateQuestionsStatus();
+          showToast('Standardfragen wurden wiederhergestellt.');
+        } catch (error) {
+          showModal('Fehler', 'Die Browserdaten konnten nicht zurückgesetzt werden: ' + error.message);
+        }
+      });
     });
 
     dom.loadQuestionsInput.addEventListener('change', (e) => {
@@ -735,26 +779,22 @@
       const reader = new FileReader();
       reader.onload = (event) => {
         try {
-          const parsed = JSON.parse(event.target.result);
-          if (Array.isArray(parsed)) {
-            state.questions = parsed;
-            updateQuestionsStatus();
-            showToast(`Es wurden ${parsed.length} Fragen geladen!`);
-          } else {
-            showModal('Fehler', 'Die JSON-Datei muss ein Array von Fragen enthalten.');
-          }
+          state.questions = core.normalizeQuestions(JSON.parse(event.target.result));
+          updateQuestionsStatus();
+          showToast(`Es wurden ${state.questions.length} Fragen geladen!`);
         } catch (err) {
           showModal('Fehler beim Laden', err.message);
         }
       };
       reader.readAsText(file);
+      e.target.value = '';
     });
 
     // Game View
-    dom.passTurnBtn.addEventListener('click', passTurn);
+    dom.passTurnBtn.addEventListener('click', () => passTurn());
     dom.nextQuestionBtn.addEventListener('click', nextQuestion);
     dom.backToStartBtn.addEventListener('click', () => {
-      stopDecayTimer();
+      stopDecayTimer(true);
       switchView('start');
     });
     dom.decayPauseBtn.addEventListener('click', toggleDecayPause);
@@ -792,22 +832,32 @@
 
     // Modal buttons
     dom.modalOkBtn.addEventListener('click', () => {
-      dom.modalBackdrop.classList.add('hidden');
-      if (typeof modalConfirmCallback === 'function') {
-        modalConfirmCallback();
-      }
+      const callback = modalConfirmCallback;
+      closeModal();
+      if (typeof callback === 'function') callback();
     });
 
     dom.modalCancelBtn.addEventListener('click', () => {
-      dom.modalBackdrop.classList.add('hidden');
-      modalConfirmCallback = null;
+      closeModal();
+    });
+
+    document.addEventListener('keydown', (event) => {
+      if (dom.modalBackdrop.classList.contains('hidden')) return;
+      if (event.key === 'Escape' && dom.modalCancelBtn.style.display !== 'none') closeModal();
+      if (event.key === 'Tab') {
+        const focusable = [dom.modalCancelBtn, dom.modalOkBtn].filter(button => button.style.display !== 'none');
+        const currentIndex = focusable.indexOf(document.activeElement);
+        const nextIndex = event.shiftKey ? (currentIndex - 1 + focusable.length) % focusable.length : (currentIndex + 1) % focusable.length;
+        event.preventDefault();
+        focusable[nextIndex].focus();
+      }
     });
   }
 
   // ==================== UTILS ====================
   function escapeHtml(str) {
     if (!str) return '';
-    return str
+    return String(str)
       .replace(/&/g, '&amp;')
       .replace(/</g, '&lt;')
       .replace(/>/g, '&gt;')
