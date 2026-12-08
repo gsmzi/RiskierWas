@@ -1,47 +1,25 @@
-# Riskier was! (Web & Desktop – Cross-Platform)
+# Riskier was!
 
-*Riskier was!* ist ein Quiz- und Partyspiel. Es kann **direkt im Browser** (auf jedem Mac, PC, Tablet, Smartphone) ohne Installation gespielt werden oder als **native Desktop-App** (macOS, Windows, Linux via .NET 8 / Avalonia UI).
-
----
-
-## 🌐 1. Browser-Version (Zero Installation)
-Die Browser-Version befindet sich im Ordner [`web/`](file:///c:/Users/m-zim/Git/RiskierWas/web/):
-
-- **Lokal spielen:** Einfach einen Doppelklick auf [`web/index.html`](file:///c:/Users/m-zim/Git/RiskierWas/web/index.html) machen – öffnet sofort in Safari, Chrome, Edge oder Firefox.
-- **Online über GitHub Pages:** Den Ordner `web/` bzw. das Repository auf GitHub Pages aktivieren, um das Spiel weltweit über einen Web-Link (z. B. `https://gsmzi.github.io/RiskierWas/`) spielbar zu machen.
+*Riskier was!* ist ein Quiz- und Partyspiel, das **direkt im Browser** läuft – auf jedem Mac, PC, Tablet oder Smartphone, ohne Installation.
 
 ---
 
-## 💻 2. Desktop-Version (.NET 8 & Avalonia UI)
+## Spielen
+- **Lokal:** Doppelklick auf [`web/index.html`](web/index.html) – öffnet sofort in Safari, Chrome, Edge oder Firefox. (Die `index.html` im Hauptordner leitet ebenfalls dorthin weiter.)
+- **Online über GitHub Pages:** GitHub Pages für das Repository aktivieren, dann ist das Spiel über einen Link (z. B. `https://gsmzi.github.io/RiskierWas/`) erreichbar.
 
-### Voraussetzungen
-- [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0) (oder neuer).
-
-### Starten (Entwicklung)
-```bash
-dotnet run
-```
-
-### Veröffentlichen (Standalone / Native Builds)
-
-#### Für macOS (Apple Silicon: M1 / M2 / M3 / M4)
-```bash
-dotnet publish -c Release -r osx-arm64 --self-contained true -p:PublishSingleFile=true
-```
-
-#### Für macOS (Intel)
-```bash
-dotnet publish -c Release -r osx-x64 --self-contained true -p:PublishSingleFile=true
-```
-
-#### Für Windows (x64)
-```bash
-dotnet publish -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true
-```
+Das Spiel besteht nur aus den Dateien im Ordner [`web/`](web/) (HTML, CSS, JavaScript) und braucht keinen Server und keine Abhängigkeiten.
 
 ---
 
-## Format der Fragen (JSON)
+## Fragen
+Die mitgelieferten Standardfragen liegen zweimal im Ordner `web/`, mit identischem Inhalt:
+- `web/questions.json` – die eigentliche Fragendatei,
+- `web/questions-data.js` – dieselben Fragen als Skript (`window.DEFAULT_QUESTIONS = [...]`), damit das Spiel auch per Doppelklick ohne Server startet.
+
+Wer die Standardfragen ändert, muss beide Dateien anpassen.
+
+### Format (JSON)
 ```json
 [
   {
@@ -54,12 +32,17 @@ dotnet publish -c Release -r win-x64 --self-contained true -p:PublishSingleFile=
   }
 ]
 ```
-Beide Versionen lesen die Schlüssel auch kleingeschrieben (`text`, `answers`, …); gespeichert wird in der obigen Schreibweise.
+Schlüssel werden auch kleingeschrieben gelesen (`text`, `answers`, …); gespeichert wird in der obigen Schreibweise.
 
 **Wo werden Fragen gespeichert?**
-- Desktop: „Speichern“ im Editor legt einen eigenen Stand im Benutzerordner an (Windows: `%APPDATA%\RiskierWas\questions.json`, macOS/Linux: `~/.config/RiskierWas/questions.json`). Dieser hat beim Start Vorrang vor den mitgelieferten Fragen in `Data/questions.json`.
-- Browser: „Speichern“ sichert im Speicher des jeweiligen Browsers.
-- In beiden Versionen setzt „Standardfragen wiederherstellen“ auf die mitgelieferten Fragen zurück.
+- „Speichern“ im Frageneditor sichert einen eigenen Stand im Speicher des jeweiligen Browsers. Er hat beim nächsten Öffnen Vorrang vor den Standardfragen.
+- „Speichern unter…“ exportiert die Fragen als JSON-Datei, „Fragen laden…“ liest eine solche Datei wieder ein.
+- „Standardfragen wiederherstellen“ setzt auf die mitgelieferten Fragen zurück.
+
+---
+
+## Desktop-Version (archiviert)
+Bis Version 1.5.1 gab es zusätzlich eine native Desktop-App (.NET 8 / Avalonia UI). Sie wird **nicht mehr weiterentwickelt** und liegt unverändert in [`archiv/desktop/`](archiv/desktop/). Neue Funktionen (ab 1.6) gibt es nur in der Browser-Version.
 
 ---
 
@@ -71,6 +54,9 @@ Beide Versionen lesen die Schlüssel auch kleingeschrieben (`text`, `answers`, �
 - **Automatisches Aufdecken:** Sobald alle richtigen **oder** alle falschen Antworten aufgedeckt wurden.
 - **Editor:** Fragen links auswählen, Text und Antworten rechts bearbeiten; Export über „Speichern unter…“.
 - **Schriftgröße:** Über die Zoom-Tasten (A− / A+) im Spiel jederzeit anpassbar.
+- **Rückgängig:** „↶ Rückgängig“ (oder Strg+Z / ← / Bild↑) nimmt den letzten Schritt zurück, z. B. einen Fehlklick.
+- **Spielstand:** Wird laufend im Browser gesichert; „Spiel fortsetzen“ auf dem Startbildschirm spielt ein unterbrochenes Spiel weiter.
+- **Tastatur / Presenter:** Leertaste = Weitergeben, → / Bild↓ = Nächste Frage, P = Pause, F = Vollbild.
 
 ---
 

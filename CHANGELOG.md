@@ -1,6 +1,10 @@
 # Changelog
 
 ## [1.6] - 2026-12-08
+### Changed
+- Die Desktop-Version (Avalonia) wird nicht mehr weiterentwickelt und liegt unverändert in `archiv/desktop/`. Das Projekt besteht ab jetzt aus der Browser-Version in `web/`.
+- README auf die Browser-Version umgestellt; defekte lokale Links (`file:///c:/…`) entfernt.
+
 ### Added
 - Browser: Schaltfläche „↶ Rückgängig“ (auch Strg+Z, ← oder Bild↑) nimmt Fehlklicks, Weitergeben und „Nächste Frage“ Schritt für Schritt zurück.
 - Browser: Fortschrittsanzeige „Frage x von y“; nach der letzten Frage erscheint ein Ergebnisbildschirm mit Rangliste und Sieger statt wieder von vorn zu beginnen.
