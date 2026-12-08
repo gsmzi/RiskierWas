@@ -1,6 +1,6 @@
 /**
  * Riskier was! - Browser Version (Vanilla JS)
- * Version 1.5 – 18.08.2026
+ * Version 1.6 – 08.12.2026
  */
 
 (function () {
@@ -8,7 +8,7 @@
 
   // ==================== STATE ====================
   const state = {
-    currentView: 'start', // 'start' | 'game' | 'editor'
+    currentView: 'start', // 'start' | 'game' | 'editor' | 'end'
     questions: [],
     questionSource: null, // 'default' | 'saved' | 'file'
     teams: [
@@ -34,6 +34,9 @@
     currentQuestion: null,
     nextPoints: 50,
     baseNextPoints: 50,
+    shuffleQuestions: true,
+    gameFinished: false,
+    undoStack: [],
     
     // Zoom
     fontScale: 1.0,
@@ -43,7 +46,9 @@
     // Editor State
     editorFilterSelected: false,
     editorSearchQuery: '',
-    selectedEditorQuestion: null
+    selectedEditorQuestion: null,
+    editorDirty: false,
+    editorSnapshot: null
   };
 
   // ==================== DOM ELEMENTS ====================
@@ -52,6 +57,7 @@
     startView: document.getElementById('start-view'),
     gameView: document.getElementById('game-view'),
     editorView: document.getElementById('editor-view'),
+    endView: document.getElementById('end-view'),
 
     // Start View
     teamCountSelect: document.getElementById('team-count-select'),
@@ -59,6 +65,9 @@
     pointDecayCheckbox: document.getElementById('point-decay-checkbox'),
     pointDecaySeconds: document.getElementById('point-decay-seconds'),
     startGameBtn: document.getElementById('start-game-btn'),
+    shuffleQuestionsCheckbox: document.getElementById('shuffle-questions-checkbox'),
+    resumeGameBtn: document.getElementById('resume-game-btn'),
+    resumeGameInfo: document.getElementById('resume-game-info'),
     questionsStatus: document.getElementById('questions-status'),
     loadQuestionsInput: document.getElementById('load-questions-input'),
     openEditorBtn: document.getElementById('open-editor-btn'),
@@ -75,6 +84,8 @@
     zoomOutBtn: document.getElementById('zoom-out-btn'),
     zoomInBtn: document.getElementById('zoom-in-btn'),
     questionTextDisplay: document.getElementById('question-text-display'),
+    questionProgress: document.getElementById('question-progress'),
+    undoBtn: document.getElementById('undo-btn'),
     answersGrid: document.getElementById('answers-grid'),
     infoLineText: document.getElementById('info-line-text'),
     infoRoundPoints: document.getElementById('info-round-points'),
@@ -82,6 +93,12 @@
     passTurnBtn: document.getElementById('pass-turn-btn'),
     nextQuestionBtn: document.getElementById('next-question-btn'),
     backToStartBtn: document.getElementById('back-to-start-btn'),
+
+    // End View
+    endWinner: document.getElementById('end-winner'),
+    endRanking: document.getElementById('end-ranking'),
+    endUndoBtn: document.getElementById('end-undo-btn'),
+    endNewGameBtn: document.getElementById('end-new-game-btn'),
 
     // Editor View
     editorBackBtn: document.getElementById('editor-back-btn'),
@@ -93,6 +110,7 @@
     editorAddQuestionBtn: document.getElementById('editor-add-question-btn'),
     editorSearchInput: document.getElementById('editor-search-input'),
     editorQuestionsList: document.getElementById('editor-questions-list'),
+    editorSelectedCount: document.getElementById('editor-selected-count'),
     editQuestionText: document.getElementById('edit-question-text'),
     editAnswersList: document.getElementById('edit-answers-list'),
     editAddAnswerBtn: document.getElementById('edit-add-answer-btn'),
@@ -103,6 +121,7 @@
     modalMessage: document.getElementById('modal-message'),
     modalCancelBtn: document.getElementById('modal-cancel-btn'),
     modalOkBtn: document.getElementById('modal-ok-btn'),
+    modalAltBtn: document.getElementById('modal-alt-btn'),
     toast: document.getElementById('toast')
   };
 
@@ -112,9 +131,12 @@
     renderStartTeamInputs();
     setupEventListeners();
     updateFontScale(1.0);
+    updateResumeButton();
   }
 
   const STORAGE_KEY = 'riskierwas_questions';
+  const GAME_STORAGE_KEY = 'riskierwas_game';
+  const MAX_UNDO = 100;
 
   // Liest einen Wert unabhängig von der Schreibweise des Schlüssels (Text/text).
   function pick(obj, key) {
@@ -223,9 +245,13 @@
     dom.startView.classList.toggle('active', viewName === 'start');
     dom.gameView.classList.toggle('active', viewName === 'game');
     dom.editorView.classList.toggle('active', viewName === 'editor');
+    dom.endView.classList.toggle('active', viewName === 'end');
 
     if (viewName === 'editor') {
       renderEditor();
+    }
+    if (viewName === 'start') {
+      updateResumeButton();
     }
   }
 
@@ -249,6 +275,17 @@
   }
 
   function startGame() {
+    const saved = loadSavedGame();
+    if (saved && !saved.gameFinished) {
+      showConfirm('Neues Spiel starten',
+        'Es gibt ein laufendes Spiel, das noch nicht beendet ist. Wenn du ein neues Spiel startest, wird es verworfen.',
+        startNewGame);
+      return;
+    }
+    startNewGame();
+  }
+
+  function startNewGame() {
     // Collect team count & names
     state.teamCount = parseInt(dom.teamCountSelect.value, 10);
     state.enablePointDecay = dom.pointDecayCheckbox.checked;
@@ -276,11 +313,168 @@
       state.questions.forEach(q => q.Selected = true);
       selected = state.questions;
     }
-    state.activeQuestionList = selected;
+    state.shuffleQuestions = dom.shuffleQuestionsCheckbox.checked;
+    state.activeQuestionList = state.shuffleQuestions ? shuffleArray(selected.slice()) : selected.slice();
     state.questionIndex = -1;
+    state.gameFinished = false;
+    state.undoStack = [];
 
     switchView('game');
     nextQuestion();
+  }
+
+  function shuffleArray(arr) {
+    for (let i = arr.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [arr[i], arr[j]] = [arr[j], arr[i]];
+    }
+    return arr;
+  }
+
+  // ==================== SPIELSTAND: RÜCKGÄNGIG & SPEICHERN ====================
+  // Alles, was sich während eines Spiels ändert (ohne die Fragenliste selbst).
+  function captureGameState() {
+    return JSON.stringify({
+      activeTeams: state.activeTeams,
+      activeTeamIndex: state.activeTeamIndex,
+      questionIndex: state.questionIndex,
+      currentQuestion: state.currentQuestion,
+      nextPoints: state.nextPoints,
+      baseNextPoints: state.baseNextPoints,
+      gameFinished: state.gameFinished
+    });
+  }
+
+  function applyGameState(json) {
+    const g = JSON.parse(json);
+    state.activeTeams = g.activeTeams;
+    state.activeTeamIndex = g.activeTeamIndex;
+    state.questionIndex = g.questionIndex;
+    state.currentQuestion = g.currentQuestion;
+    state.nextPoints = g.nextPoints;
+    state.baseNextPoints = g.baseNextPoints;
+    state.gameFinished = g.gameFinished;
+  }
+
+  function pushUndo() {
+    state.undoStack.push(captureGameState());
+    if (state.undoStack.length > MAX_UNDO) state.undoStack.shift();
+  }
+
+  function undo() {
+    if (state.undoStack.length === 0) {
+      showToast('Nichts mehr rückgängig zu machen.');
+      return;
+    }
+    stopDecayTimer();
+    applyGameState(state.undoStack.pop());
+    if (state.currentView !== 'game') switchView('game');
+    if (!isQuestionFinished()) startDecayTimer();
+    renderGameUI();
+    persistGame();
+    showToast('Rückgängig gemacht.');
+  }
+
+  function persistGame() {
+    try {
+      localStorage.setItem(GAME_STORAGE_KEY, JSON.stringify({
+        savedAt: new Date().toISOString(),
+        activeQuestionList: state.activeQuestionList,
+        enablePointDecay: state.enablePointDecay,
+        pointDecaySeconds: state.pointDecaySeconds,
+        game: JSON.parse(captureGameState())
+      }));
+    } catch (e) {
+      console.warn('Spielstand konnte nicht gespeichert werden', e);
+    }
+  }
+
+  function loadSavedGame() {
+    try {
+      const raw = localStorage.getItem(GAME_STORAGE_KEY);
+      if (!raw) return null;
+      const data = JSON.parse(raw);
+      if (!data || !data.game || !Array.isArray(data.activeQuestionList) || !Array.isArray(data.game.activeTeams)) return null;
+      return { ...data, gameFinished: data.game.gameFinished === true };
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function updateResumeButton() {
+    const saved = loadSavedGame();
+    const show = !!saved && !saved.gameFinished;
+    dom.resumeGameBtn.classList.toggle('hidden', !show);
+    dom.resumeGameInfo.classList.toggle('hidden', !show);
+    if (!show) return;
+    const g = saved.game;
+    const scores = g.activeTeams.map(t => `${t.name} ${t.score + (t.pendingScore || 0)}`).join(' : ');
+    const when = new Date(saved.savedAt);
+    const whenText = isNaN(when) ? '' : `, gespeichert ${when.toLocaleDateString('de-DE')} ${when.toLocaleTimeString('de-DE', { hour: '2-digit', minute: '2-digit' })}`;
+    dom.resumeGameInfo.textContent = `Laufendes Spiel: Frage ${g.questionIndex + 1} von ${saved.activeQuestionList.length} – ${scores}${whenText}`;
+  }
+
+  function resumeGame() {
+    const saved = loadSavedGame();
+    if (!saved || saved.gameFinished) return;
+    state.activeQuestionList = saved.activeQuestionList;
+    state.enablePointDecay = saved.enablePointDecay === true;
+    state.pointDecaySeconds = saved.pointDecaySeconds || 10;
+    state.decayPaused = false;
+    state.undoStack = [];
+    applyGameState(JSON.stringify(saved.game));
+    switchView('game');
+    if (!isQuestionFinished()) startDecayTimer();
+    renderGameUI();
+  }
+
+  function leaveGame() {
+    showConfirm('Zum Startbildschirm',
+      'Das Spiel wird unterbrochen. Der Spielstand bleibt gespeichert und kann auf dem Startbildschirm mit „Spiel fortsetzen“ weitergespielt werden.',
+      () => {
+        stopDecayTimer();
+        persistGame();
+        switchView('start');
+      });
+  }
+
+  // ==================== SPIELENDE ====================
+  function finishGame() {
+    stopDecayTimer();
+    bankCurrentTeamScore();
+    state.gameFinished = true;
+    persistGame();
+    renderEndView();
+    switchView('end');
+  }
+
+  function renderEndView() {
+    const ranked = state.activeTeams
+      .map((t, i) => ({ name: t.name, score: t.score, order: i }))
+      .sort((a, b) => b.score - a.score || a.order - b.order);
+    const best = ranked.length ? ranked[0].score : 0;
+    const winners = ranked.filter(t => t.score === best);
+
+    if (winners.length === 1) {
+      dom.endWinner.textContent = `🏆 ${winners[0].name} gewinnt!`;
+    } else {
+      dom.endWinner.textContent = `🤝 Unentschieden: ${winners.map(w => w.name).join(' & ')}`;
+    }
+
+    dom.endRanking.innerHTML = '';
+    let place = 0;
+    ranked.forEach((t, i) => {
+      if (i === 0 || t.score !== ranked[i - 1].score) place = i + 1;
+      const li = document.createElement('li');
+      if (t.score === best) li.className = 'winner';
+      li.innerHTML = `
+        <span class="rank-place">${place}.</span>
+        <span class="rank-name">${escapeHtml(t.name)}</span>
+        <span class="rank-score">${t.score}</span>
+      `;
+      dom.endRanking.appendChild(li);
+    });
+    dom.endUndoBtn.disabled = state.undoStack.length === 0;
   }
 
   // ==================== GAME VIEW LOGIC ====================
@@ -312,6 +506,13 @@
 
     // Weitergeben nur, solange die Frage noch nicht fertig aufgedeckt ist
     dom.passTurnBtn.disabled = isQuestionFinished();
+
+    // Fortschritt & Spielende
+    const total = state.activeQuestionList.length;
+    dom.questionProgress.textContent = total ? `Frage ${state.questionIndex + 1} von ${total}` : '';
+    const isLast = state.questionIndex >= total - 1;
+    dom.nextQuestionBtn.textContent = isLast ? 'Spiel beenden 🏁' : 'Nächste Frage';
+    dom.undoBtn.disabled = state.undoStack.length === 0;
   }
 
   function renderGameTeams() {
@@ -381,6 +582,7 @@
     const answer = state.currentQuestion.Answers[index];
     if (!answer || answer.Revealed) return;
 
+    pushUndo();
     stopDecayTimer();
 
     answer.Revealed = true;
@@ -410,6 +612,7 @@
       startDecayTimer();
     }
     renderGameUI();
+    persistGame();
   }
 
   function isQuestionFinished() {
@@ -427,6 +630,20 @@
     if (noCorrectLeft || noWrongLeft) {
       answers.forEach(a => a.Revealed = true);
     }
+  }
+
+  // Vom Spieler ausgelöste Aktionen (mit Rückgängig-Schritt und Speichern)
+  function passTurnAction() {
+    if (state.currentView !== 'game' || isQuestionFinished()) return;
+    pushUndo();
+    passTurn();
+    persistGame();
+  }
+
+  function nextQuestionAction() {
+    if (state.currentView !== 'game') return;
+    pushUndo();
+    nextQuestion();
   }
 
   function passTurn() {
@@ -453,7 +670,11 @@
       return;
     }
 
-    state.questionIndex = (state.questionIndex + 1) % state.activeQuestionList.length;
+    if (state.questionIndex + 1 >= state.activeQuestionList.length) {
+      finishGame();
+      return;
+    }
+    state.questionIndex += 1;
     const sourceQ = state.activeQuestionList[state.questionIndex];
     
     // Deep clone question so in-game reveals don't alter master list permanently
@@ -481,6 +702,7 @@
 
     startDecayTimer();
     renderGameUI();
+    persistGame();
   }
 
   function bankCurrentTeamScore() {
@@ -566,8 +788,55 @@
     return visible;
   }
 
+  function markEditorDirty() {
+    state.editorDirty = true;
+    updateEditorDirtyUI();
+  }
+
+  function updateEditorDirtyUI() {
+    dom.editorSaveBtn.classList.toggle('unsaved', state.editorDirty);
+    dom.editorSaveBtn.textContent = state.editorDirty ? 'Speichern •' : 'Speichern';
+    dom.editorSaveBtn.title = state.editorDirty ? 'Es gibt ungespeicherte Änderungen (Strg+S)' : 'Alles gespeichert (Strg+S)';
+  }
+
+  function openEditor() {
+    state.editorSnapshot = JSON.stringify(state.questions);
+    state.editorDirty = false;
+    updateEditorDirtyUI();
+    state.selectedEditorQuestion = state.questions[0] || null;
+    switchView('editor');
+  }
+
+  function leaveEditor() {
+    if (!state.editorDirty) {
+      switchView('start');
+      return;
+    }
+    showDialog({
+      title: 'Ungespeicherte Änderungen',
+      message: 'Du hast Fragen oder die Auswahl geändert, aber noch nicht gespeichert. Ohne Speichern gehen die Änderungen beim Schließen des Browsers verloren.',
+      okText: 'Speichern',
+      altText: 'Verwerfen',
+      cancelText: 'Im Editor bleiben',
+      onOk: () => {
+        if (saveQuestionsToStorage()) switchView('start');
+      },
+      onAlt: () => {
+        state.questions = normalizeQuestions(JSON.parse(state.editorSnapshot));
+        state.selectedEditorQuestion = null;
+        state.editorDirty = false;
+        updateEditorDirtyUI();
+        updateQuestionsStatus();
+        switchView('start');
+        showToast('Änderungen verworfen.');
+      }
+    });
+  }
+
   function renderEditorQuestionList() {
     dom.editorQuestionsList.innerHTML = '';
+    const selectedCount = state.questions.filter(q => q.Selected !== false).length;
+    dom.editorSelectedCount.textContent = `– ${selectedCount} von ${state.questions.length} ausgewählt`;
 
     const visibleQuestions = getVisibleEditorQuestions();
 
@@ -594,9 +863,8 @@
       // Checkbox
       item.querySelector('.q-select-checkbox').addEventListener('change', (e) => {
         q.Selected = e.target.checked;
-        if (state.editorFilterSelected) {
-          renderEditorQuestionList();
-        }
+        markEditorDirty();
+        renderEditorQuestionList();
       });
 
       // Move Up
@@ -618,6 +886,7 @@
           const idx = state.questions.indexOf(q);
           if (idx < 0) return;
           state.questions.splice(idx, 1);
+          markEditorDirty();
           if (state.selectedEditorQuestion === q) {
             state.selectedEditorQuestion = state.questions[Math.min(idx, state.questions.length - 1)] || null;
           }
@@ -640,6 +909,7 @@
     const j = state.questions.indexOf(neighbour);
     state.questions[i] = neighbour;
     state.questions[j] = q;
+    markEditorDirty();
     renderEditorQuestionList();
   }
 
@@ -679,15 +949,19 @@
       // Handlers
       row.querySelector('.ans-text-input').addEventListener('input', (e) => {
         ans.Text = e.target.value;
+        markEditorDirty();
       });
       row.querySelector('.ans-comment-input').addEventListener('input', (e) => {
         ans.Comment = e.target.value || null;
+        markEditorDirty();
       });
       row.querySelector('.ans-correct-checkbox').addEventListener('change', (e) => {
         ans.Correct = e.target.checked;
+        markEditorDirty();
       });
       row.querySelector('.ans-delete-btn').addEventListener('click', () => {
         q.Answers.splice(idx, 1);
+        markEditorDirty();
         renderEditorDetail();
       });
 
@@ -706,6 +980,7 @@
     };
     state.questions.unshift(newQ);
     state.selectedEditorQuestion = newQ;
+    markEditorDirty();
     renderEditor();
   }
 
@@ -719,6 +994,7 @@
       Correct: false,
       Comment: null
     });
+    markEditorDirty();
     renderEditorDetail();
   }
 
@@ -726,10 +1002,15 @@
     try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(state.questions));
       state.questionSource = 'saved';
+      state.editorSnapshot = JSON.stringify(state.questions);
+      state.editorDirty = false;
+      updateEditorDirtyUI();
       showToast('Fragen erfolgreich im Browser gespeichert!');
       updateQuestionsStatus();
+      return true;
     } catch (e) {
       showModal('Fehler', 'Fehler beim Speichern im Browser: ' + e.message);
+      return false;
     }
   }
 
@@ -760,33 +1041,57 @@
     for (let k = 0; k < take; k++) {
       state.questions[indices[k]].Selected = true;
     }
+    markEditorDirty();
     renderEditorQuestionList();
     showToast('20 zufällige Fragen ausgewählt.');
   }
 
   function deselectAll() {
     state.questions.forEach(q => q.Selected = false);
+    markEditorDirty();
     renderEditorQuestionList();
     showToast('Alle Fragen abgewählt.');
   }
 
   // ==================== MODAL & TOAST ====================
   let modalConfirmCallback = null;
+  let modalAltCallback = null;
 
-  function showConfirm(title, message, onOk) {
+  function showDialog({ title, message, okText = 'OK', cancelText = 'Abbrechen', altText = null, showCancel = true, onOk = null, onAlt = null }) {
+    stopDecayTimer();
     dom.modalTitle.textContent = title;
     dom.modalMessage.textContent = message;
-    dom.modalCancelBtn.style.display = 'inline-flex';
+    dom.modalOkBtn.textContent = okText;
+    dom.modalCancelBtn.textContent = cancelText;
+    dom.modalCancelBtn.style.display = showCancel ? 'inline-flex' : 'none';
+    dom.modalAltBtn.textContent = altText || '';
+    dom.modalAltBtn.classList.toggle('hidden', !altText);
     dom.modalBackdrop.classList.remove('hidden');
     modalConfirmCallback = onOk;
+    modalAltCallback = onAlt;
+  }
+
+  function showConfirm(title, message, onOk) {
+    showDialog({ title, message, onOk });
   }
 
   function showModal(title, message) {
-    dom.modalTitle.textContent = title;
-    dom.modalMessage.textContent = message;
-    dom.modalCancelBtn.style.display = 'none';
-    dom.modalBackdrop.classList.remove('hidden');
+    showDialog({ title, message, showCancel: false });
+  }
+
+  function isModalOpen() {
+    return !dom.modalBackdrop.classList.contains('hidden');
+  }
+
+  function closeModal(callback) {
+    dom.modalBackdrop.classList.add('hidden');
     modalConfirmCallback = null;
+    modalAltCallback = null;
+    if (typeof callback === 'function') callback();
+    // Punkteverfall weiterlaufen lassen, falls das Spiel noch angezeigt wird
+    if (state.currentView === 'game' && !isQuestionFinished() && !state.decayIntervalId) {
+      startDecayTimer();
+    }
   }
 
   function showToast(message) {
@@ -807,10 +1112,8 @@
 
     dom.startGameBtn.addEventListener('click', startGame);
 
-    dom.openEditorBtn.addEventListener('click', () => {
-      state.selectedEditorQuestion = state.questions[0] || null;
-      switchView('editor');
-    });
+    dom.openEditorBtn.addEventListener('click', openEditor);
+    dom.resumeGameBtn.addEventListener('click', resumeGame);
 
     dom.loadQuestionsInput.addEventListener('change', (e) => {
       const file = e.target.files[0];
@@ -841,21 +1144,21 @@
     }
 
     // Game View
-    dom.passTurnBtn.addEventListener('click', () => {
-      if (!isQuestionFinished()) passTurn();
-    });
-    dom.nextQuestionBtn.addEventListener('click', nextQuestion);
-    dom.backToStartBtn.addEventListener('click', () => {
-      stopDecayTimer();
-      switchView('start');
-    });
+    dom.passTurnBtn.addEventListener('click', passTurnAction);
+    dom.nextQuestionBtn.addEventListener('click', nextQuestionAction);
+    dom.undoBtn.addEventListener('click', undo);
+    dom.backToStartBtn.addEventListener('click', leaveGame);
+
+    // End View
+    dom.endUndoBtn.addEventListener('click', undo);
+    dom.endNewGameBtn.addEventListener('click', () => switchView('start'));
     dom.decayPauseBtn.addEventListener('click', toggleDecayPause);
 
     dom.zoomOutBtn.addEventListener('click', () => updateFontScale(state.fontScale - 0.1));
     dom.zoomInBtn.addEventListener('click', () => updateFontScale(state.fontScale + 0.1));
 
     // Editor View
-    dom.editorBackBtn.addEventListener('click', () => switchView('start'));
+    dom.editorBackBtn.addEventListener('click', leaveEditor);
     dom.editorAddQuestionBtn.addEventListener('click', addQuestion);
     dom.editAddAnswerBtn.addEventListener('click', addAnswerToSelected);
     dom.editorSaveBtn.addEventListener('click', saveQuestionsToStorage);
@@ -876,6 +1179,7 @@
     dom.editQuestionText.addEventListener('input', (e) => {
       if (state.selectedEditorQuestion) {
         state.selectedEditorQuestion.Text = e.target.value;
+        markEditorDirty();
         // update preview in left list
         const preview = dom.editorQuestionsList.querySelector('.selected-item .q-text-preview');
         if (preview) preview.textContent = e.target.value || 'Ohne Titel';
@@ -883,17 +1187,95 @@
     });
 
     // Modal buttons
-    dom.modalOkBtn.addEventListener('click', () => {
-      dom.modalBackdrop.classList.add('hidden');
-      if (typeof modalConfirmCallback === 'function') {
-        modalConfirmCallback();
+    dom.modalOkBtn.addEventListener('click', () => closeModal(modalConfirmCallback));
+    dom.modalAltBtn.addEventListener('click', () => closeModal(modalAltCallback));
+    dom.modalCancelBtn.addEventListener('click', () => closeModal(null));
+
+    // Tastatur
+    document.addEventListener('keydown', handleKeyDown);
+
+    // Warnung beim Schließen des Tabs mit ungespeicherten Editor-Änderungen
+    window.addEventListener('beforeunload', (e) => {
+      if (state.currentView === 'editor' && state.editorDirty) {
+        e.preventDefault();
+        e.returnValue = '';
       }
     });
+  }
 
-    dom.modalCancelBtn.addEventListener('click', () => {
-      dom.modalBackdrop.classList.add('hidden');
-      modalConfirmCallback = null;
-    });
+  // ==================== TASTATUR ====================
+  function toggleFullscreen() {
+    const doc = document;
+    const el = doc.documentElement;
+    if (doc.fullscreenElement || doc.webkitFullscreenElement) {
+      (doc.exitFullscreen || doc.webkitExitFullscreen).call(doc);
+    } else if (el.requestFullscreen) {
+      el.requestFullscreen().catch(() => {});
+    } else if (el.webkitRequestFullscreen) {
+      el.webkitRequestFullscreen();
+    }
+  }
+
+  function handleKeyDown(e) {
+    // Dialog offen: Enter = OK, Escape = Abbrechen
+    if (isModalOpen()) {
+      if (e.key === 'Enter') {
+        e.preventDefault();
+        closeModal(modalConfirmCallback);
+      } else if (e.key === 'Escape') {
+        e.preventDefault();
+        closeModal(dom.modalCancelBtn.style.display === 'none' ? modalConfirmCallback : null);
+      }
+      return;
+    }
+
+    const key = e.key || '';
+    const ctrl = e.ctrlKey || e.metaKey;
+
+    // Editor: Strg+S speichert (auch während der Eingabe in Textfeldern)
+    if (state.currentView === 'editor' && ctrl && key.toLowerCase() === 's') {
+      e.preventDefault();
+      saveQuestionsToStorage();
+      return;
+    }
+
+    // Keine Kürzel während der Eingabe in Textfeldern
+    const tag = (e.target && e.target.tagName) || '';
+    if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || e.altKey) return;
+
+    const isUndo = (ctrl && key.toLowerCase() === 'z') ||
+      (!ctrl && (key === 'ArrowLeft' || key === 'PageUp' || key === 'Backspace'));
+
+    if (state.currentView === 'end') {
+      if (isUndo) { e.preventDefault(); undo(); }
+      return;
+    }
+    if (state.currentView !== 'game') return;
+
+    let handled = true;
+    if (isUndo) {
+      undo();
+    } else if (ctrl) {
+      handled = false;
+    } else if (key === ' ' || key === 'Spacebar') {
+      passTurnAction();
+    } else if (key === 'ArrowRight' || key === 'PageDown') {
+      nextQuestionAction();
+    } else if (key.toLowerCase() === 'p') {
+      if (state.enablePointDecay) toggleDecayPause();
+    } else if (key.toLowerCase() === 'f') {
+      toggleFullscreen();
+    } else {
+      handled = false;
+    }
+
+    if (handled) {
+      e.preventDefault();
+      // Fokus von Buttons nehmen, damit die Leertaste nicht zusätzlich einen Button auslöst
+      if (document.activeElement && document.activeElement.tagName === 'BUTTON') {
+        document.activeElement.blur();
+      }
+    }
   }
 
   // ==================== UTILS ====================

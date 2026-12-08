@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.6] - 2026-12-08
+### Added
+- Browser: Schaltfläche „↶ Rückgängig“ (auch Strg+Z, ← oder Bild↑) nimmt Fehlklicks, Weitergeben und „Nächste Frage“ Schritt für Schritt zurück.
+- Browser: Fortschrittsanzeige „Frage x von y“; nach der letzten Frage erscheint ein Ergebnisbildschirm mit Rangliste und Sieger statt wieder von vorn zu beginnen.
+- Browser: Option „Fragen in zufälliger Reihenfolge“ auf dem Startbildschirm.
+- Browser: Der Spielstand wird laufend im Browser gesichert; nach „Zurück“ oder Neuladen kann das Spiel mit „Spiel fortsetzen“ weitergespielt werden. „Zurück“ fragt vorher nach.
+- Browser: Tastatur- und Presenter-Steuerung: Leertaste = Weitergeben, → / Bild↓ = Nächste Frage, P = Pause, F = Vollbild; in Dialogen Enter/Escape.
+- Browser-Editor: Ungespeicherte Änderungen werden am Speichern-Knopf markiert; beim Verlassen fragt der Editor „Speichern / Verwerfen / Im Editor bleiben“, beim Schließen des Tabs warnt der Browser. Strg+S speichert. Anzeige „x von y ausgewählt“.
+
 ## [1.5.1] - 2026-12-08
 ### Fixed
 - Desktop: Aufgedeckte Antworten bleiben nicht mehr aufgedeckt, wenn eine Frage in einem weiteren Spiel oder Durchgang wieder drankommt.

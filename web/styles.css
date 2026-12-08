@@ -715,8 +715,11 @@ body {
 /* Toast */
 .toast {
   position: fixed;
-  bottom: 24px;
-  right: 24px;
+  top: 24px;
+  left: 50%;
+  margin-left: -120px;
+  width: 240px;
+  text-align: center;
   background: #10B981;
   color: white;
   padding: 12px 20px;
@@ -732,6 +735,107 @@ body {
   15% { opacity: 1; transform: translateY(0); }
   80% { opacity: 1; transform: translateY(0); }
   100% { opacity: 0; transform: translateY(10px); }
+}
+
+/* Fortschritt, Tastaturhinweis */
+.question-progress {
+  font-size: calc(13px * var(--font-scale));
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+.keyboard-hint {
+  width: 100%;
+  font-size: 12px;
+  color: var(--text-dim);
+}
+
+.keyboard-hint kbd {
+  background: var(--bg-inner);
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 4px;
+  padding: 1px 5px;
+  font-family: inherit;
+  color: var(--text-muted);
+}
+
+.selected-count {
+  font-weight: normal;
+  color: var(--text-muted);
+}
+
+.btn.unsaved {
+  box-shadow: 0 0 0 2px var(--color-gold);
+}
+
+/* ==================== END VIEW ==================== */
+.end-card {
+  max-width: 640px;
+  width: 100%;
+  margin: 40px auto;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  text-align: center;
+}
+
+.end-title {
+  font-size: calc(32px * var(--font-scale));
+}
+
+.end-winner {
+  font-size: calc(24px * var(--font-scale));
+  color: var(--color-gold);
+  font-weight: bold;
+}
+
+.end-ranking {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.end-ranking li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  background: var(--bg-inner);
+  border-radius: var(--radius-md);
+  padding: 12px 18px;
+  font-size: calc(20px * var(--font-scale));
+}
+
+.end-ranking li.winner {
+  border: 2px solid var(--color-gold);
+  background: var(--color-gold-bg);
+}
+
+.end-ranking .rank-place {
+  color: var(--text-muted);
+  min-width: 2.5em;
+  text-align: left;
+}
+
+.end-ranking .rank-name {
+  flex: 1;
+  text-align: left;
+  font-weight: 600;
+}
+
+.end-ranking .rank-score {
+  font-weight: bold;
+}
+
+.end-actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
 }
 
 /* Responsive adjustments */

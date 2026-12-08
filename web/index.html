@@ -59,9 +59,20 @@
             <span>s</span>
           </div>
 
+          <div class="form-row">
+            <label class="checkbox-label">
+              <input type="checkbox" id="shuffle-questions-checkbox" checked>
+              <span>Fragen in zufälliger Reihenfolge</span>
+            </label>
+          </div>
+
           <div class="start-btn-row">
             <button id="start-game-btn" class="btn btn-primary btn-large">Spiel starten</button>
           </div>
+          <div class="start-btn-row">
+            <button id="resume-game-btn" class="btn btn-green btn-large hidden">Spiel fortsetzen</button>
+          </div>
+          <p id="resume-game-info" class="hint-text hidden"></p>
         </div>
 
         <!-- Questions / Editor Column -->
@@ -95,7 +106,7 @@
         <div class="footer-attribution">
           nach einer tollen Excel-Makro-Vorlage von Thommes Volz programmiert von Matthias Zimmer, ChatGPT und Gemini
         </div>
-        <div class="footer-version">Version 1.5 – 18.08.2026 (Web)</div>
+        <div class="footer-version">Version 1.6 – 08.12.2026 (Web)</div>
       </footer>
     </section>
 
@@ -146,6 +157,7 @@
 
       <!-- Question Card -->
       <div class="card question-card">
+        <div id="question-progress" class="question-progress">Frage 1 von 1</div>
         <div id="question-text-display" class="question-text">Fragetext</div>
       </div>
 
@@ -164,10 +176,27 @@
         </div>
 
         <div class="game-actions">
+          <button id="undo-btn" class="btn btn-secondary" title="Letzten Schritt rückgängig machen (Strg+Z oder ←)">↶ Rückgängig</button>
           <button id="decay-pause-btn" class="btn btn-secondary">Pause</button>
           <button id="pass-turn-btn" class="btn btn-blue">Weitergeben</button>
           <button id="next-question-btn" class="btn btn-green">Nächste Frage</button>
           <button id="back-to-start-btn" class="btn btn-secondary">Zurück</button>
+        </div>
+        <div class="keyboard-hint">
+          Tastatur: <kbd>Leertaste</kbd> Weitergeben · <kbd>→</kbd>/<kbd>Bild↓</kbd> Nächste Frage · <kbd>←</kbd>/<kbd>Bild↑</kbd>/<kbd>Strg+Z</kbd> Rückgängig · <kbd>P</kbd> Pause · <kbd>F</kbd> Vollbild
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== END VIEW ==================== -->
+    <section id="end-view" class="view">
+      <div class="card end-card">
+        <h2 class="end-title">🏁 Spielende</h2>
+        <div id="end-winner" class="end-winner"></div>
+        <ol id="end-ranking" class="end-ranking"></ol>
+        <div class="end-actions">
+          <button id="end-undo-btn" class="btn btn-secondary">↶ Zurück zur letzten Frage</button>
+          <button id="end-new-game-btn" class="btn btn-primary btn-large">Zum Startbildschirm</button>
         </div>
       </div>
     </section>
@@ -195,7 +224,7 @@
         <!-- Left: Questions List -->
         <div class="card editor-list-card">
           <div class="editor-list-header">
-            <h4>Fragen (Häkchen = im nächsten Spiel - Speichern!)</h4>
+            <h4>Fragen (Häkchen = im nächsten Spiel) <span id="editor-selected-count" class="selected-count"></span></h4>
             <input type="text" id="editor-search-input" placeholder="🔍 Frage suchen…" class="search-input">
           </div>
           <div id="editor-questions-list" class="questions-scroll-list">
@@ -229,6 +258,7 @@
         <p id="modal-message" class="modal-message">Nachricht</p>
         <div class="modal-actions">
           <button id="modal-cancel-btn" class="btn btn-secondary">Abbrechen</button>
+          <button id="modal-alt-btn" class="btn btn-secondary hidden">Verwerfen</button>
           <button id="modal-ok-btn" class="btn btn-blue">OK</button>
         </div>
       </div>
