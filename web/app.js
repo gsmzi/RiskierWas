@@ -1,6 +1,6 @@
 /**
  * Riskier was! - Browser Version (Vanilla JS)
- * Version 1.8 – 08.12.2026
+ * Version 1.9 – 08.12.2026
  */
 
 (function () {

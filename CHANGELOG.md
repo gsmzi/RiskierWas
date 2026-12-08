@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.9] - 2026-12-08
+### Changed
+- 126 der 147 Fragen für Mittelstufe und Oberstufe/Erwachsene überarbeitet: plausible Fallen bei den falschen Antworten, überraschende richtige Antworten, meist etwa 10 richtige zu 6 falschen, mehr erklärende Kommentare.
+- Veraltete oder unzuverlässige Fragen ersetzt (z. B. Insektengeschwindigkeiten, Niederschläge, Lebenserwartung, Pkw-Bestände); aktuelle Stände berücksichtigt (Olympia 2024, Euro in Bulgarien 2026, Neuschwanstein UNESCO-Welterbe 2025, Leverkusen Meister 2024).
+
+### Fixed
+- Sachfehler korrigiert, u. a. Kaliningrad-Zeitzone, Jersey (gehört nicht zum Vereinigten Königreich), Prenzlau (Brandenburg), Sangerhausen (Sachsen-Anhalt), Eger (mündet in die Elbe), Würm (kein direkter Donau-Zufluss), Armstrongs aberkannte Tour-Siege, Simbabwe-Dollar, Flagge Afghanistans.
+- Doppelte Antworten (z. B. Calcium, Stickstoff, Argon, Panama, Donau, Karpaten) und falsche Kommentare (Dutschke, Erhard, Mozart, Apollon) bereinigt.
+
 ## [1.8.2] - 2026-12-08
 ### Changed
 - Auch die 18 älteren Unterstufen-Fragen sind schwerer, mit plausiblen Fallen und Erklärungen (z. B. Ludwigshafen/Neu-Ulm bei Städten in Baden-Württemberg, Ginsterkatze und Katzenbär bei Katzen, Ginkgo und Buchsbaum bei Nadelbäumen, Franken und Rheinland bei Bundesländern, Hauff und Andersen bei Grimm, 1/51/91 bei Primzahlen).
