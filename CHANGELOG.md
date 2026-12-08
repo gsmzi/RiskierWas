@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.0] - 2026-12-08
+### Added
+- Fächer als zweiter Filter bei der Fragenauswahl (Geografie, Geschichte & Politik, Natur & Tiere, Wissenschaft & Technik, Sprache & Literatur, Musik, Film & Kunst, Religion & Mythen, Sport & Spiele); im Editor einstellbar.
+- Unveränderte Standardfragen in einem im Browser gespeicherten Stand werden automatisch durch die neue Fassung ersetzt; doppelte alte und neue Fassungen werden zusammengeführt. Selbst bearbeitete Fragen bleiben erhalten.
+- Punkte von Hand korrigieren (− / + an den Team-Karten, rückgängig machbar).
+- Optionaler Spannungsmodus: erster Klick markiert, zweiter Klick oder Enter deckt auf.
+- Kurze Töne bei richtig, falsch und Spielende (abschaltbar, Taste M).
+- Vollbild-Knopf im Spiel.
+- Prüfhinweise im Frageneditor (⚠ bei doppelten Antworten, fehlender richtiger oder falscher Antwort, falscher Anzahl) und Filter „Nur Fragen mit Hinweisen“.
+- Installierbar als App (PWA) und offline spielbar.
+- Skript `tools/fragen_aktualisieren.py`: prüft den Fragenkatalog und erzeugt die abgeleiteten Dateien; Standardfragen haben jetzt feste IDs.
+
 ## [1.9] - 2026-12-08
 ### Changed
 - 126 der 147 Fragen für Mittelstufe und Oberstufe/Erwachsene überarbeitet: plausible Fallen bei den falschen Antworten, überraschende richtige Antworten, meist etwa 10 richtige zu 6 falschen, mehr erklärende Kommentare.

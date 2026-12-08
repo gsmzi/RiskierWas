@@ -5,6 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Riskier was!</title>
   <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#0F172A">
+  <link rel="apple-touch-icon" href="assets/icon-192.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -59,6 +63,15 @@
             <span>s</span>
           </div>
 
+          <label class="checkbox-label option-row">
+            <input type="checkbox" id="confirm-reveal-checkbox">
+            <span>Spannung: Antwort erst markieren, dann mit zweitem Klick (oder <kbd>Enter</kbd>) aufdecken</span>
+          </label>
+          <label class="checkbox-label option-row">
+            <input type="checkbox" id="sound-checkbox" checked>
+            <span>Töne bei richtig und falsch</span>
+          </label>
+
           <div class="start-btn-row">
             <button id="start-game-btn" class="btn btn-primary btn-large">Spiel starten</button>
           </div>
@@ -94,6 +107,11 @@
                 <span class="age-count" data-age="16">0 Fragen</span>
               </label>
             </div>
+          </div>
+
+          <div id="category-selection" class="category-selection">
+            <div class="field-label">Fächer <button type="button" id="category-all-btn" class="link-btn">keine</button></div>
+            <div id="category-options" class="category-options"></div>
           </div>
 
           <div class="form-row question-count-row">
@@ -139,7 +157,7 @@
         <div class="footer-attribution">
           nach einer tollen Excel-Makro-Vorlage von Thommes Volz programmiert von Matthias Zimmer, ChatGPT und Gemini
         </div>
-        <div class="footer-version">Version 1.9 – 08.12.2026 (Web)</div>
+        <div class="footer-version">Version 2.0 – 08.12.2026 (Web)</div>
       </footer>
     </section>
 
@@ -185,6 +203,8 @@
         <div class="zoom-controls">
           <button id="zoom-out-btn" class="btn btn-icon" title="Schrift verkleinern">A−</button>
           <button id="zoom-in-btn" class="btn btn-icon" title="Schrift vergrößern">A+</button>
+          <button id="sound-btn" class="btn btn-icon" title="Töne ausschalten (M)">🔊</button>
+          <button id="fullscreen-btn" class="btn btn-icon" title="Vollbild (F)">⛶</button>
         </div>
       </div>
 
@@ -216,7 +236,7 @@
           <button id="back-to-start-btn" class="btn btn-secondary">Zurück</button>
         </div>
         <div class="keyboard-hint">
-          Tastatur: <kbd>Leertaste</kbd> Weitergeben · <kbd>→</kbd>/<kbd>Bild↓</kbd> Nächste Frage · <kbd>←</kbd>/<kbd>Bild↑</kbd>/<kbd>Strg+Z</kbd> Rückgängig · <kbd>P</kbd> Pause · <kbd>F</kbd> Vollbild
+          Tastatur: <kbd>Leertaste</kbd> Weitergeben · <kbd>→</kbd>/<kbd>Bild↓</kbd> Nächste Frage · <kbd>←</kbd>/<kbd>Bild↑</kbd>/<kbd>Strg+Z</kbd> Rückgängig · <kbd>P</kbd> Pause · <kbd>F</kbd> Vollbild · <kbd>M</kbd> Töne · Punkte korrigieren: <kbd>−</kbd>/<kbd>+</kbd> an den Teams
         </div>
       </div>
     </section>
@@ -245,6 +265,10 @@
         <label class="checkbox-label">
           <input type="checkbox" id="editor-filter-selected">
           <span>Nur ausgewählte zeigen</span>
+        </label>
+        <label class="checkbox-label">
+          <input type="checkbox" id="editor-filter-issues">
+          <span>Nur Fragen mit ⚠ Hinweisen</span>
         </label>
 
         <button id="editor-save-btn" class="btn btn-blue">Speichern</button>
@@ -278,7 +302,20 @@
                 <option value="13">Mittelstufe (ab 13)</option>
                 <option value="16">Oberstufe &amp; Erwachsene (ab 16)</option>
               </select>
+              <label for="edit-question-category">Fach:</label>
+              <select id="edit-question-category" class="custom-select">
+                <option value="">Sonstiges</option>
+                <option>Geografie</option>
+                <option>Geschichte &amp; Politik</option>
+                <option>Natur &amp; Tiere</option>
+                <option>Wissenschaft &amp; Technik</option>
+                <option>Sprache &amp; Literatur</option>
+                <option>Musik, Film &amp; Kunst</option>
+                <option>Religion &amp; Mythen</option>
+                <option>Sport &amp; Spiele</option>
+              </select>
             </div>
+            <div id="edit-question-issues" class="question-issues hidden"></div>
 
             <h3 class="detail-title answers-title">Antworten</h3>
             <div id="edit-answers-list" class="edit-answers-list">
@@ -313,6 +350,7 @@
 
   <!-- Pre-bundled questions for offline opening without server -->
   <script src="questions-data.js"></script>
+  <script src="questions-history.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

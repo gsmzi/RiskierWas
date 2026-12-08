@@ -1,0 +1,17 @@
+{
+  "name": "Riskier was!",
+  "short_name": "Riskier was!",
+  "description": "Quizspiel für Teams am Beamer: 16 Antworten, richtig oder falsch – wer riskiert mehr?",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "landscape",
+  "background_color": "#0D0D0D",
+  "theme_color": "#0F172A",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

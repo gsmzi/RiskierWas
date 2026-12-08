@@ -1,8 +1,10 @@
 window.DEFAULT_QUESTIONS = [
   {
+    "Id": "q001",
     "Text": "Welche Erfindungen kannte Otto Graf von Bismarck (gestorben 1898)?",
     "Selected": true,
     "Age": 16,
+    "Category": "Wissenschaft & Technik",
     "Answers": [
       {
         "Text": "Aspirin",
@@ -87,9 +89,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q002",
     "Text": "Welches Material ist bei 1500°C flüssig?",
     "Selected": true,
     "Age": 16,
+    "Category": "Wissenschaft & Technik",
     "Answers": [
       {
         "Text": "Aluminium",
@@ -174,9 +178,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q003",
     "Text": "Welche Namen gehören zu Inselgruppen?",
     "Selected": true,
     "Age": 16,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Abruzzen",
@@ -261,9 +267,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q004",
     "Text": "Welches Holz ist leichter als Rotbuche (ca. 700 kg/m³)?",
     "Selected": true,
     "Age": 16,
+    "Category": "Natur & Tiere",
     "Answers": [
       {
         "Text": "Balsa",
@@ -348,9 +356,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q005",
     "Text": "Welche Tiere sind kürzer trächtig als der Mensch (ca. 9 Monate)?",
     "Selected": true,
     "Age": 13,
+    "Category": "Natur & Tiere",
     "Answers": [
       {
         "Text": "Braunbär",
@@ -435,9 +445,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q006",
     "Text": "Welche Nutzpflanzen stammen ursprünglich aus Amerika?",
     "Selected": true,
     "Age": 13,
+    "Category": "Natur & Tiere",
     "Answers": [
       {
         "Text": "Aubergine",
@@ -522,9 +534,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q007",
     "Text": "Rein theoretisch: Welche Berge müssen zum Matterhorn (4.478 m) aufschauen?",
     "Selected": true,
     "Age": 16,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Dom",
@@ -609,9 +623,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q008",
     "Text": "In welchen Staatsflaggen ist die Farbe \"Rot\" enthalten?",
     "Selected": true,
     "Age": 13,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Albanien",
@@ -696,9 +712,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q009",
     "Text": "Welche Städte haben weniger als 400.000 Einwohner?",
     "Selected": true,
     "Age": 16,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Augsburg",
@@ -783,9 +801,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q010",
     "Text": "Welche Länder haben mehr Einwohner als Deutschland (ca. 84 Mio.)?",
     "Selected": true,
     "Age": 16,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Bangladesch",
@@ -870,9 +890,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q011",
     "Text": "Wer lebte zur Zeit von Mose (persönlicher Kontakt)?",
     "Selected": true,
     "Age": 16,
+    "Category": "Religion & Mythen",
     "Answers": [
       {
         "Text": "Aaron",
@@ -957,9 +979,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q012",
     "Text": "Welche Frauen kommen im Neuen Testament vor?",
     "Selected": true,
     "Age": 16,
+    "Category": "Religion & Mythen",
     "Answers": [
       {
         "Text": "Batseba",
@@ -1044,9 +1068,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q013",
     "Text": "Welche der folgenden Bücher des AT kündigen den Messias an?",
     "Selected": true,
     "Age": 16,
+    "Category": "Religion & Mythen",
     "Answers": [
       {
         "Text": "1. Mose",
@@ -1131,9 +1157,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q014",
     "Text": "Welche Namen gehören zu Volksgruppen?",
     "Selected": true,
     "Age": 16,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Angolonen",
@@ -1218,9 +1246,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q015",
     "Text": "Welche der folgenden Städte sind Hauptstädte?",
     "Selected": true,
     "Age": 13,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Abuja",
@@ -1305,9 +1335,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q016",
     "Text": "Was geschah vor dem Jahr 1000 n. Chr.?",
     "Selected": true,
     "Age": 16,
+    "Category": "Geschichte & Politik",
     "Answers": [
       {
         "Text": "Ausbruch des Vesuvs über Pompeji",
@@ -1392,9 +1424,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q017",
     "Text": "Was fand in Deutschland zwischen 1970 und 1980 statt?",
     "Selected": true,
     "Age": 16,
+    "Category": "Geschichte & Politik",
     "Answers": [
       {
         "Text": "Ausbürgerung von Wolf Biermann",
@@ -1479,9 +1513,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q018",
     "Text": "Welche Flüsse fließen in Deutschland?",
     "Selected": true,
     "Age": 16,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Aa",
@@ -1566,9 +1602,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q019",
     "Text": "Welche Flüsse fließen in Europa?",
     "Selected": true,
     "Age": 16,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Basento",
@@ -1653,9 +1691,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q020",
     "Text": "Welche Titel gehören zu Krimiserien?",
     "Selected": true,
     "Age": 16,
+    "Category": "Musik, Film & Kunst",
     "Answers": [
       {
         "Text": "Columbo",
@@ -1740,9 +1780,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q021",
     "Text": "Welche Städte liegen zwischen Äquator und nördl. Wendekreis (23 Grad n.B.)?",
     "Selected": true,
     "Age": 16,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Bangkok",
@@ -1827,9 +1869,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q022",
     "Text": "Welche Flüsse sind länger als der Yukon-River (3.185 km)?",
     "Selected": true,
     "Age": 13,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Amazonas",
@@ -1914,9 +1958,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q023",
     "Text": "Welche Alpenpässe gehen teilweise über 2.500 m ü. d. M. hinaus?",
     "Selected": true,
     "Age": 16,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Albulapass (Tiefencastel–La Punt)",
@@ -2001,9 +2047,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q024",
     "Text": "Welche Bäume können in Deutschland höher als 30 m werden?",
     "Selected": true,
     "Age": 16,
+    "Category": "Natur & Tiere",
     "Answers": [
       {
         "Text": "Bergahorn",
@@ -2088,9 +2136,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q025",
     "Text": "Welches Tier ist länger trächtig als ein Wildschwein (ca. 135 Tage)?",
     "Selected": true,
     "Age": 13,
+    "Category": "Natur & Tiere",
     "Answers": [
       {
         "Text": "Blauwal",
@@ -2175,9 +2225,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q026",
     "Text": "Welches Tier ist leichter als ein Rothirsch (230 kg)?",
     "Selected": true,
     "Age": 13,
+    "Category": "Natur & Tiere",
     "Answers": [
       {
         "Text": "Braunbär",
@@ -2262,9 +2314,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q027",
     "Text": "Welche Tiere können älter als 50 Jahre werden?",
     "Selected": true,
     "Age": 13,
+    "Category": "Natur & Tiere",
     "Answers": [
       {
         "Text": "Ara",
@@ -2349,9 +2403,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q028",
     "Text": "Welches Vogelei wiegt mehr als 50 g?",
     "Selected": true,
     "Age": 13,
+    "Category": "Natur & Tiere",
     "Answers": [
       {
         "Text": "Birkhuhn",
@@ -2436,9 +2492,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q029",
     "Text": "Welche Tiere können schneller als 50 km/h laufen?",
     "Selected": true,
     "Age": 13,
+    "Category": "Natur & Tiere",
     "Answers": [
       {
         "Text": "Eisbär",
@@ -2523,9 +2581,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q030",
     "Text": "Wo fällt pro Jahr mehr Niederschlag als in Berlin (ca. 570 mm)?",
     "Selected": true,
     "Age": 16,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Athen",
@@ -2610,9 +2670,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q031",
     "Text": "Welche Komponisten gehören zur Romantik (1820-1910)?",
     "Selected": true,
     "Age": 16,
+    "Category": "Musik, Film & Kunst",
     "Answers": [
       {
         "Text": "Carl Maria von Weber",
@@ -2697,9 +2759,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q032",
     "Text": "Welche deutschen Filme seit 1985 hatten mehr als 4 Mio. Kinobesucher?",
     "Selected": true,
     "Age": 16,
+    "Category": "Musik, Film & Kunst",
     "Answers": [
       {
         "Text": "(T)Raumschiff Surprise",
@@ -2784,9 +2848,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q033",
     "Text": "Wer gewann zwischen 1980 und 1999 den Oscar als bester Hauptdarsteller?",
     "Selected": true,
     "Age": 16,
+    "Category": "Musik, Film & Kunst",
     "Answers": [
       {
         "Text": "Al Pacino",
@@ -2871,9 +2937,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q034",
     "Text": "Wer gewann zwischen 1980 und 1999 den Oscar als beste Hauptdarstellerin?",
     "Selected": true,
     "Age": 16,
+    "Category": "Musik, Film & Kunst",
     "Answers": [
       {
         "Text": "Diane Keaton",
@@ -2958,9 +3026,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q035",
     "Text": "Welche Länder sind kleiner als 100.000 km²?",
     "Selected": true,
     "Age": 16,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Belgien",
@@ -3045,9 +3115,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q036",
     "Text": "Welche Länder haben im Währungsnamen \"Dollar\"?",
     "Selected": true,
     "Age": 16,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Australien",
@@ -3132,9 +3204,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q037",
     "Text": "Welche Berge gehören zu den Alpen?",
     "Selected": true,
     "Age": 13,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Col du Tourmalet",
@@ -3219,9 +3293,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q038",
     "Text": "Welches sind bekannte Kriegsschauplätze aus dem 2.Weltkrieg?",
     "Selected": true,
     "Age": 16,
+    "Category": "Geschichte & Politik",
     "Answers": [
       {
         "Text": "Ardennen",
@@ -3306,9 +3382,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q039",
     "Text": "Wobei handelt es sich um James Bond Filme?",
     "Selected": true,
     "Age": 16,
+    "Category": "Musik, Film & Kunst",
     "Answers": [
       {
         "Text": "Der Hauch des Todes",
@@ -3393,9 +3471,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q040",
     "Text": "Welche Lieder erschienen in den 1960er-Jahren?",
     "Selected": true,
     "Age": 16,
+    "Category": "Musik, Film & Kunst",
     "Answers": [
       {
         "Text": "Bridge over Troubled Water",
@@ -3480,9 +3560,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q041",
     "Text": "Welche Städte liegen in Baden-Württemberg?",
     "Selected": true,
     "Age": 10,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Aschaffenburg",
@@ -3567,9 +3649,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q042",
     "Text": "Welche Vereine gewannen den Europapokal der Landesmeister bzw. die Champions League?",
     "Selected": true,
     "Age": 16,
+    "Category": "Sport & Spiele",
     "Answers": [
       {
         "Text": "Arsenal London",
@@ -3654,9 +3738,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q043",
     "Text": "Welches sind US-Bundesstaaten?",
     "Selected": true,
     "Age": 16,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Arkansas",
@@ -3741,9 +3827,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q044",
     "Text": "Wobei handelt es sich um deutsche Olympiasieger?",
     "Selected": true,
     "Age": 16,
+    "Category": "Sport & Spiele",
     "Answers": [
       {
         "Text": "Armin Hary",
@@ -3828,9 +3916,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q045",
     "Text": "Wobei handelt es sich um Nobelpreisträger?",
     "Selected": true,
     "Age": 16,
+    "Category": "Geschichte & Politik",
     "Answers": [
       {
         "Text": "Albert Einstein",
@@ -3915,9 +4005,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q046",
     "Text": "Welches sind deutsche Bundespräsidenten und -kanzler?",
     "Selected": true,
     "Age": 16,
+    "Category": "Geschichte & Politik",
     "Answers": [
       {
         "Text": "Christian Wulff",
@@ -4002,9 +4094,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q047",
     "Text": "Welches sind Werke von Friedrich von Schiller?",
     "Selected": true,
     "Age": 16,
+    "Category": "Sprache & Literatur",
     "Answers": [
       {
         "Text": "Das Lied von der Glocke",
@@ -4089,9 +4183,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q048",
     "Text": "Was gehört zu Italien?",
     "Selected": true,
     "Age": 16,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Ajaccio",
@@ -4176,9 +4272,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q049",
     "Text": "Welche dieser Personen kommen im Alten Testament vor?",
     "Selected": true,
     "Age": 10,
+    "Category": "Religion & Mythen",
     "Answers": [
       {
         "Text": "Barnabas",
@@ -4263,9 +4361,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q050",
     "Text": "Welche Titel stammen von Karl May?",
     "Selected": true,
     "Age": 16,
+    "Category": "Sprache & Literatur",
     "Answers": [
       {
         "Text": "Am Rio de la Plata",
@@ -4350,9 +4450,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q051",
     "Text": "Welche Figuren stammen von Disney?",
     "Selected": true,
     "Age": 10,
+    "Category": "Musik, Film & Kunst",
     "Answers": [
       {
         "Text": "Balu",
@@ -4437,9 +4539,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q052",
     "Text": "Welche davon sind Edelsteine?",
     "Selected": true,
     "Age": 13,
+    "Category": "Natur & Tiere",
     "Answers": [
       {
         "Text": "Amethyst",
@@ -4524,9 +4628,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q053",
     "Text": "Welche Bäume sind Nadelbäume?",
     "Selected": true,
     "Age": 10,
+    "Category": "Natur & Tiere",
     "Answers": [
       {
         "Text": "Buchsbaum",
@@ -4611,9 +4717,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q054",
     "Text": "Wobei handelt es sich um Lieder aus Musicals?",
     "Selected": true,
     "Age": 16,
+    "Category": "Musik, Film & Kunst",
     "Answers": [
       {
         "Text": "Aquarius",
@@ -4698,9 +4806,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q055",
     "Text": "Welche Personen sind Zeitgenossen von Martin Luther? (1483-1546)",
     "Selected": true,
     "Age": 16,
+    "Category": "Geschichte & Politik",
     "Answers": [
       {
         "Text": "Albrecht Dürer",
@@ -4785,9 +4895,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q056",
     "Text": "Welche Sportarten waren bei den Olympischen Sommerspielen 2024 in Paris dabei?",
     "Selected": true,
     "Age": 10,
+    "Category": "Sport & Spiele",
     "Answers": [
       {
         "Text": "Badminton",
@@ -4872,9 +4984,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q057",
     "Text": "Was sind Nebenflüsse des Rheins?",
     "Selected": true,
     "Age": 13,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Aare",
@@ -4959,9 +5073,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q058",
     "Text": "Was gehört zu Frankreich?",
     "Selected": true,
     "Age": 16,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Bastia",
@@ -5046,9 +5162,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q059",
     "Text": "Wobei handelt es sich um Kompositionen von W.A. Mozart?",
     "Selected": true,
     "Age": 16,
+    "Category": "Musik, Film & Kunst",
     "Answers": [
       {
         "Text": "Ave verum corpus",
@@ -5133,9 +5251,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q060",
     "Text": "Welche dieser Spiele sind Kartenspiele?",
     "Selected": true,
     "Age": 10,
+    "Category": "Sport & Spiele",
     "Answers": [
       {
         "Text": "Bridge",
@@ -5220,9 +5340,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q061",
     "Text": "Bei welchen Personen handelt es sich um griechische Götter?",
     "Selected": true,
     "Age": 13,
+    "Category": "Religion & Mythen",
     "Answers": [
       {
         "Text": "Achilleus",
@@ -5307,9 +5429,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q062",
     "Text": "Welche Staaten waren schon Gastgeber einer Fußball-Weltmeisterschaft der Männer?",
     "Selected": true,
     "Age": 13,
+    "Category": "Sport & Spiele",
     "Answers": [
       {
         "Text": "Argentinien",
@@ -5394,9 +5518,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q063",
     "Text": "Welche Abkürzungen gehören zur Computerwelt?",
     "Selected": true,
     "Age": 13,
+    "Category": "Wissenschaft & Technik",
     "Answers": [
       {
         "Text": "ABS",
@@ -5481,9 +5607,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q064",
     "Text": "Welche Elemente sind ausschließlich radioaktiv (kein stabiles Isotop)?",
     "Selected": true,
     "Age": 16,
+    "Category": "Wissenschaft & Technik",
     "Answers": [
       {
         "Text": "Astat",
@@ -5568,9 +5696,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q065",
     "Text": "Was sind Stück- oder Zählmaße?",
     "Selected": true,
     "Age": 16,
+    "Category": "Wissenschaft & Technik",
     "Answers": [
       {
         "Text": "Dutzend",
@@ -5655,9 +5785,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q066",
     "Text": "Wo ist es am 24.12. 12:00 Uhr, wenn es auch in Bruchsal 12:00 Uhr ist?",
     "Selected": true,
     "Age": 13,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Algier",
@@ -5742,9 +5874,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q067",
     "Text": "In welchen Ländern zahlt man (Stand 2026) mit dem Euro?",
     "Selected": true,
     "Age": 13,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Andorra",
@@ -5829,9 +5963,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q068",
     "Text": "Was gehört zu Thüringen?",
     "Selected": true,
     "Age": 16,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Arnstadt",
@@ -5916,9 +6052,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q069",
     "Text": "Welches sind berühmte Maler?",
     "Selected": true,
     "Age": 13,
+    "Category": "Musik, Film & Kunst",
     "Answers": [
       {
         "Text": "Albrecht Dürer",
@@ -6003,9 +6141,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q070",
     "Text": "Welche Vereine waren bisher schon einmal Dt. Fußballmeister?",
     "Selected": true,
     "Age": 16,
+    "Category": "Sport & Spiele",
     "Answers": [
       {
         "Text": "Arminia Bielefeld",
@@ -6090,9 +6230,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q071",
     "Text": "Was sind Nebenflüsse der Donau?",
     "Selected": true,
     "Age": 16,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Altmühl",
@@ -6177,9 +6319,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q072",
     "Text": "Was gehört zum Vereinigten Königreich?",
     "Selected": true,
     "Age": 16,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Belfast",
@@ -6264,9 +6408,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q073",
     "Text": "Welche Tiere gehören zur Familie der Katzen?",
     "Selected": true,
     "Age": 10,
+    "Category": "Natur & Tiere",
     "Answers": [
       {
         "Text": "Erdmännchen",
@@ -6351,9 +6497,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q074",
     "Text": "Welche Straßen gibt es im klassischen deutschen Monopoly?",
     "Selected": true,
     "Age": 10,
+    "Category": "Sport & Spiele",
     "Answers": [
       {
         "Text": "Badstraße",
@@ -6438,9 +6586,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q075",
     "Text": "Was gehört zu Schleswig - Holstein?",
     "Selected": true,
     "Age": 16,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Bad Doberan",
@@ -6525,9 +6675,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q076",
     "Text": "Welches sind Werke von Johann Wolfgang von Goethe?",
     "Selected": true,
     "Age": 16,
+    "Category": "Sprache & Literatur",
     "Answers": [
       {
         "Text": "Der Kampf mit dem Drachen",
@@ -6612,9 +6764,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q077",
     "Text": "Welches sind britische Territorien (abhängige Gebiete)?",
     "Selected": true,
     "Age": 16,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Anguilla",
@@ -6699,9 +6853,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q078",
     "Text": "Welches sind Bücher von Jules Verne?",
     "Selected": true,
     "Age": 16,
+    "Category": "Sprache & Literatur",
     "Answers": [
       {
         "Text": "20.000 Meilen unter dem Meer",
@@ -6786,9 +6942,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q079",
     "Text": "Welche Gebiete waren Kolonien des Deutschen Kaiserreichs?",
     "Selected": true,
     "Age": 16,
+    "Category": "Geschichte & Politik",
     "Answers": [
       {
         "Text": "Angola",
@@ -6873,9 +7031,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q080",
     "Text": "Welche dieser deutschen Fußballspieler war Weltmeister?",
     "Selected": true,
     "Age": 16,
+    "Category": "Sport & Spiele",
     "Answers": [
       {
         "Text": "Bernd Hölzenbein",
@@ -6960,9 +7120,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q081",
     "Text": "Welches sind afrikanische Staaten?",
     "Selected": true,
     "Age": 16,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Bhutan",
@@ -7047,9 +7209,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q082",
     "Text": "Welches sind Berliner Bauwerke?",
     "Selected": true,
     "Age": 13,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Bauhaus Dessau",
@@ -7134,9 +7298,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q083",
     "Text": "Welche Inseln liegen im Atlantischen Ozean?",
     "Selected": true,
     "Age": 13,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Azoren",
@@ -7221,9 +7387,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q084",
     "Text": "Welche Tiere sind Wirbeltiere?",
     "Selected": true,
     "Age": 10,
+    "Category": "Natur & Tiere",
     "Answers": [
       {
         "Text": "Aal",
@@ -7308,9 +7476,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q085",
     "Text": "Welches sind Opern?",
     "Selected": true,
     "Age": 16,
+    "Category": "Musik, Film & Kunst",
     "Answers": [
       {
         "Text": "Aida",
@@ -7395,9 +7565,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q086",
     "Text": "Was gehört zu Spanien?",
     "Selected": true,
     "Age": 16,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Andorra",
@@ -7482,9 +7654,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q087",
     "Text": "Welches sind nordamerikanische Indianerstämme?",
     "Selected": true,
     "Age": 13,
+    "Category": "Geschichte & Politik",
     "Answers": [
       {
         "Text": "Aborigines",
@@ -7569,9 +7743,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q088",
     "Text": "Welches sind Gesamtsieger der Tour de France?",
     "Selected": true,
     "Age": 16,
+    "Category": "Sport & Spiele",
     "Answers": [
       {
         "Text": "Bernard Hinault",
@@ -7656,9 +7832,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q089",
     "Text": "Welche Städte liegen auf der Nordosthälfte der Weltkugel?",
     "Selected": true,
     "Age": 13,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Aden",
@@ -7743,9 +7921,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q090",
     "Text": "Welche Marken bauen Autos (Pkw)?",
     "Selected": true,
     "Age": 10,
+    "Category": "Wissenschaft & Technik",
     "Answers": [
       {
         "Text": "Bugatti",
@@ -7830,9 +8010,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q091",
     "Text": "Welche Staaten haben einen Monarchen als Staatsoberhaupt?",
     "Selected": true,
     "Age": 13,
+    "Category": "Geschichte & Politik",
     "Answers": [
       {
         "Text": "Australien",
@@ -7917,9 +8099,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q092",
     "Text": "Welches sind Blasinstrumente?",
     "Selected": true,
     "Age": 13,
+    "Category": "Musik, Film & Kunst",
     "Answers": [
       {
         "Text": "Celesta",
@@ -8004,9 +8188,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q093",
     "Text": "Welches sind Städte in Rheinland-Pfalz?",
     "Selected": true,
     "Age": 16,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Bad Neuenahr-Ahrweiler",
@@ -8091,9 +8277,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q094",
     "Text": "Welche Marken bauen oder bauten Motorräder?",
     "Selected": true,
     "Age": 16,
+    "Category": "Wissenschaft & Technik",
     "Answers": [
       {
         "Text": "BMW",
@@ -8178,9 +8366,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q095",
     "Text": "Wer war/ist amerikanischer Präsident?",
     "Selected": true,
     "Age": 13,
+    "Category": "Geschichte & Politik",
     "Answers": [
       {
         "Text": "Abraham Lincoln",
@@ -8265,9 +8455,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q096",
     "Text": "Wer wurde genau einmal Formel-1-Weltmeister?",
     "Selected": true,
     "Age": 16,
+    "Category": "Sport & Spiele",
     "Answers": [
       {
         "Text": "Alan Jones",
@@ -8352,9 +8544,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q097",
     "Text": "Wer hat mehr Länderspiele als Andreas Brehme (86)?",
     "Selected": true,
     "Age": 16,
+    "Category": "Sport & Spiele",
     "Answers": [
       {
         "Text": "Bastian Schweinsteiger",
@@ -8439,9 +8633,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q098",
     "Text": "Welches Lied ist von den Beatles?",
     "Selected": true,
     "Age": 16,
+    "Category": "Musik, Film & Kunst",
     "Answers": [
       {
         "Text": "(I Can't Get No) Satisfaction",
@@ -8526,9 +8722,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q099",
     "Text": "Welche Autos gab es mit Wankelmotor?",
     "Selected": true,
     "Age": 16,
+    "Category": "Wissenschaft & Technik",
     "Answers": [
       {
         "Text": "Audi A2",
@@ -8613,9 +8811,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q100",
     "Text": "Welche Autokennzeichen kommen aus Baden-Württemberg?",
     "Selected": true,
     "Age": 13,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "AB",
@@ -8700,9 +8900,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q101",
     "Text": "Welche Städte liegen südlicher als Freudenstadt (48,5° N)?",
     "Selected": true,
     "Age": 16,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Bratislava",
@@ -8787,9 +8989,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q102",
     "Text": "Welche Gleichnisse gibt es im Lukas-Evangelium?",
     "Selected": true,
     "Age": 16,
+    "Category": "Religion & Mythen",
     "Answers": [
       {
         "Text": "Arbeiter im Weinberg",
@@ -8874,9 +9078,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q103",
     "Text": "Welche Obstsorten sind Äpfel?",
     "Selected": true,
     "Age": 16,
+    "Category": "Natur & Tiere",
     "Answers": [
       {
         "Text": "Alexander Lucas",
@@ -8961,9 +9167,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q104",
     "Text": "Wer gehört zu den zwölf Jüngern (Aposteln) Jesu?",
     "Selected": true,
     "Age": 10,
+    "Category": "Religion & Mythen",
     "Answers": [
       {
         "Text": "Andreas",
@@ -9048,9 +9256,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q105",
     "Text": "Wer wird in der Bibel als Prophet bezeichnet?",
     "Selected": true,
     "Age": 16,
+    "Category": "Religion & Mythen",
     "Answers": [
       {
         "Text": "Ahija",
@@ -9135,9 +9345,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q106",
     "Text": "Welche Städte liegen in Sachsen?",
     "Selected": true,
     "Age": 16,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Altenburg",
@@ -9222,9 +9434,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q107",
     "Text": "Welche Bauteile hat ein reines Elektroauto?",
     "Selected": true,
     "Age": 16,
+    "Category": "Wissenschaft & Technik",
     "Answers": [
       {
         "Text": "12-Volt-Batterie",
@@ -9309,9 +9523,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q108",
     "Text": "Welche Bauwerke sind höher als der Kölner Dom (157 m)?",
     "Selected": true,
     "Age": 13,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Berliner Fernsehturm",
@@ -9396,9 +9612,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q109",
     "Text": "Welche Geräte wurden vor 1769 (Wattsche Dampfmaschine) erfunden?",
     "Selected": true,
     "Age": 16,
+    "Category": "Wissenschaft & Technik",
     "Answers": [
       {
         "Text": "Blitzableiter",
@@ -9483,9 +9701,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q110",
     "Text": "Wer hat den Eurovision Song Contest gewonnen?",
     "Selected": true,
     "Age": 16,
+    "Category": "Musik, Film & Kunst",
     "Answers": [
       {
         "Text": "ABBA",
@@ -9570,9 +9790,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q111",
     "Text": "Bei welchen Filmen führte Alfred Hitchcock Regie?",
     "Selected": true,
     "Age": 16,
+    "Category": "Musik, Film & Kunst",
     "Answers": [
       {
         "Text": "Bei Anruf Mord",
@@ -9657,9 +9879,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q112",
     "Text": "Welche Tiere sind Reptilien?",
     "Selected": true,
     "Age": 10,
+    "Category": "Natur & Tiere",
     "Answers": [
       {
         "Text": "Axolotl",
@@ -9744,9 +9968,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q113",
     "Text": "Welche Vereine waren bereits DFB-Pokalsieger?",
     "Selected": true,
     "Age": 16,
+    "Category": "Sport & Spiele",
     "Answers": [
       {
         "Text": "1. FC Union Berlin",
@@ -9831,9 +10057,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q114",
     "Text": "In welchen Städten fanden Olympische Sommerspiele statt?",
     "Selected": true,
     "Age": 13,
+    "Category": "Sport & Spiele",
     "Answers": [
       {
         "Text": "Amsterdam",
@@ -9918,9 +10146,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q115",
     "Text": "Welche Städte liegen in Mecklenburg-Vorpommern?",
     "Selected": true,
     "Age": 16,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Anklam",
@@ -10005,9 +10235,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q116",
     "Text": "In welchen Orten fanden Olympische Winterspiele statt?",
     "Selected": true,
     "Age": 16,
+    "Category": "Sport & Spiele",
     "Answers": [
       {
         "Text": "Berchtesgaden",
@@ -10092,9 +10324,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q117",
     "Text": "Welche davon sind Edelgase?",
     "Selected": true,
     "Age": 13,
+    "Category": "Wissenschaft & Technik",
     "Answers": [
       {
         "Text": "Stickstoff",
@@ -10179,9 +10413,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q118",
     "Text": "Welche Zahlen sind Primzahlen?",
     "Selected": true,
     "Age": 10,
+    "Category": "Wissenschaft & Technik",
     "Answers": [
       {
         "Text": "1",
@@ -10266,9 +10502,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q119",
     "Text": "Welche sind chemische Elemente (keine Verbindungen)?",
     "Selected": true,
     "Age": 13,
+    "Category": "Wissenschaft & Technik",
     "Answers": [
       {
         "Text": "Ammoniak",
@@ -10353,9 +10591,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q120",
     "Text": "Welche Städte sind Hauptstädte von EU-Ländern?",
     "Selected": true,
     "Age": 13,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Antwerpen",
@@ -10440,9 +10680,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q121",
     "Text": "Welche davon sind Programmiersprachen?",
     "Selected": true,
     "Age": 16,
+    "Category": "Wissenschaft & Technik",
     "Answers": [
       {
         "Text": "Laravel",
@@ -10527,9 +10769,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q122",
     "Text": "Welche Himmelskörper sind Monde?",
     "Selected": true,
     "Age": 10,
+    "Category": "Wissenschaft & Technik",
     "Answers": [
       {
         "Text": "Ceres",
@@ -10614,9 +10858,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q123",
     "Text": "Welche Bezeichnungen sind menschliche Knochen?",
     "Selected": true,
     "Age": 16,
+    "Category": "Natur & Tiere",
     "Answers": [
       {
         "Text": "Alveole",
@@ -10701,9 +10947,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q124",
     "Text": "Welche sind Alkalimetalle?",
     "Selected": true,
     "Age": 13,
+    "Category": "Wissenschaft & Technik",
     "Answers": [
       {
         "Text": "Aluminium",
@@ -10788,9 +11036,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q125",
     "Text": "Welche sind Halogene?",
     "Selected": true,
     "Age": 13,
+    "Category": "Wissenschaft & Technik",
     "Answers": [
       {
         "Text": "Argon",
@@ -10875,9 +11125,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q126",
     "Text": "Welche Tiere sind Säugetiere?",
     "Selected": true,
     "Age": 10,
+    "Category": "Natur & Tiere",
     "Answers": [
       {
         "Text": "Ameisenigel",
@@ -10962,9 +11214,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q127",
     "Text": "Welche Länder liegen in Südamerika?",
     "Selected": true,
     "Age": 13,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Belize",
@@ -11049,9 +11303,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q128",
     "Text": "Welche Zahlen sind Quadratzahlen?",
     "Selected": true,
     "Age": 10,
+    "Category": "Wissenschaft & Technik",
     "Answers": [
       {
         "Text": "1000",
@@ -11136,9 +11392,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q129",
     "Text": "Welche sind deutsche Bundesländer?",
     "Selected": true,
     "Age": 10,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Allgäu",
@@ -11223,9 +11481,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q130",
     "Text": "Welche Flüsse münden in die Nordsee?",
     "Selected": true,
     "Age": 13,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Dnepr",
@@ -11310,9 +11570,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q131",
     "Text": "Welche Gebirge liegen in Deutschland?",
     "Selected": true,
     "Age": 13,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Anden",
@@ -11397,9 +11659,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q132",
     "Text": "Welche sind Inselstaaten?",
     "Selected": true,
     "Age": 13,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Barbados",
@@ -11484,9 +11748,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q133",
     "Text": "Welche davon sind Betriebssysteme?",
     "Selected": true,
     "Age": 13,
+    "Category": "Wissenschaft & Technik",
     "Answers": [
       {
         "Text": "Unity",
@@ -11571,9 +11837,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q134",
     "Text": "Welche sind romanische Sprachen?",
     "Selected": true,
     "Age": 13,
+    "Category": "Sprache & Literatur",
     "Answers": [
       {
         "Text": "Albanisch",
@@ -11658,9 +11926,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q135",
     "Text": "Welche Größen sind SI-Basiseinheiten?",
     "Selected": true,
     "Age": 16,
+    "Category": "Wissenschaft & Technik",
     "Answers": [
       {
         "Text": "Kilogramm",
@@ -11745,9 +12015,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q136",
     "Text": "Welche europäischen Länder sind Binnenstaaten (kein Zugang zum Meer)?",
     "Selected": true,
     "Age": 13,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Albanien",
@@ -11832,9 +12104,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q137",
     "Text": "Welche Komponisten waren Zeitgenossen von Mozart (1756–1791)?",
     "Selected": true,
     "Age": 16,
+    "Category": "Musik, Film & Kunst",
     "Answers": [
       {
         "Text": "Antonio Salieri",
@@ -11919,9 +12193,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q138",
     "Text": "Welche Wörter im Deutschen sind Lehnwörter aus dem Französischen?",
     "Selected": true,
     "Age": 13,
+    "Category": "Sprache & Literatur",
     "Answers": [
       {
         "Text": "Büro",
@@ -12006,9 +12282,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q139",
     "Text": "Welche Literaturwerke sind Dramen (keine Romane/Novellen)?",
     "Selected": true,
     "Age": 16,
+    "Category": "Sprache & Literatur",
     "Answers": [
       {
         "Text": "Buddenbrooks",
@@ -12093,9 +12371,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q140",
     "Text": "Welche Städte sind Hauptstädte deutscher Bundesländer?",
     "Selected": true,
     "Age": 13,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Düsseldorf",
@@ -12180,9 +12460,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q141",
     "Text": "Welche Länder waren Gründungsmitglieder der EWG (Römische Verträge 1957)?",
     "Selected": true,
     "Age": 16,
+    "Category": "Geschichte & Politik",
     "Answers": [
       {
         "Text": "Niederlande",
@@ -12267,9 +12549,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q142",
     "Text": "Welche Inseln gehören politisch zu Italien?",
     "Selected": true,
     "Age": 13,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Capri",
@@ -12354,9 +12638,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q143",
     "Text": "Welche Gemälde/Werke gehören zum Barock?",
     "Selected": true,
     "Age": 16,
+    "Category": "Musik, Film & Kunst",
     "Answers": [
       {
         "Text": "Allegorie der Malerei (Vermeer)",
@@ -12441,9 +12727,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q144",
     "Text": "Welche Autor:innen erhielten den Literaturnobelpreis?",
     "Selected": true,
     "Age": 16,
+    "Category": "Sprache & Literatur",
     "Answers": [
       {
         "Text": "Albert Camus",
@@ -12528,9 +12816,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q145",
     "Text": "Welche Erfindungen stammen aus dem D-A-CH-Raum (Deutschland/Österreich/Schweiz)?",
     "Selected": true,
     "Age": 16,
+    "Category": "Wissenschaft & Technik",
     "Answers": [
       {
         "Text": "Plexiglas (PMMA)",
@@ -12615,9 +12905,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q146",
     "Text": "Wer von diesen Personen nutzte ein Pseudonym?",
     "Selected": true,
     "Age": 16,
+    "Category": "Sprache & Literatur",
     "Answers": [
       {
         "Text": "Mark Twain",
@@ -12702,9 +12994,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q147",
     "Text": "Welche der folgenden physikalischen Experimente wurden vor 1900 durchgeführt?",
     "Selected": true,
     "Age": 16,
+    "Category": "Wissenschaft & Technik",
     "Answers": [
       {
         "Text": "Michelson–Morley-Experiment",
@@ -12789,9 +13083,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q148",
     "Text": "Diese Himmelskörper wurden erst teleskopisch entdeckt (nicht schon in der Antike bekannt) – welche?",
     "Selected": true,
     "Age": 16,
+    "Category": "Wissenschaft & Technik",
     "Answers": [
       {
         "Text": "Uranus",
@@ -12876,9 +13172,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q149",
     "Text": "In die Donau münden – direkt oder über Nebenflüsse: Welche davon?",
     "Selected": true,
     "Age": 13,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Inn",
@@ -12963,9 +13261,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q150",
     "Text": "Aus der Sammlung der Brüder Grimm: Welche Märchen gehören dazu?",
     "Selected": true,
     "Age": 10,
+    "Category": "Sprache & Literatur",
     "Answers": [
       {
         "Text": "Brüderchen und Schwesterchen",
@@ -13050,9 +13350,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q151",
     "Text": "Als aktiv geltende Vulkane: Welche treffen zu?",
     "Selected": true,
     "Age": 13,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Aconcagua",
@@ -13137,9 +13439,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q152",
     "Text": "Wer komponierte im Zwölftonstil (Dodekaphonie)?",
     "Selected": true,
     "Age": 16,
+    "Category": "Musik, Film & Kunst",
     "Answers": [
       {
         "Text": "Arnold Schönberg",
@@ -13224,9 +13528,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q153",
     "Text": "UNESCO-Welterbe in Deutschland: Welche Stätten sind gelistet?",
     "Selected": true,
     "Age": 16,
+    "Category": "Geschichte & Politik",
     "Answers": [
       {
         "Text": "Allianz Arena",
@@ -13311,9 +13617,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q154",
     "Text": "Athen 1896: Welche Sportarten waren im Programm der ersten modernen Olympischen Spiele?",
     "Selected": true,
     "Age": 16,
+    "Category": "Sport & Spiele",
     "Answers": [
       {
         "Text": "Leichtathletik",
@@ -13398,9 +13706,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q155",
     "Text": "Aus der Antike stammende Philosophiebegriffe: Welche gehören dazu?",
     "Selected": true,
     "Age": 16,
+    "Category": "Sprache & Literatur",
     "Answers": [
       {
         "Text": "Stoizismus",
@@ -13485,9 +13795,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q156",
     "Text": "Zählen diese Sprachen zur indogermanischen Sprachfamilie?",
     "Selected": true,
     "Age": 16,
+    "Category": "Sprache & Literatur",
     "Answers": [
       {
         "Text": "Deutsch",
@@ -13572,9 +13884,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q157",
     "Text": "Welche Ereignisse fallen in Europa in die Jahre 1989/1990?",
     "Selected": true,
     "Age": 16,
+    "Category": "Geschichte & Politik",
     "Answers": [
       {
         "Text": "Fall der Berliner Mauer",
@@ -13659,9 +13973,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q158",
     "Text": "Wer gab berühmten mathematischen Sätzen seinen Namen?",
     "Selected": true,
     "Age": 16,
+    "Category": "Wissenschaft & Technik",
     "Answers": [
       {
         "Text": "Bayes",
@@ -13746,9 +14062,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q159",
     "Text": "Aus Giuseppe Verdis Feder – welche Operntitel gehören dazu?",
     "Selected": true,
     "Age": 16,
+    "Category": "Musik, Film & Kunst",
     "Answers": [
       {
         "Text": "Aida",
@@ -13833,9 +14151,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q160",
     "Text": "Hinter dem „Eisernen Vorhang“: Welche Städte lagen bis 1989 im Ostblock?",
     "Selected": true,
     "Age": 16,
+    "Category": "Geschichte & Politik",
     "Answers": [
       {
         "Text": "Belgrad",
@@ -13920,9 +14240,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q161",
     "Text": "Zwischen 1600 und 1800 entwickelt oder maßgeblich eingeführt – welche Messgeräte/Instrumente?",
     "Selected": true,
     "Age": 16,
+    "Category": "Wissenschaft & Technik",
     "Answers": [
       {
         "Text": "Barometer",
@@ -14007,9 +14329,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q162",
     "Text": "Wer gehörte dem Warschauer Pakt an?",
     "Selected": true,
     "Age": 16,
+    "Category": "Geschichte & Politik",
     "Answers": [
       {
         "Text": "UdSSR",
@@ -14094,9 +14418,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q163",
     "Text": "An der Ostseeküste gelegen – welche Städte trifft das zu?",
     "Selected": true,
     "Age": 13,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Amsterdam",
@@ -14181,9 +14507,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q164",
     "Text": "Von Shakespeare – welche Titel sind tatsächlich seine Stücke?",
     "Selected": true,
     "Age": 16,
+    "Category": "Sprache & Literatur",
     "Answers": [
       {
         "Text": "Hamlet",
@@ -14268,9 +14596,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q165",
     "Text": "Welche Staaten zählen zu den Alpenländern (im Bereich des Alpenbogens)?",
     "Selected": true,
     "Age": 13,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Österreich",
@@ -14355,9 +14685,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q166",
     "Text": "Welche Tiere sind Insekten?",
     "Selected": true,
     "Age": 10,
+    "Category": "Natur & Tiere",
     "Answers": [
       {
         "Text": "Ameise",
@@ -14442,9 +14774,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q167",
     "Text": "Welche Tiere sind Vögel?",
     "Selected": true,
     "Age": 10,
+    "Category": "Natur & Tiere",
     "Answers": [
       {
         "Text": "Eisvogel",
@@ -14529,9 +14863,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q168",
     "Text": "Welche Tiere halten einen echten Winterschlaf?",
     "Selected": true,
     "Age": 10,
+    "Category": "Natur & Tiere",
     "Answers": [
       {
         "Text": "Braunbär",
@@ -14616,9 +14952,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q169",
     "Text": "Welche Tiere sind Amphibien (Lurche)?",
     "Selected": true,
     "Age": 10,
+    "Category": "Natur & Tiere",
     "Answers": [
       {
         "Text": "Axolotl",
@@ -14703,9 +15041,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q170",
     "Text": "Welche Länder grenzen an Deutschland?",
     "Selected": true,
     "Age": 10,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Belgien",
@@ -14790,9 +15130,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q171",
     "Text": "Welche Wörter sind Adjektive (Wiewörter)?",
     "Selected": true,
     "Age": 10,
+    "Category": "Sprache & Literatur",
     "Answers": [
       {
         "Text": "damit",
@@ -14877,9 +15219,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q172",
     "Text": "Welche Zahlen sind durch 3 teilbar? (Tipp: Quersumme)",
     "Selected": true,
     "Age": 10,
+    "Category": "Wissenschaft & Technik",
     "Answers": [
       {
         "Text": "100",
@@ -14964,9 +15308,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q173",
     "Text": "Welche Rechnungen ergeben 24? (Punkt vor Strich!)",
     "Selected": true,
     "Age": 10,
+    "Category": "Wissenschaft & Technik",
     "Answers": [
       {
         "Text": "(2 + 4) · 4",
@@ -15051,9 +15397,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q174",
     "Text": "Welche Länder liegen ganz oder teilweise in Asien?",
     "Selected": true,
     "Age": 10,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Australien",
@@ -15138,9 +15486,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q175",
     "Text": "Welche Tiere leben in Afrika in freier Wildbahn?",
     "Selected": true,
     "Age": 10,
+    "Category": "Natur & Tiere",
     "Answers": [
       {
         "Text": "Erdmännchen",
@@ -15225,9 +15575,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q176",
     "Text": "Was wächst unter der Erde?",
     "Selected": true,
     "Age": 10,
+    "Category": "Natur & Tiere",
     "Answers": [
       {
         "Text": "Ananas",
@@ -15312,9 +15664,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q177",
     "Text": "Welche Musikinstrumente haben Saiten?",
     "Selected": true,
     "Age": 10,
+    "Category": "Musik, Film & Kunst",
     "Answers": [
       {
         "Text": "Akkordeon",
@@ -15399,9 +15753,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q178",
     "Text": "Welche Bücher hat Astrid Lindgren geschrieben?",
     "Selected": true,
     "Age": 10,
+    "Category": "Sprache & Literatur",
     "Answers": [
       {
         "Text": "Das Sams",
@@ -15486,9 +15842,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q179",
     "Text": "Welche Sportarten spielt man mit einem Ball?",
     "Selected": true,
     "Age": 10,
+    "Category": "Sport & Spiele",
     "Answers": [
       {
         "Text": "Baseball",
@@ -15573,9 +15931,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q180",
     "Text": "Was gehört zum Verdauungssystem des Menschen?",
     "Selected": true,
     "Age": 10,
+    "Category": "Natur & Tiere",
     "Answers": [
       {
         "Text": "Bauchspeicheldrüse",
@@ -15660,9 +16020,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q181",
     "Text": "Welche Städte liegen am Rhein?",
     "Selected": true,
     "Age": 10,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Basel",
@@ -15747,9 +16109,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q182",
     "Text": "Welche Tiere legen Eier?",
     "Selected": true,
     "Age": 10,
+    "Category": "Natur & Tiere",
     "Answers": [
       {
         "Text": "Ameisenigel",
@@ -15834,9 +16198,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q183",
     "Text": "Welche Längen sind MEHR als 1 Meter?",
     "Selected": true,
     "Age": 10,
+    "Category": "Wissenschaft & Technik",
     "Answers": [
       {
         "Text": "0,001 km",
@@ -15921,9 +16287,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q184",
     "Text": "Was gab es schon bei den alten Römern?",
     "Selected": true,
     "Age": 10,
+    "Category": "Geschichte & Politik",
     "Answers": [
       {
         "Text": "Aquädukte",
@@ -16008,9 +16376,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q185",
     "Text": "Was gehört zum alten Ägypten?",
     "Selected": true,
     "Age": 10,
+    "Category": "Geschichte & Politik",
     "Answers": [
       {
         "Text": "Abu Simbel",
@@ -16095,9 +16465,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q186",
     "Text": "ß oder ss? Welche Wörter schreibt man mit ß? (_ = Lücke)",
     "Selected": true,
     "Age": 10,
+    "Category": "Sprache & Literatur",
     "Answers": [
       {
         "Text": "bei_en",
@@ -16182,9 +16554,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q187",
     "Text": "Welche Tiere sind reine Pflanzenfresser?",
     "Selected": true,
     "Age": 10,
+    "Category": "Natur & Tiere",
     "Answers": [
       {
         "Text": "Biber",
@@ -16269,9 +16643,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q188",
     "Text": "Welche englischen Wörter sind Tiere?",
     "Selected": true,
     "Age": 10,
+    "Category": "Sprache & Literatur",
     "Answers": [
       {
         "Text": "bat",
@@ -16356,9 +16732,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q189",
     "Text": "Welche Flüsse fließen durch Baden-Württemberg?",
     "Selected": true,
     "Age": 10,
+    "Category": "Geografie",
     "Answers": [
       {
         "Text": "Brenz",
@@ -16443,9 +16821,11 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
+    "Id": "q190",
     "Text": "Welche Tiere sind Fische?",
     "Selected": true,
     "Age": 10,
+    "Category": "Natur & Tiere",
     "Answers": [
       {
         "Text": "Aal",

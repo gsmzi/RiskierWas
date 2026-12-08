@@ -981,3 +981,133 @@ body {
     height: 90px;
   }
 }
+
+/* ==================== VERSION 2.0 ==================== */
+/* Fächer-Auswahl */
+.category-selection {
+  margin-top: 4px;
+}
+
+.category-selection.disabled {
+  opacity: 0.4;
+  pointer-events: none;
+}
+
+.link-btn {
+  background: none;
+  border: none;
+  color: var(--color-blue-light);
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: normal;
+  padding: 0 4px;
+  text-decoration: underline;
+}
+
+.category-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.category-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  background: var(--bg-inner);
+  border: 2px solid rgba(255,255,255,0.12);
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 14px;
+  user-select: none;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.category-chip input {
+  display: none;
+}
+
+.category-chip:has(input:checked) {
+  border-color: var(--color-blue-light);
+  background: rgba(37, 99, 235, 0.15);
+}
+
+.category-chip:not(:has(input:checked)) {
+  color: var(--text-dim);
+  text-decoration: line-through;
+}
+
+.category-chip.empty {
+  opacity: 0.5;
+}
+
+.category-count {
+  font-size: 12px;
+  color: var(--color-green-light);
+}
+
+.option-row {
+  margin-top: 8px;
+  align-items: flex-start;
+}
+
+/* Punkte von Hand korrigieren */
+.team-card-score-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.score-adjust-btn {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 1px solid #555555;
+  background: #1F1F1F;
+  color: var(--text-muted);
+  font-size: 15px;
+  line-height: 1;
+  cursor: pointer;
+  opacity: 0.25;
+  transition: opacity 0.15s, background 0.15s;
+  padding: 0;
+}
+
+.team-card:hover .score-adjust-btn {
+  opacity: 1;
+}
+
+.score-adjust-btn:hover {
+  background: #333333;
+  color: white;
+}
+
+/* Spannungsmodus: markierte Antwort */
+.answer-btn.marked {
+  border: 3px solid var(--color-gold);
+  background: var(--color-gold-bg);
+  animation: marked-pulse 1s ease-in-out infinite;
+}
+
+@keyframes marked-pulse {
+  0%, 100% { box-shadow: 0 0 6px 0 rgba(255, 215, 0, 0.4); }
+  50% { box-shadow: 0 0 22px 4px rgba(255, 215, 0, 0.8); }
+}
+
+/* Editor: Prüfhinweise */
+.issue-badge {
+  color: #FBBF24;
+  font-size: 14px;
+  cursor: help;
+}
+
+.question-issues {
+  margin: 8px 0;
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  background: rgba(251, 191, 36, 0.12);
+  border: 1px solid rgba(251, 191, 36, 0.5);
+  color: #FCD34D;
+  font-size: 14px;
+}

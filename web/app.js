@@ -1,6 +1,6 @@
 /**
  * Riskier was! - Browser Version (Vanilla JS)
- * Version 1.9 – 08.12.2026
+ * Version 2.0 – 08.12.2026
  */
 
 (function () {
@@ -36,6 +36,7 @@
     baseNextPoints: 50,
     gameFinished: false,
     undoStack: [],
+    markedAnswer: null, // markierte, noch nicht aufgedeckte Antwort (Spannungsmodus)
     
     // Zoom
     fontScale: 1.0,
@@ -44,6 +45,7 @@
     
     // Editor State
     editorFilterSelected: false,
+    editorFilterIssues: false,
     editorSearchQuery: '',
     selectedEditorQuestion: null,
     editorDirty: false,
@@ -79,6 +81,11 @@
     selectionSummary: document.getElementById('selection-summary'),
     useEditorSelectionCheckbox: document.getElementById('use-editor-selection-checkbox'),
     moreOptions: document.getElementById('more-options'),
+    categorySelection: document.getElementById('category-selection'),
+    categoryOptions: document.getElementById('category-options'),
+    categoryAllBtn: document.getElementById('category-all-btn'),
+    confirmRevealCheckbox: document.getElementById('confirm-reveal-checkbox'),
+    soundCheckbox: document.getElementById('sound-checkbox'),
 
     // Game View
     gameTeamsContainer: document.getElementById('game-teams-container'),
@@ -90,6 +97,8 @@
     remainingWrongDisplay: document.getElementById('remaining-wrong-display'),
     zoomOutBtn: document.getElementById('zoom-out-btn'),
     zoomInBtn: document.getElementById('zoom-in-btn'),
+    soundBtn: document.getElementById('sound-btn'),
+    fullscreenBtn: document.getElementById('fullscreen-btn'),
     questionTextDisplay: document.getElementById('question-text-display'),
     questionProgress: document.getElementById('question-progress'),
     undoBtn: document.getElementById('undo-btn'),
@@ -120,6 +129,9 @@
     editorSelectedCount: document.getElementById('editor-selected-count'),
     editQuestionText: document.getElementById('edit-question-text'),
     editQuestionAge: document.getElementById('edit-question-age'),
+    editQuestionCategory: document.getElementById('edit-question-category'),
+    editQuestionIssues: document.getElementById('edit-question-issues'),
+    editorFilterIssues: document.getElementById('editor-filter-issues'),
     editAnswersList: document.getElementById('edit-answers-list'),
     editAddAnswerBtn: document.getElementById('edit-add-answer-btn'),
 
@@ -142,41 +154,141 @@
     setupEventListeners();
     updateFontScale(1.0);
     updateResumeButton();
+    registerServiceWorker();
+  }
+
+  // Offline-Nutzung und Installation als App (nur über http/https, nicht per Doppelklick)
+  function registerServiceWorker() {
+    if (!('serviceWorker' in navigator) || !/^https?:$/.test(location.protocol)) return;
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('sw.js').catch(err => console.warn('Service Worker nicht registriert', err));
+    });
   }
 
   const STORAGE_KEY = 'riskierwas_questions';
   const GAME_STORAGE_KEY = 'riskierwas_game';
   const MAX_UNDO = 100;
   const SETTINGS_KEY = 'riskierwas_settings';
-  // Texte der Standardfragen, die der gespeicherte eigene Stand schon „kennt“
+  // Alte Liste der bekannten Standardfragen (Fragetexte, bis Version 1.9)
   const KNOWN_DEFAULTS_KEY = 'riskierwas_known_defaults';
-
-  function defaultQuestionTexts() {
-    return (window.DEFAULT_QUESTIONS || []).map(q => String(pick(q, 'Text') ?? '').trim());
-  }
+  // IDs der Standardfragen, die der gespeicherte eigene Stand schon „kennt“ (ab Version 2.0)
+  const KNOWN_DEFAULT_IDS_KEY = 'riskierwas_known_default_ids';
 
   function rememberKnownDefaults() {
     try {
-      localStorage.setItem(KNOWN_DEFAULTS_KEY, JSON.stringify(defaultQuestionTexts()));
+      const ids = (window.DEFAULT_QUESTIONS || []).map(q => pick(q, 'Id')).filter(Boolean);
+      localStorage.setItem(KNOWN_DEFAULT_IDS_KEY, JSON.stringify(ids));
+      localStorage.removeItem(KNOWN_DEFAULTS_KEY);
     } catch (e) { /* ignorieren */ }
   }
 
-  // Neue Standardfragen (z. B. nach einem Update) in den gespeicherten Stand übernehmen.
-  // Fragen, die es schon früher gab und die gelöscht wurden, kommen nicht zurück.
-  function mergeNewDefaultQuestions() {
-    const defaults = window.DEFAULT_QUESTIONS;
-    if (!Array.isArray(defaults) || defaults.length === 0) return 0;
+  // FNV-1a über UTF-16-Codeeinheiten; muss zu tools/fragen_aktualisieren.py passen.
+  function fnv1a(str, basis) {
+    let h = basis >>> 0;
+    for (let i = 0; i < str.length; i++) {
+      h ^= str.charCodeAt(i);
+      h = Math.imul(h, 0x01000193) >>> 0;
+    }
+    return h;
+  }
+
+  // Fingerabdruck aus Fragetext und Antworten (ohne Auswahl, Altersstufe, Kategorie)
+  function questionHash(q) {
+    const parts = [String(q.Text || '').trim()];
+    (q.Answers || []).forEach(a => {
+      parts.push([String(a.Text || '').trim(), a.Correct === true ? '1' : '0', String(a.Comment || '').trim()].join('\u0002'));
+    });
+    const s = parts.join('\u0001');
+    const hex = n => n.toString(16).padStart(8, '0');
+    return hex(fnv1a(s, 0x811C9DC5)) + hex(fnv1a(s, 0x01000193));
+  }
+
+  // Gleicht einen im Browser gespeicherten Stand mit den mitgelieferten Standardfragen ab:
+  // - Standardfragen, die nie selbst bearbeitet wurden, werden durch ihre neue Fassung ersetzt
+  //   (die Häkchen-Auswahl bleibt erhalten).
+  // - Neue Standardfragen werden ergänzt. Selbst gelöschte kommen nicht zurück.
+  // - Selbst bearbeitete Fragen bleiben unverändert.
+  function syncDefaultQuestions() {
+    const result = { updated: 0, added: 0 };
+    const defaults = normalizeQuestions(window.DEFAULT_QUESTIONS || []).filter(d => d.Id);
+    if (defaults.length === 0) return result;
+    const byId = new Map(defaults.map(d => [d.Id, d]));
+    const history = window.DEFAULT_QUESTION_HISTORY || {};
+    const histHashes = history.hashes || {};
+    const histTexts = history.texts || {};
+    const currentHashes = new Map(defaults.map(d => [questionHash(d), d.Id]));
+
+    const before = JSON.stringify(state.questions);
+    const unmodifiedSeen = new Set();
+    const list = [];
+    state.questions.forEach(q => {
+      const h = questionHash(q);
+      const id = currentHashes.get(h) || histHashes[h];
+      if (id && byId.has(id)) {
+        // Unveränderte Fassung einer Standardfrage. Doppelte (z. B. alte und neue Fassung
+        // nebeneinander nach früheren Updates) werden zusammengeführt.
+        if (unmodifiedSeen.has(id)) return;
+        unmodifiedSeen.add(id);
+        const d = byId.get(id);
+        if (currentHashes.get(h) === id) {
+          list.push({ ...q, Id: id, Category: q.Category || d.Category });
+        } else {
+          list.push({ ...d, Answers: d.Answers.map(a => ({ ...a })), Selected: q.Selected });
+          result.updated++;
+        }
+      } else {
+        if (!q.Id) {
+          const tid = histTexts[String(q.Text || '').trim()];
+          if (tid && byId.has(tid)) q.Id = tid; // selbst bearbeitete Standardfrage
+        }
+        list.push(q);
+      }
+    });
+
     let known = null;
-    try { known = JSON.parse(localStorage.getItem(KNOWN_DEFAULTS_KEY) || 'null'); } catch (e) { known = null; }
-    const present = new Set(state.questions.map(q => q.Text.trim()));
-    const knownSet = new Set(Array.isArray(known) ? known : present);
-    const newOnes = normalizeQuestions(defaults).filter(q => !knownSet.has(q.Text.trim()) && !present.has(q.Text.trim()));
-    if (newOnes.length > 0) {
-      state.questions.push(...newOnes);
-      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state.questions)); } catch (e) { /* ignorieren */ }
+    try { known = JSON.parse(localStorage.getItem(KNOWN_DEFAULT_IDS_KEY) || 'null'); } catch (e) { known = null; }
+    if (!Array.isArray(known)) {
+      let legacyTexts = null;
+      try { legacyTexts = JSON.parse(localStorage.getItem(KNOWN_DEFAULTS_KEY) || 'null'); } catch (e) { legacyTexts = null; }
+      known = Array.isArray(legacyTexts) ? legacyTexts.map(t => histTexts[String(t).trim()]).filter(Boolean) : [];
+    }
+    const knownSet = new Set(known);
+    const present = new Set(list.map(q => q.Id).filter(Boolean));
+    defaults.forEach(d => {
+      if (!present.has(d.Id) && !knownSet.has(d.Id)) {
+        list.push({ ...d, Answers: d.Answers.map(a => ({ ...a })) });
+        result.added++;
+      }
+    });
+
+    state.questions = list;
+    if (JSON.stringify(list) !== before) {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(list)); } catch (e) { /* ignorieren */ }
     }
     rememberKnownDefaults();
-    return newOnes.length;
+    return result;
+  }
+
+  // Fächer (müssen zu CATEGORIES in tools/fragen_aktualisieren.py passen)
+  const CATEGORIES = [
+    'Geografie',
+    'Geschichte & Politik',
+    'Natur & Tiere',
+    'Wissenschaft & Technik',
+    'Sprache & Literatur',
+    'Musik, Film & Kunst',
+    'Religion & Mythen',
+    'Sport & Spiele'
+  ];
+  const OTHER_CATEGORY = 'Sonstiges';
+
+  function normalizeCategory(value) {
+    const v = String(value ?? '').trim();
+    return CATEGORIES.includes(v) ? v : null;
+  }
+
+  function categoryOf(q) {
+    return q.Category || OTHER_CATEGORY;
   }
 
   // Altersstufen: Mindestalter der Spielenden
@@ -199,9 +311,24 @@
     return map;
   }
 
+  // Kategorien der mitgelieferten Fragen, nach ID und nach Fragetext
+  function defaultCategoryLookup() {
+    const byId = new Map();
+    const byText = new Map();
+    (window.DEFAULT_QUESTIONS || []).forEach(q => {
+      const cat = normalizeCategory(pick(q, 'Category'));
+      if (!cat) return;
+      const id = pick(q, 'Id');
+      if (id) byId.set(id, cat);
+      byText.set(String(pick(q, 'Text') ?? '').trim(), cat);
+    });
+    return { byId, byText };
+  }
+
   // ==================== EINSTELLUNGEN (Startbildschirm) ====================
   const settings = {
     ages: [10, 13, 16],
+    excludedCategories: [],
     questionCount: 20,
     allQuestions: false,
     shuffle: true,
@@ -209,7 +336,9 @@
     teamCount: 2,
     teamNames: ['Team 1', 'Team 2', 'Team 3', 'Team 4'],
     enablePointDecay: false,
-    pointDecaySeconds: 10
+    pointDecaySeconds: 10,
+    confirmReveal: false,
+    sound: true
   };
 
   function loadSettings() {
@@ -218,6 +347,7 @@
       if (saved && typeof saved === 'object') Object.assign(settings, saved);
     } catch (e) { /* ignorieren */ }
     settings.ages = (Array.isArray(settings.ages) ? settings.ages : []).map(normalizeAge).filter(Boolean);
+    settings.excludedCategories = Array.isArray(settings.excludedCategories) ? settings.excludedCategories.map(String) : [];
     settings.teamNames.forEach((n, i) => { if (state.teams[i] && n) state.teams[i].name = n; });
     state.teamCount = Math.min(4, Math.max(2, parseInt(settings.teamCount, 10) || 2));
   }
@@ -239,6 +369,8 @@
     dom.teamCountSelect.value = String(state.teamCount);
     dom.pointDecayCheckbox.checked = settings.enablePointDecay;
     dom.pointDecaySeconds.value = settings.pointDecaySeconds;
+    dom.confirmRevealCheckbox.checked = settings.confirmReveal;
+    dom.soundCheckbox.checked = settings.sound;
     if (settings.useEditorSelection) dom.moreOptions.open = true;
     updateSelectionSummary();
   }
@@ -251,6 +383,8 @@
     settings.useEditorSelection = dom.useEditorSelectionCheckbox.checked;
     settings.enablePointDecay = dom.pointDecayCheckbox.checked;
     settings.pointDecaySeconds = Math.max(1, parseInt(dom.pointDecaySeconds.value, 10) || 10);
+    settings.confirmReveal = dom.confirmRevealCheckbox.checked;
+    settings.sound = dom.soundCheckbox.checked;
     saveSettings();
     updateSelectionSummary();
   }
@@ -260,7 +394,42 @@
     if (settings.useEditorSelection) {
       return state.questions.filter(q => q.Selected !== false);
     }
-    return state.questions.filter(q => settings.ages.includes(q.Age || DEFAULT_AGE));
+    return state.questions.filter(q => settings.ages.includes(q.Age || DEFAULT_AGE) &&
+      !settings.excludedCategories.includes(categoryOf(q)));
+  }
+
+  // Fächer-Auswahl: Schaltflächen mit Anzahl der Fragen in den gewählten Altersstufen
+  function renderCategoryOptions() {
+    if (!dom.categoryOptions) return;
+    const inAges = state.questions.filter(q => settings.ages.includes(q.Age || DEFAULT_AGE));
+    const cats = CATEGORIES.slice();
+    if (state.questions.some(q => !q.Category)) cats.push(OTHER_CATEGORY);
+    dom.categoryOptions.innerHTML = '';
+    cats.forEach(cat => {
+      const n = inAges.filter(q => categoryOf(q) === cat).length;
+      const label = document.createElement('label');
+      label.className = 'category-chip' + (n === 0 ? ' empty' : '');
+      label.innerHTML = `<input type="checkbox" ${settings.excludedCategories.includes(cat) ? '' : 'checked'}>
+        <span>${escapeHtml(cat)}</span><span class="category-count">${n}</span>`;
+      label.querySelector('input').addEventListener('change', (e) => {
+        const set = new Set(settings.excludedCategories);
+        if (e.target.checked) set.delete(cat); else set.add(cat);
+        settings.excludedCategories = Array.from(set);
+        saveSettings();
+        updateSelectionSummary();
+      });
+      dom.categoryOptions.appendChild(label);
+    });
+    const allOn = cats.every(c => !settings.excludedCategories.includes(c));
+    dom.categoryAllBtn.textContent = allOn ? 'keine' : 'alle';
+  }
+
+  function toggleAllCategories() {
+    const cats = CATEGORIES.concat([OTHER_CATEGORY]);
+    const allOn = cats.every(c => !settings.excludedCategories.includes(c));
+    settings.excludedCategories = allOn ? cats : [];
+    saveSettings();
+    updateSelectionSummary();
   }
 
   function buildGameQuestionList() {
@@ -285,6 +454,8 @@
       if (el) el.textContent = `${n} ${n === 1 ? 'Frage' : 'Fragen'}`;
     });
     dom.ageSelection.classList.toggle('disabled', settings.useEditorSelection);
+    dom.categorySelection.classList.toggle('disabled', settings.useEditorSelection);
+    renderCategoryOptions();
     dom.questionCountInput.disabled = settings.allQuestions;
 
     const pool = getQuestionPool();
@@ -293,7 +464,7 @@
     if (pool.length === 0) {
       text = settings.useEditorSelection
         ? '⚠ Im Frageneditor ist keine Frage angehakt.'
-        : '⚠ Bitte mindestens eine Altersstufe auswählen.';
+        : '⚠ Bitte mindestens eine Altersstufe und ein Fach auswählen.';
     } else {
       const source = settings.useEditorSelection ? 'im Editor angehakten' : 'passenden';
       text = count < pool.length
@@ -319,13 +490,17 @@
   function normalizeQuestions(list) {
     if (!Array.isArray(list)) return [];
     const knownAges = defaultAgeByText();
+    const knownCats = defaultCategoryLookup();
     return list.map(q => {
       const answers = pick(q, 'Answers');
       const text = String(pick(q, 'Text') ?? '');
+      const id = pick(q, 'Id') ? String(pick(q, 'Id')) : null;
       return {
+        Id: id,
         Text: text,
         Selected: pick(q, 'Selected') !== false,
         Age: normalizeAge(pick(q, 'Age')) || knownAges.get(text.trim()) || DEFAULT_AGE,
+        Category: normalizeCategory(pick(q, 'Category')) || (id && knownCats.byId.get(id)) || knownCats.byText.get(text.trim()) || null,
         Answers: (Array.isArray(answers) ? answers : []).map(a => ({
           Text: String(pick(a, 'Text') ?? ''),
           Correct: pick(a, 'Correct') === true,
@@ -365,11 +540,12 @@
       try {
         state.questions = normalizeQuestions(JSON.parse(saved));
         state.questionSource = 'saved';
-        const added = mergeNewDefaultQuestions();
+        const { updated, added } = syncDefaultQuestions();
         updateQuestionsStatus();
-        if (added > 0) {
-          setTimeout(() => showToast(`${added} neue Standardfragen ergänzt.`), 300);
-        }
+        const parts = [];
+        if (updated > 0) parts.push(`${updated} Standardfragen aktualisiert`);
+        if (added > 0) parts.push(`${added} neue ergänzt`);
+        if (parts.length) setTimeout(() => showToast(parts.join(', ') + '.'), 300);
         return;
       } catch (e) {
         console.error('Error loading questions from localStorage', e);
@@ -385,6 +561,8 @@
       'Die mitgelieferten Standardfragen laden? Der im Browser gespeicherte eigene Stand wird dabei gelöscht.',
       () => {
         localStorage.removeItem(STORAGE_KEY);
+        localStorage.removeItem(KNOWN_DEFAULT_IDS_KEY);
+        localStorage.removeItem(KNOWN_DEFAULTS_KEY);
         loadDefaultQuestions();
         showToast('Standardfragen geladen.');
       });
@@ -543,6 +721,7 @@
       return;
     }
     stopDecayTimer();
+    state.markedAnswer = null;
     applyGameState(state.undoStack.pop());
     if (state.currentView !== 'game') switchView('game');
     if (!isQuestionFinished()) startDecayTimer();
@@ -619,7 +798,9 @@
     stopDecayTimer();
     bankCurrentTeamScore();
     state.gameFinished = true;
+    state.markedAnswer = null;
     persistGame();
+    playSound('finish');
     renderEndView();
     switchView('end');
   }
@@ -689,6 +870,7 @@
     const isLast = state.questionIndex >= total - 1;
     dom.nextQuestionBtn.textContent = isLast ? 'Spiel beenden 🏁' : 'Nächste Frage';
     dom.undoBtn.disabled = state.undoStack.length === 0;
+    updateSoundButton();
   }
 
   function renderGameTeams() {
@@ -699,8 +881,19 @@
       card.className = `team-card ${isActive ? 'active' : ''}`;
       card.innerHTML = `
         <div class="team-card-name">${escapeHtml(team.name)}</div>
-        <div class="team-card-score">${team.score}</div>
+        <div class="team-card-score-row">
+          <button class="score-adjust-btn" data-delta="-50" title="50 Punkte abziehen (mit Umschalt: 10)">−</button>
+          <div class="team-card-score">${team.score}</div>
+          <button class="score-adjust-btn" data-delta="50" title="50 Punkte gutschreiben (mit Umschalt: 10)">+</button>
+        </div>
       `;
+      card.querySelectorAll('.score-adjust-btn').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          const sign = parseInt(btn.dataset.delta, 10) < 0 ? -1 : 1;
+          adjustScore(idx, sign * (e.shiftKey ? 10 : 50));
+          btn.blur();
+        });
+      });
       dom.gameTeamsContainer.appendChild(card);
     });
   }
@@ -733,7 +926,8 @@
         ${comment}
       `;
 
-      btn.addEventListener('click', () => revealAnswer(idx));
+      if (state.markedAnswer === idx && !ans.Revealed) btn.classList.add('marked');
+      btn.addEventListener('click', () => answerClicked(idx));
       dom.answersGrid.appendChild(btn);
     });
   }
@@ -753,6 +947,37 @@
     dom.infoLineText.textContent = `Richtig ${revealedCorrect}/${correctTotal} | Falsch ${revealedWrong} | Runde: ${roundScore} | Aktuelle Antwort wert: ${state.nextPoints}`;
   }
 
+  // Punkte von Hand korrigieren (z. B. Sonderregeln oder Fehler); rückgängig machbar
+  function adjustScore(teamIndex, delta) {
+    const team = state.activeTeams[teamIndex];
+    if (!team) return;
+    pushUndo();
+    team.score += delta;
+    renderGameUI();
+    persistGame();
+    showToast(`${team.name}: ${delta > 0 ? '+' : '−'}${Math.abs(delta)} Punkte`);
+  }
+
+  // Spannungsmodus: erster Klick markiert, zweiter Klick (oder Enter) deckt auf
+  function answerClicked(index) {
+    const answer = state.currentQuestion && state.currentQuestion.Answers && state.currentQuestion.Answers[index];
+    if (!answer || answer.Revealed) return;
+    if (settings.confirmReveal && state.markedAnswer !== index) {
+      state.markedAnswer = index;
+      playSound('mark');
+      renderQuestionAndAnswers();
+      return;
+    }
+    revealAnswer(index);
+  }
+
+  function unmarkAnswer() {
+    if (state.markedAnswer === null) return false;
+    state.markedAnswer = null;
+    renderQuestionAndAnswers();
+    return true;
+  }
+
   function revealAnswer(index) {
     if (!state.currentQuestion || !state.currentQuestion.Answers) return;
     const answer = state.currentQuestion.Answers[index];
@@ -761,7 +986,9 @@
     pushUndo();
     stopDecayTimer();
 
+    state.markedAnswer = null;
     answer.Revealed = true;
+    playSound(answer.Correct ? 'correct' : 'wrong');
     const currentTeam = state.activeTeams[state.activeTeamIndex];
 
     if (answer.Correct) {
@@ -826,6 +1053,7 @@
     if (!state.currentQuestion) return;
     stopDecayTimer();
     bankCurrentTeamScore();
+    state.markedAnswer = null;
 
     if (state.activeTeams.length > 0) {
       state.activeTeamIndex = (state.activeTeamIndex + 1) % state.activeTeams.length;
@@ -875,6 +1103,7 @@
 
     state.baseNextPoints = 50;
     state.nextPoints = 50;
+    state.markedAnswer = null;
 
     startDecayTimer();
     renderGameUI();
@@ -938,6 +1167,57 @@
     renderGameUI();
   }
 
+  // ==================== TÖNE ====================
+  // Kurze, im Browser erzeugte Töne (keine Audiodateien nötig)
+  let audioCtx = null;
+
+  function playSound(kind) {
+    if (!settings.sound) return;
+    try {
+      const Ctx = window.AudioContext || window.webkitAudioContext;
+      if (!Ctx) return;
+      if (!audioCtx) audioCtx = new Ctx();
+      if (audioCtx.state === 'suspended') audioCtx.resume();
+      const t0 = audioCtx.currentTime;
+      const tone = (freq, start, dur, type = 'sine', vol = 0.18, freqEnd = null) => {
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = type;
+        osc.frequency.setValueAtTime(freq, t0 + start);
+        if (freqEnd) osc.frequency.exponentialRampToValueAtTime(freqEnd, t0 + start + dur);
+        gain.gain.setValueAtTime(0.0001, t0 + start);
+        gain.gain.exponentialRampToValueAtTime(vol, t0 + start + 0.02);
+        gain.gain.exponentialRampToValueAtTime(0.0001, t0 + start + dur);
+        osc.connect(gain).connect(audioCtx.destination);
+        osc.start(t0 + start);
+        osc.stop(t0 + start + dur + 0.05);
+      };
+      if (kind === 'correct') {
+        tone(660, 0, 0.15, 'triangle');
+        tone(880, 0.12, 0.3, 'triangle');
+      } else if (kind === 'wrong') {
+        tone(220, 0, 0.45, 'sawtooth', 0.12, 110);
+      } else if (kind === 'mark') {
+        tone(520, 0, 0.08, 'sine', 0.08);
+      } else if (kind === 'finish') {
+        [523, 659, 784, 1047].forEach((f, i) => tone(f, i * 0.14, i === 3 ? 0.6 : 0.18, 'triangle'));
+      }
+    } catch (e) { /* Ton ist nicht wichtig */ }
+  }
+
+  function toggleSound() {
+    settings.sound = !settings.sound;
+    dom.soundCheckbox.checked = settings.sound;
+    saveSettings();
+    updateSoundButton();
+    showToast(settings.sound ? 'Töne an' : 'Töne aus');
+  }
+
+  function updateSoundButton() {
+    dom.soundBtn.textContent = settings.sound ? '🔊' : '🔇';
+    dom.soundBtn.title = settings.sound ? 'Töne ausschalten (M)' : 'Töne einschalten (M)';
+  }
+
   // ==================== ZOOM ====================
   function updateFontScale(scale) {
     state.fontScale = Math.min(state.maxFontScale, Math.max(state.minFontScale, Math.round(scale * 10) / 10));
@@ -952,11 +1232,39 @@
     renderEditorDetail();
   }
 
+  // Hinweise auf Probleme einer Frage (für den Editor)
+  function questionIssues(q) {
+    const issues = [];
+    const answers = q.Answers || [];
+    const texts = answers.map(a => String(a.Text || '').trim());
+    if (!String(q.Text || '').trim()) issues.push('Fragetext fehlt');
+    if (answers.length !== 16) issues.push(`${answers.length} statt 16 Antworten`);
+    if (texts.some(t => !t)) issues.push('leere Antwort');
+    const lower = texts.filter(Boolean).map(t => t.toLowerCase());
+    const dups = Array.from(new Set(lower.filter((t, i) => lower.indexOf(t) !== i)));
+    if (dups.length) issues.push(`doppelte Antwort: ${dups.join(', ')}`);
+    if (answers.length && !answers.some(a => a.Correct)) issues.push('keine richtige Antwort');
+    if (answers.length && answers.every(a => a.Correct)) issues.push('keine falsche Antwort');
+    const sameText = state.questions.filter(o => String(o.Text || '').trim().toLowerCase() === String(q.Text || '').trim().toLowerCase());
+    if (sameText.length > 1) issues.push('Frage kommt mehrfach vor');
+    return issues;
+  }
+
+  function renderQuestionIssues() {
+    const q = state.selectedEditorQuestion;
+    const issues = q ? questionIssues(q) : [];
+    dom.editQuestionIssues.classList.toggle('hidden', issues.length === 0);
+    dom.editQuestionIssues.textContent = issues.length ? '⚠ ' + issues.join(' · ') : '';
+  }
+
   function getVisibleEditorQuestions() {
     const query = state.editorSearchQuery.toLowerCase().trim();
     let visible = state.questions;
     if (state.editorFilterSelected) {
       visible = visible.filter(q => q.Selected !== false);
+    }
+    if (state.editorFilterIssues) {
+      visible = visible.filter(q => questionIssues(q).length > 0);
     }
     if (query) {
       visible = visible.filter(q => (q.Text || '').toLowerCase().includes(query));
@@ -1025,12 +1333,15 @@
   function renderEditorQuestionList() {
     dom.editorQuestionsList.innerHTML = '';
     const selectedCount = state.questions.filter(q => q.Selected !== false).length;
-    dom.editorSelectedCount.textContent = `– ${selectedCount} von ${state.questions.length} ausgewählt`;
+    const issueCount = state.questions.filter(q => questionIssues(q).length > 0).length;
+    dom.editorSelectedCount.textContent = `– ${selectedCount} von ${state.questions.length} ausgewählt` +
+      (issueCount ? ` · ⚠ ${issueCount} mit Hinweisen` : '');
 
     const visibleQuestions = getVisibleEditorQuestions();
 
     visibleQuestions.forEach((q) => {
       const isSelected = (state.selectedEditorQuestion === q);
+      const issues = questionIssues(q);
 
       const item = document.createElement('div');
       item.className = `question-list-item ${isSelected ? 'selected-item' : ''}`;
@@ -1039,6 +1350,7 @@
         <button class="btn btn-secondary q-order-btn q-up-btn" title="Nach oben">↑</button>
         <button class="btn btn-secondary q-order-btn q-down-btn" title="Nach unten">↓</button>
         <span class="q-text-preview">${escapeHtml(q.Text || 'Ohne Titel')}</span>
+        ${issues.length ? `<span class="issue-badge" title="${escapeHtml(issues.join(' · '))}">⚠</span>` : ''}
         <span class="age-badge" title="Altersstufe">ab ${q.Age || DEFAULT_AGE}</span>
         <button class="btn btn-secondary q-delete-btn" title="Löschen">✕</button>
       `;
@@ -1109,6 +1421,8 @@
       dom.editQuestionText.value = '';
       dom.editQuestionText.disabled = true;
       dom.editQuestionAge.disabled = true;
+      dom.editQuestionCategory.disabled = true;
+      renderQuestionIssues();
       dom.editAnswersList.innerHTML = '<p class="hint-text">Wähle links eine Frage aus oder erstelle eine neue.</p>';
       dom.editAddAnswerBtn.disabled = true;
       return;
@@ -1117,6 +1431,9 @@
     dom.editQuestionText.disabled = false;
     dom.editQuestionAge.disabled = false;
     dom.editQuestionAge.value = String(q.Age || DEFAULT_AGE);
+    dom.editQuestionCategory.disabled = false;
+    dom.editQuestionCategory.value = q.Category || '';
+    renderQuestionIssues();
     dom.editAddAnswerBtn.disabled = (q.Answers && q.Answers.length >= 16);
     dom.editQuestionText.value = q.Text || '';
 
@@ -1143,6 +1460,7 @@
       row.querySelector('.ans-text-input').addEventListener('input', (e) => {
         ans.Text = e.target.value;
         markEditorDirty();
+        refreshIssuesSoon();
       });
       row.querySelector('.ans-comment-input').addEventListener('input', (e) => {
         ans.Comment = e.target.value || null;
@@ -1151,22 +1469,37 @@
       row.querySelector('.ans-correct-checkbox').addEventListener('change', (e) => {
         ans.Correct = e.target.checked;
         markEditorDirty();
+        refreshIssuesSoon();
       });
       row.querySelector('.ans-delete-btn').addEventListener('click', () => {
         q.Answers.splice(idx, 1);
         markEditorDirty();
-        renderEditorDetail();
+        renderEditor();
       });
 
       dom.editAnswersList.appendChild(row);
     });
   }
 
+  // Hinweise nach Eingaben verzögert aktualisieren (Liste neu zeichnen kostet Zeit)
+  let issuesTimer = null;
+  function refreshIssuesSoon() {
+    renderQuestionIssues();
+    clearTimeout(issuesTimer);
+    issuesTimer = setTimeout(() => {
+      const scroll = dom.editorQuestionsList.scrollTop;
+      renderEditorQuestionList();
+      dom.editorQuestionsList.scrollTop = scroll;
+    }, 600);
+  }
+
   function addQuestion() {
     const newQ = {
+      Id: null,
       Text: 'Neue Frage',
       Selected: true,
       Age: DEFAULT_AGE,
+      Category: null,
       Answers: [
         { Text: 'Antwort 1', Correct: true, Comment: null },
         { Text: 'Antwort 2', Correct: false, Comment: null }
@@ -1189,7 +1522,7 @@
       Comment: null
     });
     markEditorDirty();
-    renderEditorDetail();
+    renderEditor();
   }
 
   function saveQuestionsToStorage() {
@@ -1307,7 +1640,8 @@
     });
 
     [...dom.ageCheckboxes, dom.questionCountAll, dom.shuffleQuestionsCheckbox,
-      dom.useEditorSelectionCheckbox, dom.pointDecayCheckbox].forEach(el => {
+      dom.useEditorSelectionCheckbox, dom.pointDecayCheckbox, dom.confirmRevealCheckbox,
+      dom.soundCheckbox].forEach(el => {
       el.addEventListener('change', readStartViewSettings);
     });
     [dom.questionCountInput, dom.pointDecaySeconds].forEach(el => {
@@ -1315,6 +1649,7 @@
     });
 
     dom.startGameBtn.addEventListener('click', startGame);
+    dom.categoryAllBtn.addEventListener('click', toggleAllCategories);
 
     dom.openEditorBtn.addEventListener('click', openEditor);
     dom.resumeGameBtn.addEventListener('click', resumeGame);
@@ -1360,6 +1695,9 @@
 
     dom.zoomOutBtn.addEventListener('click', () => updateFontScale(state.fontScale - 0.1));
     dom.zoomInBtn.addEventListener('click', () => updateFontScale(state.fontScale + 0.1));
+    dom.soundBtn.addEventListener('click', () => { toggleSound(); dom.soundBtn.blur(); });
+    dom.fullscreenBtn.addEventListener('click', () => { toggleFullscreen(); dom.fullscreenBtn.blur(); });
+    ['fullscreenchange', 'webkitfullscreenchange'].forEach(ev => document.addEventListener(ev, updateFullscreenButton));
 
     // Editor View
     dom.editorBackBtn.addEventListener('click', leaveEditor);
@@ -1373,6 +1711,17 @@
     dom.editorFilterSelected.addEventListener('change', (e) => {
       state.editorFilterSelected = e.target.checked;
       renderEditorQuestionList();
+    });
+
+    dom.editorFilterIssues.addEventListener('change', (e) => {
+      state.editorFilterIssues = e.target.checked;
+      renderEditorQuestionList();
+    });
+
+    dom.editQuestionCategory.addEventListener('change', (e) => {
+      if (!state.selectedEditorQuestion) return;
+      state.selectedEditorQuestion.Category = normalizeCategory(e.target.value);
+      markEditorDirty();
     });
 
     dom.editorSearchInput.addEventListener('input', (e) => {
@@ -1394,6 +1743,7 @@
         // update preview in left list
         const preview = dom.editorQuestionsList.querySelector('.selected-item .q-text-preview');
         if (preview) preview.textContent = e.target.value || 'Ohne Titel';
+        refreshIssuesSoon();
       }
     });
 
@@ -1425,6 +1775,12 @@
     } else if (el.webkitRequestFullscreen) {
       el.webkitRequestFullscreen();
     }
+  }
+
+  function updateFullscreenButton() {
+    const on = !!(document.fullscreenElement || document.webkitFullscreenElement);
+    dom.fullscreenBtn.textContent = on ? '⤡' : '⛶';
+    dom.fullscreenBtn.title = on ? 'Vollbild beenden (F)' : 'Vollbild (F)';
   }
 
   function handleKeyDown(e) {
@@ -1476,6 +1832,12 @@
       if (state.enablePointDecay) toggleDecayPause();
     } else if (key.toLowerCase() === 'f') {
       toggleFullscreen();
+    } else if (key.toLowerCase() === 'm') {
+      toggleSound();
+    } else if (key === 'Enter' && state.markedAnswer !== null) {
+      revealAnswer(state.markedAnswer);
+    } else if (key === 'Escape' && state.markedAnswer !== null) {
+      unmarkAnswer();
     } else {
       handled = false;
     }
