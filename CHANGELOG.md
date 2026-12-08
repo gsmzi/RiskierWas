@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.8.2] - 2026-12-08
+### Changed
+- Auch die 18 älteren Unterstufen-Fragen sind schwerer, mit plausiblen Fallen und Erklärungen (z. B. Ludwigshafen/Neu-Ulm bei Städten in Baden-Württemberg, Ginsterkatze und Katzenbär bei Katzen, Ginkgo und Buchsbaum bei Nadelbäumen, Franken und Rheinland bei Bundesländern, Hauff und Andersen bei Grimm, 1/51/91 bei Primzahlen).
+- „Planeten“ ersetzt durch „Welche Himmelskörper sind Monde?“, „Olympia 2012“ durch „Olympia 2024 in Paris“, Primzahlen jetzt bis 100, Quadratzahlen bis 400.
+
+### Fixed
+- Monopoly: „Rathausplatz“ statt „Rathausstraße“; Jünger Jesu ohne doppelte, ununterscheidbare Namen; Tippfehler (Canasta, Rommé) und falsche Kommentare (Hyäne ist kein Hund, Skorpion ist ein Spinnentier) korrigiert.
+
 ## [1.8.1] - 2026-12-08
 ### Changed
 - Die 25 neuen Unterstufen-Fragen sind deutlich schwerer: Die falschen Antworten sind jetzt plausible Fallen (z. B. Weberknecht bei Insekten, Flugsaurier bei Vögeln, Kreuzotter und Blindschleiche bei „legen Eier“, Nils Holgersson und Pettersson & Findus bei Astrid Lindgren, Kohlrabi bei „wächst unter der Erde“, „genau 1 m“ bei „mehr als 1 m“), dazu überraschende richtige Antworten (Pinguin in Afrika, Floh als Insekt). Mathe mit Quersumme und Punkt-vor-Strich, ß/ss mit schwierigeren Wörtern, Englisch mit ähnlich klingenden Wörtern.

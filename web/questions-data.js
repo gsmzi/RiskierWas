@@ -3485,7 +3485,12 @@ window.DEFAULT_QUESTIONS = [
     "Age": 10,
     "Answers": [
       {
-        "Text": "Aalen",
+        "Text": "Aschaffenburg",
+        "Correct": false,
+        "Comment": "Bayern"
+      },
+      {
+        "Text": "Bad Mergentheim",
         "Correct": true,
         "Comment": null
       },
@@ -3495,39 +3500,34 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Donaueschingen",
+        "Text": "Crailsheim",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Freudenstadt",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Friedrichshafen",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Heidelberg",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Koblenz",
+        "Text": "Landau in der Pfalz",
         "Correct": false,
         "Comment": "Rheinland-Pfalz"
       },
       {
-        "Text": "Konstanz",
+        "Text": "Lindau",
+        "Correct": false,
+        "Comment": "Bayern, am Bodensee"
+      },
+      {
+        "Text": "Ludwigsburg",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Lindau",
+        "Text": "Ludwigshafen",
         "Correct": false,
-        "Comment": "Bayern"
+        "Comment": "Rheinland-Pfalz (nicht verwechseln mit Ludwigsburg)"
+      },
+      {
+        "Text": "Lörrach",
+        "Correct": true,
+        "Comment": null
       },
       {
         "Text": "Memmingen",
@@ -3535,34 +3535,34 @@ window.DEFAULT_QUESTIONS = [
         "Comment": "Bayern"
       },
       {
-        "Text": "Nördlingen",
+        "Text": "Mosbach",
+        "Correct": true,
+        "Comment": null
+      },
+      {
+        "Text": "Neu-Ulm",
         "Correct": false,
-        "Comment": "Bayern"
+        "Comment": "Bayern, gegenüber von Ulm"
       },
       {
-        "Text": "Offenburg",
+        "Text": "Schwäbisch Hall",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Ravensburg",
+        "Text": "Sigmaringen",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Ulm",
+        "Text": "Tuttlingen",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Waldshut",
+        "Text": "Wertheim",
         "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Wangen",
-        "Correct": true,
-        "Comment": null
+        "Comment": "nördlichste Stadt Baden-Württembergs"
       }
     ]
   },
@@ -4176,59 +4176,59 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
-    "Text": "Welche dieser Personen stammen aus dem Alten Testament",
+    "Text": "Welche dieser Personen kommen im Alten Testament vor?",
     "Selected": true,
     "Age": 10,
     "Answers": [
       {
-        "Text": "Aaron",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Absalom",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Benjamin",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Elia",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Esau",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Hiob",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Kain",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Lazarus",
+        "Text": "Barnabas",
         "Correct": false,
         "Comment": "Neues Testament"
       },
       {
-        "Text": "Lot",
+        "Text": "Batseba",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Martha",
+        "Text": "Daniel",
+        "Correct": true,
+        "Comment": null
+      },
+      {
+        "Text": "Debora",
+        "Correct": true,
+        "Comment": null
+      },
+      {
+        "Text": "Ester",
+        "Correct": true,
+        "Comment": null
+      },
+      {
+        "Text": "Gideon",
+        "Correct": true,
+        "Comment": null
+      },
+      {
+        "Text": "Jona",
+        "Correct": true,
+        "Comment": null
+      },
+      {
+        "Text": "Josef",
+        "Correct": true,
+        "Comment": "Sohn Jakobs (der Josef im Neuen Testament ist ein anderer)"
+      },
+      {
+        "Text": "Lydia",
         "Correct": false,
         "Comment": "Neues Testament"
+      },
+      {
+        "Text": "Mirjam",
+        "Correct": true,
+        "Comment": "Schwester von Mose"
       },
       {
         "Text": "Nikodemus",
@@ -4236,24 +4236,24 @@ window.DEFAULT_QUESTIONS = [
         "Comment": "Neues Testament"
       },
       {
-        "Text": "Noah",
+        "Text": "Rahel",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Ruth",
+        "Text": "Simson",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Samuel",
-        "Correct": true,
-        "Comment": null
+        "Text": "Stephanus",
+        "Correct": false,
+        "Comment": "Neues Testament"
       },
       {
-        "Text": "Saul",
-        "Correct": true,
-        "Comment": null
+        "Text": "Timotheus",
+        "Correct": false,
+        "Comment": "Neues Testament"
       },
       {
         "Text": "Zachäus",
@@ -4350,29 +4350,24 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
-    "Text": "Wobei handelt es sich um Figuren von Walt Disney?",
+    "Text": "Welche Figuren stammen von Disney?",
     "Selected": true,
     "Age": 10,
     "Answers": [
       {
-        "Text": "A-Hörnchen",
+        "Text": "Balu",
         "Correct": true,
-        "Comment": null
+        "Comment": "aus „Das Dschungelbuch“"
       },
       {
-        "Text": "Balou",
-        "Correct": true,
-        "Comment": null
+        "Text": "Biene Maja",
+        "Correct": false,
+        "Comment": "Waldemar Bonsels"
       },
       {
-        "Text": "Bambi",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Bernhard",
-        "Correct": true,
-        "Comment": null
+        "Text": "Bugs Bunny",
+        "Correct": false,
+        "Comment": "Warner Bros."
       },
       {
         "Text": "Dagobert Duck",
@@ -4385,14 +4380,9 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Foxi",
+        "Text": "Garfield",
         "Correct": false,
-        "Comment": "Ralf Kauka"
-      },
-      {
-        "Text": "Fred Feuerstein",
-        "Correct": false,
-        "Comment": "Flintstones"
+        "Comment": "Jim Davis"
       },
       {
         "Text": "Goofy",
@@ -4400,39 +4390,49 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Idefix",
+        "Text": "Kater Karlo",
+        "Correct": true,
+        "Comment": null
+      },
+      {
+        "Text": "Minions",
         "Correct": false,
-        "Comment": "Uderzo"
+        "Comment": "Illumination"
       },
       {
-        "Text": "Kater Carlo",
+        "Text": "Olaf",
+        "Correct": true,
+        "Comment": "aus „Die Eiskönigin“"
+      },
+      {
+        "Text": "Pumbaa",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Lupo",
+        "Text": "Pumuckl",
         "Correct": false,
-        "Comment": "Ralf Kauka"
+        "Comment": "Ellis Kaut"
       },
       {
-        "Text": "Mogli",
+        "Text": "Shrek",
+        "Correct": false,
+        "Comment": "DreamWorks"
+      },
+      {
+        "Text": "Simba",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Orville",
+        "Text": "Stitch",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Pluto",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Shirkan",
-        "Correct": true,
-        "Comment": null
+        "Text": "Tom und Jerry",
+        "Correct": false,
+        "Comment": "MGM"
       }
     ]
   },
@@ -4524,34 +4524,34 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
-    "Text": "Wobei handelt es sich um Nadelbäume?",
+    "Text": "Welche Bäume sind Nadelbäume?",
     "Selected": true,
     "Age": 10,
     "Answers": [
       {
-        "Text": "Affenbrotbaum",
+        "Text": "Buchsbaum",
         "Correct": false,
-        "Comment": "Laubbaum"
+        "Comment": "immergrüner Laubbaum"
+      },
+      {
+        "Text": "Douglasie",
+        "Correct": true,
+        "Comment": null
       },
       {
         "Text": "Eibe",
         "Correct": true,
-        "Comment": null
+        "Comment": "Nadelbaum ohne Zapfen"
       },
       {
         "Text": "Erle",
         "Correct": false,
-        "Comment": "Laubbaum"
+        "Comment": "Laubbaum, hat aber kleine Zapfen"
       },
       {
-        "Text": "Esche",
+        "Text": "Ginkgo",
         "Correct": false,
-        "Comment": "Laubbaum"
-      },
-      {
-        "Text": "Föhre",
-        "Correct": true,
-        "Comment": null
+        "Comment": "hat Blätter, eine ganz eigene Baumgruppe"
       },
       {
         "Text": "Kiefer",
@@ -4559,9 +4559,9 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Lärche",
-        "Correct": true,
-        "Comment": null
+        "Text": "Kirschlorbeer",
+        "Correct": false,
+        "Comment": "immergrüner Laubbaum"
       },
       {
         "Text": "Latsche",
@@ -4569,14 +4569,19 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
+        "Text": "Lärche",
+        "Correct": true,
+        "Comment": "Nadelbaum, wirft im Herbst die Nadeln ab"
+      },
+      {
         "Text": "Mammutbaum",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Pappel",
+        "Text": "Olivenbaum",
         "Correct": false,
-        "Comment": "Laubbaum"
+        "Comment": "immergrüner Laubbaum"
       },
       {
         "Text": "Pinie",
@@ -4584,12 +4589,12 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Tanne",
-        "Correct": true,
-        "Comment": null
+        "Text": "Stechpalme",
+        "Correct": false,
+        "Comment": "immergrüner Laubbaum"
       },
       {
-        "Text": "Thuja",
+        "Text": "Tanne",
         "Correct": true,
         "Comment": null
       },
@@ -4600,11 +4605,6 @@ window.DEFAULT_QUESTIONS = [
       },
       {
         "Text": "Zeder",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Zypresse",
         "Correct": true,
         "Comment": null
       }
@@ -4785,7 +4785,7 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
-    "Text": "Wobei handelt es sich um Sportarten der Olymp. Sommerspiele (2012)?",
+    "Text": "Welche Sportarten waren bei den Olympischen Sommerspielen 2024 in Paris dabei?",
     "Selected": true,
     "Age": 10,
     "Answers": [
@@ -4797,75 +4797,75 @@ window.DEFAULT_QUESTIONS = [
       {
         "Text": "Baseball",
         "Correct": false,
+        "Comment": "nicht 2024, wieder 2028"
+      },
+      {
+        "Text": "BMX",
+        "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Beachvolleyball",
+        "Text": "Breaking",
         "Correct": true,
-        "Comment": null
+        "Comment": "Breakdance, 2024 zum ersten Mal"
       },
       {
         "Text": "Cricket",
         "Correct": false,
-        "Comment": null
+        "Comment": "erst wieder 2028"
       },
       {
-        "Text": "Taekwondo",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Golf",
+        "Text": "Flag Football",
         "Correct": false,
-        "Comment": null
+        "Comment": "erst 2028"
       },
       {
-        "Text": "Judo",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Kanuslalom",
+        "Text": "Handball",
         "Correct": true,
         "Comment": null
       },
       {
         "Text": "Karate",
         "Correct": false,
-        "Comment": null
+        "Comment": "nur 2021 in Tokio"
       },
       {
-        "Text": "Reiten",
+        "Text": "Moderner Fünfkampf",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Bogenschießen",
+        "Text": "Schach",
+        "Correct": false,
+        "Comment": null
+      },
+      {
+        "Text": "Skateboarding",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Wasserball",
+        "Text": "Sportklettern",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Synchronschwimmen",
+        "Text": "Squash",
+        "Correct": false,
+        "Comment": "erst 2028"
+      },
+      {
+        "Text": "Surfen",
+        "Correct": true,
+        "Comment": "Wettkämpfe auf Tahiti"
+      },
+      {
+        "Text": "Tischtennis",
         "Correct": true,
         "Comment": null
       },
       {
         "Text": "Trampolin",
-        "Correct": true,
-        "Comment": "seit 2000 olympisch (Turnen)"
-      },
-      {
-        "Text": "Triathlon",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "BMX",
         "Correct": true,
         "Comment": null
       }
@@ -5133,47 +5133,32 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
-    "Text": "Welches dieser Spiele sind Kartenspiele?",
+    "Text": "Welche dieser Spiele sind Kartenspiele?",
     "Selected": true,
     "Age": 10,
     "Answers": [
-      {
-        "Text": "1000 km",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Baccarat",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Backgammon",
-        "Correct": false,
-        "Comment": "Brettspiel"
-      },
-      {
-        "Text": "Black Jack",
-        "Correct": true,
-        "Comment": null
-      },
       {
         "Text": "Bridge",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Canaster",
+        "Text": "Canasta",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Elfer raus",
+        "Text": "Domino",
+        "Correct": false,
+        "Comment": "mit Spielsteinen"
+      },
+      {
+        "Text": "Doppelkopf",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Go",
+        "Text": "Halma",
         "Correct": false,
         "Comment": "Brettspiel"
       },
@@ -5183,37 +5168,52 @@ window.DEFAULT_QUESTIONS = [
         "Comment": "Würfelspiel"
       },
       {
-        "Text": "Poker",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Rommèe",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Schafskopf",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Scrabble",
+        "Text": "Mahjong",
         "Correct": false,
-        "Comment": "Buchstabenlegespiel"
+        "Comment": "mit Spielsteinen"
       },
       {
-        "Text": "Skat",
+        "Text": "Mau-Mau",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Speed",
+        "Text": "Mikado",
+        "Correct": false,
+        "Comment": "mit Holzstäbchen"
+      },
+      {
+        "Text": "Mühle",
+        "Correct": false,
+        "Comment": "Brettspiel"
+      },
+      {
+        "Text": "Phase 10",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Uno",
+        "Text": "Quartett",
+        "Correct": true,
+        "Comment": null
+      },
+      {
+        "Text": "Rommé",
+        "Correct": true,
+        "Comment": null
+      },
+      {
+        "Text": "Schafkopf",
+        "Correct": true,
+        "Comment": null
+      },
+      {
+        "Text": "Schwarzer Peter",
+        "Correct": true,
+        "Comment": null
+      },
+      {
+        "Text": "Skip-Bo",
         "Correct": true,
         "Comment": null
       }
@@ -6264,14 +6264,19 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
-    "Text": "Welche Tiere gehören zu den Katzen?",
+    "Text": "Welche Tiere gehören zur Familie der Katzen?",
     "Selected": true,
     "Age": 10,
     "Answers": [
       {
-        "Text": "Fuchs",
+        "Text": "Erdmännchen",
         "Correct": false,
-        "Comment": "Hund"
+        "Comment": "Manguste"
+      },
+      {
+        "Text": "Fossa",
+        "Correct": false,
+        "Comment": "Raubtier aus Madagaskar, keine echte Katze"
       },
       {
         "Text": "Gepard",
@@ -6279,9 +6284,14 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
+        "Text": "Ginsterkatze",
+        "Correct": false,
+        "Comment": "Schleichkatze, keine echte Katze"
+      },
+      {
         "Text": "Hyäne",
         "Correct": false,
-        "Comment": "Hund"
+        "Comment": "eigene Familie"
       },
       {
         "Text": "Jaguar",
@@ -6289,14 +6299,14 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Leopard",
+        "Text": "Karakal",
         "Correct": true,
-        "Comment": null
+        "Comment": "Wüstenluchs"
       },
       {
-        "Text": "Löwe",
-        "Correct": true,
-        "Comment": null
+        "Text": "Katzenbär",
+        "Correct": false,
+        "Comment": "Kleiner Panda"
       },
       {
         "Text": "Luchs",
@@ -6306,12 +6316,7 @@ window.DEFAULT_QUESTIONS = [
       {
         "Text": "Manul",
         "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Mungo",
-        "Correct": false,
-        "Comment": "Marder"
+        "Comment": "Wildkatze aus Asien"
       },
       {
         "Text": "Nebelparder",
@@ -6320,11 +6325,6 @@ window.DEFAULT_QUESTIONS = [
       },
       {
         "Text": "Ozelot",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Panther",
         "Correct": true,
         "Comment": null
       },
@@ -6339,19 +6339,19 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Tiger",
+        "Text": "Wildkatze",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Wombat",
+        "Text": "Zibetkatze",
         "Correct": false,
-        "Comment": "Beuteltier, keine Katze"
+        "Comment": "Schleichkatze, keine echte Katze"
       }
     ]
   },
   {
-    "Text": "Welches sind Straßen aus dem Original Monopoly-Spiel?",
+    "Text": "Welche Straßen gibt es im klassischen deutschen Monopoly?",
     "Selected": true,
     "Age": 10,
     "Answers": [
@@ -6361,12 +6361,27 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
+        "Text": "Bahnhofstraße",
+        "Correct": true,
+        "Comment": null
+      },
+      {
+        "Text": "Bergstraße",
+        "Correct": false,
+        "Comment": null
+      },
+      {
         "Text": "Bismarckstraße",
         "Correct": false,
         "Comment": null
       },
       {
-        "Text": "Elisenstraße",
+        "Text": "Chausseestraße",
+        "Correct": true,
+        "Comment": null
+      },
+      {
+        "Text": "Hafenstraße",
         "Correct": true,
         "Comment": null
       },
@@ -6376,17 +6391,22 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Lessingstraße",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Luisenstraße",
+        "Text": "Lindenstraße",
         "Correct": false,
         "Comment": null
       },
       {
-        "Text": "Museumsstraße",
+        "Text": "Marktplatz",
+        "Correct": false,
+        "Comment": null
+      },
+      {
+        "Text": "Münchener Straße",
+        "Correct": true,
+        "Comment": null
+      },
+      {
+        "Text": "Neue Straße",
         "Correct": true,
         "Comment": null
       },
@@ -6396,42 +6416,22 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Pariser Platz",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Parkstraße",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Poststraße",
+        "Text": "Rathausplatz",
         "Correct": true,
         "Comment": null
       },
       {
         "Text": "Rathausstraße",
+        "Correct": false,
+        "Comment": "Es heißt Rathausplatz."
+      },
+      {
+        "Text": "Schillerstraße",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Schlossallee",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Seestraße",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Turmstraße",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Wiener Straße",
+        "Text": "Theaterstraße",
         "Correct": true,
         "Comment": null
       }
@@ -7221,7 +7221,7 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
-    "Text": "Welches sind Wirbeltiere?",
+    "Text": "Welche Tiere sind Wirbeltiere?",
     "Selected": true,
     "Age": 10,
     "Answers": [
@@ -7231,34 +7231,34 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
+        "Text": "Axolotl",
+        "Correct": true,
+        "Comment": null
+      },
+      {
         "Text": "Blindschleiche",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Chamäleon",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Frosch",
+        "Text": "Fledermaus",
         "Correct": true,
         "Comment": null
       },
       {
         "Text": "Hai",
         "Correct": true,
-        "Comment": null
+        "Comment": "Wirbeltier, das Skelett ist aus Knorpel"
       },
       {
-        "Text": "Kobra",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Krebs",
+        "Text": "Hummer",
         "Correct": false,
-        "Comment": "Krebstiere"
+        "Comment": "Krebstier"
+      },
+      {
+        "Text": "Lanzettfischchen",
+        "Correct": false,
+        "Comment": "kein Fisch und ohne Wirbelsäule"
       },
       {
         "Text": "Pinguin",
@@ -7266,19 +7266,9 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Ratte",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Regenwurm",
+        "Text": "Qualle",
         "Correct": false,
-        "Comment": "Würmer"
-      },
-      {
-        "Text": "Salamander",
-        "Correct": true,
-        "Comment": null
+        "Comment": "Nesseltier"
       },
       {
         "Text": "Schildkröte",
@@ -7286,22 +7276,32 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Schnecke",
-        "Correct": false,
-        "Comment": "Weichtier"
-      },
-      {
-        "Text": "Skorpion",
-        "Correct": false,
-        "Comment": "Spinnen"
-      },
-      {
-        "Text": "Storch",
+        "Text": "Seekuh",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Unke",
+        "Text": "Seepferdchen",
+        "Correct": true,
+        "Comment": null
+      },
+      {
+        "Text": "Seestern",
+        "Correct": false,
+        "Comment": "Stachelhäuter"
+      },
+      {
+        "Text": "Silberfischchen",
+        "Correct": false,
+        "Comment": "Insekt"
+      },
+      {
+        "Text": "Tintenfisch",
+        "Correct": false,
+        "Comment": "Weichtier"
+      },
+      {
+        "Text": "Wal",
         "Correct": true,
         "Comment": null
       }
@@ -7743,32 +7743,52 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
-    "Text": "Welches sind Automarken?",
+    "Text": "Welche Marken bauen Autos (Pkw)?",
     "Selected": true,
     "Age": 10,
     "Answers": [
       {
-        "Text": "Alfa Romeo",
+        "Text": "Bugatti",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Chevrolet",
+        "Text": "BYD",
+        "Correct": true,
+        "Comment": "chinesischer Hersteller"
+      },
+      {
+        "Text": "Cupra",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Ferrari",
+        "Text": "Dacia",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Havannah",
+        "Text": "Ducati",
         "Correct": false,
-        "Comment": "Zigarre"
+        "Comment": "Motorräder"
+      },
+      {
+        "Text": "Harley-Davidson",
+        "Correct": false,
+        "Comment": "Motorräder"
       },
       {
         "Text": "Honda",
+        "Correct": true,
+        "Comment": "baut Autos und Motorräder"
+      },
+      {
+        "Text": "Kawasaki",
+        "Correct": false,
+        "Comment": "Motorräder"
+      },
+      {
+        "Text": "Kia",
         "Correct": true,
         "Comment": null
       },
@@ -7778,54 +7798,34 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Lamborghini",
+        "Text": "Lancia",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Maserati",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "McLaren",
+        "Text": "Scania",
         "Correct": false,
-        "Comment": "Rennstall"
+        "Comment": "Lkw und Busse"
       },
       {
-        "Text": "Opel",
+        "Text": "Suzuki",
         "Correct": true,
-        "Comment": null
+        "Comment": "baut Autos und Motorräder"
       },
       {
-        "Text": "Punto",
+        "Text": "Vespa",
         "Correct": false,
-        "Comment": "Auto-Modell von FIAT"
-      },
-      {
-        "Text": "Rolls Royce",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Seat",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Toyota",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Volvo",
-        "Correct": true,
-        "Comment": null
+        "Comment": "Motorroller"
       },
       {
         "Text": "Yamaha",
         "Correct": false,
-        "Comment": "Motorrad"
+        "Comment": "Motorräder"
+      },
+      {
+        "Text": "Škoda",
+        "Correct": true,
+        "Comment": null
       }
     ]
   },
@@ -8961,7 +8961,7 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
-    "Text": "Wer gehört zu den 12 Jüngern Jesu?",
+    "Text": "Wer gehört zu den zwölf Jüngern (Aposteln) Jesu?",
     "Selected": true,
     "Age": 10,
     "Answers": [
@@ -8971,19 +8971,19 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Bartholomäus",
-        "Correct": true,
-        "Comment": "oder Nathanael"
+        "Text": "Barnabas",
+        "Correct": false,
+        "Comment": "Begleiter des Paulus"
       },
       {
-        "Text": "Jakobus",
+        "Text": "Bartholomäus",
         "Correct": true,
         "Comment": null
       },
       {
         "Text": "Jakobus",
         "Correct": true,
-        "Comment": "Sohn des Alphäus"
+        "Comment": null
       },
       {
         "Text": "Johannes",
@@ -8991,24 +8991,24 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Judas",
+        "Text": "Judas Iskariot",
         "Correct": true,
-        "Comment": "Bruder des Jakobus"
+        "Comment": null
       },
       {
-        "Text": "Judas",
+        "Text": "Judas Thaddäus",
         "Correct": true,
-        "Comment": "Judas Iskariot"
+        "Comment": null
       },
       {
         "Text": "Lukas",
         "Correct": false,
-        "Comment": null
+        "Comment": "Evangelist"
       },
       {
         "Text": "Markus",
         "Correct": false,
-        "Comment": null
+        "Comment": "Evangelist"
       },
       {
         "Text": "Matthäus",
@@ -9018,12 +9018,12 @@ window.DEFAULT_QUESTIONS = [
       {
         "Text": "Paulus",
         "Correct": false,
-        "Comment": null
+        "Comment": "Apostel, aber nicht einer der Zwölf"
       },
       {
         "Text": "Petrus",
         "Correct": true,
-        "Comment": "Simon Petrus"
+        "Comment": null
       },
       {
         "Text": "Philippus",
@@ -9031,14 +9031,14 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Simon",
+        "Text": "Simon Zelotes",
         "Correct": true,
-        "Comment": "genannt Zelotes"
+        "Comment": null
       },
       {
         "Text": "Stephanus",
         "Correct": false,
-        "Comment": null
+        "Comment": "erster Märtyrer"
       },
       {
         "Text": "Thomas",
@@ -9662,12 +9662,22 @@ window.DEFAULT_QUESTIONS = [
     "Age": 10,
     "Answers": [
       {
-        "Text": "Alligator",
-        "Correct": true,
-        "Comment": null
+        "Text": "Axolotl",
+        "Correct": false,
+        "Comment": "Amphibie"
       },
       {
         "Text": "Blindschleiche",
+        "Correct": true,
+        "Comment": "Echse ohne Beine"
+      },
+      {
+        "Text": "Blindwühle",
+        "Correct": false,
+        "Comment": "Amphibie"
+      },
+      {
+        "Text": "Brückenechse",
         "Correct": true,
         "Comment": null
       },
@@ -9677,7 +9687,12 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Flugdrache",
+        "Text": "Feuersalamander",
+        "Correct": false,
+        "Comment": "Amphibie"
+      },
+      {
+        "Text": "Gecko",
         "Correct": true,
         "Comment": null
       },
@@ -9687,14 +9702,19 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Klapperschlange",
+        "Text": "Gürteltier",
+        "Correct": false,
+        "Comment": "Säugetier mit Panzer"
+      },
+      {
+        "Text": "Kaiman",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Krokodil",
-        "Correct": true,
-        "Comment": null
+        "Text": "Kammmolch",
+        "Correct": false,
+        "Comment": "Amphibie"
       },
       {
         "Text": "Leguan",
@@ -9702,39 +9722,19 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Maulwurf",
-        "Correct": false,
-        "Comment": "Säugetier"
-      },
-      {
-        "Text": "Meerechse",
+        "Text": "Ringelnatter",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Natter",
+        "Text": "Schuppentier",
+        "Correct": false,
+        "Comment": "Säugetier mit Schuppen"
+      },
+      {
+        "Text": "Sumpfschildkröte",
         "Correct": true,
         "Comment": null
-      },
-      {
-        "Text": "Regenwurm",
-        "Correct": false,
-        "Comment": "Wirbellose"
-      },
-      {
-        "Text": "Salamander",
-        "Correct": false,
-        "Comment": "Amphibien"
-      },
-      {
-        "Text": "Schildkröte",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Schnabeltier",
-        "Correct": false,
-        "Comment": "Säugetier"
       },
       {
         "Text": "Waran",
@@ -10179,77 +10179,22 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
-    "Text": "Welche Zahlen sind Primzahlen (unter 50)?",
+    "Text": "Welche Zahlen sind Primzahlen?",
     "Selected": true,
     "Age": 10,
     "Answers": [
       {
-        "Text": "34",
+        "Text": "1",
         "Correct": false,
-        "Comment": null
+        "Comment": "keine Primzahl (nur ein Teiler)"
       },
       {
-        "Text": "11",
+        "Text": "2",
         "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "5",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "8",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "47",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "48",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "41",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "13",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "46",
-        "Correct": false,
-        "Comment": null
+        "Comment": "die einzige gerade Primzahl"
       },
       {
         "Text": "23",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "42",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "7",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "19",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "3",
         "Correct": true,
         "Comment": null
       },
@@ -10259,8 +10204,63 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "40",
+        "Text": "31",
+        "Correct": true,
+        "Comment": null
+      },
+      {
+        "Text": "37",
+        "Correct": true,
+        "Comment": null
+      },
+      {
+        "Text": "49",
         "Correct": false,
+        "Comment": "7 · 7"
+      },
+      {
+        "Text": "51",
+        "Correct": false,
+        "Comment": "3 · 17"
+      },
+      {
+        "Text": "53",
+        "Correct": true,
+        "Comment": null
+      },
+      {
+        "Text": "57",
+        "Correct": false,
+        "Comment": "3 · 19"
+      },
+      {
+        "Text": "59",
+        "Correct": true,
+        "Comment": null
+      },
+      {
+        "Text": "67",
+        "Correct": true,
+        "Comment": null
+      },
+      {
+        "Text": "71",
+        "Correct": true,
+        "Comment": null
+      },
+      {
+        "Text": "87",
+        "Correct": false,
+        "Comment": "3 · 29"
+      },
+      {
+        "Text": "91",
+        "Correct": false,
+        "Comment": "7 · 13"
+      },
+      {
+        "Text": "97",
+        "Correct": true,
         "Comment": null
       }
     ]
@@ -10527,89 +10527,89 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
-    "Text": "Welche sind Planeten im Sonnensystem?",
+    "Text": "Welche Himmelskörper sind Monde?",
     "Selected": true,
     "Age": 10,
     "Answers": [
       {
+        "Text": "Ceres",
+        "Correct": false,
+        "Comment": "Zwergplanet"
+      },
+      {
+        "Text": "Charon",
+        "Correct": true,
+        "Comment": "Mond des Pluto"
+      },
+      {
+        "Text": "Deimos",
+        "Correct": true,
+        "Comment": "Mond des Mars"
+      },
+      {
+        "Text": "Enceladus",
+        "Correct": true,
+        "Comment": null
+      },
+      {
         "Text": "Eris",
         "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Mars",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Saturn",
-        "Correct": true,
-        "Comment": null
+        "Comment": "Zwergplanet"
       },
       {
         "Text": "Europa",
-        "Correct": false,
+        "Correct": true,
+        "Comment": "Mond des Jupiter"
+      },
+      {
+        "Text": "Ganymed",
+        "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Venus",
+        "Text": "Io",
         "Correct": true,
         "Comment": null
       },
       {
         "Text": "Kallisto",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Io",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Titan",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Ceres",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Jupiter",
         "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Uranus",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Ganymed",
-        "Correct": false,
         "Comment": null
       },
       {
         "Text": "Merkur",
+        "Correct": false,
+        "Comment": "Planet ohne Mond"
+      },
+      {
+        "Text": "Phobos",
         "Correct": true,
-        "Comment": null
+        "Comment": "Mond des Mars"
       },
       {
         "Text": "Pluto",
         "Correct": false,
-        "Comment": null
+        "Comment": "Zwergplanet"
       },
       {
-        "Text": "Neptun",
-        "Correct": true,
-        "Comment": null
+        "Text": "Sirius",
+        "Correct": false,
+        "Comment": "Stern"
       },
       {
-        "Text": "Erde",
+        "Text": "Titan",
         "Correct": true,
-        "Comment": null
+        "Comment": "Mond des Saturn"
+      },
+      {
+        "Text": "Triton",
+        "Correct": true,
+        "Comment": "Mond des Neptun"
+      },
+      {
+        "Text": "Vesta",
+        "Correct": false,
+        "Comment": "Asteroid"
       }
     ]
   },
@@ -10880,38 +10880,18 @@ window.DEFAULT_QUESTIONS = [
     "Age": 10,
     "Answers": [
       {
-        "Text": "Krokodil",
-        "Correct": false,
-        "Comment": null
+        "Text": "Ameisenigel",
+        "Correct": true,
+        "Comment": "Säugetier, das Eier legt"
       },
       {
-        "Text": "Biene",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Känguru",
+        "Text": "Delfin",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Orang-Utan",
+        "Text": "Erdmännchen",
         "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Giraffe",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Forelle",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Krake",
-        "Correct": false,
         "Comment": null
       },
       {
@@ -10920,44 +10900,64 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Faultier",
+        "Text": "Flugsaurier",
+        "Correct": false,
+        "Comment": "ausgestorbenes Reptil"
+      },
+      {
+        "Text": "Gürteltier",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Robbe",
+        "Text": "Hai",
+        "Correct": false,
+        "Comment": "Fisch"
+      },
+      {
+        "Text": "Ichthyosaurier",
+        "Correct": false,
+        "Comment": "ausgestorbenes Meeresreptil"
+      },
+      {
+        "Text": "Lederschildkröte",
+        "Correct": false,
+        "Comment": null
+      },
+      {
+        "Text": "Pinguin",
+        "Correct": false,
+        "Comment": "Vogel"
+      },
+      {
+        "Text": "Schnabeltier",
+        "Correct": true,
+        "Comment": "Säugetier, das Eier legt"
+      },
+      {
+        "Text": "Schuppentier",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Adler",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Wal",
+        "Text": "Seekuh",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Frosch",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Delfin",
+        "Text": "Spitzmaus",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Hummer",
+        "Text": "Strauß",
         "Correct": false,
-        "Comment": null
+        "Comment": "Vogel"
       },
       {
-        "Text": "Komodowaran",
-        "Correct": false,
-        "Comment": "Reptil"
+        "Text": "Walross",
+        "Correct": true,
+        "Comment": null
       }
     ]
   },
@@ -11054,82 +11054,82 @@ window.DEFAULT_QUESTIONS = [
     "Age": 10,
     "Answers": [
       {
-        "Text": "1",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "100",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "36",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "25",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "6",
+        "Text": "1000",
         "Correct": false,
         "Comment": null
       },
       {
-        "Text": "2",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "12",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "49",
+        "Text": "121",
         "Correct": true,
+        "Comment": "11 · 11"
+      },
+      {
+        "Text": "128",
+        "Correct": false,
         "Comment": null
       },
       {
-        "Text": "16",
+        "Text": "144",
         "Correct": true,
-        "Comment": null
+        "Comment": "12 · 12"
       },
       {
-        "Text": "8",
+        "Text": "150",
         "Correct": false,
         "Comment": null
       },
       {
-        "Text": "5",
+        "Text": "160",
         "Correct": false,
         "Comment": null
       },
       {
-        "Text": "48",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "81",
+        "Text": "169",
         "Correct": true,
-        "Comment": null
+        "Comment": "13 · 13"
       },
       {
-        "Text": "3",
+        "Text": "196",
+        "Correct": true,
+        "Comment": "14 · 14"
+      },
+      {
+        "Text": "225",
+        "Correct": true,
+        "Comment": "15 · 15"
+      },
+      {
+        "Text": "250",
         "Correct": false,
         "Comment": null
       },
       {
-        "Text": "9",
+        "Text": "256",
         "Correct": true,
-        "Comment": null
+        "Comment": "16 · 16"
       },
       {
-        "Text": "24",
+        "Text": "289",
+        "Correct": true,
+        "Comment": "17 · 17"
+      },
+      {
+        "Text": "324",
+        "Correct": true,
+        "Comment": "18 · 18"
+      },
+      {
+        "Text": "361",
+        "Correct": true,
+        "Comment": "19 · 19"
+      },
+      {
+        "Text": "400",
+        "Correct": true,
+        "Comment": "20 · 20"
+      },
+      {
+        "Text": "99",
         "Correct": false,
         "Comment": null
       }
@@ -11141,19 +11141,9 @@ window.DEFAULT_QUESTIONS = [
     "Age": 10,
     "Answers": [
       {
-        "Text": "Berlin",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Lothringen",
+        "Text": "Allgäu",
         "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Lombardei",
-        "Correct": false,
-        "Comment": null
+        "Comment": "Region in Bayern und Baden-Württemberg"
       },
       {
         "Text": "Bremen",
@@ -11161,27 +11151,42 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Brandenburg",
+        "Text": "Franken",
+        "Correct": false,
+        "Comment": "Region in Bayern"
+      },
+      {
+        "Text": "Hamburg",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Flandern",
-        "Correct": false,
+        "Text": "Hessen",
+        "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Kärnten",
+        "Text": "Oberbayern",
         "Correct": false,
-        "Comment": null
+        "Comment": "Regierungsbezirk in Bayern"
       },
       {
-        "Text": "Burgund",
+        "Text": "Ostfriesland",
         "Correct": false,
-        "Comment": null
+        "Comment": "Region in Niedersachsen"
       },
       {
-        "Text": "Bayern",
+        "Text": "Pfalz",
+        "Correct": false,
+        "Comment": "Teil von Rheinland-Pfalz"
+      },
+      {
+        "Text": "Rheinland",
+        "Correct": false,
+        "Comment": "Region, kein eigenes Bundesland"
+      },
+      {
+        "Text": "Rheinland-Pfalz",
         "Correct": true,
         "Comment": null
       },
@@ -11191,34 +11196,29 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Niedersachsen",
+        "Text": "Sachsen-Anhalt",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Tirol",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Mecklenburg-Vorpommern",
+        "Text": "Schleswig-Holstein",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Elsass",
+        "Text": "Schwaben",
         "Correct": false,
-        "Comment": null
+        "Comment": "Region in Baden-Württemberg und Bayern"
       },
       {
-        "Text": "Baden-Württemberg",
+        "Text": "Thüringen",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Mallorca",
+        "Text": "Westfalen",
         "Correct": false,
-        "Comment": "Spanische Insel"
+        "Comment": "Teil von Nordrhein-Westfalen"
       }
     ]
   },
@@ -12968,84 +12968,84 @@ window.DEFAULT_QUESTIONS = [
     "Age": 10,
     "Answers": [
       {
-        "Text": "Hänsel und Gretel",
+        "Text": "Brüderchen und Schwesterchen",
         "Correct": true,
-        "Comment": "Grimm, KHM"
+        "Comment": null
       },
       {
-        "Text": "Rotkäppchen",
-        "Correct": true,
-        "Comment": "Grimm, KHM"
-      },
-      {
-        "Text": "Schneewittchen",
-        "Correct": true,
-        "Comment": "Grimm, KHM"
-      },
-      {
-        "Text": "Aschenputtel",
-        "Correct": true,
-        "Comment": "Grimm, KHM"
-      },
-      {
-        "Text": "Dornröschen",
-        "Correct": true,
-        "Comment": "Grimm, KHM"
-      },
-      {
-        "Text": "Der Froschkönig",
-        "Correct": true,
-        "Comment": "Grimm, KHM"
-      },
-      {
-        "Text": "Die Bremer Stadtmusikanten",
-        "Correct": true,
-        "Comment": "Grimm, KHM"
-      },
-      {
-        "Text": "Frau Holle",
-        "Correct": true,
-        "Comment": "Grimm, KHM"
-      },
-      {
-        "Text": "Der Wolf und die sieben Geißlein",
-        "Correct": true,
-        "Comment": "Grimm, KHM"
-      },
-      {
-        "Text": "Rumpelstilzchen",
-        "Correct": true,
-        "Comment": "Grimm, KHM"
-      },
-      {
-        "Text": "Die kleine Meerjungfrau",
+        "Text": "Das hässliche Entlein",
         "Correct": false,
-        "Comment": "Andersen"
+        "Comment": "Hans Christian Andersen"
       },
       {
-        "Text": "Pinocchio",
-        "Correct": false,
-        "Comment": "Collodi"
+        "Text": "Das tapfere Schneiderlein",
+        "Correct": true,
+        "Comment": null
       },
       {
-        "Text": "Peter Pan",
-        "Correct": false,
-        "Comment": "Barrie"
+        "Text": "Der Hase und der Igel",
+        "Correct": true,
+        "Comment": null
       },
       {
-        "Text": "Pippi Langstrumpf",
+        "Text": "Der kleine Muck",
         "Correct": false,
-        "Comment": "Lindgren"
+        "Comment": "Wilhelm Hauff"
       },
       {
-        "Text": "Der Zauberer von Oz",
-        "Correct": false,
-        "Comment": "L. Frank Baum"
+        "Text": "Der süße Brei",
+        "Correct": true,
+        "Comment": null
       },
       {
-        "Text": "Alice im Wunderland",
+        "Text": "Des Kaisers neue Kleider",
         "Correct": false,
-        "Comment": "Lewis Carroll"
+        "Comment": "Hans Christian Andersen"
+      },
+      {
+        "Text": "Die Schneekönigin",
+        "Correct": false,
+        "Comment": "Hans Christian Andersen"
+      },
+      {
+        "Text": "Die Sterntaler",
+        "Correct": true,
+        "Comment": null
+      },
+      {
+        "Text": "Die zwölf Brüder",
+        "Correct": true,
+        "Comment": null
+      },
+      {
+        "Text": "Jorinde und Joringel",
+        "Correct": true,
+        "Comment": null
+      },
+      {
+        "Text": "Kalif Storch",
+        "Correct": false,
+        "Comment": "Wilhelm Hauff"
+      },
+      {
+        "Text": "Rapunzel",
+        "Correct": true,
+        "Comment": null
+      },
+      {
+        "Text": "Schneeweißchen und Rosenrot",
+        "Correct": true,
+        "Comment": null
+      },
+      {
+        "Text": "Tischlein deck dich",
+        "Correct": true,
+        "Comment": null
+      },
+      {
+        "Text": "Zwerg Nase",
+        "Correct": false,
+        "Comment": "Wilhelm Hauff"
       }
     ]
   },
