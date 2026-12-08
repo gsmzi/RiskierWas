@@ -161,22 +161,37 @@
     } catch (e) { /* ignorieren */ }
   }
 
-  // Neue Standardfragen (z. B. nach einem Update) in den gespeicherten Stand übernehmen.
-  // Fragen, die es schon früher gab und die gelöscht wurden, kommen nicht zurück.
+  // Gespeicherten Stand an neue Standardfragen (z. B. nach einem Update) anpassen:
+  // - Alte Fassungen überarbeiteter oder entfernter Standardfragen werden entfernt
+  //   (erkannt am Fragetext, siehe retired-questions.js und die zuletzt bekannten Standardfragen).
+  // - Neue Standardfragen werden ergänzt. Fragen, die der Nutzer selbst gelöscht hat, kommen nicht zurück.
+  // Eigene Fragen und eigene Änderungen am Fragetext bleiben erhalten.
   function mergeNewDefaultQuestions() {
     const defaults = window.DEFAULT_QUESTIONS;
-    if (!Array.isArray(defaults) || defaults.length === 0) return 0;
+    if (!Array.isArray(defaults) || defaults.length === 0) return { added: 0, removed: 0 };
     let known = null;
     try { known = JSON.parse(localStorage.getItem(KNOWN_DEFAULTS_KEY) || 'null'); } catch (e) { known = null; }
+
+    const currentTexts = new Set(defaultQuestionTexts());
+    const outdatedTexts = new Set([
+      ...(Array.isArray(window.RETIRED_DEFAULT_TEXTS) ? window.RETIRED_DEFAULT_TEXTS : []),
+      ...(Array.isArray(known) ? known : [])
+    ].map(t => String(t).trim()).filter(t => !currentTexts.has(t)));
+
+    const before = state.questions.length;
+    state.questions = state.questions.filter(q => !outdatedTexts.has(q.Text.trim()));
+    const removed = before - state.questions.length;
+
     const present = new Set(state.questions.map(q => q.Text.trim()));
-    const knownSet = new Set(Array.isArray(known) ? known : present);
+    const knownSet = new Set(Array.isArray(known) ? known.map(t => String(t).trim()) : present);
     const newOnes = normalizeQuestions(defaults).filter(q => !knownSet.has(q.Text.trim()) && !present.has(q.Text.trim()));
-    if (newOnes.length > 0) {
-      state.questions.push(...newOnes);
+    state.questions.push(...newOnes);
+
+    if (newOnes.length > 0 || removed > 0) {
       try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state.questions)); } catch (e) { /* ignorieren */ }
     }
     rememberKnownDefaults();
-    return newOnes.length;
+    return { added: newOnes.length, removed };
   }
 
   // Altersstufen: Mindestalter der Spielenden
@@ -365,10 +380,13 @@
       try {
         state.questions = normalizeQuestions(JSON.parse(saved));
         state.questionSource = 'saved';
-        const added = mergeNewDefaultQuestions();
+        const { added, removed } = mergeNewDefaultQuestions();
         updateQuestionsStatus();
-        if (added > 0) {
-          setTimeout(() => showToast(`${added} neue Standardfragen ergänzt.`), 300);
+        if (added > 0 || removed > 0) {
+          const parts = [];
+          if (added > 0) parts.push(`${added} neue bzw. überarbeitete Standardfragen ergänzt`);
+          if (removed > 0) parts.push(`${removed} veraltete Fassungen entfernt`);
+          setTimeout(() => showToast(parts.join(', ') + '.'), 300);
         }
         return;
       } catch (e) {
@@ -1432,7 +1450,11 @@
     if (isModalOpen()) {
       if (e.key === 'Enter') {
         e.preventDefault();
-        closeModal(modalConfirmCallback);
+        // Enter löst die markierte Schaltfläche aus (z. B. „Abbrechen“), sonst OK
+        const focused = document.activeElement;
+        if (focused === dom.modalCancelBtn) closeModal(null);
+        else if (focused === dom.modalAltBtn) closeModal(modalAltCallback);
+        else closeModal(modalConfirmCallback);
       } else if (e.key === 'Escape') {
         e.preventDefault();
         closeModal(dom.modalCancelBtn.style.display === 'none' ? modalConfirmCallback : null);

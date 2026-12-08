@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.9.1] - 2026-12-08
+### Fixed
+- Gespeicherter eigener Fragenstand: Überarbeitete Standardfragen ersetzen jetzt ihre alte Fassung, statt doppelt aufzutauchen (alte Fragetexte in `web/retired-questions.js`).
+- Dialoge: Enter löst die markierte Schaltfläche aus; bei markiertem „Abbrechen“ wird nichts bestätigt.
+- Zeilenenden der Fragendateien wieder einheitlich (LF im Repository, `.gitattributes`).
+
 ## [1.9] - 2026-12-08
 ### Changed
 - 126 der 147 Fragen für Mittelstufe und Oberstufe/Erwachsene überarbeitet: plausible Fallen bei den falschen Antworten, überraschende richtige Antworten, meist etwa 10 richtige zu 6 falschen, mehr erklärende Kommentare.

@@ -17,7 +17,7 @@ Die mitgelieferten Standardfragen liegen zweimal im Ordner `web/`, mit identisch
 - `web/questions.json` – die eigentliche Fragendatei,
 - `web/questions-data.js` – dieselben Fragen als Skript (`window.DEFAULT_QUESTIONS = [...]`), damit das Spiel auch per Doppelklick ohne Server startet.
 
-Wer die Standardfragen ändert, muss beide Dateien anpassen.
+Wer die Standardfragen ändert, muss beide Dateien anpassen. Wird der Text einer Standardfrage geändert oder eine Frage entfernt, kommt der alte Fragetext in `web/retired-questions.js`. So wird die alte Fassung aus einem im Browser gespeicherten eigenen Stand entfernt.
 
 ### Format (JSON)
 ```json
