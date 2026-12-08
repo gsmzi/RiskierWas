@@ -2,6 +2,7 @@
   {
     "Text": "Welche Erfindungen kannte Otto Graf von Bismarck (gestorben 1898)?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Aspirin",
@@ -88,6 +89,7 @@
   {
     "Text": "Welches Material ist bei 1500°C flüssig?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Aluminium",
@@ -174,6 +176,7 @@
   {
     "Text": "Welche Namen gehören Inselgruppen?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Azoren",
@@ -260,6 +263,7 @@
   {
     "Text": "Welches Holz ist leichter als Rotbuche (680 g/dm³)",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Ahorn",
@@ -346,6 +350,7 @@
   {
     "Text": "Welche Tiere bekommen den Nachwuchs schneller als wir Menschen?",
     "Selected": true,
+    "Age": 13,
     "Answers": [
       {
         "Text": "Bär",
@@ -432,6 +437,7 @@
   {
     "Text": "Welche Pflanzen sind nach Deutschland „eingewandert“?",
     "Selected": true,
+    "Age": 13,
     "Answers": [
       {
         "Text": "Apfel",
@@ -518,6 +524,7 @@
   {
     "Text": "Rein theoretisch: Welcher Berg muß zum Matterhorn aufschauen (4.478 m)",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Aconcagua",
@@ -604,6 +611,7 @@
   {
     "Text": "In welchen Staatsflaggen ist die Farbe \"Rot\" enthalten?",
     "Selected": true,
+    "Age": 13,
     "Answers": [
       {
         "Text": "Afghanistan",
@@ -690,6 +698,7 @@
   {
     "Text": "Städte mit weniger als 550.000 Einwohnern",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Bielefeld",
@@ -776,6 +785,7 @@
   {
     "Text": "Länder mit mehr als 5 Millionen angemeldeten PKW´s",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Australien",
@@ -862,6 +872,7 @@
   {
     "Text": "Personen die zur Zeit Mose lebten (persönlicher Kontakt)",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Aaron",
@@ -948,6 +959,7 @@
   {
     "Text": "Frauen zur Zeit des Neuen Testamentes",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Berenike",
@@ -1034,6 +1046,7 @@
   {
     "Text": "Welche der folgenden Bücher des AT kündigen den Messias an?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "1. Mose",
@@ -1120,6 +1133,7 @@
   {
     "Text": "Welche Namen gehören zu Volksgruppen?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Angolonen",
@@ -1206,6 +1220,7 @@
   {
     "Text": "Welche der folgenden Städte sind Hauptstädte?",
     "Selected": true,
+    "Age": 13,
     "Answers": [
       {
         "Text": "Amsterdam",
@@ -1292,6 +1307,7 @@
   {
     "Text": "Was fand in der Welt vor dem Jahr 1000 n. Chr. statt?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "1. Germanische Völkerwanderung",
@@ -1378,6 +1394,7 @@
   {
     "Text": "Was fand in Deutschland zwischen 1970 und 1980 statt?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Ausbürgerung von Nina Hagen/Wolf Biermann",
@@ -1464,6 +1481,7 @@
   {
     "Text": "Welche Flüsse fließen in Deutschland?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Aa",
@@ -1550,6 +1568,7 @@
   {
     "Text": "Welche Flüsse fließen in Europa?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Basento",
@@ -1636,6 +1655,7 @@
   {
     "Text": "Welche Titel gehören zu Krimi-Serien?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Alphateam",
@@ -1722,6 +1742,7 @@
   {
     "Text": "Welche Städte liegen zwischen Äquator und nördl. Wendekreis (23 Grad n.B.)?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Bangkok",
@@ -1808,6 +1829,7 @@
   {
     "Text": "Welche Flüsse sind länger als der Yukon-River (3.185 km)?",
     "Selected": true,
+    "Age": 13,
     "Answers": [
       {
         "Text": "Amazonas",
@@ -1894,6 +1916,7 @@
   {
     "Text": "Welche Alpenpässe gehen teilweise über 2.500 m ü. d. M. hinaus?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Albulapass (Tiefencastel-La Punt)",
@@ -1980,6 +2003,7 @@
   {
     "Text": "Welcher Baum kann in Deutschland ausgewachsen größer als 26 m werden?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Bergahorn",
@@ -2066,6 +2090,7 @@
   {
     "Text": "Welches Tier ist länger trächtig als ein Wildschwein (ca. 135 Tage)?",
     "Selected": true,
+    "Age": 13,
     "Answers": [
       {
         "Text": "Blauwal",
@@ -2152,6 +2177,7 @@
   {
     "Text": "Welches Tier ist leichter als ein Rothirsch (230 kg)?",
     "Selected": true,
+    "Age": 13,
     "Answers": [
       {
         "Text": "Braunbär",
@@ -2238,6 +2264,7 @@
   {
     "Text": "Welche Tiere haben mehr als 15 Jahre Lebenserwartung?",
     "Selected": true,
+    "Age": 13,
     "Answers": [
       {
         "Text": "Amsel",
@@ -2324,6 +2351,7 @@
   {
     "Text": "Welches Vogelei wiegt mehr als 50 g?",
     "Selected": true,
+    "Age": 13,
     "Answers": [
       {
         "Text": "Birkhuhn",
@@ -2410,6 +2438,7 @@
   {
     "Text": "Welches Insekt fliegt schneller als 2 m pro Sekunde?",
     "Selected": true,
+    "Age": 13,
     "Answers": [
       {
         "Text": "Eintagsfliege",
@@ -2496,6 +2525,7 @@
   {
     "Text": "Wo fällt pro Jahr mehr Regen als in Peking (63 cm)?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Athen",
@@ -2582,6 +2612,7 @@
   {
     "Text": "Welche Komponisten gehören zur Romantik (1820-1910)?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Albert Lortzing",
@@ -2668,6 +2699,7 @@
   {
     "Text": "deutsche Filme seit 1985 mit mehr als 4 Mio. Kinobesuchern",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Asterix und Obelix gegen Cäsar",
@@ -2754,6 +2786,7 @@
   {
     "Text": "Wer war Oscarpreisträger \"Hauptdarsteller\" 1980-1999?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Brad Pitt",
@@ -2840,6 +2873,7 @@
   {
     "Text": "Wer war Oscarpreisträgerin \"Hauptdarstellerin\" 1980-1999?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Diane Keaton",
@@ -2926,6 +2960,7 @@
   {
     "Text": "Welche Länder sind kleiner als 100.000 km²?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Belgien",
@@ -3012,6 +3047,7 @@
   {
     "Text": "Welche Länder haben im Währungsnamen \"Dollar\"?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Australien",
@@ -3098,6 +3134,7 @@
   {
     "Text": "Welche Berge gehören zu den Alpen?",
     "Selected": true,
+    "Age": 13,
     "Answers": [
       {
         "Text": "Col du Gallibier",
@@ -3184,6 +3221,7 @@
   {
     "Text": "Welches sind bekannte Kriegsschauplätze aus dem 2.Weltkrieg?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Ardennen",
@@ -3270,6 +3308,7 @@
   {
     "Text": "Wobei handelt es sich um James Bond Filme?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Der Hauch des Todes",
@@ -3356,6 +3395,7 @@
   {
     "Text": "Welches sind Schlager und Songs der 60er Jahre?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "In the Summertime",
@@ -3442,6 +3482,7 @@
   {
     "Text": "Welche Städte liegen in Baden-Württemberg?",
     "Selected": true,
+    "Age": 10,
     "Answers": [
       {
         "Text": "Aalen",
@@ -3528,6 +3569,7 @@
   {
     "Text": "Welche Vereine gewannen bisher den Europapokal der Landesmeister?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "FC Barcelona",
@@ -3614,6 +3656,7 @@
   {
     "Text": "Welches sind US-Bundesstaaten?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Alaska",
@@ -3700,6 +3743,7 @@
   {
     "Text": "Wobei handelt es sich um deutsche Olympiasieger?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Armin Harry",
@@ -3786,6 +3830,7 @@
   {
     "Text": "Wobei handelt es sich um Nobelpreisträger?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Albert Einstein",
@@ -3872,6 +3917,7 @@
   {
     "Text": "Welches sind deutsche Bundespräsidenten und -kanzler?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Franz Josef Strauß",
@@ -3958,6 +4004,7 @@
   {
     "Text": "Welches sind Werke von Friedrich von Schiller?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Der Handschuh",
@@ -4044,6 +4091,7 @@
   {
     "Text": "Was gehört zu Italien?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Ajaccio",
@@ -4130,6 +4178,7 @@
   {
     "Text": "Welche dieser Personen stammen aus dem Alten Testament",
     "Selected": true,
+    "Age": 10,
     "Answers": [
       {
         "Text": "Aaron",
@@ -4216,6 +4265,7 @@
   {
     "Text": "Welche Titel stammen aus Karl May`s gesammelten Werken?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Am Jenseits",
@@ -4302,6 +4352,7 @@
   {
     "Text": "Wobei handelt es sich um Figuren von Walt Disney?",
     "Selected": true,
+    "Age": 10,
     "Answers": [
       {
         "Text": "A-Hörnchen",
@@ -4388,6 +4439,7 @@
   {
     "Text": "Wobei handelt es sich um Edelsteine?",
     "Selected": true,
+    "Age": 13,
     "Answers": [
       {
         "Text": "Achat",
@@ -4474,6 +4526,7 @@
   {
     "Text": "Wobei handelt es sich um Nadelbäume?",
     "Selected": true,
+    "Age": 10,
     "Answers": [
       {
         "Text": "Affenbrotbaum",
@@ -4560,6 +4613,7 @@
   {
     "Text": "Wobei handelt es sich um Lieder aus Musicals?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "American Dream",
@@ -4646,6 +4700,7 @@
   {
     "Text": "Welche Personen sind Zeitgenossen von Martin Luther? (1483-1546)",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Albrecht Dürer",
@@ -4732,6 +4787,7 @@
   {
     "Text": "Wobei handelt es sich um Sportarten der Olymp. Sommerspiele (2012)?",
     "Selected": true,
+    "Age": 10,
     "Answers": [
       {
         "Text": "Badminton",
@@ -4818,6 +4874,7 @@
   {
     "Text": "Was sind Nebenflüsse des Rheins?",
     "Selected": true,
+    "Age": 13,
     "Answers": [
       {
         "Text": "Aare",
@@ -4904,6 +4961,7 @@
   {
     "Text": "Was gehört zu Frankreich?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Bastia",
@@ -4990,6 +5048,7 @@
   {
     "Text": "Wobei handelt es sich um Kompositionen von W.A. Mozart?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Ave verum",
@@ -5076,6 +5135,7 @@
   {
     "Text": "Welches dieser Spiele sind Kartenspiele?",
     "Selected": true,
+    "Age": 10,
     "Answers": [
       {
         "Text": "1000 km",
@@ -5162,6 +5222,7 @@
   {
     "Text": "Bei welchen Personen handelt es sich um griechische Götter?",
     "Selected": true,
+    "Age": 13,
     "Answers": [
       {
         "Text": "Apollon",
@@ -5248,6 +5309,7 @@
   {
     "Text": "Welche Staaten waren Veranstalter von Fußballweltmeisterschaften?",
     "Selected": true,
+    "Age": 13,
     "Answers": [
       {
         "Text": "Spanien",
@@ -5334,6 +5396,7 @@
   {
     "Text": "Was gehört zu einem Computer?",
     "Selected": true,
+    "Age": 13,
     "Answers": [
       {
         "Text": "Browser",
@@ -5420,6 +5483,7 @@
   {
     "Text": "Welches sind radioaktive Elemente?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Americium",
@@ -5506,6 +5570,7 @@
   {
     "Text": "Was sind Stück- oder Zählmaße?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Ballen",
@@ -5592,6 +5657,7 @@
   {
     "Text": "Wo ist es am 24.12. 12:00 Uhr, wenn es auch in Bruchsal 12:00 Uhr ist?",
     "Selected": true,
+    "Age": 13,
     "Answers": [
       {
         "Text": "Algier",
@@ -5678,6 +5744,7 @@
   {
     "Text": "In welchen Ländern zahlt man mit Euro?",
     "Selected": true,
+    "Age": 13,
     "Answers": [
       {
         "Text": "Andorra",
@@ -5764,6 +5831,7 @@
   {
     "Text": "Was gehört zu Thüringen?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Arnstadt",
@@ -5850,6 +5918,7 @@
   {
     "Text": "Welches sind berühmte Maler?",
     "Selected": true,
+    "Age": 13,
     "Answers": [
       {
         "Text": "Albrecht Dürer",
@@ -5936,6 +6005,7 @@
   {
     "Text": "Welche Vereine waren bisher schon einmal Dt. Fußballmeister?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Bayer 04 Leverkusen",
@@ -6022,6 +6092,7 @@
   {
     "Text": "Was sind Nebenflüsse der Donau?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Altmühl",
@@ -6108,6 +6179,7 @@
   {
     "Text": "Was gehört zu Großbritannien?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Canterbury",
@@ -6194,6 +6266,7 @@
   {
     "Text": "Welche Tiere gehören zu den Katzen?",
     "Selected": true,
+    "Age": 10,
     "Answers": [
       {
         "Text": "Fuchs",
@@ -6280,6 +6353,7 @@
   {
     "Text": "Welches sind Straßen aus dem Original Monopoly-Spiel?",
     "Selected": true,
+    "Age": 10,
     "Answers": [
       {
         "Text": "Badstraße",
@@ -6366,6 +6440,7 @@
   {
     "Text": "Was gehört zu Schleswig - Holstein?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Bad Doberan",
@@ -6452,6 +6527,7 @@
   {
     "Text": "Welches sind Werke von Johann Wolfgang von Goethe?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Das Göttliche",
@@ -6538,6 +6614,7 @@
   {
     "Text": "Welches sind britische Territorien (abhängige Gebiete)?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Anguilla",
@@ -6624,6 +6701,7 @@
   {
     "Text": "Welches sind Bücher von Jules Verne?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "20000 Meilen unter den Meeren",
@@ -6710,6 +6788,7 @@
   {
     "Text": "Wobei handelt es sich um ehemalige Kolonien des Deutschen Reiches?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Angola",
@@ -6796,6 +6875,7 @@
   {
     "Text": "Welche dieser deutschen Fußballspieler war Weltmeister?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Bernd Hölzenbein",
@@ -6882,6 +6962,7 @@
   {
     "Text": "Welches sind afrikanische Staaten?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Botswana",
@@ -6968,6 +7049,7 @@
   {
     "Text": "Welches sind Berliner Bauwerke?",
     "Selected": true,
+    "Age": 13,
     "Answers": [
       {
         "Text": "Bauhaus Zentrum",
@@ -7054,6 +7136,7 @@
   {
     "Text": "Welche Inseln liegen im Atlantischen Ozean?",
     "Selected": true,
+    "Age": 13,
     "Answers": [
       {
         "Text": "Azoren",
@@ -7140,6 +7223,7 @@
   {
     "Text": "Welches sind Wirbeltiere?",
     "Selected": true,
+    "Age": 10,
     "Answers": [
       {
         "Text": "Aal",
@@ -7226,6 +7310,7 @@
   {
     "Text": "Welches sind Opern?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Aida",
@@ -7312,6 +7397,7 @@
   {
     "Text": "Was gehört zu Spanien?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Cadiz",
@@ -7398,6 +7484,7 @@
   {
     "Text": "Welches sind nordamerikanische Indianerstämme?",
     "Selected": true,
+    "Age": 13,
     "Answers": [
       {
         "Text": "Apachen",
@@ -7484,6 +7571,7 @@
   {
     "Text": "Welches sind Gesamtsieger der Tour de France?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Bernard Hinault",
@@ -7570,6 +7658,7 @@
   {
     "Text": "Welche Städte liegen auf der Nordosthälfte der Weltkugel?",
     "Selected": true,
+    "Age": 13,
     "Answers": [
       {
         "Text": "Aden",
@@ -7656,6 +7745,7 @@
   {
     "Text": "Welches sind Automarken?",
     "Selected": true,
+    "Age": 10,
     "Answers": [
       {
         "Text": "Alfa Romeo",
@@ -7742,6 +7832,7 @@
   {
     "Text": "Staaten mit monarch. Staatsoberhäuptern?",
     "Selected": true,
+    "Age": 13,
     "Answers": [
       {
         "Text": "Andorra",
@@ -7828,6 +7919,7 @@
   {
     "Text": "Welches sind Blasinstrumente?",
     "Selected": true,
+    "Age": 13,
     "Answers": [
       {
         "Text": "Cello",
@@ -7914,6 +8006,7 @@
   {
     "Text": "Welches sind Städte in Rheinland-Pfalz?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Bad Neuenahr",
@@ -8000,6 +8093,7 @@
   {
     "Text": "Welche Motorradbezeichnungen gibt oder gab es?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Adler",
@@ -8086,6 +8180,7 @@
   {
     "Text": "Wer war/ist amerikanischer Präsident?",
     "Selected": true,
+    "Age": 13,
     "Answers": [
       {
         "Text": "Abraham Lincoln",
@@ -8172,6 +8267,7 @@
   {
     "Text": "Wer war bisher nur ein mal F1-Weltmeister?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Alain Prost",
@@ -8258,6 +8354,7 @@
   {
     "Text": "Welcher Nationalspieler hat mehr Einsätze als Andreas Brehme (86)?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Andreas Köpke",
@@ -8344,6 +8441,7 @@
   {
     "Text": "Welches Lied ist von den Beatles?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "A hard day's night",
@@ -8430,6 +8528,7 @@
   {
     "Text": "Welches Auto gab oder gibt es nicht mit Wankelmotor?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "NSU RO 80",
@@ -8516,6 +8615,7 @@
   {
     "Text": "Welche Autokennzeichen kommen aus Baden-Württemberg?",
     "Selected": true,
+    "Age": 13,
     "Answers": [
       {
         "Text": "BL",
@@ -8602,6 +8702,7 @@
   {
     "Text": "Welche Städte liegen südlicher als Freudenstadt?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Bombay",
@@ -8688,6 +8789,7 @@
   {
     "Text": "Welche Gleichnisse gibt es im Lukas-Evangelium?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Arbeiter im Weinberg",
@@ -8774,6 +8876,7 @@
   {
     "Text": "Welche Obstsorte ist ein Apfel?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Alkmene",
@@ -8860,6 +8963,7 @@
   {
     "Text": "Wer gehört zu den 12 Jüngern Jesu?",
     "Selected": true,
+    "Age": 10,
     "Answers": [
       {
         "Text": "Andreas",
@@ -8946,6 +9050,7 @@
   {
     "Text": "Wer ist ein Prophet?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Ahija",
@@ -9032,6 +9137,7 @@
   {
     "Text": "Städte in Sachsen",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Bautzen",
@@ -9118,6 +9224,7 @@
   {
     "Text": "Was befindet sich alles im Auto (PKW)?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "ABS",
@@ -9204,6 +9311,7 @@
   {
     "Text": "Welche Bauwerke sind höher als der Kölner Dom (160m)?",
     "Selected": true,
+    "Age": 13,
     "Answers": [
       {
         "Text": "Cheopspyramide",
@@ -9290,6 +9398,7 @@
   {
     "Text": "Welches technische Gerät wurde vor 1769 (Dampfmaschine) erfunden?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Alkohol-thermometer",
@@ -9376,6 +9485,7 @@
   {
     "Text": "Sänger/-innen die den Grand Prix Eurovision de la Chanson gewannen.",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Abba",
@@ -9462,6 +9572,7 @@
   {
     "Text": "Filme bei den Alfred Hitchcock Regie führte",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "39 Stufen",
@@ -9548,6 +9659,7 @@
   {
     "Text": "Welche Tiere sind Reptilien?",
     "Selected": true,
+    "Age": 10,
     "Answers": [
       {
         "Text": "Alligator",
@@ -9634,6 +9746,7 @@
   {
     "Text": "Welche Vereine waren bereits DFB-Pokalsieger?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Bayer 04 Leverkusen",
@@ -9720,6 +9833,7 @@
   {
     "Text": "In welchen Städten fanden Olympische Sommerspiele Stadt?",
     "Selected": true,
+    "Age": 13,
     "Answers": [
       {
         "Text": "Amsterdam",
@@ -9806,6 +9920,7 @@
   {
     "Text": "Welche Städte liegen in Mecklenburg-Vorpommern?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Anklam",
@@ -9892,6 +10007,7 @@
   {
     "Text": "In welchen Orten fanden Olympische Winterspiele statt?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Berchtesgaden",
@@ -9978,6 +10094,7 @@
   {
     "Text": "Welche davon sind Edelgase?",
     "Selected": true,
+    "Age": 13,
     "Answers": [
       {
         "Text": "Stickstoff",
@@ -10064,6 +10181,7 @@
   {
     "Text": "Welche Zahlen sind Primzahlen (unter 50)?",
     "Selected": true,
+    "Age": 10,
     "Answers": [
       {
         "Text": "34",
@@ -10150,6 +10268,7 @@
   {
     "Text": "Welche sind chemische Elemente (keine Verbindungen)?",
     "Selected": true,
+    "Age": 13,
     "Answers": [
       {
         "Text": "Neon",
@@ -10236,6 +10355,7 @@
   {
     "Text": "Welche Städte sind Hauptstädte von EU-Ländern?",
     "Selected": true,
+    "Age": 13,
     "Answers": [
       {
         "Text": "Salzburg",
@@ -10322,6 +10442,7 @@
   {
     "Text": "Welche davon sind Programmiersprachen?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Laravel",
@@ -10408,6 +10529,7 @@
   {
     "Text": "Welche sind Planeten im Sonnensystem?",
     "Selected": true,
+    "Age": 10,
     "Answers": [
       {
         "Text": "Eris",
@@ -10494,6 +10616,7 @@
   {
     "Text": "Welche Bezeichnungen sind menschliche Knochen?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Alveole",
@@ -10580,6 +10703,7 @@
   {
     "Text": "Welche sind Alkalimetalle?",
     "Selected": true,
+    "Age": 13,
     "Answers": [
       {
         "Text": "Francium",
@@ -10666,6 +10790,7 @@
   {
     "Text": "Welche sind Halogene?",
     "Selected": true,
+    "Age": 13,
     "Answers": [
       {
         "Text": "Sauerstoff",
@@ -10752,6 +10877,7 @@
   {
     "Text": "Welche Tiere sind Säugetiere?",
     "Selected": true,
+    "Age": 10,
     "Answers": [
       {
         "Text": "Krokodil",
@@ -10838,6 +10964,7 @@
   {
     "Text": "Welche Länder liegen vollständig in Südamerika?",
     "Selected": true,
+    "Age": 13,
     "Answers": [
       {
         "Text": "Guatemala",
@@ -10924,6 +11051,7 @@
   {
     "Text": "Welche Zahlen sind Quadratzahlen?",
     "Selected": true,
+    "Age": 10,
     "Answers": [
       {
         "Text": "1",
@@ -11010,6 +11138,7 @@
   {
     "Text": "Welche sind deutsche Bundesländer?",
     "Selected": true,
+    "Age": 10,
     "Answers": [
       {
         "Text": "Berlin",
@@ -11096,6 +11225,7 @@
   {
     "Text": "Welche Flüsse münden in die Nordsee?",
     "Selected": true,
+    "Age": 13,
     "Answers": [
       {
         "Text": "Po",
@@ -11182,6 +11312,7 @@
   {
     "Text": "Welche Gebirge liegen in Deutschland?",
     "Selected": true,
+    "Age": 13,
     "Answers": [
       {
         "Text": "Erzgebirge",
@@ -11268,6 +11399,7 @@
   {
     "Text": "Welche sind Inselstaaten?",
     "Selected": true,
+    "Age": 13,
     "Answers": [
       {
         "Text": "Neuseeland",
@@ -11354,6 +11486,7 @@
   {
     "Text": "Welche davon sind Betriebssysteme?",
     "Selected": true,
+    "Age": 13,
     "Answers": [
       {
         "Text": "Unity",
@@ -11440,6 +11573,7 @@
   {
     "Text": "Welche sind romanische Sprachen?",
     "Selected": true,
+    "Age": 13,
     "Answers": [
       {
         "Text": "Dänisch",
@@ -11526,6 +11660,7 @@
   {
     "Text": "Welche Größen sind SI-Basiseinheiten?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Kilogramm",
@@ -11612,6 +11747,7 @@
   {
     "Text": "Welche europäischen Länder sind Binnenstaaten (kein Zugang zum Meer)?",
     "Selected": true,
+    "Age": 13,
     "Answers": [
       {
         "Text": "Albanien",
@@ -11698,6 +11834,7 @@
   {
     "Text": "Welche Komponisten waren Zeitgenossen von Mozart (1756–1791)?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Giovanni Paisiello",
@@ -11784,6 +11921,7 @@
   {
     "Text": "Welche Wörter im Deutschen sind Lehnwörter aus dem Französischen?",
     "Selected": true,
+    "Age": 13,
     "Answers": [
       {
         "Text": "Friseur",
@@ -11870,6 +12008,7 @@
   {
     "Text": "Welche Literaturwerke sind Dramen (keine Romane/Novellen)?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Die Physiker",
@@ -11956,6 +12095,7 @@
   {
     "Text": "Welche Städte sind Hauptstädte deutscher Bundesländer?",
     "Selected": true,
+    "Age": 13,
     "Answers": [
       {
         "Text": "Dresden",
@@ -12042,6 +12182,7 @@
   {
     "Text": "Welche Länder waren Gründungsmitglieder der EWG (Römische Verträge 1957)?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Niederlande",
@@ -12128,6 +12269,7 @@
   {
     "Text": "Welche Inseln gehören politisch zu Italien?",
     "Selected": true,
+    "Age": 13,
     "Answers": [
       {
         "Text": "La Maddalena",
@@ -12214,6 +12356,7 @@
   {
     "Text": "Welche Gemälde/Werke gehören zum Barock?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Guernica (Picasso)",
@@ -12300,6 +12443,7 @@
   {
     "Text": "Welche Autor:innen erhielten den Literaturnobelpreis?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Hermann Hesse",
@@ -12386,6 +12530,7 @@
   {
     "Text": "Welche Erfindungen stammen aus dem D-A-CH-Raum (Deutschland/Österreich/Schweiz)?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Plexiglas (PMMA)",
@@ -12472,6 +12617,7 @@
   {
     "Text": "Wer von diesen Personen nutzte ein Pseudonym?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Mark Twain",
@@ -12558,6 +12704,7 @@
   {
     "Text": "Welche der folgenden physikalischen Experimente wurden vor 1900 durchgeführt?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Michelson–Morley-Experiment",
@@ -12644,6 +12791,7 @@
   {
     "Text": "Diese Himmelskörper wurden erst teleskopisch entdeckt (nicht schon in der Antike bekannt) – welche?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Uranus",
@@ -12730,6 +12878,7 @@
   {
     "Text": "In die Donau münden – direkt oder über Nebenflüsse: Welche davon?",
     "Selected": true,
+    "Age": 13,
     "Answers": [
       {
         "Text": "Inn",
@@ -12816,6 +12965,7 @@
   {
     "Text": "Aus der Sammlung der Brüder Grimm: Welche Märchen gehören dazu?",
     "Selected": true,
+    "Age": 10,
     "Answers": [
       {
         "Text": "Hänsel und Gretel",
@@ -12902,6 +13052,7 @@
   {
     "Text": "Als aktiv geltende Vulkane: Welche treffen zu?",
     "Selected": true,
+    "Age": 13,
     "Answers": [
       {
         "Text": "Ätna",
@@ -12988,6 +13139,7 @@
   {
     "Text": "Wer komponierte im Zwölftonstil (Dodekaphonie)?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Arnold Schönberg",
@@ -13074,6 +13226,7 @@
   {
     "Text": "UNESCO-Welterbe in Deutschland: Welche Stätten sind gelistet?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Kölner Dom",
@@ -13160,6 +13313,7 @@
   {
     "Text": "Athen 1896: Welche Sportarten waren im Programm der ersten modernen Olympischen Spiele?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Leichtathletik",
@@ -13246,6 +13400,7 @@
   {
     "Text": "Aus der Antike stammende Philosophiebegriffe: Welche gehören dazu?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Stoizismus",
@@ -13332,6 +13487,7 @@
   {
     "Text": "Zählen diese Sprachen zur indogermanischen Sprachfamilie?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Deutsch",
@@ -13418,6 +13574,7 @@
   {
     "Text": "Welche Ereignisse fallen in Europa in die Jahre 1989/1990?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Fall der Berliner Mauer",
@@ -13504,6 +13661,7 @@
   {
     "Text": "Wer gab berühmten mathematischen Sätzen seinen Namen?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Pythagoras",
@@ -13590,6 +13748,7 @@
   {
     "Text": "Aus Giuseppe Verdis Feder – welche Operntitel gehören dazu?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Aida",
@@ -13676,6 +13835,7 @@
   {
     "Text": "Hinter dem „Eisernen Vorhang“: Welche Städte lagen bis 1989 im Ostblock?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Ost-Berlin",
@@ -13762,6 +13922,7 @@
   {
     "Text": "Zwischen 1600 und 1800 entwickelt oder maßgeblich eingeführt – welche Messgeräte/Instrumente?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Fernrohr (Teleskop)",
@@ -13848,6 +14009,7 @@
   {
     "Text": "Wer gehörte dem Warschauer Pakt an?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "UdSSR",
@@ -13934,6 +14096,7 @@
   {
     "Text": "An der Ostseeküste gelegen – welche Städte trifft das zu?",
     "Selected": true,
+    "Age": 13,
     "Answers": [
       {
         "Text": "Lübeck",
@@ -14020,6 +14183,7 @@
   {
     "Text": "Von Shakespeare – welche Titel sind tatsächlich seine Stücke?",
     "Selected": true,
+    "Age": 16,
     "Answers": [
       {
         "Text": "Hamlet",
@@ -14106,6 +14270,7 @@
   {
     "Text": "Welche Staaten zählen zu den Alpenländern (im Bereich des Alpenbogens)?",
     "Selected": true,
+    "Age": 13,
     "Answers": [
       {
         "Text": "Österreich",
@@ -14189,4 +14354,4 @@
       }
     ]
   }
-]
+]

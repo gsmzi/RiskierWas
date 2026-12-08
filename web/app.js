@@ -1,6 +1,6 @@
 /**
  * Riskier was! - Browser Version (Vanilla JS)
- * Version 1.6 – 08.12.2026
+ * Version 1.7 – 08.12.2026
  */
 
 (function () {
@@ -34,7 +34,6 @@
     currentQuestion: null,
     nextPoints: 50,
     baseNextPoints: 50,
-    shuffleQuestions: true,
     gameFinished: false,
     undoStack: [],
     
@@ -72,6 +71,14 @@
     loadQuestionsInput: document.getElementById('load-questions-input'),
     openEditorBtn: document.getElementById('open-editor-btn'),
     restoreDefaultsBtn: document.getElementById('restore-defaults-btn'),
+    ageSelection: document.getElementById('age-selection'),
+    ageCheckboxes: Array.from(document.querySelectorAll('.age-checkbox')),
+    ageCounts: Array.from(document.querySelectorAll('.age-count')),
+    questionCountInput: document.getElementById('question-count-input'),
+    questionCountAll: document.getElementById('question-count-all'),
+    selectionSummary: document.getElementById('selection-summary'),
+    useEditorSelectionCheckbox: document.getElementById('use-editor-selection-checkbox'),
+    moreOptions: document.getElementById('more-options'),
 
     // Game View
     gameTeamsContainer: document.getElementById('game-teams-container'),
@@ -112,6 +119,7 @@
     editorQuestionsList: document.getElementById('editor-questions-list'),
     editorSelectedCount: document.getElementById('editor-selected-count'),
     editQuestionText: document.getElementById('edit-question-text'),
+    editQuestionAge: document.getElementById('edit-question-age'),
     editAnswersList: document.getElementById('edit-answers-list'),
     editAddAnswerBtn: document.getElementById('edit-add-answer-btn'),
 
@@ -127,7 +135,9 @@
 
   // ==================== INITIALIZATION ====================
   function init() {
+    loadSettings();
     loadQuestionsInitial();
+    applySettingsToStartView();
     renderStartTeamInputs();
     setupEventListeners();
     updateFontScale(1.0);
@@ -137,6 +147,133 @@
   const STORAGE_KEY = 'riskierwas_questions';
   const GAME_STORAGE_KEY = 'riskierwas_game';
   const MAX_UNDO = 100;
+  const SETTINGS_KEY = 'riskierwas_settings';
+
+  // Altersstufen: Mindestalter der Spielenden
+  const AGE_LEVELS = [10, 13, 16];
+  const AGE_LABELS = { 10: 'Unterstufe', 13: 'Mittelstufe', 16: 'Oberstufe' };
+  const DEFAULT_AGE = 16;
+
+  function normalizeAge(value) {
+    const n = parseInt(value, 10);
+    return AGE_LEVELS.includes(n) ? n : null;
+  }
+
+  // Altersstufen der mitgelieferten Fragen, nach Fragetext
+  function defaultAgeByText() {
+    const map = new Map();
+    (window.DEFAULT_QUESTIONS || []).forEach(q => {
+      const age = normalizeAge(pick(q, 'Age'));
+      if (age) map.set(String(pick(q, 'Text') ?? '').trim(), age);
+    });
+    return map;
+  }
+
+  // ==================== EINSTELLUNGEN (Startbildschirm) ====================
+  const settings = {
+    ages: [10, 13, 16],
+    questionCount: 20,
+    allQuestions: false,
+    shuffle: true,
+    useEditorSelection: false,
+    teamCount: 2,
+    teamNames: ['Team 1', 'Team 2', 'Team 3', 'Team 4'],
+    enablePointDecay: false,
+    pointDecaySeconds: 10
+  };
+
+  function loadSettings() {
+    try {
+      const saved = JSON.parse(localStorage.getItem(SETTINGS_KEY) || 'null');
+      if (saved && typeof saved === 'object') Object.assign(settings, saved);
+    } catch (e) { /* ignorieren */ }
+    settings.ages = (Array.isArray(settings.ages) ? settings.ages : []).map(normalizeAge).filter(Boolean);
+    settings.teamNames.forEach((n, i) => { if (state.teams[i] && n) state.teams[i].name = n; });
+    state.teamCount = Math.min(4, Math.max(2, parseInt(settings.teamCount, 10) || 2));
+  }
+
+  function saveSettings() {
+    settings.teamCount = state.teamCount;
+    settings.teamNames = state.teams.map(t => t.name);
+    try {
+      localStorage.setItem(SETTINGS_KEY, JSON.stringify(settings));
+    } catch (e) { /* ignorieren */ }
+  }
+
+  function applySettingsToStartView() {
+    dom.ageCheckboxes.forEach(cb => { cb.checked = settings.ages.includes(parseInt(cb.value, 10)); });
+    dom.questionCountInput.value = settings.questionCount;
+    dom.questionCountAll.checked = settings.allQuestions;
+    dom.shuffleQuestionsCheckbox.checked = settings.shuffle;
+    dom.useEditorSelectionCheckbox.checked = settings.useEditorSelection;
+    dom.teamCountSelect.value = String(state.teamCount);
+    dom.pointDecayCheckbox.checked = settings.enablePointDecay;
+    dom.pointDecaySeconds.value = settings.pointDecaySeconds;
+    if (settings.useEditorSelection) dom.moreOptions.open = true;
+    updateSelectionSummary();
+  }
+
+  function readStartViewSettings() {
+    settings.ages = dom.ageCheckboxes.filter(cb => cb.checked).map(cb => parseInt(cb.value, 10));
+    settings.questionCount = Math.max(1, parseInt(dom.questionCountInput.value, 10) || 20);
+    settings.allQuestions = dom.questionCountAll.checked;
+    settings.shuffle = dom.shuffleQuestionsCheckbox.checked;
+    settings.useEditorSelection = dom.useEditorSelectionCheckbox.checked;
+    settings.enablePointDecay = dom.pointDecayCheckbox.checked;
+    settings.pointDecaySeconds = Math.max(1, parseInt(dom.pointDecaySeconds.value, 10) || 10);
+    saveSettings();
+    updateSelectionSummary();
+  }
+
+  // Fragen, aus denen gezogen wird (nach Altersstufe oder Editor-Häkchen)
+  function getQuestionPool() {
+    if (settings.useEditorSelection) {
+      return state.questions.filter(q => q.Selected !== false);
+    }
+    return state.questions.filter(q => settings.ages.includes(q.Age || DEFAULT_AGE));
+  }
+
+  function buildGameQuestionList() {
+    const pool = getQuestionPool();
+    const count = settings.allQuestions ? pool.length : Math.min(settings.questionCount, pool.length);
+    let list;
+    if (count < pool.length) {
+      // Zufällige Teilmenge, auf Wunsch in Katalog-Reihenfolge
+      list = shuffleArray(pool.slice()).slice(0, count);
+      if (!settings.shuffle) list.sort((a, b) => state.questions.indexOf(a) - state.questions.indexOf(b));
+    } else {
+      list = settings.shuffle ? shuffleArray(pool.slice()) : pool.slice();
+    }
+    return list;
+  }
+
+  function updateSelectionSummary() {
+    if (!dom.selectionSummary) return;
+    AGE_LEVELS.forEach(age => {
+      const n = state.questions.filter(q => (q.Age || DEFAULT_AGE) === age).length;
+      const el = dom.ageCounts.find(e => parseInt(e.dataset.age, 10) === age);
+      if (el) el.textContent = `${n} ${n === 1 ? 'Frage' : 'Fragen'}`;
+    });
+    dom.ageSelection.classList.toggle('disabled', settings.useEditorSelection);
+    dom.questionCountInput.disabled = settings.allQuestions;
+
+    const pool = getQuestionPool();
+    const count = settings.allQuestions ? pool.length : Math.min(settings.questionCount, pool.length);
+    let text;
+    if (pool.length === 0) {
+      text = settings.useEditorSelection
+        ? '⚠ Im Frageneditor ist keine Frage angehakt.'
+        : '⚠ Bitte mindestens eine Altersstufe auswählen.';
+    } else {
+      const source = settings.useEditorSelection ? 'im Editor angehakten' : 'passenden';
+      text = count < pool.length
+        ? `✔ ${count} von ${pool.length} ${source} Fragen werden zufällig ausgewählt.`
+        : `✔ Alle ${pool.length} ${source} Fragen werden gespielt.`;
+    }
+    dom.selectionSummary.textContent = text;
+    dom.selectionSummary.classList.toggle('warn', pool.length === 0);
+    dom.startGameBtn.disabled = pool.length === 0;
+  }
 
   // Liest einen Wert unabhängig von der Schreibweise des Schlüssels (Text/text).
   function pick(obj, key) {
@@ -151,11 +288,14 @@
   // egal ob die Datei Schlüssel groß (wie die Desktop-App) oder klein schreibt.
   function normalizeQuestions(list) {
     if (!Array.isArray(list)) return [];
+    const knownAges = defaultAgeByText();
     return list.map(q => {
       const answers = pick(q, 'Answers');
+      const text = String(pick(q, 'Text') ?? '');
       return {
-        Text: String(pick(q, 'Text') ?? ''),
+        Text: text,
         Selected: pick(q, 'Selected') !== false,
+        Age: normalizeAge(pick(q, 'Age')) || knownAges.get(text.trim()) || DEFAULT_AGE,
         Answers: (Array.isArray(answers) ? answers : []).map(a => ({
           Text: String(pick(a, 'Text') ?? ''),
           Correct: pick(a, 'Correct') === true,
@@ -229,7 +369,6 @@
     if (count > 0) {
       dom.questionsStatus.textContent = `✔ ${count} Fragen geladen${sourceText}`;
       dom.questionsStatus.style.color = '#22C55E';
-      dom.startGameBtn.disabled = false;
       dom.openEditorBtn.disabled = false;
     } else {
       dom.questionsStatus.textContent = '⚠ Keine Fragen geladen';
@@ -237,6 +376,7 @@
       dom.startGameBtn.disabled = true;
       dom.openEditorBtn.disabled = true;
     }
+    updateSelectionSummary();
   }
 
   // ==================== NAVIGATION ====================
@@ -252,6 +392,7 @@
     }
     if (viewName === 'start') {
       updateResumeButton();
+      updateSelectionSummary();
     }
   }
 
@@ -269,6 +410,7 @@
       const input = row.querySelector('input');
       input.addEventListener('input', (e) => {
         state.teams[i].name = e.target.value || `Team ${i + 1}`;
+        saveSettings();
       });
       dom.teamsInputsContainer.appendChild(row);
     }
@@ -287,9 +429,10 @@
 
   function startNewGame() {
     // Collect team count & names
+    readStartViewSettings();
     state.teamCount = parseInt(dom.teamCountSelect.value, 10);
-    state.enablePointDecay = dom.pointDecayCheckbox.checked;
-    state.pointDecaySeconds = Math.max(1, parseInt(dom.pointDecaySeconds.value, 10) || 10);
+    state.enablePointDecay = settings.enablePointDecay;
+    state.pointDecaySeconds = settings.pointDecaySeconds;
     state.decayPaused = false;
 
     // Rebuild active teams
@@ -307,14 +450,13 @@
     state.activeTeams = activeTeams;
     state.activeTeamIndex = 0;
 
-    // Filter selected questions
-    let selected = state.questions.filter(q => q.Selected !== false);
-    if (selected.length === 0) {
-      state.questions.forEach(q => q.Selected = true);
-      selected = state.questions;
+    const list = buildGameQuestionList();
+    if (list.length === 0) {
+      showModal('Keine Fragen', 'Für die aktuelle Auswahl gibt es keine Fragen. Bitte eine Altersstufe auswählen.');
+      return;
     }
-    state.shuffleQuestions = dom.shuffleQuestionsCheckbox.checked;
-    state.activeQuestionList = state.shuffleQuestions ? shuffleArray(selected.slice()) : selected.slice();
+    saveSettings();
+    state.activeQuestionList = list;
     state.questionIndex = -1;
     state.gameFinished = false;
     state.undoStack = [];
@@ -788,6 +930,19 @@
     return visible;
   }
 
+  // Wer im Editor Häkchen setzt, will vermutlich genau diese Fragen spielen.
+  function markSelectionChanged() {
+    markEditorDirty();
+    if (!settings.useEditorSelection) {
+      settings.useEditorSelection = true;
+      dom.useEditorSelectionCheckbox.checked = true;
+      dom.moreOptions.open = true;
+      saveSettings();
+      updateSelectionSummary();
+      showToast('Im Spiel werden jetzt die angehakten Fragen verwendet.');
+    }
+  }
+
   function markEditorDirty() {
     state.editorDirty = true;
     updateEditorDirtyUI();
@@ -850,6 +1005,7 @@
         <button class="btn btn-secondary q-order-btn q-up-btn" title="Nach oben">↑</button>
         <button class="btn btn-secondary q-order-btn q-down-btn" title="Nach unten">↓</button>
         <span class="q-text-preview">${escapeHtml(q.Text || 'Ohne Titel')}</span>
+        <span class="age-badge" title="Altersstufe">ab ${q.Age || DEFAULT_AGE}</span>
         <button class="btn btn-secondary q-delete-btn" title="Löschen">✕</button>
       `;
 
@@ -863,7 +1019,7 @@
       // Checkbox
       item.querySelector('.q-select-checkbox').addEventListener('change', (e) => {
         q.Selected = e.target.checked;
-        markEditorDirty();
+        markSelectionChanged();
         renderEditorQuestionList();
       });
 
@@ -918,12 +1074,15 @@
     if (!q) {
       dom.editQuestionText.value = '';
       dom.editQuestionText.disabled = true;
+      dom.editQuestionAge.disabled = true;
       dom.editAnswersList.innerHTML = '<p class="hint-text">Wähle links eine Frage aus oder erstelle eine neue.</p>';
       dom.editAddAnswerBtn.disabled = true;
       return;
     }
 
     dom.editQuestionText.disabled = false;
+    dom.editQuestionAge.disabled = false;
+    dom.editQuestionAge.value = String(q.Age || DEFAULT_AGE);
     dom.editAddAnswerBtn.disabled = (q.Answers && q.Answers.length >= 16);
     dom.editQuestionText.value = q.Text || '';
 
@@ -973,6 +1132,7 @@
     const newQ = {
       Text: 'Neue Frage',
       Selected: true,
+      Age: DEFAULT_AGE,
       Answers: [
         { Text: 'Antwort 1', Correct: true, Comment: null },
         { Text: 'Antwort 2', Correct: false, Comment: null }
@@ -1041,14 +1201,14 @@
     for (let k = 0; k < take; k++) {
       state.questions[indices[k]].Selected = true;
     }
-    markEditorDirty();
+    markSelectionChanged();
     renderEditorQuestionList();
     showToast('20 zufällige Fragen ausgewählt.');
   }
 
   function deselectAll() {
     state.questions.forEach(q => q.Selected = false);
-    markEditorDirty();
+    markSelectionChanged();
     renderEditorQuestionList();
     showToast('Alle Fragen abgewählt.');
   }
@@ -1108,6 +1268,15 @@
     dom.teamCountSelect.addEventListener('change', (e) => {
       state.teamCount = parseInt(e.target.value, 10);
       renderStartTeamInputs();
+      saveSettings();
+    });
+
+    [...dom.ageCheckboxes, dom.questionCountAll, dom.shuffleQuestionsCheckbox,
+      dom.useEditorSelectionCheckbox, dom.pointDecayCheckbox].forEach(el => {
+      el.addEventListener('change', readStartViewSettings);
+    });
+    [dom.questionCountInput, dom.pointDecaySeconds].forEach(el => {
+      el.addEventListener('input', readStartViewSettings);
     });
 
     dom.startGameBtn.addEventListener('click', startGame);
@@ -1173,6 +1342,13 @@
 
     dom.editorSearchInput.addEventListener('input', (e) => {
       state.editorSearchQuery = e.target.value;
+      renderEditorQuestionList();
+    });
+
+    dom.editQuestionAge.addEventListener('change', (e) => {
+      if (!state.selectedEditorQuestion) return;
+      state.selectedEditorQuestion.Age = normalizeAge(e.target.value) || DEFAULT_AGE;
+      markEditorDirty();
       renderEditorQuestionList();
     });
 

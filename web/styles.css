@@ -737,6 +737,130 @@ body {
   100% { opacity: 0; transform: translateY(10px); }
 }
 
+/* ==================== FRAGENAUSWAHL (START) ==================== */
+.field-label {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.hint-inline {
+  font-weight: normal;
+  color: var(--text-dim);
+  font-size: 13px;
+}
+
+.age-options {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.age-option {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 14px 14px 12px 44px;
+  background: var(--bg-inner);
+  border: 2px solid rgba(255,255,255,0.12);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.age-option:hover {
+  border-color: rgba(255,255,255,0.3);
+}
+
+.age-option:has(input:checked) {
+  border-color: var(--color-blue-light);
+  background: rgba(37, 99, 235, 0.15);
+}
+
+.age-option input {
+  position: absolute;
+  left: 14px;
+  top: 16px;
+  width: 20px;
+  height: 20px;
+  accent-color: var(--color-blue);
+  cursor: pointer;
+}
+
+.age-name {
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.age-sub {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.age-count {
+  font-size: 13px;
+  color: var(--color-green-light);
+}
+
+.age-selection.disabled {
+  opacity: 0.4;
+  pointer-events: none;
+}
+
+.question-count-row {
+  flex-wrap: wrap;
+}
+
+.question-count-row .num-input {
+  width: 70px;
+}
+
+.selection-summary {
+  font-size: 15px;
+  color: var(--color-green-light);
+  font-weight: 500;
+}
+
+.selection-summary.warn {
+  color: var(--color-red-light);
+}
+
+.more-options {
+  margin-top: 12px;
+  background: var(--bg-inner);
+  border-radius: var(--radius-md);
+  padding: 10px 14px;
+}
+
+.more-options summary {
+  cursor: pointer;
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+.more-options-body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.age-badge {
+  font-size: 11px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: var(--bg-card);
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
 /* Fortschritt, Tastaturhinweis */
 .question-progress {
   font-size: calc(13px * var(--font-scale));
@@ -841,6 +965,9 @@ body {
 /* Responsive adjustments */
 @media (max-width: 900px) {
   .start-content-grid, .editor-layout {
+    grid-template-columns: 1fr;
+  }
+  .age-options {
     grid-template-columns: 1fr;
   }
   .answers-grid {

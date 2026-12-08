@@ -25,6 +25,7 @@ Wer die Standardfragen ändert, muss beide Dateien anpassen.
   {
     "Text": "Fragetext",
     "Selected": true,
+    "Age": 13,
     "Answers": [
       { "Text": "Antwort A", "Correct": true, "Comment": "optional" },
       { "Text": "Antwort B", "Correct": false, "Comment": null }
@@ -32,6 +33,8 @@ Wer die Standardfragen ändert, muss beide Dateien anpassen.
   }
 ]
 ```
+`Age` ist die Altersstufe (Mindestalter): `10` = Unterstufe, `13` = Mittelstufe, `16` = Oberstufe & Erwachsene. Fehlt sie, gilt die Frage als „ab 16“. `Selected` ist das Häkchen im Frageneditor und zählt nur, wenn auf dem Startbildschirm „im Frageneditor angehakte Fragen verwenden“ aktiv ist.
+
 Schlüssel werden auch kleingeschrieben gelesen (`text`, `answers`, …); gespeichert wird in der obigen Schreibweise.
 
 **Wo werden Fragen gespeichert?**
@@ -43,6 +46,11 @@ Schlüssel werden auch kleingeschrieben gelesen (`text`, `answers`, …); gespei
 
 ## Desktop-Version (archiviert)
 Bis Version 1.5.1 gab es zusätzlich eine native Desktop-App (.NET 8 / Avalonia UI). Sie wird **nicht mehr weiterentwickelt** und liegt unverändert in [`archiv/desktop/`](archiv/desktop/). Neue Funktionen (ab 1.6) gibt es nur in der Browser-Version.
+
+---
+
+## Fragenauswahl
+Auf dem Startbildschirm wählt man eine oder mehrere Altersstufen und die Anzahl der Fragen; daraus wird zufällig gezogen. Wer gezielt einzelne Fragen spielen will, hakt sie im Frageneditor an (unter „Weitere Optionen & eigene Fragen“).
 
 ---
 

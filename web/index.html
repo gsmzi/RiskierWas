@@ -59,13 +59,6 @@
             <span>s</span>
           </div>
 
-          <div class="form-row">
-            <label class="checkbox-label">
-              <input type="checkbox" id="shuffle-questions-checkbox" checked>
-              <span>Fragen in zufälliger Reihenfolge</span>
-            </label>
-          </div>
-
           <div class="start-btn-row">
             <button id="start-game-btn" class="btn btn-primary btn-large">Spiel starten</button>
           </div>
@@ -75,29 +68,69 @@
           <p id="resume-game-info" class="hint-text hidden"></p>
         </div>
 
-        <!-- Questions / Editor Column -->
+        <!-- Questions Column -->
         <div class="start-col">
-          <h3 class="section-title">Fragen</h3>
-          <div id="questions-status" class="status-badge">✔ Fragen geladen</div>
-          
-          <div class="btn-group-vertical">
-            <label class="btn btn-secondary file-upload-btn">
-              📁 Fragen laden…
-              <input type="file" id="load-questions-input" accept=".json" style="display:none;">
+          <h3 class="section-title">Fragenauswahl</h3>
+
+          <div id="age-selection" class="age-selection">
+            <div class="field-label">Altersstufe <span class="hint-inline">(mehrere möglich)</span></div>
+            <div class="age-options">
+              <label class="age-option">
+                <input type="checkbox" class="age-checkbox" value="10">
+                <span class="age-name">Unterstufe</span>
+                <span class="age-sub">ab 10 Jahren · Kl. 5–7</span>
+                <span class="age-count" data-age="10">0 Fragen</span>
+              </label>
+              <label class="age-option">
+                <input type="checkbox" class="age-checkbox" value="13">
+                <span class="age-name">Mittelstufe</span>
+                <span class="age-sub">ab 13 Jahren · Kl. 8–10</span>
+                <span class="age-count" data-age="13">0 Fragen</span>
+              </label>
+              <label class="age-option">
+                <input type="checkbox" class="age-checkbox" value="16">
+                <span class="age-name">Oberstufe &amp; Erwachsene</span>
+                <span class="age-sub">ab 16 Jahren</span>
+                <span class="age-count" data-age="16">0 Fragen</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="form-row question-count-row">
+            <label for="question-count-input">Anzahl Fragen:</label>
+            <input type="number" id="question-count-input" class="num-input" min="1" value="20">
+            <label class="checkbox-label">
+              <input type="checkbox" id="question-count-all">
+              <span>alle</span>
             </label>
-            <button id="open-editor-btn" class="btn btn-secondary">Frageneditor öffnen</button>
-            <button id="restore-defaults-btn" class="btn btn-secondary">Standardfragen wiederherstellen</button>
           </div>
 
-          <p class="hint-text">(„Speichern“ im Editor sichert einen eigenen Stand in diesem Browser, der beim Öffnen Vorrang hat.)</p>
+          <div id="selection-summary" class="selection-summary">–</div>
 
-          <div class="card info-box">
-            <h4>Frageneditor – Kurzinfo</h4>
-            <p>Mit dem Häkchen wählst du Fragen aus, die im nächsten Spiel verwendet werden.</p>
-            <p>„Alle abwählen“ setzt alle Häkchen aus; „20 zufällige Fragen“ setzt Häkchen bei 20 zufälligen.</p>
-            <p>„Neue Frage“ / „Frage löschen“: Fragenbestand anpassen; Antworten rechts bearbeiten (max. 16).</p>
-            <p>„Speichern“ sichert im Browser; „Speichern unter…“ exportiert als JSON-Datei.</p>
-          </div>
+          <details id="more-options" class="more-options">
+            <summary>Weitere Optionen &amp; eigene Fragen</summary>
+            <div class="more-options-body">
+              <label class="checkbox-label">
+                <input type="checkbox" id="shuffle-questions-checkbox" checked>
+                <span>Fragen in zufälliger Reihenfolge</span>
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox" id="use-editor-selection-checkbox">
+                <span>Statt Altersstufen die im Frageneditor angehakten Fragen verwenden</span>
+              </label>
+
+              <div id="questions-status" class="status-badge">✔ Fragen geladen</div>
+              <div class="btn-row">
+                <button id="open-editor-btn" class="btn btn-secondary">Frageneditor öffnen</button>
+                <label class="btn btn-secondary file-upload-btn">
+                  📁 Fragen laden…
+                  <input type="file" id="load-questions-input" accept=".json" style="display:none;">
+                </label>
+                <button id="restore-defaults-btn" class="btn btn-secondary">Standardfragen wiederherstellen</button>
+              </div>
+              <p class="hint-text">Im Frageneditor kannst du Fragen ändern, neue anlegen, ihre Altersstufe festlegen und einzelne Fragen anhaken. „Speichern“ sichert einen eigenen Stand in diesem Browser, „Speichern unter…“ exportiert eine JSON-Datei.</p>
+            </div>
+          </details>
         </div>
       </div>
 
@@ -106,7 +139,7 @@
         <div class="footer-attribution">
           nach einer tollen Excel-Makro-Vorlage von Thommes Volz programmiert von Matthias Zimmer, ChatGPT und Gemini
         </div>
-        <div class="footer-version">Version 1.6 – 08.12.2026 (Web)</div>
+        <div class="footer-version">Version 1.7 – 08.12.2026 (Web)</div>
       </footer>
     </section>
 
@@ -224,7 +257,7 @@
         <!-- Left: Questions List -->
         <div class="card editor-list-card">
           <div class="editor-list-header">
-            <h4>Fragen (Häkchen = im nächsten Spiel) <span id="editor-selected-count" class="selected-count"></span></h4>
+            <h4>Fragen (Häkchen = eigene Auswahl) <span id="editor-selected-count" class="selected-count"></span></h4>
             <input type="text" id="editor-search-input" placeholder="🔍 Frage suchen…" class="search-input">
           </div>
           <div id="editor-questions-list" class="questions-scroll-list">
@@ -237,6 +270,15 @@
           <div id="editor-detail-container" class="detail-content">
             <h3 class="detail-title">Fragetext</h3>
             <textarea id="edit-question-text" rows="3" class="custom-textarea" placeholder="Fragetext eingeben..."></textarea>
+
+            <div class="form-row">
+              <label for="edit-question-age">Altersstufe:</label>
+              <select id="edit-question-age" class="custom-select">
+                <option value="10">Unterstufe (ab 10)</option>
+                <option value="13">Mittelstufe (ab 13)</option>
+                <option value="16">Oberstufe &amp; Erwachsene (ab 16)</option>
+              </select>
+            </div>
 
             <h3 class="detail-title answers-title">Antworten</h3>
             <div id="edit-answers-list" class="edit-answers-list">

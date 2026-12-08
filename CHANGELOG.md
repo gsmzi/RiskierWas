@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.7] - 2026-12-08
+### Added
+- Fragenauswahl nach Altersstufe direkt auf dem Startbildschirm: Unterstufe (ab 10), Mittelstufe (ab 13), Oberstufe & Erwachsene (ab 16), mehrere kombinierbar, dazu „Anzahl Fragen“ oder „alle“. Die Fragen werden zufällig gezogen.
+- Alle 165 Standardfragen haben eine Altersstufe (neues Feld `Age`: 10, 13 oder 16): 18 Unterstufe, 48 Mittelstufe, 99 Oberstufe & Erwachsene.
+- Frageneditor: Altersstufe pro Frage einstellbar und in der Liste sichtbar.
+- Einstellungen des Startbildschirms (Teams, Altersstufen, Anzahl, Punkteverfall) bleiben im Browser gespeichert.
+
+### Changed
+- Frageneditor, Laden/Wiederherstellen und Reihenfolge-Option liegen jetzt unter „Weitere Optionen & eigene Fragen“.
+- Die Häkchen im Editor gelten nur noch, wenn „im Frageneditor angehakte Fragen verwenden“ aktiv ist. Das schaltet sich automatisch ein, sobald man im Editor Häkchen ändert.
+- Eigene, früher gespeicherte Fragenstände ohne Altersstufe übernehmen sie automatisch von gleichlautenden Standardfragen; unbekannte Fragen gelten als „ab 16“.
+
 ## [1.6] - 2026-12-08
 ### Changed
 - Die Desktop-Version (Avalonia) wird nicht mehr weiterentwickelt und liegt unverändert in `archiv/desktop/`. Das Projekt besteht ab jetzt aus der Browser-Version in `web/`.
