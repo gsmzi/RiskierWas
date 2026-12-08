@@ -40,7 +40,7 @@ ausführen. Das Skript prüft alle Fragen (16 verschiedene Antworten, mindestens
   }
 ]
 ```
-`Age` ist die Altersstufe (Mindestalter): `10` = Unterstufe, `13` = Mittelstufe, `16` = Oberstufe & Erwachsene. Fehlt sie, gilt die Frage als „ab 16“. `Category` ist das Fach: `Geografie`, `Geschichte & Politik`, `Natur & Tiere`, `Wissenschaft & Technik`, `Sprache & Literatur`, `Musik, Film & Kunst`, `Religion & Mythen` oder `Sport & Spiele`; fehlt es, gilt „Sonstiges“. `Id` haben nur die Standardfragen; sie bleibt bei Textänderungen gleich. `Selected` ist das Häkchen im Frageneditor und zählt nur, wenn auf dem Startbildschirm „im Frageneditor angehakte Fragen verwenden“ aktiv ist.
+`Age` ist die Altersstufe (Mindestalter): `10` = Unterstufe, `13` = Mittelstufe, `16` = Oberstufe & Erwachsene. Fehlt sie, gilt die Frage als „ab 16“. `Category` ist das Fach: `Geografie`, `Geschichte & Politik`, `Natur & Tiere`, `Wissenschaft & Technik`, `Sprache & Literatur`, `Musik, Film & Kunst`, `Religion` oder `Sport & Spiele`; fehlt es, gilt „Sonstiges“. `Id` haben nur die Standardfragen; sie bleibt bei Textänderungen gleich. `Selected` ist das Häkchen im Frageneditor und zählt nur, wenn auf dem Startbildschirm „im Frageneditor angehakte Fragen verwenden“ aktiv ist.
 
 Schlüssel werden auch kleingeschrieben gelesen (`text`, `answers`, …); gespeichert wird in der obigen Schreibweise.
 

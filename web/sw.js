@@ -5,7 +5,7 @@
  * (und wird zwischengespeichert), ohne Internet der zuletzt gespeicherte.
  * CACHE bei jeder neuen Version erhöhen, damit alte Zwischenspeicher gelöscht werden.
  */
-const CACHE = 'riskierwas-2.0';
+const CACHE = 'riskierwas-2.1';
 const FILES = [
   './',
   'index.html',

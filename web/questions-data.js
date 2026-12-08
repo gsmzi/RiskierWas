@@ -894,7 +894,7 @@ window.DEFAULT_QUESTIONS = [
     "Text": "Wer lebte zur Zeit von Mose (persönlicher Kontakt)?",
     "Selected": true,
     "Age": 16,
-    "Category": "Religion & Mythen",
+    "Category": "Religion",
     "Answers": [
       {
         "Text": "Aaron",
@@ -983,7 +983,7 @@ window.DEFAULT_QUESTIONS = [
     "Text": "Welche Frauen kommen im Neuen Testament vor?",
     "Selected": true,
     "Age": 16,
-    "Category": "Religion & Mythen",
+    "Category": "Religion",
     "Answers": [
       {
         "Text": "Batseba",
@@ -1072,7 +1072,7 @@ window.DEFAULT_QUESTIONS = [
     "Text": "Welche der folgenden Bücher des AT kündigen den Messias an?",
     "Selected": true,
     "Age": 16,
-    "Category": "Religion & Mythen",
+    "Category": "Religion",
     "Answers": [
       {
         "Text": "1. Mose",
@@ -4276,7 +4276,7 @@ window.DEFAULT_QUESTIONS = [
     "Text": "Welche dieser Personen kommen im Alten Testament vor?",
     "Selected": true,
     "Age": 10,
-    "Category": "Religion & Mythen",
+    "Category": "Religion",
     "Answers": [
       {
         "Text": "Barnabas",
@@ -5344,7 +5344,7 @@ window.DEFAULT_QUESTIONS = [
     "Text": "Bei welchen Personen handelt es sich um griechische Götter?",
     "Selected": true,
     "Age": 13,
-    "Category": "Religion & Mythen",
+    "Category": "Geschichte & Politik",
     "Answers": [
       {
         "Text": "Achilleus",
@@ -8993,7 +8993,7 @@ window.DEFAULT_QUESTIONS = [
     "Text": "Welche Gleichnisse gibt es im Lukas-Evangelium?",
     "Selected": true,
     "Age": 16,
-    "Category": "Religion & Mythen",
+    "Category": "Religion",
     "Answers": [
       {
         "Text": "Arbeiter im Weinberg",
@@ -9171,7 +9171,7 @@ window.DEFAULT_QUESTIONS = [
     "Text": "Wer gehört zu den zwölf Jüngern (Aposteln) Jesu?",
     "Selected": true,
     "Age": 10,
-    "Category": "Religion & Mythen",
+    "Category": "Religion",
     "Answers": [
       {
         "Text": "Andreas",
@@ -9260,7 +9260,7 @@ window.DEFAULT_QUESTIONS = [
     "Text": "Wer wird in der Bibel als Prophet bezeichnet?",
     "Selected": true,
     "Age": 16,
-    "Category": "Religion & Mythen",
+    "Category": "Religion",
     "Answers": [
       {
         "Text": "Ahija",
@@ -16906,6 +16906,896 @@ window.DEFAULT_QUESTIONS = [
         "Text": "Wal",
         "Correct": false,
         "Comment": "Säugetier"
+      }
+    ]
+  },
+  {
+    "Id": "q191",
+    "Text": "Welche Tiere kommen in der Bibel vor?",
+    "Selected": true,
+    "Age": 10,
+    "Category": "Religion",
+    "Answers": [
+      {
+        "Text": "Bär",
+        "Correct": true,
+        "Comment": "David verteidigte seine Schafe gegen Löwe und Bär (1. Samuel 17,34)"
+      },
+      {
+        "Text": "Eichhörnchen",
+        "Correct": false,
+        "Comment": "kommt in der Bibel nicht vor"
+      },
+      {
+        "Text": "Esel",
+        "Correct": true,
+        "Comment": "Bileams Eselin spricht (4. Mose 22); Jesus reitet auf einem Esel nach Jerusalem"
+      },
+      {
+        "Text": "Frosch",
+        "Correct": true,
+        "Comment": "eine der Plagen in Ägypten (2. Mose 8)"
+      },
+      {
+        "Text": "Hahn",
+        "Correct": true,
+        "Comment": "Bevor der Hahn kräht, wird Petrus Jesus dreimal verleugnen (Matthäus 26,34)"
+      },
+      {
+        "Text": "Hase",
+        "Correct": true,
+        "Comment": "als unreines Tier genannt (3. Mose 11,6)"
+      },
+      {
+        "Text": "Heuschrecke",
+        "Correct": true,
+        "Comment": "Johannes der Täufer aß Heuschrecken und wilden Honig (Matthäus 3,4)"
+      },
+      {
+        "Text": "Kamel",
+        "Correct": true,
+        "Comment": "„Eher geht ein Kamel durch ein Nadelöhr …“ (Matthäus 19,24)"
+      },
+      {
+        "Text": "Känguru",
+        "Correct": false,
+        "Comment": "lebt in Australien"
+      },
+      {
+        "Text": "Löwe",
+        "Correct": true,
+        "Comment": "Daniel in der Löwengrube (Daniel 6)"
+      },
+      {
+        "Text": "Papagei",
+        "Correct": false,
+        "Comment": "kommt in der Bibel nicht vor"
+      },
+      {
+        "Text": "Pinguin",
+        "Correct": false,
+        "Comment": "lebt auf der Südhalbkugel"
+      },
+      {
+        "Text": "Rabe",
+        "Correct": true,
+        "Comment": "Raben versorgen Elia mit Brot und Fleisch (1. Könige 17,6)"
+      },
+      {
+        "Text": "Schwein",
+        "Correct": true,
+        "Comment": "der verlorene Sohn muss Schweine hüten (Lukas 15,15)"
+      },
+      {
+        "Text": "Tiger",
+        "Correct": false,
+        "Comment": "kommt in der Bibel nicht vor"
+      },
+      {
+        "Text": "Zebra",
+        "Correct": false,
+        "Comment": "kommt in der Bibel nicht vor"
+      }
+    ]
+  },
+  {
+    "Id": "q192",
+    "Text": "Was kommt in der Weihnachtsgeschichte der Bibel wirklich vor?",
+    "Selected": true,
+    "Age": 10,
+    "Category": "Religion",
+    "Answers": [
+      {
+        "Text": "drei Könige",
+        "Correct": false,
+        "Comment": "Matthäus spricht von Sterndeutern, nennt weder Könige noch ihre Zahl"
+      },
+      {
+        "Text": "Engel",
+        "Correct": true,
+        "Comment": "verkünden den Hirten die Geburt (Lukas 2,9–14)"
+      },
+      {
+        "Text": "Flucht nach Ägypten",
+        "Correct": true,
+        "Comment": "Josef flieht mit Maria und Jesus vor Herodes (Matthäus 2,13–15)"
+      },
+      {
+        "Text": "Hirten",
+        "Correct": true,
+        "Comment": "auf dem Feld bei Bethlehem (Lukas 2,8)"
+      },
+      {
+        "Text": "Kaiser Augustus",
+        "Correct": true,
+        "Comment": "befiehlt die Volkszählung (Lukas 2,1)"
+      },
+      {
+        "Text": "Krippe",
+        "Correct": true,
+        "Comment": "„… und legte ihn in eine Krippe“ (Lukas 2,7)"
+      },
+      {
+        "Text": "König Herodes",
+        "Correct": true,
+        "Comment": "lässt die Kinder in Bethlehem töten (Matthäus 2,16)"
+      },
+      {
+        "Text": "Myrrhe",
+        "Correct": true,
+        "Comment": "Geschenk neben Gold und Weihrauch (Matthäus 2,11)"
+      },
+      {
+        "Text": "Ochse und Esel",
+        "Correct": false,
+        "Comment": "stehen nicht in der Weihnachtsgeschichte, sondern kommen aus Jesaja 1,3 und späteren Legenden"
+      },
+      {
+        "Text": "Schnee",
+        "Correct": false,
+        "Comment": "kommt in der Weihnachtsgeschichte nicht vor"
+      },
+      {
+        "Text": "Stall",
+        "Correct": false,
+        "Comment": "die Bibel nennt nur eine Krippe (Futtertrog), keinen Stall"
+      },
+      {
+        "Text": "Stern",
+        "Correct": true,
+        "Comment": "führt die Sterndeuter (Matthäus 2,2)"
+      },
+      {
+        "Text": "Sterndeuter",
+        "Correct": true,
+        "Comment": "„Weise aus dem Morgenland“ (Matthäus 2,1)"
+      },
+      {
+        "Text": "Tannenbaum",
+        "Correct": false,
+        "Comment": "Brauch aus viel späterer Zeit"
+      },
+      {
+        "Text": "Windeln",
+        "Correct": true,
+        "Comment": "„… und wickelte ihn in Windeln“ (Lukas 2,7)"
+      },
+      {
+        "Text": "Wirt",
+        "Correct": false,
+        "Comment": "„kein Raum in der Herberge“ – ein Wirt wird nicht erwähnt"
+      }
+    ]
+  },
+  {
+    "Id": "q193",
+    "Text": "Wer war in der Bibel ein König?",
+    "Selected": true,
+    "Age": 10,
+    "Category": "Religion",
+    "Answers": [
+      {
+        "Text": "Ahab",
+        "Correct": true,
+        "Comment": "König von Israel, Gegenspieler Elias"
+      },
+      {
+        "Text": "Darius",
+        "Correct": true,
+        "Comment": "ließ Daniel in die Löwengrube werfen (Daniel 6)"
+      },
+      {
+        "Text": "David",
+        "Correct": true,
+        "Comment": "zweiter König Israels"
+      },
+      {
+        "Text": "Elia",
+        "Correct": false,
+        "Comment": "Prophet"
+      },
+      {
+        "Text": "Goliat",
+        "Correct": false,
+        "Comment": "Krieger der Philister"
+      },
+      {
+        "Text": "Herodes",
+        "Correct": true,
+        "Comment": "König von Judäa zur Zeit von Jesu Geburt"
+      },
+      {
+        "Text": "Hiskia",
+        "Correct": true,
+        "Comment": "König von Juda"
+      },
+      {
+        "Text": "Josef",
+        "Correct": false,
+        "Comment": "Verwalter über ganz Ägypten, der Zweite nach dem Pharao (1. Mose 41,40)"
+      },
+      {
+        "Text": "Josia",
+        "Correct": true,
+        "Comment": "König von Juda, wurde schon mit acht Jahren König (2. Könige 22,1)"
+      },
+      {
+        "Text": "Melchisedek",
+        "Correct": true,
+        "Comment": "König von Salem, segnete Abraham (1. Mose 14,18)"
+      },
+      {
+        "Text": "Mose",
+        "Correct": false,
+        "Comment": "Anführer beim Auszug aus Ägypten, aber kein König"
+      },
+      {
+        "Text": "Nebukadnezar",
+        "Correct": true,
+        "Comment": "König von Babylon"
+      },
+      {
+        "Text": "Pilatus",
+        "Correct": false,
+        "Comment": "römischer Statthalter, kein König"
+      },
+      {
+        "Text": "Salomo",
+        "Correct": true,
+        "Comment": "Sohn Davids, baute den Tempel"
+      },
+      {
+        "Text": "Samuel",
+        "Correct": false,
+        "Comment": "Prophet und Richter, salbte die Könige Saul und David"
+      },
+      {
+        "Text": "Saul",
+        "Correct": true,
+        "Comment": "erster König Israels"
+      }
+    ]
+  },
+  {
+    "Id": "q194",
+    "Text": "Welche Zahlenangaben stimmen mit der Bibel überein?",
+    "Selected": true,
+    "Age": 13,
+    "Category": "Religion",
+    "Answers": [
+      {
+        "Text": "10 Plagen trafen Ägypten",
+        "Correct": true,
+        "Comment": "2. Mose 7–12"
+      },
+      {
+        "Text": "12 Stämme hatte Israel",
+        "Correct": true,
+        "Comment": "nach den zwölf Söhnen Jakobs"
+      },
+      {
+        "Text": "12 Söhne hatte Abraham",
+        "Correct": false,
+        "Comment": "zwölf Söhne hatte Jakob; Abraham hatte acht"
+      },
+      {
+        "Text": "153 Fische fingen die Jünger nach Ostern",
+        "Correct": true,
+        "Comment": "Johannes 21,11"
+      },
+      {
+        "Text": "3 Tage und Nächte war Jona im Fisch",
+        "Correct": true,
+        "Comment": "Jona 2,1"
+      },
+      {
+        "Text": "3 Weise kamen zur Krippe",
+        "Correct": false,
+        "Comment": "ihre Zahl wird nicht genannt; auf drei kam man wegen der drei Geschenke"
+      },
+      {
+        "Text": "30 Silberstücke bekam Judas",
+        "Correct": true,
+        "Comment": "Matthäus 26,15"
+      },
+      {
+        "Text": "40 Jahre dauerte die Wüstenwanderung",
+        "Correct": true,
+        "Comment": "4. Mose 14,33"
+      },
+      {
+        "Text": "40 Tage regnete es bei der Sintflut",
+        "Correct": true,
+        "Comment": "1. Mose 7,12"
+      },
+      {
+        "Text": "40 Tage war Jona im Fisch",
+        "Correct": false,
+        "Comment": "drei Tage und drei Nächte; 40 Tage gab Jona Ninive Zeit zur Umkehr"
+      },
+      {
+        "Text": "5 Brote und 2 Fische für 5000 Männer",
+        "Correct": true,
+        "Comment": "Speisung der Fünftausend (Markus 6,38–44)"
+      },
+      {
+        "Text": "7 Brote für 5000 Männer",
+        "Correct": false,
+        "Comment": "mit sieben Broten wurden 4000 satt (Markus 8,1–9)"
+      },
+      {
+        "Text": "7-mal zog Israel am letzten Tag um Jericho",
+        "Correct": true,
+        "Comment": "am siebten Tag siebenmal (Josua 6,15)"
+      },
+      {
+        "Text": "969 Jahre wurde Metuschelach alt",
+        "Correct": true,
+        "Comment": "der älteste Mensch der Bibel (1. Mose 5,27)"
+      },
+      {
+        "Text": "Am 6. Tag ruhte Gott",
+        "Correct": false,
+        "Comment": "am siebten Tag (1. Mose 2,2)"
+      },
+      {
+        "Text": "Mit 12 Jahren wurde Josia König",
+        "Correct": false,
+        "Comment": "mit acht Jahren (2. Könige 22,1)"
+      }
+    ]
+  },
+  {
+    "Id": "q195",
+    "Text": "Welche biblischen Ereignisse spielen auf einem Berg?",
+    "Selected": true,
+    "Age": 13,
+    "Category": "Religion",
+    "Answers": [
+      {
+        "Text": "Abraham soll Isaak opfern",
+        "Correct": true,
+        "Comment": "auf einem Berg im Land Morija (1. Mose 22,2)"
+      },
+      {
+        "Text": "Das Pfingstwunder",
+        "Correct": false,
+        "Comment": "in einem Haus in Jerusalem"
+      },
+      {
+        "Text": "Der Turmbau zu Babel",
+        "Correct": false,
+        "Comment": "in einer Ebene im Land Schinar (1. Mose 11,2)"
+      },
+      {
+        "Text": "Der Zug durchs Schilfmeer",
+        "Correct": false,
+        "Comment": "durch das Meer"
+      },
+      {
+        "Text": "Die Arche setzt auf",
+        "Correct": true,
+        "Comment": "auf dem Gebirge Ararat (1. Mose 8,4)"
+      },
+      {
+        "Text": "Die Bergpredigt",
+        "Correct": true,
+        "Comment": "Matthäus 5,1"
+      },
+      {
+        "Text": "Die Himmelfahrt Jesu",
+        "Correct": true,
+        "Comment": "vom Ölberg aus (Apostelgeschichte 1,12)"
+      },
+      {
+        "Text": "Die Hochzeit zu Kana",
+        "Correct": false,
+        "Comment": "in einem Dorf in Galiläa"
+      },
+      {
+        "Text": "Die Taufe Jesu",
+        "Correct": false,
+        "Comment": "im Jordan"
+      },
+      {
+        "Text": "Die Verklärung Jesu",
+        "Correct": true,
+        "Comment": "auf einem hohen Berg (Matthäus 17,1)"
+      },
+      {
+        "Text": "Elia besiegt die Baalspriester",
+        "Correct": true,
+        "Comment": "auf dem Karmel (1. Könige 18)"
+      },
+      {
+        "Text": "Gott gibt die Zehn Gebote",
+        "Correct": true,
+        "Comment": "auf dem Berg Sinai (2. Mose 19–20)"
+      },
+      {
+        "Text": "Jakobs Traum von der Himmelsleiter",
+        "Correct": false,
+        "Comment": "in Bet-El, den Kopf auf einem Stein (1. Mose 28)"
+      },
+      {
+        "Text": "Jesus betet in Getsemane",
+        "Correct": true,
+        "Comment": "am Ölberg (Lukas 22,39)"
+      },
+      {
+        "Text": "Jesus wird versucht",
+        "Correct": true,
+        "Comment": "der Teufel führt ihn auf einen sehr hohen Berg (Matthäus 4,8)"
+      },
+      {
+        "Text": "Mose stirbt",
+        "Correct": true,
+        "Comment": "auf dem Berg Nebo, mit Blick ins verheißene Land (5. Mose 34)"
+      }
+    ]
+  },
+  {
+    "Id": "q196",
+    "Text": "„Ich bin …“ – Was sagt Jesus in der Bibel über sich selbst?",
+    "Selected": true,
+    "Age": 13,
+    "Category": "Religion",
+    "Answers": [
+      {
+        "Text": "… das A und das O",
+        "Correct": true,
+        "Comment": "Offenbarung 22,13"
+      },
+      {
+        "Text": "… das Brot des Lebens",
+        "Correct": true,
+        "Comment": "Johannes 6,35"
+      },
+      {
+        "Text": "… das Lamm Gottes",
+        "Correct": false,
+        "Comment": "so nennt ihn Johannes der Täufer (Johannes 1,29)"
+      },
+      {
+        "Text": "… das Licht der Welt",
+        "Correct": true,
+        "Comment": "Johannes 8,12"
+      },
+      {
+        "Text": "… das Salz der Erde",
+        "Correct": false,
+        "Comment": "„Ihr seid das Salz der Erde“ – sagt Jesus zu den Jüngern (Matthäus 5,13)"
+      },
+      {
+        "Text": "… das Wasser des Lebens",
+        "Correct": false,
+        "Comment": "Jesus verspricht lebendiges Wasser (Johannes 4,10), sagt aber nicht „Ich bin“"
+      },
+      {
+        "Text": "… der Fels",
+        "Correct": false,
+        "Comment": "„Du bist Petrus …“ (Matthäus 16,18); Paulus nennt Christus den Fels (1. Korinther 10,4)"
+      },
+      {
+        "Text": "… der gute Hirte",
+        "Correct": true,
+        "Comment": "Johannes 10,11"
+      },
+      {
+        "Text": "… der helle Morgenstern",
+        "Correct": true,
+        "Comment": "Offenbarung 22,16"
+      },
+      {
+        "Text": "… der wahre Weinstock",
+        "Correct": true,
+        "Comment": "Johannes 15,1"
+      },
+      {
+        "Text": "… der Weg, die Wahrheit und das Leben",
+        "Correct": true,
+        "Comment": "Johannes 14,6"
+      },
+      {
+        "Text": "… der Weinberg",
+        "Correct": false,
+        "Comment": "Bild für Israel (Jesaja 5); Jesus nennt sich den Weinstock"
+      },
+      {
+        "Text": "… die Auferstehung und das Leben",
+        "Correct": true,
+        "Comment": "Johannes 11,25"
+      },
+      {
+        "Text": "… die Stimme eines Rufers in der Wüste",
+        "Correct": false,
+        "Comment": "sagt Johannes der Täufer über sich (Johannes 1,23)"
+      },
+      {
+        "Text": "… die Tür",
+        "Correct": true,
+        "Comment": "Johannes 10,9"
+      },
+      {
+        "Text": "… sanftmütig und von Herzen demütig",
+        "Correct": true,
+        "Comment": "Matthäus 11,29"
+      }
+    ]
+  },
+  {
+    "Id": "q197",
+    "Text": "Welche Bücher gehören zum Neuen Testament?",
+    "Selected": true,
+    "Age": 13,
+    "Category": "Religion",
+    "Answers": [
+      {
+        "Text": "2. Johannesbrief",
+        "Correct": true,
+        "Comment": "nur 13 Verse"
+      },
+      {
+        "Text": "Apostelgeschichte",
+        "Correct": true,
+        "Comment": "geschrieben von Lukas, Fortsetzung seines Evangeliums"
+      },
+      {
+        "Text": "Barnabasbrief",
+        "Correct": false,
+        "Comment": "frühchristliche Schrift, nicht in der Bibel"
+      },
+      {
+        "Text": "Esra",
+        "Correct": false,
+        "Comment": "Altes Testament"
+      },
+      {
+        "Text": "Hebräerbrief",
+        "Correct": true,
+        "Comment": "Verfasser unbekannt"
+      },
+      {
+        "Text": "Jakobusbrief",
+        "Correct": true,
+        "Comment": "Luther nannte ihn eine „stroherne Epistel“"
+      },
+      {
+        "Text": "Jesus Sirach",
+        "Correct": false,
+        "Comment": "Weisheitsbuch des Alten Testaments (bei Luther Apokryphen)"
+      },
+      {
+        "Text": "Judasbrief",
+        "Correct": true,
+        "Comment": "vorletztes Buch der Bibel; stammt nicht vom Verräter Judas"
+      },
+      {
+        "Text": "Judit",
+        "Correct": false,
+        "Comment": "Spätschrift des Alten Testaments (bei Luther Apokryphen)"
+      },
+      {
+        "Text": "Maleachi",
+        "Correct": false,
+        "Comment": "letztes Buch des Alten Testaments in christlichen Bibeln"
+      },
+      {
+        "Text": "Offenbarung",
+        "Correct": true,
+        "Comment": "letztes Buch der Bibel"
+      },
+      {
+        "Text": "Philemonbrief",
+        "Correct": true,
+        "Comment": "kürzester Paulusbrief, nur ein Kapitel"
+      },
+      {
+        "Text": "Philipperbrief",
+        "Correct": true,
+        "Comment": null
+      },
+      {
+        "Text": "Römerbrief",
+        "Correct": true,
+        "Comment": null
+      },
+      {
+        "Text": "Thomasevangelium",
+        "Correct": false,
+        "Comment": "Spruchsammlung aus dem 2. Jahrhundert, nicht in der Bibel"
+      },
+      {
+        "Text": "Titusbrief",
+        "Correct": true,
+        "Comment": null
+      }
+    ]
+  },
+  {
+    "Id": "q198",
+    "Text": "Wer bekam in der Bibel einen neuen Namen?",
+    "Selected": true,
+    "Age": 16,
+    "Category": "Religion",
+    "Answers": [
+      {
+        "Text": "Abram",
+        "Correct": true,
+        "Comment": "→ Abraham (1. Mose 17,5)"
+      },
+      {
+        "Text": "Daniel",
+        "Correct": true,
+        "Comment": "→ Beltschazar, am Hof in Babylon (Daniel 1,7)"
+      },
+      {
+        "Text": "David",
+        "Correct": false,
+        "Comment": "kein neuer Name"
+      },
+      {
+        "Text": "Elia",
+        "Correct": false,
+        "Comment": "kein neuer Name"
+      },
+      {
+        "Text": "Eljakim",
+        "Correct": true,
+        "Comment": "→ Jojakim, vom Pharao Necho (2. Könige 23,34)"
+      },
+      {
+        "Text": "Gideon",
+        "Correct": true,
+        "Comment": "→ Jerubbaal, „Baal möge mit ihm streiten“ (Richter 6,32)"
+      },
+      {
+        "Text": "Hoschea, Sohn Nuns",
+        "Correct": true,
+        "Comment": "→ Josua, von Mose umbenannt (4. Mose 13,16)"
+      },
+      {
+        "Text": "Jakob",
+        "Correct": true,
+        "Comment": "→ Israel (1. Mose 32,29)"
+      },
+      {
+        "Text": "Johannes der Täufer",
+        "Correct": false,
+        "Comment": "der Name wurde gegen den Familienbrauch gewählt (Lukas 1,59–63), aber nicht geändert"
+      },
+      {
+        "Text": "Josef (Sohn Jakobs)",
+        "Correct": true,
+        "Comment": "→ Zafenat-Paneach, vom Pharao (1. Mose 41,45)"
+      },
+      {
+        "Text": "Maria",
+        "Correct": false,
+        "Comment": "kein neuer Name"
+      },
+      {
+        "Text": "Mattanja",
+        "Correct": true,
+        "Comment": "→ Zedekia, von Nebukadnezar (2. Könige 24,17)"
+      },
+      {
+        "Text": "Mose",
+        "Correct": false,
+        "Comment": "den Namen gab ihm die Tochter des Pharao (2. Mose 2,10), er wurde aber nicht umbenannt"
+      },
+      {
+        "Text": "Noah",
+        "Correct": false,
+        "Comment": "kein neuer Name"
+      },
+      {
+        "Text": "Sarai",
+        "Correct": true,
+        "Comment": "→ Sara (1. Mose 17,15)"
+      },
+      {
+        "Text": "Simon (Jünger)",
+        "Correct": true,
+        "Comment": "→ Kephas / Petrus, „Fels“ (Johannes 1,42)"
+      }
+    ]
+  },
+  {
+    "Id": "q199",
+    "Text": "Welcher Beruf passt zur biblischen Person?",
+    "Selected": true,
+    "Age": 16,
+    "Category": "Religion",
+    "Answers": [
+      {
+        "Text": "Abel – Ackerbauer",
+        "Correct": false,
+        "Comment": "Abel war Schäfer, Kain Ackerbauer (1. Mose 4,2)"
+      },
+      {
+        "Text": "Amos – Viehhirte",
+        "Correct": true,
+        "Comment": "„… ein Viehhirte, der Maulbeerfeigen ritzt“ (Amos 7,14)"
+      },
+      {
+        "Text": "David – Schmied",
+        "Correct": false,
+        "Comment": "David war Hirte"
+      },
+      {
+        "Text": "Johannes (Jünger) – Zöllner",
+        "Correct": false,
+        "Comment": "Fischer wie sein Bruder Jakobus"
+      },
+      {
+        "Text": "Josef (Sohn Jakobs) – Zimmermann",
+        "Correct": false,
+        "Comment": "Verwalter in Ägypten; Zimmermann war Josef, der Mann Marias"
+      },
+      {
+        "Text": "Kain – Ackerbauer",
+        "Correct": true,
+        "Comment": "1. Mose 4,2"
+      },
+      {
+        "Text": "Lukas – Arzt",
+        "Correct": true,
+        "Comment": "„Lukas, der Arzt, der Geliebte“ (Kolosser 4,14)"
+      },
+      {
+        "Text": "Lydia – Purpurhändlerin",
+        "Correct": true,
+        "Comment": "aus Thyatira, erste Christin in Europa (Apostelgeschichte 16,14)"
+      },
+      {
+        "Text": "Matthäus – Zöllner",
+        "Correct": true,
+        "Comment": "Matthäus 10,3"
+      },
+      {
+        "Text": "Mose – Hirte",
+        "Correct": true,
+        "Comment": "hütete die Schafe seines Schwiegervaters Jitro (2. Mose 3,1)"
+      },
+      {
+        "Text": "Nehemia – Mundschenk",
+        "Correct": true,
+        "Comment": "Mundschenk des persischen Königs (Nehemia 1,11)"
+      },
+      {
+        "Text": "Noah – Fischer",
+        "Correct": false,
+        "Comment": "Noah war Ackermann und pflanzte einen Weinberg (1. Mose 9,20)"
+      },
+      {
+        "Text": "Paulus – Zeltmacher",
+        "Correct": true,
+        "Comment": "Apostelgeschichte 18,3"
+      },
+      {
+        "Text": "Petrus – Fischer",
+        "Correct": true,
+        "Comment": null
+      },
+      {
+        "Text": "Simon in Joppe – Gerber",
+        "Correct": true,
+        "Comment": "bei ihm wohnte Petrus (Apostelgeschichte 9,43)"
+      },
+      {
+        "Text": "Zachäus – Fischer",
+        "Correct": false,
+        "Comment": "Oberzöllner in Jericho (Lukas 19,2)"
+      }
+    ]
+  },
+  {
+    "Id": "q200",
+    "Text": "Welche biblischen Personen sind Frauen?",
+    "Selected": true,
+    "Age": 16,
+    "Category": "Religion",
+    "Answers": [
+      {
+        "Text": "Abigajil",
+        "Correct": true,
+        "Comment": "klug, später Frau Davids (1. Samuel 25)"
+      },
+      {
+        "Text": "Debora",
+        "Correct": true,
+        "Comment": "Richterin und Prophetin (Richter 4)"
+      },
+      {
+        "Text": "Elisa",
+        "Correct": false,
+        "Comment": "Prophet, Nachfolger Elias"
+      },
+      {
+        "Text": "Esra",
+        "Correct": false,
+        "Comment": "Priester und Schriftgelehrter"
+      },
+      {
+        "Text": "Hosea",
+        "Correct": false,
+        "Comment": "Prophet"
+      },
+      {
+        "Text": "Hulda",
+        "Correct": true,
+        "Comment": "Prophetin zur Zeit König Josias (2. Könige 22,14)"
+      },
+      {
+        "Text": "Jaël",
+        "Correct": true,
+        "Comment": "tötete den Feldherrn Sisera (Richter 4,21)"
+      },
+      {
+        "Text": "Joel",
+        "Correct": false,
+        "Comment": "Prophet"
+      },
+      {
+        "Text": "Jona",
+        "Correct": false,
+        "Comment": "Prophet"
+      },
+      {
+        "Text": "Junia",
+        "Correct": true,
+        "Comment": "von Paulus als Apostelin gerühmt (Römer 16,7); lange als Mann „Junias“ gelesen"
+      },
+      {
+        "Text": "Micha",
+        "Correct": false,
+        "Comment": "Prophet"
+      },
+      {
+        "Text": "Mirjam",
+        "Correct": true,
+        "Comment": "Schwester des Mose, Prophetin (2. Mose 15,20)"
+      },
+      {
+        "Text": "Noomi",
+        "Correct": true,
+        "Comment": "Schwiegermutter Ruts"
+      },
+      {
+        "Text": "Phöbe",
+        "Correct": true,
+        "Comment": "Dienerin (Diakonin) der Gemeinde in Kenchreä (Römer 16,1)"
+      },
+      {
+        "Text": "Tabita",
+        "Correct": true,
+        "Comment": "von Petrus auferweckt (Apostelgeschichte 9,36–41)"
+      },
+      {
+        "Text": "Zippora",
+        "Correct": true,
+        "Comment": "Frau des Mose"
       }
     ]
   }

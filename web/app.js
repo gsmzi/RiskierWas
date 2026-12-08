@@ -1,6 +1,6 @@
 /**
  * Riskier was! - Browser Version (Vanilla JS)
- * Version 2.0 – 08.12.2026
+ * Version 2.1 – 08.12.2026
  */
 
 (function () {
@@ -284,10 +284,12 @@
     'Wissenschaft & Technik',
     'Sprache & Literatur',
     'Musik, Film & Kunst',
-    'Religion & Mythen',
+    'Religion',
     'Sport & Spiele'
   ];
   const OTHER_CATEGORY = 'Sonstiges';
+  // Frühere Fächernamen
+  const RENAMED_CATEGORIES = { 'Religion & Mythen': 'Religion' };
 
   function normalizeCategory(value) {
     const v = String(value ?? '').trim();
@@ -354,7 +356,7 @@
       if (saved && typeof saved === 'object') Object.assign(settings, saved);
     } catch (e) { /* ignorieren */ }
     settings.ages = (Array.isArray(settings.ages) ? settings.ages : []).map(normalizeAge).filter(Boolean);
-    settings.excludedCategories = Array.isArray(settings.excludedCategories) ? settings.excludedCategories.map(String) : [];
+    settings.excludedCategories = Array.isArray(settings.excludedCategories) ? settings.excludedCategories.map(c => RENAMED_CATEGORIES[c] || String(c)) : [];
     settings.teamNames.forEach((n, i) => { if (state.teams[i] && n) state.teams[i].name = n; });
     state.teamCount = Math.min(4, Math.max(2, parseInt(settings.teamCount, 10) || 2));
   }
@@ -507,7 +509,8 @@
         Text: text,
         Selected: pick(q, 'Selected') !== false,
         Age: normalizeAge(pick(q, 'Age')) || knownAges.get(text.trim()) || DEFAULT_AGE,
-        Category: normalizeCategory(pick(q, 'Category')) || (id && knownCats.byId.get(id)) || knownCats.byText.get(text.trim()) || null,
+        Category: normalizeCategory(pick(q, 'Category')) || (id && knownCats.byId.get(id)) || knownCats.byText.get(text.trim()) ||
+          normalizeCategory(RENAMED_CATEGORIES[String(pick(q, 'Category') ?? '').trim()]) || null,
         Answers: (Array.isArray(answers) ? answers : []).map(a => ({
           Text: String(pick(a, 'Text') ?? ''),
           Correct: pick(a, 'Correct') === true,

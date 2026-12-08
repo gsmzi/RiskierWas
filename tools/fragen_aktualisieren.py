@@ -39,7 +39,7 @@ CATEGORIES = [
     'Wissenschaft & Technik',
     'Sprache & Literatur',
     'Musik, Film & Kunst',
-    'Religion & Mythen',
+    'Religion',
     'Sport & Spiele',
 ]
 KEY_ORDER = ['Id', 'Text', 'Selected', 'Age', 'Category', 'Answers']
