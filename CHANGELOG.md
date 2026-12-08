@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.8] - 2026-12-08
+### Added
+- 25 neue Fragen für die Unterstufe (Klasse 5–7): Biologie (Insekten, Vögel, Amphibien, Fische, Winterschlaf, Eier, Pflanzenfresser, Organe, Gemüse), Erdkunde (Nachbarländer, Kontinente, Tiere Afrikas, Rhein-Städte, Flüsse in Baden-Württemberg), Mathe (Teilbarkeit durch 3, Rechnungen, Längen), Deutsch (Adjektive, ß/ss), Englisch, Geschichte (Römer, Ägypten), Musik, Sport und Kinderbücher. Unterstufe jetzt 43 Fragen, insgesamt 190.
+- Neue Standardfragen werden nach einem Update automatisch in einen im Browser gespeicherten eigenen Fragenstand übernommen; selbst gelöschte Standardfragen kommen dabei nicht zurück.
+
 ## [1.7] - 2026-12-08
 ### Added
 - Fragenauswahl nach Altersstufe direkt auf dem Startbildschirm: Unterstufe (ab 10), Mittelstufe (ab 13), Oberstufe & Erwachsene (ab 16), mehrere kombinierbar, dazu „Anzahl Fragen“ oder „alle“. Die Fragen werden zufällig gezogen.

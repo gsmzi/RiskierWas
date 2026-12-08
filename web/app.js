@@ -1,6 +1,6 @@
 /**
  * Riskier was! - Browser Version (Vanilla JS)
- * Version 1.7 – 08.12.2026
+ * Version 1.8 – 08.12.2026
  */
 
 (function () {
@@ -148,6 +148,36 @@
   const GAME_STORAGE_KEY = 'riskierwas_game';
   const MAX_UNDO = 100;
   const SETTINGS_KEY = 'riskierwas_settings';
+  // Texte der Standardfragen, die der gespeicherte eigene Stand schon „kennt“
+  const KNOWN_DEFAULTS_KEY = 'riskierwas_known_defaults';
+
+  function defaultQuestionTexts() {
+    return (window.DEFAULT_QUESTIONS || []).map(q => String(pick(q, 'Text') ?? '').trim());
+  }
+
+  function rememberKnownDefaults() {
+    try {
+      localStorage.setItem(KNOWN_DEFAULTS_KEY, JSON.stringify(defaultQuestionTexts()));
+    } catch (e) { /* ignorieren */ }
+  }
+
+  // Neue Standardfragen (z. B. nach einem Update) in den gespeicherten Stand übernehmen.
+  // Fragen, die es schon früher gab und die gelöscht wurden, kommen nicht zurück.
+  function mergeNewDefaultQuestions() {
+    const defaults = window.DEFAULT_QUESTIONS;
+    if (!Array.isArray(defaults) || defaults.length === 0) return 0;
+    let known = null;
+    try { known = JSON.parse(localStorage.getItem(KNOWN_DEFAULTS_KEY) || 'null'); } catch (e) { known = null; }
+    const present = new Set(state.questions.map(q => q.Text.trim()));
+    const knownSet = new Set(Array.isArray(known) ? known : present);
+    const newOnes = normalizeQuestions(defaults).filter(q => !knownSet.has(q.Text.trim()) && !present.has(q.Text.trim()));
+    if (newOnes.length > 0) {
+      state.questions.push(...newOnes);
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state.questions)); } catch (e) { /* ignorieren */ }
+    }
+    rememberKnownDefaults();
+    return newOnes.length;
+  }
 
   // Altersstufen: Mindestalter der Spielenden
   const AGE_LEVELS = [10, 13, 16];
@@ -335,7 +365,11 @@
       try {
         state.questions = normalizeQuestions(JSON.parse(saved));
         state.questionSource = 'saved';
+        const added = mergeNewDefaultQuestions();
         updateQuestionsStatus();
+        if (added > 0) {
+          setTimeout(() => showToast(`${added} neue Standardfragen ergänzt.`), 300);
+        }
         return;
       } catch (e) {
         console.error('Error loading questions from localStorage', e);
@@ -1161,6 +1195,7 @@
   function saveQuestionsToStorage() {
     try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(state.questions));
+      rememberKnownDefaults();
       state.questionSource = 'saved';
       state.editorSnapshot = JSON.stringify(state.questions);
       state.editorDirty = false;
