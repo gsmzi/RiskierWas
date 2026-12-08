@@ -2,7 +2,7 @@
 
 ## [2.1] - 2026-12-08
 ### Added
-- 10 neue Bibelfragen mit Fallen und Bibelstellen in den Kommentaren: Tiere in der Bibel, was in der Weihnachtsgeschichte wirklich steht, Könige (Unterstufe); Zahlenangaben, Ereignisse auf Bergen, „Ich bin“-Worte Jesu, Bücher des Neuen Testaments (Mittelstufe); neue Namen, Berufe, Frauen der Bibel (Oberstufe).
+- 10 neue Bibelfragen mit Fallen und Bibelstellen in den Kommentaren (gegen die Lutherbibel 2017 geprüft): Tiere in der Bibel, was in der Weihnachtsgeschichte wirklich steht, Könige (Unterstufe); Zahlenangaben, Ereignisse auf Bergen, „Ich bin“-Worte Jesu, Bücher des Neuen Testaments (Mittelstufe); neue Namen, Berufe, Frauen der Bibel (Oberstufe).
 
 ### Changed
 - Fach „Religion & Mythen“ heißt jetzt „Religion“; die Frage nach griechischen Göttern steht unter „Geschichte & Politik“. Gespeicherte Stände und Einstellungen werden automatisch umgestellt.

@@ -17008,7 +17008,7 @@
       {
         "Text": "drei Könige",
         "Correct": false,
-        "Comment": "Matthäus spricht von Sterndeutern, nennt weder Könige noch ihre Zahl"
+        "Comment": "Matthäus nennt weder Könige noch ihre Zahl; auf drei kam man wegen der drei Geschenke"
       },
       {
         "Text": "Engel",
@@ -17068,7 +17068,7 @@
       {
         "Text": "Sterndeuter",
         "Correct": true,
-        "Comment": "„Weise aus dem Morgenland“ (Matthäus 2,1)"
+        "Comment": "„Weise aus dem Morgenland“, in neueren Übersetzungen „Sterndeuter“ (Matthäus 2,1)"
       },
       {
         "Text": "Tannenbaum",
@@ -17323,9 +17323,9 @@
         "Comment": "auf einem hohen Berg (Matthäus 17,1)"
       },
       {
-        "Text": "Elia besiegt die Baalspriester",
+        "Text": "Elia besiegt die Baalspropheten",
         "Correct": true,
-        "Comment": "auf dem Karmel (1. Könige 18)"
+        "Comment": "auf dem Berg Karmel (1. Könige 18,19–40)"
       },
       {
         "Text": "Gott gibt die Zehn Gebote",
@@ -17350,7 +17350,7 @@
       {
         "Text": "Mose stirbt",
         "Correct": true,
-        "Comment": "auf dem Berg Nebo, mit Blick ins verheißene Land (5. Mose 34)"
+        "Comment": "„Stirb auf dem Berge“ – auf dem Nebo, mit Blick ins verheißene Land (5. Mose 32,49–50; 34,1–5)"
       }
     ]
   },
@@ -17374,7 +17374,7 @@
       {
         "Text": "… das Lamm Gottes",
         "Correct": false,
-        "Comment": "so nennt ihn Johannes der Täufer (Johannes 1,29)"
+        "Comment": "so nennt ihn Johannes der Täufer: „Siehe, das ist Gottes Lamm“ (Johannes 1,29)"
       },
       {
         "Text": "… das Licht der Welt",
@@ -17427,14 +17427,14 @@
         "Comment": "Johannes 11,25"
       },
       {
-        "Text": "… die Stimme eines Rufers in der Wüste",
-        "Correct": false,
-        "Comment": "sagt Johannes der Täufer über sich (Johannes 1,23)"
-      },
-      {
         "Text": "… die Tür",
         "Correct": true,
         "Comment": "Johannes 10,9"
+      },
+      {
+        "Text": "… eine Stimme, die in der Wüste ruft",
+        "Correct": false,
+        "Comment": "sagt Johannes der Täufer über sich (Johannes 1,23, nach Jesaja 40,3)"
       },
       {
         "Text": "… sanftmütig und von Herzen demütig",
@@ -17567,7 +17567,7 @@
       {
         "Text": "Gideon",
         "Correct": true,
-        "Comment": "→ Jerubbaal, „Baal möge mit ihm streiten“ (Richter 6,32)"
+        "Comment": "→ Jerubbaal, „Baal streite mit ihm“ (Richter 6,32)"
       },
       {
         "Text": "Hoschea, Sohn Nuns",
@@ -17617,7 +17617,7 @@
       {
         "Text": "Simon (Jünger)",
         "Correct": true,
-        "Comment": "→ Kephas / Petrus, „Fels“ (Johannes 1,42)"
+        "Comment": "→ Kephas, übersetzt „Fels“ (Johannes 1,42; Matthäus 16,18)"
       }
     ]
   },
@@ -17634,9 +17634,9 @@
         "Comment": "Abel war Schäfer, Kain Ackerbauer (1. Mose 4,2)"
       },
       {
-        "Text": "Amos – Viehhirte",
+        "Text": "Amos – Hirte",
         "Correct": true,
-        "Comment": "„… ein Viehhirte, der Maulbeerfeigen ritzt“ (Amos 7,14)"
+        "Comment": "„… ein Rinderhirt, der Maulbeerfeigen ritzt“ (Amos 7,14)"
       },
       {
         "Text": "David – Schmied",
@@ -17666,7 +17666,7 @@
       {
         "Text": "Lydia – Purpurhändlerin",
         "Correct": true,
-        "Comment": "aus Thyatira, erste Christin in Europa (Apostelgeschichte 16,14)"
+        "Comment": "aus der Stadt Thyatira; sie ließ sich in Philippi taufen (Apostelgeschichte 16,14–15)"
       },
       {
         "Text": "Matthäus – Zöllner",
@@ -17765,7 +17765,7 @@
       {
         "Text": "Junia",
         "Correct": true,
-        "Comment": "von Paulus als Apostelin gerühmt (Römer 16,7); lange als Mann „Junias“ gelesen"
+        "Comment": "„berühmt unter den Aposteln“ (Römer 16,7); lange als Mann „Junias“ gelesen"
       },
       {
         "Text": "Micha",
@@ -17785,7 +17785,7 @@
       {
         "Text": "Phöbe",
         "Correct": true,
-        "Comment": "Dienerin (Diakonin) der Gemeinde in Kenchreä (Römer 16,1)"
+        "Comment": "versah den Dienst an der Gemeinde in Kenchreä (Römer 16,1)"
       },
       {
         "Text": "Tabita",
