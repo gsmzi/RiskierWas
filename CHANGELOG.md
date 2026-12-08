@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.8.1] - 2026-12-08
+### Changed
+- Die 25 neuen Unterstufen-Fragen sind deutlich schwerer: Die falschen Antworten sind jetzt plausible Fallen (z. B. Weberknecht bei Insekten, Flugsaurier bei Vögeln, Kreuzotter und Blindschleiche bei „legen Eier“, Nils Holgersson und Pettersson & Findus bei Astrid Lindgren, Kohlrabi bei „wächst unter der Erde“, „genau 1 m“ bei „mehr als 1 m“), dazu überraschende richtige Antworten (Pinguin in Afrika, Floh als Insekt). Mathe mit Quersumme und Punkt-vor-Strich, ß/ss mit schwierigeren Wörtern, Englisch mit ähnlich klingenden Wörtern.
+- „Welche davon sind Kontinente?“ ersetzt durch „Welche Länder liegen ganz oder teilweise in Asien?“, „Organe des Menschen“ durch „Was gehört zum Verdauungssystem?“.
+
 ## [1.8] - 2026-12-08
 ### Added
 - 25 neue Fragen für die Unterstufe (Klasse 5–7): Biologie (Insekten, Vögel, Amphibien, Fische, Winterschlaf, Eier, Pflanzenfresser, Organe, Gemüse), Erdkunde (Nachbarländer, Kontinente, Tiere Afrikas, Rhein-Städte, Flüsse in Baden-Württemberg), Mathe (Teilbarkeit durch 3, Rechnungen, Längen), Deutsch (Adjektive, ß/ss), Englisch, Geschichte (Römer, Ägypten), Musik, Sport und Kinderbücher. Unterstufe jetzt 43 Fragen, insgesamt 190.

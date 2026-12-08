@@ -14375,12 +14375,12 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Heuschrecke",
+        "Text": "Floh",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Hummel",
+        "Text": "Laus",
         "Correct": true,
         "Comment": null
       },
@@ -14390,49 +14390,49 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Maikäfer",
-        "Correct": true,
-        "Comment": null
-      },
-      {
         "Text": "Marienkäfer",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Regenwurm",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Schmetterling",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Skorpion",
+        "Text": "Milbe",
         "Correct": false,
         "Comment": "Spinnentier"
       },
       {
-        "Text": "Spinne",
-        "Correct": false,
-        "Comment": "Spinnentier, 8 Beine"
+        "Text": "Ohrwurm",
+        "Correct": true,
+        "Comment": "Insekt"
       },
       {
-        "Text": "Stubenfliege",
+        "Text": "Silberfischchen",
         "Correct": true,
+        "Comment": "Insekt, 6 Beine"
+      },
+      {
+        "Text": "Spinne",
+        "Correct": false,
         "Comment": null
       },
       {
         "Text": "Tausendfüßer",
         "Correct": false,
-        "Comment": "viel mehr als 6 Beine"
+        "Comment": "Tausendfüßer, viel mehr als 6 Beine"
       },
       {
-        "Text": "Wespe",
+        "Text": "Termite",
         "Correct": true,
         "Comment": null
+      },
+      {
+        "Text": "Wasserläufer",
+        "Correct": true,
+        "Comment": null
+      },
+      {
+        "Text": "Weberknecht",
+        "Correct": false,
+        "Comment": "Spinnentier, 8 Beine"
       },
       {
         "Text": "Zecke",
@@ -14447,24 +14447,19 @@ window.DEFAULT_QUESTIONS = [
     "Age": 10,
     "Answers": [
       {
+        "Text": "Eisvogel",
+        "Correct": true,
+        "Comment": null
+      },
+      {
         "Text": "Emu",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Eule",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Flamingo",
         "Correct": true,
         "Comment": null
       },
       {
         "Text": "Fledermaus",
         "Correct": false,
-        "Comment": "Säugetier"
+        "Comment": null
       },
       {
         "Text": "Fliegender Fisch",
@@ -14482,9 +14477,24 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Kiwi",
+        "Text": "Flugsaurier",
+        "Correct": false,
+        "Comment": "Reptil, kein Vogel"
+      },
+      {
+        "Text": "Haubentaucher",
         "Correct": true,
         "Comment": null
+      },
+      {
+        "Text": "Kasuar",
+        "Correct": true,
+        "Comment": "Vogel, kann nicht fliegen"
+      },
+      {
+        "Text": "Kiwi",
+        "Correct": true,
+        "Comment": "Vogel, kann nicht fliegen"
       },
       {
         "Text": "Kolibri",
@@ -14492,19 +14502,19 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Libelle",
-        "Correct": false,
+        "Text": "Mauersegler",
+        "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Papagei",
+        "Text": "Pelikan",
         "Correct": true,
         "Comment": null
       },
       {
         "Text": "Pinguin",
         "Correct": true,
-        "Comment": "Vogel, der nicht fliegen kann"
+        "Comment": "Vogel, kann nicht fliegen"
       },
       {
         "Text": "Schnabeltier",
@@ -14512,19 +14522,9 @@ window.DEFAULT_QUESTIONS = [
         "Comment": "Säugetier, legt aber Eier"
       },
       {
-        "Text": "Spatz",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Specht",
-        "Correct": true,
-        "Comment": null
-      },
-      {
         "Text": "Strauß",
         "Correct": true,
-        "Comment": "Vogel, der nicht fliegen kann"
+        "Comment": null
       }
     ]
   },
@@ -14533,11 +14533,6 @@ window.DEFAULT_QUESTIONS = [
     "Selected": true,
     "Age": 10,
     "Answers": [
-      {
-        "Text": "Amsel",
-        "Correct": false,
-        "Comment": null
-      },
       {
         "Text": "Braunbär",
         "Correct": false,
@@ -14554,18 +14549,8 @@ window.DEFAULT_QUESTIONS = [
         "Comment": "hält Winterruhe"
       },
       {
-        "Text": "Eidechse",
-        "Correct": false,
-        "Comment": "fällt in Winterstarre"
-      },
-      {
         "Text": "Feldhamster",
         "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Feldhase",
-        "Correct": false,
         "Comment": null
       },
       {
@@ -14574,14 +14559,9 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Frosch",
+        "Text": "Grasfrosch",
         "Correct": false,
         "Comment": "fällt in Winterstarre"
-      },
-      {
-        "Text": "Fuchs",
-        "Correct": false,
-        "Comment": null
       },
       {
         "Text": "Haselmaus",
@@ -14594,19 +14574,39 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Murmeltier",
-        "Correct": true,
-        "Comment": null
+        "Text": "Marienkäfer",
+        "Correct": false,
+        "Comment": "fällt in Kältestarre"
       },
       {
-        "Text": "Reh",
+        "Text": "Maulwurf",
         "Correct": false,
+        "Comment": "ist auch im Winter aktiv"
+      },
+      {
+        "Text": "Murmeltier",
+        "Correct": true,
         "Comment": null
       },
       {
         "Text": "Siebenschläfer",
         "Correct": true,
         "Comment": null
+      },
+      {
+        "Text": "Waschbär",
+        "Correct": false,
+        "Comment": "hält Winterruhe"
+      },
+      {
+        "Text": "Weinbergschnecke",
+        "Correct": false,
+        "Comment": "fällt in Winterstarre"
+      },
+      {
+        "Text": "Zauneidechse",
+        "Correct": false,
+        "Comment": "fällt in Winterstarre"
       },
       {
         "Text": "Ziesel",
@@ -14620,11 +14620,6 @@ window.DEFAULT_QUESTIONS = [
     "Selected": true,
     "Age": 10,
     "Answers": [
-      {
-        "Text": "Aal",
-        "Correct": false,
-        "Comment": "Fisch"
-      },
       {
         "Text": "Axolotl",
         "Correct": true,
@@ -14641,14 +14636,9 @@ window.DEFAULT_QUESTIONS = [
         "Comment": "Reptil (Echse ohne Beine)"
       },
       {
-        "Text": "Chamäleon",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Eidechse",
-        "Correct": false,
-        "Comment": null
+        "Text": "Blindwühle",
+        "Correct": true,
+        "Comment": "Lurch ohne Beine"
       },
       {
         "Text": "Erdkröte",
@@ -14671,17 +14661,12 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Grasfrosch",
+        "Text": "Grottenolm",
         "Correct": true,
-        "Comment": null
+        "Comment": "Schwanzlurch, lebt in Höhlen"
       },
       {
-        "Text": "Kammmolch",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Krokodil",
+        "Text": "Kaiman",
         "Correct": false,
         "Comment": null
       },
@@ -14691,12 +14676,27 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
+        "Text": "Leguan",
+        "Correct": false,
+        "Comment": null
+      },
+      {
+        "Text": "Lungenfisch",
+        "Correct": false,
+        "Comment": "Fisch, der Luft atmen kann"
+      },
+      {
         "Text": "Ringelnatter",
         "Correct": false,
         "Comment": null
       },
       {
-        "Text": "Schildkröte",
+        "Text": "Schlammspringer",
+        "Correct": false,
+        "Comment": "Fisch, der an Land hüpfen kann"
+      },
+      {
+        "Text": "Wasserschildkröte",
         "Correct": false,
         "Comment": null
       }
@@ -14710,7 +14710,7 @@ window.DEFAULT_QUESTIONS = [
       {
         "Text": "Belgien",
         "Correct": true,
-        "Comment": null
+        "Comment": "ja, bei Aachen"
       },
       {
         "Text": "Dänemark",
@@ -14723,11 +14723,6 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Großbritannien",
-        "Correct": false,
-        "Comment": null
-      },
-      {
         "Text": "Italien",
         "Correct": false,
         "Comment": null
@@ -14735,12 +14730,17 @@ window.DEFAULT_QUESTIONS = [
       {
         "Text": "Liechtenstein",
         "Correct": false,
-        "Comment": "grenzt an die Schweiz und Österreich"
+        "Comment": "grenzt nur an die Schweiz und Österreich"
+      },
+      {
+        "Text": "Litauen",
+        "Correct": false,
+        "Comment": null
       },
       {
         "Text": "Luxemburg",
         "Correct": true,
-        "Comment": null
+        "Comment": "ja, im Westen"
       },
       {
         "Text": "Niederlande",
@@ -14755,7 +14755,7 @@ window.DEFAULT_QUESTIONS = [
       {
         "Text": "Schweden",
         "Correct": false,
-        "Comment": null
+        "Comment": "nur über die Ostsee benachbart"
       },
       {
         "Text": "Schweiz",
@@ -14768,7 +14768,7 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Spanien",
+        "Text": "Slowenien",
         "Correct": false,
         "Comment": null
       },
@@ -14795,19 +14795,34 @@ window.DEFAULT_QUESTIONS = [
     "Age": 10,
     "Answers": [
       {
-        "Text": "Freude",
+        "Text": "damit",
         "Correct": false,
-        "Comment": "Nomen"
+        "Comment": "Konjunktion/Adverb"
       },
       {
-        "Text": "freundlich",
+        "Text": "dunkel",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "groß",
+        "Text": "eisig",
         "Correct": true,
         "Comment": null
+      },
+      {
+        "Text": "faul",
+        "Correct": true,
+        "Comment": null
+      },
+      {
+        "Text": "gestern",
+        "Correct": false,
+        "Comment": "Adverb"
+      },
+      {
+        "Text": "hier",
+        "Correct": false,
+        "Comment": "Adverb"
       },
       {
         "Text": "hungrig",
@@ -14815,12 +14830,17 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "laufen",
+        "Text": "immer",
         "Correct": false,
-        "Comment": "Verb"
+        "Comment": "Adverb"
       },
       {
         "Text": "leise",
+        "Correct": true,
+        "Comment": null
+      },
+      {
+        "Text": "lila",
         "Correct": true,
         "Comment": null
       },
@@ -14830,14 +14850,9 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "rot",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "schlau",
-        "Correct": true,
-        "Comment": null
+        "Text": "oft",
+        "Correct": false,
+        "Comment": "Adverb"
       },
       {
         "Text": "schnell",
@@ -14845,295 +14860,280 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "schreiben",
+        "Text": "sehr",
         "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "singen",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Tisch",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "traurig",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "und",
-        "Correct": false,
-        "Comment": "Konjunktion"
+        "Comment": "Adverb"
       },
       {
         "Text": "unter",
         "Correct": false,
         "Comment": "Präposition"
-      }
-    ]
-  },
-  {
-    "Text": "Welche Zahlen sind durch 3 teilbar?",
-    "Selected": true,
-    "Age": 10,
-    "Answers": [
-      {
-        "Text": "101",
-        "Correct": false,
-        "Comment": "Quersumme 2"
       },
       {
-        "Text": "108",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "12",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "222",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "25",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "27",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "300",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "34",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "44",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "45",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "51",
-        "Correct": true,
-        "Comment": "3 · 17"
-      },
-      {
-        "Text": "57",
-        "Correct": true,
-        "Comment": "3 · 19"
-      },
-      {
-        "Text": "70",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "81",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "82",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "99",
+        "Text": "ängstlich",
         "Correct": true,
         "Comment": null
       }
     ]
   },
   {
-    "Text": "Welche Rechnungen ergeben 24?",
+    "Text": "Welche Zahlen sind durch 3 teilbar? (Tipp: Quersumme)",
     "Selected": true,
     "Age": 10,
     "Answers": [
       {
-        "Text": "100 − 76",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "12 + 12",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "2 · 12",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "3 · 8",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "30 − 6",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "36 : 2",
+        "Text": "100",
         "Correct": false,
-        "Comment": "= 18"
+        "Comment": null
       },
       {
-        "Text": "4 + 20 + 1",
+        "Text": "1001",
         "Correct": false,
-        "Comment": "= 25"
+        "Comment": "7 · 11 · 13"
       },
       {
-        "Text": "4 · 3 · 2",
+        "Text": "1002",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "48 : 2",
+        "Text": "111",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "5 · 5",
-        "Correct": false,
-        "Comment": "= 25"
-      },
-      {
-        "Text": "50 − 24",
-        "Correct": false,
-        "Comment": "= 26"
-      },
-      {
-        "Text": "6 · 4",
+        "Text": "123",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "7 · 3",
+        "Text": "133",
         "Correct": false,
-        "Comment": "= 21"
+        "Comment": null
       },
       {
-        "Text": "72 : 3",
+        "Text": "201",
+        "Correct": true,
+        "Comment": "3 · 67"
+      },
+      {
+        "Text": "202",
+        "Correct": false,
+        "Comment": null
+      },
+      {
+        "Text": "234",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "9 · 3",
-        "Correct": false,
-        "Comment": "= 27"
+        "Text": "312",
+        "Correct": true,
+        "Comment": null
       },
       {
-        "Text": "96 : 4",
+        "Text": "405",
+        "Correct": true,
+        "Comment": null
+      },
+      {
+        "Text": "413",
+        "Correct": false,
+        "Comment": null
+      },
+      {
+        "Text": "519",
+        "Correct": true,
+        "Comment": "3 · 173"
+      },
+      {
+        "Text": "723",
+        "Correct": true,
+        "Comment": "3 · 241"
+      },
+      {
+        "Text": "87",
+        "Correct": true,
+        "Comment": "3 · 29"
+      },
+      {
+        "Text": "91",
+        "Correct": false,
+        "Comment": "7 · 13"
+      }
+    ]
+  },
+  {
+    "Text": "Welche Rechnungen ergeben 24? (Punkt vor Strich!)",
+    "Selected": true,
+    "Age": 10,
+    "Answers": [
+      {
+        "Text": "(2 + 4) · 4",
+        "Correct": true,
+        "Comment": null
+      },
+      {
+        "Text": "(30 − 2) · 3",
+        "Correct": false,
+        "Comment": null
+      },
+      {
+        "Text": "(4 + 4) · 4",
+        "Correct": false,
+        "Comment": null
+      },
+      {
+        "Text": "10 + 2 · 6",
+        "Correct": false,
+        "Comment": null
+      },
+      {
+        "Text": "100 : 4 − 1",
+        "Correct": true,
+        "Comment": null
+      },
+      {
+        "Text": "100 − 4 · 20",
+        "Correct": false,
+        "Comment": null
+      },
+      {
+        "Text": "2 + 2 · 11",
+        "Correct": true,
+        "Comment": null
+      },
+      {
+        "Text": "2 + 4 · 4",
+        "Correct": false,
+        "Comment": null
+      },
+      {
+        "Text": "2 · 2 · 2 · 3",
+        "Correct": true,
+        "Comment": null
+      },
+      {
+        "Text": "3 · 3 + 15",
+        "Correct": true,
+        "Comment": null
+      },
+      {
+        "Text": "30 − 2 · 3",
+        "Correct": true,
+        "Comment": null
+      },
+      {
+        "Text": "4 + 4 · 5",
+        "Correct": true,
+        "Comment": null
+      },
+      {
+        "Text": "48 : 2 · 2",
+        "Correct": false,
+        "Comment": null
+      },
+      {
+        "Text": "48 : 4 · 2",
+        "Correct": true,
+        "Comment": null
+      },
+      {
+        "Text": "5 + 5 · 2",
+        "Correct": false,
+        "Comment": null
+      },
+      {
+        "Text": "6 · 6 − 12",
         "Correct": true,
         "Comment": null
       }
     ]
   },
   {
-    "Text": "Welche davon sind Kontinente?",
+    "Text": "Welche Länder liegen ganz oder teilweise in Asien?",
     "Selected": true,
     "Age": 10,
     "Answers": [
-      {
-        "Text": "Afrika",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Antarktika",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Arktis",
-        "Correct": false,
-        "Comment": "Eis um den Nordpol, kein Festland"
-      },
-      {
-        "Text": "Asien",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Atlantis",
-        "Correct": false,
-        "Comment": "Sagenreich"
-      },
       {
         "Text": "Australien",
+        "Correct": false,
+        "Comment": null
+      },
+      {
+        "Text": "Griechenland",
+        "Correct": false,
+        "Comment": null
+      },
+      {
+        "Text": "Indonesien",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Europa",
+        "Text": "Iran",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Grönland",
-        "Correct": false,
-        "Comment": "größte Insel der Erde"
+        "Text": "Israel",
+        "Correct": true,
+        "Comment": null
       },
       {
-        "Text": "Indien",
-        "Correct": false,
+        "Text": "Japan",
+        "Correct": true,
+        "Comment": null
+      },
+      {
+        "Text": "Kasachstan",
+        "Correct": true,
         "Comment": null
       },
       {
         "Text": "Madagaskar",
         "Correct": false,
+        "Comment": "gehört zu Afrika"
+      },
+      {
+        "Text": "Marokko",
+        "Correct": false,
         "Comment": null
       },
       {
-        "Text": "Nordamerika",
+        "Text": "Neuseeland",
+        "Correct": false,
+        "Comment": null
+      },
+      {
+        "Text": "Philippinen",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Pazifik",
-        "Correct": false,
-        "Comment": "Ozean"
+        "Text": "Russland",
+        "Correct": true,
+        "Comment": "der größte Teil liegt in Asien"
       },
       {
-        "Text": "Sahara",
-        "Correct": false,
-        "Comment": "Wüste in Afrika"
-      },
-      {
-        "Text": "Sibirien",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Skandinavien",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Südamerika",
+        "Text": "Saudi-Arabien",
         "Correct": true,
         "Comment": null
+      },
+      {
+        "Text": "Türkei",
+        "Correct": true,
+        "Comment": "größtenteils in Asien"
+      },
+      {
+        "Text": "Ukraine",
+        "Correct": false,
+        "Comment": "liegt ganz in Europa"
+      },
+      {
+        "Text": "Ägypten",
+        "Correct": true,
+        "Comment": "die Halbinsel Sinai gehört zu Asien"
       }
     ]
   },
@@ -15143,27 +15143,22 @@ window.DEFAULT_QUESTIONS = [
     "Age": 10,
     "Answers": [
       {
-        "Text": "Eisbär",
-        "Correct": false,
-        "Comment": "Arktis"
-      },
-      {
-        "Text": "Elefant",
-        "Correct": true,
-        "Comment": null
-      },
-      {
         "Text": "Erdmännchen",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Gepard",
-        "Correct": true,
-        "Comment": null
+        "Text": "Faultier",
+        "Correct": false,
+        "Comment": "Südamerika"
       },
       {
-        "Text": "Giraffe",
+        "Text": "Flamingo",
+        "Correct": true,
+        "Comment": "z. B. an ostafrikanischen Seen"
+      },
+      {
+        "Text": "Gepard",
         "Correct": true,
         "Comment": null
       },
@@ -15173,19 +15168,24 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Koala",
+        "Text": "Jaguar",
         "Correct": false,
-        "Comment": "Australien"
+        "Comment": "Amerika"
       },
       {
-        "Text": "Känguru",
-        "Correct": false,
-        "Comment": "Australien"
+        "Text": "Krokodil",
+        "Correct": true,
+        "Comment": null
       },
       {
         "Text": "Lama",
         "Correct": false,
         "Comment": "Südamerika"
+      },
+      {
+        "Text": "Leopard",
+        "Correct": true,
+        "Comment": null
       },
       {
         "Text": "Löwe",
@@ -15198,17 +15198,22 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Nilpferd",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Panda",
+        "Text": "Orang-Utan",
         "Correct": false,
-        "Comment": "China"
+        "Comment": "Borneo und Sumatra"
       },
       {
-        "Text": "Strauß",
+        "Text": "Pinguin",
+        "Correct": true,
+        "Comment": "Brillenpinguin an der Küste Südafrikas"
+      },
+      {
+        "Text": "Puma",
+        "Correct": false,
+        "Comment": "Amerika"
+      },
+      {
+        "Text": "Schimpanse",
         "Correct": true,
         "Comment": null
       },
@@ -15216,11 +15221,6 @@ window.DEFAULT_QUESTIONS = [
         "Text": "Tiger",
         "Correct": false,
         "Comment": "Asien"
-      },
-      {
-        "Text": "Zebra",
-        "Correct": true,
-        "Comment": null
       }
     ]
   },
@@ -15230,6 +15230,16 @@ window.DEFAULT_QUESTIONS = [
     "Age": 10,
     "Answers": [
       {
+        "Text": "Ananas",
+        "Correct": false,
+        "Comment": null
+      },
+      {
+        "Text": "Artischocke",
+        "Correct": false,
+        "Comment": null
+      },
+      {
         "Text": "Brokkoli",
         "Correct": false,
         "Comment": null
@@ -15237,7 +15247,7 @@ window.DEFAULT_QUESTIONS = [
       {
         "Text": "Erdbeere",
         "Correct": false,
-        "Comment": null
+        "Comment": "wächst trotz des Namens über der Erde"
       },
       {
         "Text": "Erdnuss",
@@ -15245,14 +15255,9 @@ window.DEFAULT_QUESTIONS = [
         "Comment": "Die Blüten bohren sich in den Boden, dort reifen die Nüsse."
       },
       {
-        "Text": "Gurke",
-        "Correct": false,
-        "Comment": null
-      },
-      {
         "Text": "Ingwer",
         "Correct": true,
-        "Comment": null
+        "Comment": "ein Wurzelstock"
       },
       {
         "Text": "Karotte",
@@ -15270,13 +15275,13 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Kürbis",
+        "Text": "Kohlrabi",
         "Correct": false,
-        "Comment": null
+        "Comment": "Die Knolle wächst über der Erde."
       },
       {
-        "Text": "Paprika",
-        "Correct": false,
+        "Text": "Meerrettich",
+        "Correct": true,
         "Comment": null
       },
       {
@@ -15290,8 +15295,8 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Rote Bete",
-        "Correct": true,
+        "Text": "Rhabarber",
+        "Correct": false,
         "Comment": null
       },
       {
@@ -15300,12 +15305,7 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Tomate",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Zwiebel",
+        "Text": "Topinambur",
         "Correct": true,
         "Comment": null
       }
@@ -15317,6 +15317,11 @@ window.DEFAULT_QUESTIONS = [
     "Age": 10,
     "Answers": [
       {
+        "Text": "Akkordeon",
+        "Correct": false,
+        "Comment": "Metallzungen, keine Saiten"
+      },
+      {
         "Text": "Banjo",
         "Correct": true,
         "Comment": null
@@ -15327,14 +15332,9 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Cello",
+        "Text": "Cembalo",
         "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Flöte",
-        "Correct": false,
-        "Comment": null
+        "Comment": "Saiten werden angezupft"
       },
       {
         "Text": "Geige",
@@ -15342,9 +15342,14 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Gitarre",
-        "Correct": true,
+        "Text": "Glockenspiel",
+        "Correct": false,
         "Comment": null
+      },
+      {
+        "Text": "Hackbrett",
+        "Correct": true,
+        "Comment": "Saiten werden mit Klöppeln angeschlagen"
       },
       {
         "Text": "Harfe",
@@ -15362,34 +15367,29 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
+        "Text": "Laute",
+        "Correct": true,
+        "Comment": null
+      },
+      {
         "Text": "Mundharmonika",
         "Correct": false,
         "Comment": null
       },
       {
-        "Text": "Saxophon",
+        "Text": "Orgel",
         "Correct": false,
-        "Comment": null
+        "Comment": "Pfeifen, keine Saiten"
       },
       {
-        "Text": "Trommel",
+        "Text": "Panflöte",
         "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Trompete",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Ukulele",
-        "Correct": true,
         "Comment": null
       },
       {
         "Text": "Xylophon",
         "Correct": false,
-        "Comment": "Holzplatten, keine Saiten"
+        "Comment": null
       },
       {
         "Text": "Zither",
@@ -15404,11 +15404,6 @@ window.DEFAULT_QUESTIONS = [
     "Age": 10,
     "Answers": [
       {
-        "Text": "Das doppelte Lottchen",
-        "Correct": false,
-        "Comment": "Erich Kästner"
-      },
-      {
         "Text": "Das Sams",
         "Correct": false,
         "Comment": "Paul Maar"
@@ -15419,29 +15414,19 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Die Kinder aus Bullerbü",
+        "Text": "Die kleine Hexe",
+        "Correct": false,
+        "Comment": "Otfried Preußler"
+      },
+      {
+        "Text": "Die Mumins",
+        "Correct": false,
+        "Comment": "Tove Jansson (Finnland)"
+      },
+      {
+        "Text": "Ferien auf Saltkrokan",
         "Correct": true,
         "Comment": null
-      },
-      {
-        "Text": "Die unendliche Geschichte",
-        "Correct": false,
-        "Comment": "Michael Ende"
-      },
-      {
-        "Text": "Emil und die Detektive",
-        "Correct": false,
-        "Comment": "Erich Kästner"
-      },
-      {
-        "Text": "Heidi",
-        "Correct": false,
-        "Comment": "Johanna Spyri"
-      },
-      {
-        "Text": "Jim Knopf und Lukas der Lokomotivführer",
-        "Correct": false,
-        "Comment": "Michael Ende"
       },
       {
         "Text": "Kalle Blomquist",
@@ -15450,11 +15435,6 @@ window.DEFAULT_QUESTIONS = [
       },
       {
         "Text": "Karlsson vom Dach",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Lotta aus der Krachmacherstraße",
         "Correct": true,
         "Comment": null
       },
@@ -15474,7 +15454,22 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
+        "Text": "Nils Holgersson",
+        "Correct": false,
+        "Comment": "Selma Lagerlöf (Schweden)"
+      },
+      {
+        "Text": "Pettersson und Findus",
+        "Correct": false,
+        "Comment": "Sven Nordqvist (Schweden)"
+      },
+      {
         "Text": "Pippi Langstrumpf",
+        "Correct": true,
+        "Comment": null
+      },
+      {
+        "Text": "Rasmus und der Landstreicher",
         "Correct": true,
         "Comment": null
       },
@@ -15482,6 +15477,11 @@ window.DEFAULT_QUESTIONS = [
         "Text": "Ronja Räubertochter",
         "Correct": true,
         "Comment": null
+      },
+      {
+        "Text": "Wickie und die starken Männer",
+        "Correct": false,
+        "Comment": "Runer Jonsson (Schweden)"
       }
     ]
   },
@@ -15491,7 +15491,12 @@ window.DEFAULT_QUESTIONS = [
     "Age": 10,
     "Answers": [
       {
-        "Text": "Basketball",
+        "Text": "Baseball",
+        "Correct": true,
+        "Comment": null
+      },
+      {
+        "Text": "Cricket",
         "Correct": true,
         "Comment": null
       },
@@ -15501,19 +15506,29 @@ window.DEFAULT_QUESTIONS = [
         "Comment": "gespielt wird mit Steinen"
       },
       {
+        "Text": "Darts",
+        "Correct": false,
+        "Comment": null
+      },
+      {
         "Text": "Eishockey",
         "Correct": false,
         "Comment": "gespielt wird mit einem Puck"
       },
       {
-        "Text": "Feldhockey",
+        "Text": "Faustball",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Fußball",
-        "Correct": true,
+        "Text": "Fechten",
+        "Correct": false,
         "Comment": null
+      },
+      {
+        "Text": "Floorball",
+        "Correct": true,
+        "Comment": "auch Unihockey genannt"
       },
       {
         "Text": "Golf",
@@ -15521,19 +15536,19 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Handball",
+        "Text": "Lacrosse",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Judo",
-        "Correct": false,
-        "Comment": null
+        "Text": "Polo",
+        "Correct": true,
+        "Comment": "zu Pferd mit Schläger und Ball"
       },
       {
-        "Text": "Rudern",
+        "Text": "Ringtennis",
         "Correct": false,
-        "Comment": null
+        "Comment": "gespielt wird mit einem Gummiring"
       },
       {
         "Text": "Rugby",
@@ -15541,28 +15556,13 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Schwimmen",
+        "Text": "Squash",
+        "Correct": true,
+        "Comment": null
+      },
+      {
+        "Text": "Ultimate Frisbee",
         "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Skispringen",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Tennis",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Tischtennis",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Volleyball",
-        "Correct": true,
         "Comment": null
       },
       {
@@ -15573,58 +15573,53 @@ window.DEFAULT_QUESTIONS = [
     ]
   },
   {
-    "Text": "Welche davon sind Organe des Menschen?",
+    "Text": "Was gehört zum Verdauungssystem des Menschen?",
     "Selected": true,
     "Age": 10,
     "Answers": [
       {
         "Text": "Bauchspeicheldrüse",
         "Correct": true,
-        "Comment": null
+        "Comment": "bildet Verdauungssäfte"
       },
       {
-        "Text": "Darm",
+        "Text": "Dickdarm",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Flossen",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Fühler",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Gehirn",
+        "Text": "Dünndarm",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Haut",
+        "Text": "Gallenblase",
         "Correct": true,
-        "Comment": "unser größtes Organ"
+        "Comment": null
       },
       {
         "Text": "Herz",
-        "Correct": true,
+        "Correct": false,
         "Comment": null
       },
       {
-        "Text": "Kiemen",
+        "Text": "Kehlkopf",
         "Correct": false,
         "Comment": null
       },
       {
         "Text": "Leber",
         "Correct": true,
-        "Comment": null
+        "Comment": "bildet die Galle für die Fettverdauung"
+      },
+      {
+        "Text": "Luftröhre",
+        "Correct": false,
+        "Comment": "Atmung"
       },
       {
         "Text": "Lunge",
-        "Correct": true,
+        "Correct": false,
         "Comment": null
       },
       {
@@ -15634,27 +15629,32 @@ window.DEFAULT_QUESTIONS = [
       },
       {
         "Text": "Milz",
+        "Correct": false,
+        "Comment": "gehört zum Abwehrsystem"
+      },
+      {
+        "Text": "Mund",
         "Correct": true,
         "Comment": null
       },
       {
         "Text": "Niere",
+        "Correct": false,
+        "Comment": "reinigt das Blut (Ausscheidung)"
+      },
+      {
+        "Text": "Speicheldrüsen",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Panzer",
-        "Correct": false,
+        "Text": "Speiseröhre",
+        "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Rüssel",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Schnabel",
-        "Correct": false,
+        "Text": "Zähne",
+        "Correct": true,
         "Comment": null
       }
     ]
@@ -15670,19 +15670,34 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
+        "Text": "Bingen",
+        "Correct": true,
+        "Comment": null
+      },
+      {
         "Text": "Bonn",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Düsseldorf",
+        "Text": "Darmstadt",
+        "Correct": false,
+        "Comment": null
+      },
+      {
+        "Text": "Duisburg",
         "Correct": true,
         "Comment": null
       },
       {
         "Text": "Frankfurt am Main",
         "Correct": false,
-        "Comment": "am Main"
+        "Comment": null
+      },
+      {
+        "Text": "Freiburg",
+        "Correct": false,
+        "Comment": "liegt etwa 20 km vom Rhein entfernt"
       },
       {
         "Text": "Heidelberg",
@@ -15690,24 +15705,14 @@ window.DEFAULT_QUESTIONS = [
         "Comment": "am Neckar"
       },
       {
-        "Text": "Karlsruhe",
-        "Correct": true,
-        "Comment": "mit Rheinhafen und dem Stadtteil Maxau"
-      },
-      {
         "Text": "Koblenz",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Köln",
+        "Text": "Konstanz",
         "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Ludwigshafen",
-        "Correct": true,
-        "Comment": null
+        "Comment": "am Ausfluss des Rheins aus dem Bodensee"
       },
       {
         "Text": "Mainz",
@@ -15715,19 +15720,14 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Mannheim",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "München",
-        "Correct": false,
-        "Comment": "an der Isar"
-      },
-      {
         "Text": "Speyer",
         "Correct": true,
         "Comment": null
+      },
+      {
+        "Text": "Straßburg",
+        "Correct": true,
+        "Comment": "in Frankreich, direkt am Rhein"
       },
       {
         "Text": "Stuttgart",
@@ -15735,9 +15735,9 @@ window.DEFAULT_QUESTIONS = [
         "Comment": "am Neckar"
       },
       {
-        "Text": "Ulm",
+        "Text": "Trier",
         "Correct": false,
-        "Comment": "an der Donau"
+        "Comment": "an der Mosel"
       },
       {
         "Text": "Worms",
@@ -15752,19 +15752,24 @@ window.DEFAULT_QUESTIONS = [
     "Age": 10,
     "Answers": [
       {
-        "Text": "Ameise",
-        "Correct": true,
-        "Comment": "die Königin legt die Eier"
-      },
-      {
         "Text": "Ameisenigel",
         "Correct": true,
         "Comment": "ein Säugetier, das Eier legt"
       },
       {
-        "Text": "Delfin",
+        "Text": "Blindschleiche",
         "Correct": false,
+        "Comment": "bringt lebende Junge zur Welt"
+      },
+      {
+        "Text": "Erdkröte",
+        "Correct": true,
         "Comment": null
+      },
+      {
+        "Text": "Feuersalamander",
+        "Correct": false,
+        "Comment": "bringt lebende Larven zur Welt"
       },
       {
         "Text": "Fledermaus",
@@ -15772,9 +15777,9 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Frosch",
-        "Correct": true,
-        "Comment": null
+        "Text": "Guppy",
+        "Correct": false,
+        "Comment": "lebendgebärender Fisch"
       },
       {
         "Text": "Huhn",
@@ -15782,18 +15787,18 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Hund",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Krokodil",
+        "Text": "Kiwi",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Kuh",
+        "Text": "Kreuzotter",
         "Correct": false,
+        "Comment": "bringt lebende Junge zur Welt"
+      },
+      {
+        "Text": "Krokodil",
+        "Correct": true,
         "Comment": null
       },
       {
@@ -15802,12 +15807,7 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Pferd",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Pinguin",
+        "Text": "Ringelnatter",
         "Correct": true,
         "Comment": null
       },
@@ -15822,26 +15822,31 @@ window.DEFAULT_QUESTIONS = [
         "Comment": "ein Säugetier, das Eier legt"
       },
       {
-        "Text": "Strauß",
-        "Correct": true,
-        "Comment": null
+        "Text": "Waldeidechse",
+        "Correct": false,
+        "Comment": "bringt bei uns lebende Junge zur Welt"
       },
       {
-        "Text": "Wal",
-        "Correct": false,
+        "Text": "Zauneidechse",
+        "Correct": true,
         "Comment": null
       }
     ]
   },
   {
-    "Text": "Welche Längen sind mehr als 1 Meter?",
+    "Text": "Welche Längen sind MEHR als 1 Meter?",
     "Selected": true,
     "Age": 10,
     "Answers": [
       {
-        "Text": "0,0009 km",
+        "Text": "0,001 km",
         "Correct": false,
-        "Comment": "= 0,9 m"
+        "Comment": "= genau 1 m"
+      },
+      {
+        "Text": "0,0011 km",
+        "Correct": true,
+        "Comment": "= 1,1 m"
       },
       {
         "Text": "0,002 km",
@@ -15854,17 +15859,37 @@ window.DEFAULT_QUESTIONS = [
         "Comment": "= 10 m"
       },
       {
-        "Text": "0,5 m",
+        "Text": "0,9 m",
         "Correct": false,
         "Comment": null
       },
       {
-        "Text": "1 km",
+        "Text": "1,01 m",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "1,5 m",
+        "Text": "10 dm",
+        "Correct": false,
+        "Comment": "= genau 1 m"
+      },
+      {
+        "Text": "10,5 dm",
+        "Correct": true,
+        "Comment": "= 1,05 m"
+      },
+      {
+        "Text": "100 cm",
+        "Correct": false,
+        "Comment": "= genau 1 m"
+      },
+      {
+        "Text": "1000 mm",
+        "Correct": false,
+        "Comment": "= genau 1 m"
+      },
+      {
+        "Text": "1001 mm",
         "Correct": true,
         "Comment": null
       },
@@ -15874,47 +15899,22 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "1100 mm",
-        "Correct": true,
-        "Comment": "= 1,1 m"
-      },
-      {
-        "Text": "12 dm",
-        "Correct": true,
-        "Comment": "= 1,2 m"
-      },
-      {
-        "Text": "150 cm",
+        "Text": "11 dm",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "2000 mm",
+        "Text": "120 cm",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "3 m",
+        "Text": "1200 mm",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "50 cm",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "9 dm",
-        "Correct": false,
-        "Comment": "= 0,9 m"
-      },
-      {
-        "Text": "900 mm",
-        "Correct": false,
-        "Comment": "= 0,9 m"
-      },
-      {
-        "Text": "99 cm",
+        "Text": "999 mm",
         "Correct": false,
         "Comment": null
       }
@@ -15926,14 +15926,14 @@ window.DEFAULT_QUESTIONS = [
     "Age": 10,
     "Answers": [
       {
-        "Text": "Amphitheater",
+        "Text": "Aquädukte",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Aquädukte",
+        "Text": "Beton",
         "Correct": true,
-        "Comment": null
+        "Comment": "opus caementicium"
       },
       {
         "Text": "Brillen",
@@ -15941,13 +15941,8 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Buchdruck",
-        "Correct": false,
-        "Comment": "Gutenberg, um 1450"
-      },
-      {
-        "Text": "Fernrohr",
-        "Correct": false,
+        "Text": "Fensterglas",
+        "Correct": true,
         "Comment": null
       },
       {
@@ -15956,43 +15951,28 @@ window.DEFAULT_QUESTIONS = [
         "Comment": "Hypokaustum"
       },
       {
-        "Text": "Gepflasterte Straßen",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Gladiatorenkämpfe",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Kartoffeln",
-        "Correct": false,
-        "Comment": "kamen erst nach 1500 aus Amerika"
-      },
-      {
-        "Text": "Latein",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Legionäre",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Münzgeld",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Schießpulver",
+        "Text": "Kompass",
         "Correct": false,
         "Comment": null
       },
       {
-        "Text": "Taschenuhr",
+        "Text": "Kräne",
+        "Correct": true,
+        "Comment": "Tretradkräne"
+      },
+      {
+        "Text": "Papier",
         "Correct": false,
+        "Comment": "kam erst im Mittelalter nach Europa; die Römer schrieben auf Papyrus und Wachstafeln"
+      },
+      {
+        "Text": "Steigbügel",
+        "Correct": false,
+        "Comment": "erst im frühen Mittelalter in Europa"
+      },
+      {
+        "Text": "Straßenkarten",
+        "Correct": true,
         "Comment": null
       },
       {
@@ -16001,7 +15981,27 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Wachstafeln zum Schreiben",
+        "Text": "Tomaten",
+        "Correct": false,
+        "Comment": "kamen erst nach 1500 aus Amerika"
+      },
+      {
+        "Text": "Wassermühlen",
+        "Correct": true,
+        "Comment": null
+      },
+      {
+        "Text": "Windmühlen",
+        "Correct": false,
+        "Comment": "erst im Mittelalter"
+      },
+      {
+        "Text": "Würfelspiele",
+        "Correct": true,
+        "Comment": null
+      },
+      {
+        "Text": "Öffentliche Toiletten",
         "Correct": true,
         "Comment": null
       }
@@ -16013,14 +16013,14 @@ window.DEFAULT_QUESTIONS = [
     "Age": 10,
     "Answers": [
       {
-        "Text": "Akropolis",
-        "Correct": false,
-        "Comment": "Athen"
+        "Text": "Abu Simbel",
+        "Correct": true,
+        "Comment": null
       },
       {
-        "Text": "Chinesische Mauer",
-        "Correct": false,
-        "Comment": null
+        "Text": "Anubis",
+        "Correct": true,
+        "Comment": "Gott der Totenwelt"
       },
       {
         "Text": "Hieroglyphen",
@@ -16028,22 +16028,32 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Kleopatra",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Kolosseum",
+        "Text": "Ischtar-Tor",
         "Correct": false,
-        "Comment": "Rom"
+        "Comment": "Babylon"
       },
       {
-        "Text": "Mumie",
+        "Text": "Karthago",
+        "Correct": false,
+        "Comment": "Stadt der Phönizier im heutigen Tunesien"
+      },
+      {
+        "Text": "Keilschrift",
+        "Correct": false,
+        "Comment": "Mesopotamien"
+      },
+      {
+        "Text": "Minotaurus",
+        "Correct": false,
+        "Comment": "griechische Sage (Kreta)"
+      },
+      {
+        "Text": "Nofretete",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Nil",
+        "Text": "Obelisk",
         "Correct": true,
         "Comment": null
       },
@@ -16053,22 +16063,17 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Pharao",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Pyramiden",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Ritterburg",
+        "Text": "Petra",
         "Correct": false,
-        "Comment": null
+        "Comment": "Felsenstadt in Jordanien"
       },
       {
-        "Text": "Skarabäus",
+        "Text": "Ra",
+        "Correct": true,
+        "Comment": "Sonnengott"
+      },
+      {
+        "Text": "Ramses",
         "Correct": true,
         "Comment": null
       },
@@ -16078,19 +16083,14 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Stonehenge",
-        "Correct": false,
-        "Comment": "England"
-      },
-      {
         "Text": "Tutanchamun",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Wikinger",
+        "Text": "Zikkurat",
         "Correct": false,
-        "Comment": null
+        "Comment": "Tempelturm in Mesopotamien"
       }
     ]
   },
@@ -16100,84 +16100,84 @@ window.DEFAULT_QUESTIONS = [
     "Age": 10,
     "Answers": [
       {
-        "Text": "au_en",
+        "Text": "bei_en",
         "Correct": true,
-        "Comment": "außen"
+        "Comment": "beißen"
       },
       {
-        "Text": "Flu_",
+        "Text": "Bi_",
         "Correct": false,
-        "Comment": "Fluss"
+        "Comment": "Biss"
       },
       {
-        "Text": "Fu_",
+        "Text": "blo_",
         "Correct": true,
-        "Comment": "Fuß"
+        "Comment": "bloß"
       },
       {
-        "Text": "gro_",
+        "Text": "drau_en",
         "Correct": true,
-        "Comment": "groß"
+        "Comment": "draußen"
       },
       {
-        "Text": "Gru_",
+        "Text": "Flei_",
         "Correct": true,
-        "Comment": "Gruß"
+        "Comment": "Fleiß"
       },
       {
-        "Text": "hei_en",
+        "Text": "flie_en",
         "Correct": true,
-        "Comment": "heißen"
+        "Comment": "fließen"
       },
       {
-        "Text": "Klo_",
+        "Text": "Gefä_",
         "Correct": true,
-        "Comment": "Kloß"
+        "Comment": "Gefäß"
       },
       {
-        "Text": "Ku_",
+        "Text": "gewi_",
         "Correct": false,
-        "Comment": "Kuss"
+        "Comment": "gewiss"
       },
       {
-        "Text": "na_",
-        "Correct": false,
-        "Comment": "nass"
-      },
-      {
-        "Text": "Schlo_",
-        "Correct": false,
-        "Comment": "Schloss"
-      },
-      {
-        "Text": "Spa_",
+        "Text": "gie_en",
         "Correct": true,
-        "Comment": "Spaß"
+        "Comment": "gießen"
       },
       {
-        "Text": "Stra_e",
+        "Text": "Grü_e",
         "Correct": true,
-        "Comment": "Straße"
+        "Comment": "Grüße"
       },
       {
-        "Text": "sü_",
-        "Correct": true,
-        "Comment": "süß"
-      },
-      {
-        "Text": "Ta_e",
+        "Text": "mü_en",
         "Correct": false,
-        "Comment": "Tasse"
+        "Comment": "müssen"
       },
       {
-        "Text": "Wa_er",
+        "Text": "Ri_",
         "Correct": false,
-        "Comment": "Wasser"
+        "Comment": "Riss"
       },
       {
-        "Text": "wei_",
+        "Text": "schlie_lich",
         "Correct": true,
-        "Comment": "weiß"
+        "Comment": "schließlich"
+      },
+      {
+        "Text": "Schlü_el",
+        "Correct": false,
+        "Comment": "Schlüssel"
+      },
+      {
+        "Text": "Strau_",
+        "Correct": true,
+        "Comment": "Strauß"
+      },
+      {
+        "Text": "wu_te",
+        "Correct": false,
+        "Comment": "wusste"
       }
     ]
   },
@@ -16187,19 +16187,19 @@ window.DEFAULT_QUESTIONS = [
     "Age": 10,
     "Answers": [
       {
-        "Text": "Adler",
-        "Correct": false,
-        "Comment": null
-      },
-      {
         "Text": "Biber",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Eisbär",
+        "Text": "Braunbär",
         "Correct": false,
-        "Comment": null
+        "Comment": "Allesfresser"
+      },
+      {
+        "Text": "Eichhörnchen",
+        "Correct": false,
+        "Comment": "frisst auch Vogeleier und junge Vögel"
       },
       {
         "Text": "Elefant",
@@ -16212,9 +16212,14 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Hai",
+        "Text": "Huhn",
         "Correct": false,
-        "Comment": null
+        "Comment": "frisst auch Würmer und Insekten"
+      },
+      {
+        "Text": "Igel",
+        "Correct": false,
+        "Comment": "frisst vor allem Insekten, Würmer und Schnecken"
       },
       {
         "Text": "Kaninchen",
@@ -16227,19 +16232,14 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Krokodil",
-        "Correct": false,
-        "Comment": null
-      },
-      {
         "Text": "Kuh",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Löwe",
+        "Text": "Maulwurf",
         "Correct": false,
-        "Comment": null
+        "Comment": "frisst Regenwürmer und Insekten"
       },
       {
         "Text": "Pferd",
@@ -16252,14 +16252,14 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Schaf",
-        "Correct": true,
-        "Comment": null
+        "Text": "Schwein",
+        "Correct": false,
+        "Comment": "Allesfresser"
       },
       {
-        "Text": "Wolf",
+        "Text": "Stockente",
         "Correct": false,
-        "Comment": null
+        "Comment": "frisst auch Schnecken und Insekten"
       },
       {
         "Text": "Zebra",
@@ -16274,84 +16274,84 @@ window.DEFAULT_QUESTIONS = [
     "Age": 10,
     "Answers": [
       {
-        "Text": "apple",
+        "Text": "bat",
+        "Correct": true,
+        "Comment": "Fledermaus"
+      },
+      {
+        "Text": "bean",
         "Correct": false,
-        "Comment": null
+        "Comment": "Bohne"
       },
       {
-        "Text": "bird",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "bread",
+        "Text": "fork",
         "Correct": false,
-        "Comment": "Brot"
+        "Comment": "Gabel"
       },
       {
-        "Text": "cat",
+        "Text": "fox",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "chair",
+        "Text": "frog",
+        "Correct": true,
+        "Comment": null
+      },
+      {
+        "Text": "gate",
         "Correct": false,
-        "Comment": "Stuhl"
+        "Comment": "Tor"
       },
       {
-        "Text": "cow",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "dog",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "duck",
-        "Correct": true,
-        "Comment": "Ente"
-      },
-      {
-        "Text": "horse",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "house",
+        "Text": "goal",
         "Correct": false,
-        "Comment": null
+        "Comment": "Tor, Ziel"
       },
       {
-        "Text": "mouse",
+        "Text": "goat",
         "Correct": true,
-        "Comment": null
+        "Comment": "Ziege"
       },
       {
-        "Text": "pig",
+        "Text": "hedgehog",
         "Correct": true,
-        "Comment": null
+        "Comment": "Igel"
       },
       {
-        "Text": "rabbit",
+        "Text": "owl",
         "Correct": true,
-        "Comment": "Kaninchen"
+        "Comment": "Eule"
       },
       {
-        "Text": "sheep",
-        "Correct": true,
-        "Comment": "Schaf"
-      },
-      {
-        "Text": "table",
+        "Text": "sail",
         "Correct": false,
-        "Comment": null
+        "Comment": "Segel"
       },
       {
-        "Text": "window",
+        "Text": "seal",
+        "Correct": true,
+        "Comment": "Robbe"
+      },
+      {
+        "Text": "snail",
+        "Correct": true,
+        "Comment": "Schnecke"
+      },
+      {
+        "Text": "squirrel",
+        "Correct": true,
+        "Comment": "Eichhörnchen"
+      },
+      {
+        "Text": "whale",
+        "Correct": true,
+        "Comment": "Wal"
+      },
+      {
+        "Text": "while",
         "Correct": false,
-        "Comment": null
+        "Comment": "während"
       }
     ]
   },
@@ -16361,19 +16361,14 @@ window.DEFAULT_QUESTIONS = [
     "Age": 10,
     "Answers": [
       {
+        "Text": "Brenz",
+        "Correct": true,
+        "Comment": null
+      },
+      {
         "Text": "Donau",
         "Correct": true,
         "Comment": "entspringt im Schwarzwald"
-      },
-      {
-        "Text": "Elbe",
-        "Correct": false,
-        "Comment": null
-      },
-      {
-        "Text": "Ems",
-        "Correct": false,
-        "Comment": null
       },
       {
         "Text": "Enz",
@@ -16401,6 +16396,16 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
+        "Text": "Lahn",
+        "Correct": false,
+        "Comment": "Hessen und Rheinland-Pfalz"
+      },
+      {
+        "Text": "Lech",
+        "Correct": false,
+        "Comment": "Bayern"
+      },
+      {
         "Text": "Mosel",
         "Correct": false,
         "Comment": "Rheinland-Pfalz"
@@ -16411,24 +16416,19 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
+        "Text": "Nahe",
+        "Correct": false,
+        "Comment": "Rheinland-Pfalz"
+      },
+      {
         "Text": "Neckar",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Rems",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Rhein",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Spree",
+        "Text": "Saar",
         "Correct": false,
-        "Comment": "Berlin/Brandenburg"
+        "Comment": "Saarland"
       },
       {
         "Text": "Tauber",
@@ -16436,8 +16436,8 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Weser",
-        "Correct": false,
+        "Text": "Wutach",
+        "Correct": true,
         "Comment": null
       }
     ]
@@ -16450,12 +16450,12 @@ window.DEFAULT_QUESTIONS = [
       {
         "Text": "Aal",
         "Correct": true,
-        "Comment": null
+        "Comment": "ein Fisch"
       },
       {
-        "Text": "Clownfisch",
-        "Correct": true,
-        "Comment": null
+        "Text": "Axolotl",
+        "Correct": false,
+        "Comment": "Lurch, heißt auf Englisch aber „Mexican walking fish“"
       },
       {
         "Text": "Delfin",
@@ -16463,17 +16463,7 @@ window.DEFAULT_QUESTIONS = [
         "Comment": "Säugetier"
       },
       {
-        "Text": "Forelle",
-        "Correct": true,
-        "Comment": null
-      },
-      {
         "Text": "Hai",
-        "Correct": true,
-        "Comment": null
-      },
-      {
-        "Text": "Hecht",
         "Correct": true,
         "Comment": null
       },
@@ -16483,22 +16473,27 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Karpfen",
+        "Text": "Kugelfisch",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Lachs",
+        "Text": "Muräne",
         "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Qualle",
-        "Correct": false,
+        "Text": "Rochen",
+        "Correct": true,
         "Comment": null
       },
       {
-        "Text": "Robbe",
+        "Text": "Schlammspringer",
+        "Correct": true,
+        "Comment": "ein Fisch, der an Land hüpfen kann"
+      },
+      {
+        "Text": "Seekuh",
         "Correct": false,
         "Comment": "Säugetier"
       },
@@ -16513,7 +16508,12 @@ window.DEFAULT_QUESTIONS = [
         "Comment": "Stachelhäuter"
       },
       {
-        "Text": "Thunfisch",
+        "Text": "Steinbutt",
+        "Correct": true,
+        "Comment": null
+      },
+      {
+        "Text": "Stör",
         "Correct": true,
         "Comment": null
       },
