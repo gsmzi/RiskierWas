@@ -28,3 +28,6 @@ dist/
 *.patch
 *.zip
 
+
+# Python
+__pycache__/

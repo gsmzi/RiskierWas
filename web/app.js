@@ -206,16 +206,18 @@
   // Gleicht einen im Browser gespeicherten Stand mit den mitgelieferten Standardfragen ab:
   // - Standardfragen, die nie selbst bearbeitet wurden, werden durch ihre neue Fassung ersetzt
   //   (die Häkchen-Auswahl bleibt erhalten).
+  // - Unveränderte Fragen, die aus dem Katalog entfernt wurden, verschwinden.
   // - Neue Standardfragen werden ergänzt. Selbst gelöschte kommen nicht zurück.
   // - Selbst bearbeitete Fragen bleiben unverändert.
   function syncDefaultQuestions() {
-    const result = { updated: 0, added: 0 };
+    const result = { updated: 0, added: 0, removed: 0 };
     const defaults = normalizeQuestions(window.DEFAULT_QUESTIONS || []).filter(d => d.Id);
     if (defaults.length === 0) return result;
     const byId = new Map(defaults.map(d => [d.Id, d]));
     const history = window.DEFAULT_QUESTION_HISTORY || {};
     const histHashes = history.hashes || {};
     const histTexts = history.texts || {};
+    const retiredTexts = new Set(history.retired || []);
     const currentHashes = new Map(defaults.map(d => [questionHash(d), d.Id]));
 
     const before = JSON.stringify(state.questions);
@@ -224,6 +226,11 @@
     state.questions.forEach(q => {
       const h = questionHash(q);
       const id = currentHashes.get(h) || histHashes[h];
+      // Aus dem Katalog entfernte Standardfrage (unverändert oder am alten Fragetext erkannt)
+      if (id === '-' || (!q.Id && !id && retiredTexts.has(String(q.Text || '').trim()))) {
+        result.removed++;
+        return;
+      }
       if (id && byId.has(id)) {
         // Unveränderte Fassung einer Standardfrage. Doppelte (z. B. alte und neue Fassung
         // nebeneinander nach früheren Updates) werden zusammengeführt.
@@ -540,11 +547,12 @@
       try {
         state.questions = normalizeQuestions(JSON.parse(saved));
         state.questionSource = 'saved';
-        const { updated, added } = syncDefaultQuestions();
+        const { updated, added, removed } = syncDefaultQuestions();
         updateQuestionsStatus();
         const parts = [];
         if (updated > 0) parts.push(`${updated} Standardfragen aktualisiert`);
         if (added > 0) parts.push(`${added} neue ergänzt`);
+        if (removed > 0) parts.push(`${removed} veraltete entfernt`);
         if (parts.length) setTimeout(() => showToast(parts.join(', ') + '.'), 300);
         return;
       } catch (e) {
@@ -1788,7 +1796,11 @@
     if (isModalOpen()) {
       if (e.key === 'Enter') {
         e.preventDefault();
-        closeModal(modalConfirmCallback);
+        // Enter löst die markierte Schaltfläche aus (z. B. „Abbrechen“), sonst OK
+        const focused = document.activeElement;
+        if (focused === dom.modalCancelBtn) closeModal(null);
+        else if (focused === dom.modalAltBtn) closeModal(modalAltCallback);
+        else closeModal(modalConfirmCallback);
       } else if (e.key === 'Escape') {
         e.preventDefault();
         closeModal(dom.modalCancelBtn.style.display === 'none' ? modalConfirmCallback : null);

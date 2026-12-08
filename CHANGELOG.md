@@ -10,7 +10,14 @@
 - Vollbild-Knopf im Spiel.
 - Prüfhinweise im Frageneditor (⚠ bei doppelten Antworten, fehlender richtiger oder falscher Antwort, falscher Anzahl) und Filter „Nur Fragen mit Hinweisen“.
 - Installierbar als App (PWA) und offline spielbar.
+- Der Abgleich über Fingerabdrücke ersetzt die Textliste aus 1.9.1 (`web/retired-questions.js` entfällt): Aus dem Katalog gestrichene, unveränderte Fragen werden weiterhin entfernt, selbst bearbeitete aber nicht mehr.
 - Skript `tools/fragen_aktualisieren.py`: prüft den Fragenkatalog und erzeugt die abgeleiteten Dateien; Standardfragen haben jetzt feste IDs.
+
+## [1.9.1] - 2026-12-08
+### Fixed
+- Gespeicherter eigener Fragenstand: Überarbeitete Standardfragen ersetzen jetzt ihre alte Fassung, statt doppelt aufzutauchen (alte Fragetexte in `web/retired-questions.js`).
+- Dialoge: Enter löst die markierte Schaltfläche aus; bei markiertem „Abbrechen“ wird nichts bestätigt.
+- Zeilenenden der Fragendateien wieder einheitlich (LF im Repository, `.gitattributes`).
 
 ## [1.9] - 2026-12-08
 ### Changed

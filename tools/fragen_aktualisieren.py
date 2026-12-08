@@ -14,6 +14,10 @@ Das Skript
 - ergänzt web/questions-history.js: Fingerabdrücke aller bisherigen Fassungen
   jeder Standardfrage. Daran erkennt das Spiel unveränderte Standardfragen in
   einem im Browser gespeicherten Stand und ersetzt sie durch die neue Fassung.
+
+Wird eine Standardfrage ganz gestrichen, bleiben ihre Fingerabdrücke im Verlauf
+(dann mit „-“ statt einer ID ersetzen) und ihr Fragetext kommt in „retired“, damit
+das Spiel sie aus gespeicherten Ständen entfernt.
 """
 import json
 import os
@@ -75,7 +79,7 @@ def read_js_json(path, prefix):
 
 def write_text(path, text):
     with open(path, 'w', encoding='utf-8', newline='') as f:
-        f.write(text.replace('\r\n', '\n').replace('\n', '\r\n'))
+        f.write(text.replace('\r\n', '\n'))
 
 
 def main():
@@ -137,7 +141,9 @@ def main():
     for q in questions:
         hashes[question_hash(q)] = q['Id']
         texts[q['Text'].strip()] = q['Id']
-    history = {'hashes': dict(sorted(hashes.items())), 'texts': dict(sorted(texts.items()))}
+    # Fragen, die nicht mehr im Katalog stehen: Fingerabdruck „-“ bzw. alter Text in „retired“
+    history = {'hashes': dict(sorted(hashes.items())), 'texts': dict(sorted(texts.items())),
+               'retired': sorted(set(history.get('retired', [])))}
     write_text(HISTORY_JS,
                '// Automatisch erzeugt von tools/fragen_aktualisieren.py – nicht von Hand ändern.\n'
                '// Fingerabdrücke und Fragetexte früherer Fassungen der Standardfragen.\n'
