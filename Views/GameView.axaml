@@ -196,7 +196,7 @@
 
         <!-- Antworten Grid (4x4) -->
         <Border Grid.Row="2" Margin="0,8,0,8" Background="#0F172A" CornerRadius="12" Padding="8">
-            <ItemsControl ItemsSource="{Binding CurrentQuestion.Answers}">
+            <ItemsControl ItemsSource="{Binding CurrentAnswers}">
                 <ItemsControl.ItemsPanel>
                     <ItemsPanelTemplate>
                         <UniformGrid Columns="4" Rows="4"/>

@@ -97,30 +97,31 @@ namespace RiskierWas.ViewModels
 
         // ---------- Speichern ----------
 
-        private string GetDefaultPath()
-        {
-            var baseDir = AppContext.BaseDirectory;
-            var dataDir = Path.Combine(baseDir, "Data");
-            Directory.CreateDirectory(dataDir);
-            return Path.Combine(dataDir, "questions.json");
-        }
-
         private async Task SaveToDefaultAsync()
         {
-            var path = GetDefaultPath();
-            await SaveToAsync(path, showOkInfo: true);
+            // Eigener Stand im Benutzerordner statt im (evtl. schreibgeschützten) Programmordner.
+            var path = MainViewModel.UserQuestionsPath;
+            if (await SaveToAsync(path, showOkInfo: true))
+                _main.QuestionSource = QuestionSource.UserSaved;
         }
 
         private async Task SaveAsAsync()
         {
-            var filePath = await _main.DialogService.SaveFileDialogAsync("Speichern unter…", "questions.json", "JSON-Dateien", new[] { "json" });
-            if (!string.IsNullOrEmpty(filePath))
+            try
             {
-                await SaveToAsync(filePath, showOkInfo: true);
+                var filePath = await _main.DialogService.SaveFileDialogAsync("Speichern unter…", "questions.json", "JSON-Dateien", new[] { "json" });
+                if (!string.IsNullOrEmpty(filePath))
+                {
+                    await SaveToAsync(filePath, showOkInfo: true);
+                }
+            }
+            catch (Exception ex)
+            {
+                await _main.DialogService.ShowErrorAsync("Fehler", $"Fehler beim Speichern: {ex.Message}");
             }
         }
 
-        private async Task SaveToAsync(string path, bool showOkInfo)
+        private async Task<bool> SaveToAsync(string path, bool showOkInfo)
         {
             try
             {
@@ -132,10 +133,12 @@ namespace RiskierWas.ViewModels
                 QuestionService.SaveToJson(path, Questions);
                 if (showOkInfo)
                     await _main.DialogService.ShowInfoAsync("Speichern", $"Gespeichert: {path}");
+                return true;
             }
             catch (Exception ex)
             {
                 await _main.DialogService.ShowErrorAsync("Fehler", $"Fehler beim Speichern: {ex.Message}");
+                return false;
             }
         }
 

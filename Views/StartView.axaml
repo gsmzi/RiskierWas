@@ -80,7 +80,7 @@
                     <ComboBox Width="80" ItemsSource="{Binding AvailableTeamCounts}" SelectedItem="{Binding TeamCount, Mode=TwoWay}"/>
                 </StackPanel>
 
-                <ItemsControl ItemsSource="{Binding Teams}">
+                <ItemsControl ItemsSource="{Binding VisibleTeams}">
                     <ItemsControl.ItemTemplate>
                         <DataTemplate>
                             <StackPanel Orientation="Horizontal" Margin="0,0,0,8" Spacing="8">
@@ -105,7 +105,7 @@
             <!-- FRAGEN & EDITOR (rechts) -->
             <StackPanel Grid.Column="2" Margin="0,8,0,8" VerticalAlignment="Top" Spacing="8">
                 <TextBlock Text="Fragen" FontSize="20" Foreground="White" Margin="0,0,0,4"/>
-                <TextBlock Text="{Binding LoadStatus}" Foreground="LightGreen"/>
+                <TextBlock Text="{Binding LoadStatus}" Foreground="LightGreen" TextWrapping="Wrap"/>
                 <Button Content="Fragen laden…" Command="{Binding LoadQuestionsCommand}" Padding="12,8" Width="220"/>
 
                 <!-- Editor öffnen -->
@@ -113,8 +113,12 @@
                         Command="{Binding OpenEditorCommand}"
                         Padding="12,8" Width="220" Margin="0,4,0,0"/>
 
-                <TextBlock Text="(Standard: Data/questions.json neben der App)"
-                           Foreground="Gray" Margin="0,4,0,0"/>
+                <Button Content="Standardfragen wiederherstellen"
+                        Command="{Binding RestoreDefaultQuestionsCommand}"
+                        Padding="12,8" Width="220" Margin="0,4,0,0"/>
+
+                <TextBlock Text="(„Speichern“ im Editor legt einen eigenen Stand im Benutzerordner an, der beim Start Vorrang hat.)"
+                           Foreground="Gray" Margin="0,4,0,0" TextWrapping="Wrap" MaxWidth="320" HorizontalAlignment="Left"/>
 
                 <!-- Anleitung zum Editor -->
                 <Border Margin="0,16,0,0" Background="#111827" CornerRadius="12" Padding="12">
@@ -128,7 +132,7 @@
                         <TextBlock Foreground="White" TextWrapping="Wrap"
                                    Text="„Neue Frage“ / „Frage löschen“: Fragenbestand anpassen; Antworten rechts bearbeiten (max. 16)."/>
                         <TextBlock Foreground="White" TextWrapping="Wrap"
-                                   Text="„Speichern“ schreibt nach Data/questions.json; „Speichern unter…“ exportiert die aktuelle Liste."/>
+                                   Text="„Speichern“ sichert deinen eigenen Stand im Benutzerordner; „Speichern unter…“ exportiert die aktuelle Liste als Datei."/>
                     </StackPanel>
                 </Border>
             </StackPanel>

@@ -1,5 +1,21 @@
 # Changelog
 
+## [1.5.1] - 2026-12-08
+### Fixed
+- Desktop: Aufgedeckte Antworten bleiben nicht mehr aufgedeckt, wenn eine Frage in einem weiteren Spiel oder Durchgang wieder drankommt.
+- Desktop: Das Mischen der Antworten verändert die Reihenfolge in der Fragenliste nicht mehr.
+- Desktop: „Speichern“ schreibt in den Benutzerordner statt in den (evtl. schreibgeschützten) Programmordner.
+- Desktop: Startbildschirm zeigt nur so viele Namensfelder wie Teams gewählt sind; Namen und Einstellungen bleiben beim Zurückkehren erhalten.
+- Desktop: Beendete Spiele werden von den Teams abgemeldet (Speicherleck).
+- Browser: Nach der letzten falschen Antwort werden die übrigen Antworten automatisch aufgedeckt.
+- Browser: Fragendateien mit kleingeschriebenen Schlüsseln werden korrekt gelesen.
+- Browser: Verschieben im Editor berücksichtigt Filter und Suche; dieselbe Datei kann mehrfach geladen werden; Teamnamen mit Anführungszeichen werden korrekt angezeigt.
+- Beide: Punkteverfall stoppt und „Weitergeben“ ist gesperrt, sobald eine Frage fertig aufgedeckt ist.
+- Fragen: Bismarck starb 1898; Tippfehler „Dreifarbdruck“ korrigiert.
+
+### Added
+- Beide: Schaltfläche „Standardfragen wiederherstellen“ und Anzeige, woher die geladenen Fragen stammen.
+
 ## [1.5] - 2026-08-18
 ### Added
 - Vollwertige Browser-Version (`web/`) hinzugefügt – ohne Installation und ohne Abhängigkeiten auf allen Geräten (Mac, Windows, iPad, iPhone, Android) spielbar.

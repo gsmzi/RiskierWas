@@ -10,6 +10,7 @@
   const state = {
     currentView: 'start', // 'start' | 'game' | 'editor'
     questions: [],
+    questionSource: null, // 'default' | 'saved' | 'file'
     teams: [
       { name: 'Team 1', score: 0, pendingScore: 0 },
       { name: 'Team 2', score: 0, pendingScore: 0 },
@@ -61,6 +62,7 @@
     questionsStatus: document.getElementById('questions-status'),
     loadQuestionsInput: document.getElementById('load-questions-input'),
     openEditorBtn: document.getElementById('open-editor-btn'),
+    restoreDefaultsBtn: document.getElementById('restore-defaults-btn'),
 
     // Game View
     gameTeamsContainer: document.getElementById('game-teams-container'),
@@ -112,31 +114,50 @@
     updateFontScale(1.0);
   }
 
-  function loadQuestionsInitial() {
-    // 1. Try LocalStorage
-    const saved = localStorage.getItem('riskierwas_questions');
-    if (saved) {
-      try {
-        state.questions = JSON.parse(saved);
-        updateQuestionsStatus();
-        return;
-      } catch (e) {
-        console.error('Error loading questions from localStorage', e);
-      }
-    }
+  const STORAGE_KEY = 'riskierwas_questions';
 
-    // 2. Try window.DEFAULT_QUESTIONS (pre-bundled script)
+  // Liest einen Wert unabhängig von der Schreibweise des Schlüssels (Text/text).
+  function pick(obj, key) {
+    if (!obj || typeof obj !== 'object') return undefined;
+    if (key in obj) return obj[key];
+    const lower = key.toLowerCase();
+    const found = Object.keys(obj).find(k => k.toLowerCase() === lower);
+    return found !== undefined ? obj[found] : undefined;
+  }
+
+  // Bringt Fragen in die einheitliche Form { Text, Selected, Answers: [{ Text, Correct, Comment }] },
+  // egal ob die Datei Schlüssel groß (wie die Desktop-App) oder klein schreibt.
+  function normalizeQuestions(list) {
+    if (!Array.isArray(list)) return [];
+    return list.map(q => {
+      const answers = pick(q, 'Answers');
+      return {
+        Text: String(pick(q, 'Text') ?? ''),
+        Selected: pick(q, 'Selected') !== false,
+        Answers: (Array.isArray(answers) ? answers : []).map(a => ({
+          Text: String(pick(a, 'Text') ?? ''),
+          Correct: pick(a, 'Correct') === true,
+          Comment: pick(a, 'Comment') ?? null
+        }))
+      };
+    });
+  }
+
+  function loadDefaultQuestions() {
+    // 1. Try window.DEFAULT_QUESTIONS (pre-bundled script)
     if (window.DEFAULT_QUESTIONS && Array.isArray(window.DEFAULT_QUESTIONS) && window.DEFAULT_QUESTIONS.length > 0) {
-      state.questions = JSON.parse(JSON.stringify(window.DEFAULT_QUESTIONS));
+      state.questions = normalizeQuestions(window.DEFAULT_QUESTIONS);
+      state.questionSource = 'default';
       updateQuestionsStatus();
       return;
     }
 
-    // 3. Fallback: fetch questions.json
+    // 2. Fallback: fetch questions.json
     fetch('questions.json')
       .then(res => res.json())
       .then(data => {
-        state.questions = data;
+        state.questions = normalizeQuestions(data);
+        state.questionSource = 'default';
         updateQuestionsStatus();
       })
       .catch(err => {
@@ -145,10 +166,46 @@
       });
   }
 
+  function loadQuestionsInitial() {
+    // 1. Eigener, im Browser gespeicherter Stand hat Vorrang
+    const saved = localStorage.getItem(STORAGE_KEY);
+    if (saved) {
+      try {
+        state.questions = normalizeQuestions(JSON.parse(saved));
+        state.questionSource = 'saved';
+        updateQuestionsStatus();
+        return;
+      } catch (e) {
+        console.error('Error loading questions from localStorage', e);
+      }
+    }
+
+    // 2. Sonst die mitgelieferten Standardfragen
+    loadDefaultQuestions();
+  }
+
+  function restoreDefaultQuestions() {
+    showConfirm('Standardfragen laden',
+      'Die mitgelieferten Standardfragen laden? Der im Browser gespeicherte eigene Stand wird dabei gelöscht.',
+      () => {
+        localStorage.removeItem(STORAGE_KEY);
+        loadDefaultQuestions();
+        showToast('Standardfragen geladen.');
+      });
+  }
+
   function updateQuestionsStatus() {
     const count = state.questions.length;
+    const sourceText = {
+      saved: ' (eigener, im Browser gespeicherter Stand)',
+      default: ' (Standardfragen)',
+      file: ' (aus Datei, im Editor speichern, um sie zu behalten)'
+    }[state.questionSource] || '';
+    if (dom.restoreDefaultsBtn) {
+      dom.restoreDefaultsBtn.disabled = state.questionSource === 'default';
+    }
     if (count > 0) {
-      dom.questionsStatus.textContent = `✔ ${count} Fragen geladen`;
+      dom.questionsStatus.textContent = `✔ ${count} Fragen geladen${sourceText}`;
       dom.questionsStatus.style.color = '#22C55E';
       dom.startGameBtn.disabled = false;
       dom.openEditorBtn.disabled = false;
@@ -181,7 +238,7 @@
       row.className = 'team-input-row';
       row.innerHTML = `
         <span class="team-label">Name:</span>
-        <input type="text" class="team-name-input" data-index="${i}" value="${state.teams[i].name}">
+        <input type="text" class="team-name-input" data-index="${i}" value="${escapeHtml(state.teams[i].name)}">
       `;
       const input = row.querySelector('input');
       input.addEventListener('input', (e) => {
@@ -252,6 +309,9 @@
     dom.decayProgressBarContainer.style.display = state.enablePointDecay ? 'block' : 'none';
     dom.decayPauseBtn.style.display = state.enablePointDecay ? 'inline-flex' : 'none';
     dom.decayPauseBtn.textContent = state.decayPaused ? 'Fortsetzen' : 'Pause';
+
+    // Weitergeben nur, solange die Frage noch nicht fertig aufgedeckt ist
+    dom.passTurnBtn.disabled = isQuestionFinished();
   }
 
   function renderGameTeams() {
@@ -339,12 +399,23 @@
       }
       state.nextPoints = state.baseNextPoints;
       passTurn();
-      return;
     }
 
     autoRevealIfDone();
-    startDecayTimer();
+
+    // Ist die Frage fertig aufgedeckt, läuft kein Punkteverfall mehr.
+    if (isQuestionFinished()) {
+      stopDecayTimer();
+    } else {
+      startDecayTimer();
+    }
     renderGameUI();
+  }
+
+  function isQuestionFinished() {
+    const q = state.currentQuestion;
+    if (!q || !q.Answers) return true;
+    return q.Answers.every(a => a.Revealed);
   }
 
   function autoRevealIfDone() {
@@ -359,6 +430,7 @@
   }
 
   function passTurn() {
+    if (!state.currentQuestion) return;
     stopDecayTimer();
     bankCurrentTeamScore();
 
@@ -482,21 +554,24 @@
     renderEditorDetail();
   }
 
-  function renderEditorQuestionList() {
-    dom.editorQuestionsList.innerHTML = '';
-    const filterSelected = state.editorFilterSelected;
+  function getVisibleEditorQuestions() {
     const query = state.editorSearchQuery.toLowerCase().trim();
-
-    let visibleQuestions = state.questions;
-    if (filterSelected) {
-      visibleQuestions = visibleQuestions.filter(q => q.Selected !== false);
+    let visible = state.questions;
+    if (state.editorFilterSelected) {
+      visible = visible.filter(q => q.Selected !== false);
     }
     if (query) {
-      visibleQuestions = visibleQuestions.filter(q => (q.Text || '').toLowerCase().includes(query));
+      visible = visible.filter(q => (q.Text || '').toLowerCase().includes(query));
     }
+    return visible;
+  }
+
+  function renderEditorQuestionList() {
+    dom.editorQuestionsList.innerHTML = '';
+
+    const visibleQuestions = getVisibleEditorQuestions();
 
     visibleQuestions.forEach((q) => {
-      const realIndex = state.questions.indexOf(q);
       const isSelected = (state.selectedEditorQuestion === q);
 
       const item = document.createElement('div');
@@ -527,24 +602,27 @@
       // Move Up
       item.querySelector('.q-up-btn').addEventListener('click', (e) => {
         e.stopPropagation();
-        moveQuestion(realIndex, -1);
+        moveQuestion(q, -1);
       });
 
       // Move Down
       item.querySelector('.q-down-btn').addEventListener('click', (e) => {
         e.stopPropagation();
-        moveQuestion(realIndex, 1);
+        moveQuestion(q, 1);
       });
 
       // Delete
       item.querySelector('.q-delete-btn').addEventListener('click', (e) => {
         e.stopPropagation();
         showConfirm('Löschen bestätigen', 'Diese Frage wirklich löschen?', () => {
-          state.questions.splice(realIndex, 1);
+          const idx = state.questions.indexOf(q);
+          if (idx < 0) return;
+          state.questions.splice(idx, 1);
           if (state.selectedEditorQuestion === q) {
-            state.selectedEditorQuestion = state.questions[Math.min(realIndex, state.questions.length - 1)] || null;
+            state.selectedEditorQuestion = state.questions[Math.min(idx, state.questions.length - 1)] || null;
           }
           renderEditor();
+          updateQuestionsStatus();
         });
       });
 
@@ -552,12 +630,16 @@
     });
   }
 
-  function moveQuestion(index, delta) {
-    const newIndex = index + delta;
-    if (newIndex < 0 || newIndex >= state.questions.length) return;
-    const temp = state.questions[index];
-    state.questions[index] = state.questions[newIndex];
-    state.questions[newIndex] = temp;
+  // Tauscht die Frage mit ihrem sichtbaren Nachbarn (berücksichtigt Filter und Suche).
+  function moveQuestion(q, delta) {
+    const visible = getVisibleEditorQuestions();
+    const visIndex = visible.indexOf(q);
+    const neighbour = visible[visIndex + delta];
+    if (visIndex < 0 || !neighbour) return;
+    const i = state.questions.indexOf(q);
+    const j = state.questions.indexOf(neighbour);
+    state.questions[i] = neighbour;
+    state.questions[j] = q;
     renderEditorQuestionList();
   }
 
@@ -642,7 +724,8 @@
 
   function saveQuestionsToStorage() {
     try {
-      localStorage.setItem('riskierwas_questions', JSON.stringify(state.questions));
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state.questions));
+      state.questionSource = 'saved';
       showToast('Fragen erfolgreich im Browser gespeichert!');
       updateQuestionsStatus();
     } catch (e) {
@@ -737,7 +820,8 @@
         try {
           const parsed = JSON.parse(event.target.result);
           if (Array.isArray(parsed)) {
-            state.questions = parsed;
+            state.questions = normalizeQuestions(parsed);
+            state.questionSource = 'file';
             updateQuestionsStatus();
             showToast(`Es wurden ${parsed.length} Fragen geladen!`);
           } else {
@@ -748,10 +832,18 @@
         }
       };
       reader.readAsText(file);
+      // Zurücksetzen, damit dieselbe Datei erneut geladen werden kann
+      e.target.value = '';
     });
 
+    if (dom.restoreDefaultsBtn) {
+      dom.restoreDefaultsBtn.addEventListener('click', restoreDefaultQuestions);
+    }
+
     // Game View
-    dom.passTurnBtn.addEventListener('click', passTurn);
+    dom.passTurnBtn.addEventListener('click', () => {
+      if (!isQuestionFinished()) passTurn();
+    });
     dom.nextQuestionBtn.addEventListener('click', nextQuestion);
     dom.backToStartBtn.addEventListener('click', () => {
       stopDecayTimer();

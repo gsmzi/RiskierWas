@@ -45,15 +45,21 @@ dotnet publish -c Release -r win-x64 --self-contained true -p:PublishSingleFile=
 ```json
 [
   {
-    "text": "Fragetext",
-    "selected": true,
-    "answers": [
-      { "text": "Antwort A", "correct": true, "comment": "optional" },
-      { "text": "Antwort B", "correct": false, "comment": "optional" }
+    "Text": "Fragetext",
+    "Selected": true,
+    "Answers": [
+      { "Text": "Antwort A", "Correct": true, "Comment": "optional" },
+      { "Text": "Antwort B", "Correct": false, "Comment": null }
     ]
   }
 ]
 ```
+Beide Versionen lesen die Schlüssel auch kleingeschrieben (`text`, `answers`, …); gespeichert wird in der obigen Schreibweise.
+
+**Wo werden Fragen gespeichert?**
+- Desktop: „Speichern“ im Editor legt einen eigenen Stand im Benutzerordner an (Windows: `%APPDATA%\RiskierWas\questions.json`, macOS/Linux: `~/.config/RiskierWas/questions.json`). Dieser hat beim Start Vorrang vor den mitgelieferten Fragen in `Data/questions.json`.
+- Browser: „Speichern“ sichert im Speicher des jeweiligen Browsers.
+- In beiden Versionen setzt „Standardfragen wiederherstellen“ auf die mitgelieferten Fragen zurück.
 
 ---
 

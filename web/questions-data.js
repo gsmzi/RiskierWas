@@ -1,6 +1,6 @@
 window.DEFAULT_QUESTIONS = [
   {
-    "Text": "Welche Erfindungen kannte Otto Graf von Bismarck (gestorben 1897)?",
+    "Text": "Welche Erfindungen kannte Otto Graf von Bismarck (gestorben 1898)?",
     "Selected": true,
     "Answers": [
       {
@@ -14,7 +14,7 @@ window.DEFAULT_QUESTIONS = [
         "Comment": null
       },
       {
-        "Text": "Dreifarbdurck",
+        "Text": "Dreifarbdruck",
         "Correct": true,
         "Comment": null
       },
@@ -14189,4 +14189,4 @@ window.DEFAULT_QUESTIONS = [
       }
     ]
   }
-];
+];

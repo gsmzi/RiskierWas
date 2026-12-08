@@ -35,11 +35,28 @@ namespace RiskierWas.ViewModels
                 if (_currentQuestion == value) return;
                 _currentQuestion = value;
                 OnPropertyChanged(nameof(CurrentQuestion));
+                OnPropertyChanged(nameof(IsQuestionFinished));
                 OnPropertyChanged(nameof(InfoLine));
                 OnPropertyChanged(nameof(RemainingCorrectCount));
                 OnPropertyChanged(nameof(RemainingWrongCount));
             }
         }
+
+        private ObservableCollection<Answer> _currentAnswers = new();
+        /// <summary>
+        /// Antworten der aktuellen Frage für dieses Spiel: gemischte Kopien,
+        /// damit Aufdecken und Mischen die Fragenliste selbst nicht verändern.
+        /// </summary>
+        public ObservableCollection<Answer> CurrentAnswers
+        {
+            get => _currentAnswers;
+            private set { _currentAnswers = value; OnPropertyChanged(nameof(CurrentAnswers)); }
+        }
+
+        /// <summary>
+        /// true, sobald alle Antworten der aktuellen Frage aufgedeckt sind.
+        /// </summary>
+        public bool IsQuestionFinished => CurrentQuestion == null || CurrentAnswers.All(a => a.Revealed);
 
         public ObservableCollection<Team> Teams => _main.Teams;
         public Team? CurrentTeam => (_main.Teams != null && _main.CurrentTeamIndex >= 0 && _main.CurrentTeamIndex < _main.Teams.Count) ? _main.Teams[_main.CurrentTeamIndex] : null;
@@ -55,17 +72,17 @@ namespace RiskierWas.ViewModels
             set { if (_nextPoints != value) { _nextPoints = value; OnPropertyChanged(nameof(NextPoints)); OnPropertyChanged(nameof(InfoLine)); } }
         }
 
-        public int RemainingCorrectCount => CurrentQuestion?.Answers.Count(a => a.Correct && !a.Revealed) ?? 0;
-        public int RemainingWrongCount => CurrentQuestion?.Answers.Count(a => !a.Correct && !a.Revealed) ?? 0;
+        public int RemainingCorrectCount => CurrentAnswers.Count(a => a.Correct && !a.Revealed);
+        public int RemainingWrongCount => CurrentAnswers.Count(a => !a.Correct && !a.Revealed);
 
         public string InfoLine
         {
             get
             {
                 if (CurrentQuestion == null) return string.Empty;
-                int correctTotal = CurrentQuestion.Answers.Count(a => a.Correct);
-                int revealedCorrect = CurrentQuestion.Answers.Count(a => a.Correct && a.Revealed);
-                int revealedWrong = CurrentQuestion.Answers.Count(a => !a.Correct && a.Revealed);
+                int correctTotal = CurrentAnswers.Count(a => a.Correct);
+                int revealedCorrect = CurrentAnswers.Count(a => a.Correct && a.Revealed);
+                int revealedWrong = CurrentAnswers.Count(a => !a.Correct && a.Revealed);
                 return $"Richtig {revealedCorrect}/{correctTotal} | Falsch {revealedWrong} | Runde: {CurrentRoundPoints} | Aktuelle Antwort wert: {NextPoints}";
             }
         }
@@ -148,7 +165,7 @@ namespace RiskierWas.ViewModels
 
             RevealAnswerCommand = new RelayCommand(RevealAnswer, _ => CurrentQuestion != null);
             NextQuestionCommand = new RelayCommand(_ => NextQuestion());
-            PassTurnCommand = new RelayCommand(_ => PassTurn(), _ => CurrentQuestion != null);
+            PassTurnCommand = new RelayCommand(_ => PassTurn(), _ => !IsQuestionFinished);
             BackToStartCommand = new RelayCommand(_ => BackToStart());
             ToggleDecayPauseCommand = new RelayCommand(_ => ToggleDecayPause());
             IncreaseFontScaleCommand = new RelayCommand(_ => ChangeFontScale(FontScaleStep), _ => FontScale < MaxFontScale);
@@ -237,21 +254,28 @@ namespace RiskierWas.ViewModels
                 PassTurn();
             }
 
+            AutoRevealIfDone();
             OnPropertyChanged(nameof(InfoLine));
             OnPropertyChanged(nameof(RemainingCorrectCount));
             OnPropertyChanged(nameof(RemainingWrongCount));
-            AutoRevealIfDone();
-            StartDecayTimer();
+            OnPropertyChanged(nameof(IsQuestionFinished));
+            PassTurnCommand.RaiseCanExecuteChanged();
+
+            // Ist die Frage fertig aufgedeckt, läuft kein Punkteverfall mehr.
+            if (IsQuestionFinished)
+                StopDecayTimer();
+            else
+                StartDecayTimer();
         }
 
         private void AutoRevealIfDone()
         {
             if (CurrentQuestion == null) return;
-            bool noCorrectLeft = CurrentQuestion.Answers.All(a => !a.Correct || a.Revealed);
-            bool noWrongLeft = CurrentQuestion.Answers.All(a => a.Correct || a.Revealed);
+            bool noCorrectLeft = CurrentAnswers.All(a => !a.Correct || a.Revealed);
+            bool noWrongLeft = CurrentAnswers.All(a => a.Correct || a.Revealed);
             if (noCorrectLeft || noWrongLeft)
             {
-                foreach (var a in CurrentQuestion.Answers)
+                foreach (var a in CurrentAnswers)
                     a.Revealed = true;
             }
         }
@@ -282,6 +306,7 @@ namespace RiskierWas.ViewModels
         private void BackToStart()
         {
             StopDecayTimer();
+            UnsubscribeTeamEvents();
             _main.NavigateToStart();
         }
 
@@ -301,24 +326,34 @@ namespace RiskierWas.ViewModels
 
             if (selected.Count == 0)
             {
+                CurrentAnswers = new ObservableCollection<Answer>();
                 CurrentQuestion = null;
+                PassTurnCommand?.RaiseCanExecuteChanged();
                 return;
             }
 
             _questionIndex = (_questionIndex + 1) % selected.Count;
-            CurrentQuestion = selected[_questionIndex];
+            var question = selected[_questionIndex];
 
-            if (CurrentQuestion != null)
-            {
-                var shuffled = CurrentQuestion.Answers.OrderBy(_ => _rng.Next()).ToList();
-                CurrentQuestion.Answers = new ObservableCollection<Answer>(shuffled);
-            }
+            // Antworten kopieren (nicht aufgedeckt) und mischen. Die Frage in der
+            // Fragenliste bleibt unverändert, so dass sie in einem späteren Spiel
+            // wieder verdeckt erscheint und der Editor die Reihenfolge behält.
+            var shuffled = question.Answers
+                .Select(a => new Answer { Text = a.Text, Correct = a.Correct, Comment = a.Comment, Revealed = false })
+                .OrderBy(_ => _rng.Next())
+                .ToList();
+            CurrentAnswers = new ObservableCollection<Answer>(shuffled);
+            CurrentQuestion = question;
 
             // Neue Frage -> Einsatz zurücksetzen
             _baseNextPoints = 50;
             NextPoints = _baseNextPoints;
             OnPropertyChanged(nameof(CurrentRoundPoints));
             OnPropertyChanged(nameof(InfoLine));
+            OnPropertyChanged(nameof(RemainingCorrectCount));
+            OnPropertyChanged(nameof(RemainingWrongCount));
+            OnPropertyChanged(nameof(IsQuestionFinished));
+            PassTurnCommand?.RaiseCanExecuteChanged();
             StartDecayTimer();
         }
 
@@ -341,14 +376,25 @@ namespace RiskierWas.ViewModels
             {
                 t.PropertyChanged += OnTeamPropertyChanged;
             }
-            if (_main.Teams is INotifyCollectionChanged ncc)
+            _main.Teams.CollectionChanged += OnTeamsCollectionChanged;
+        }
+
+        /// <summary>
+        /// Meldet dieses Spiel von den Teams ab, damit beendete Spiele nicht im Speicher bleiben.
+        /// </summary>
+        private void UnsubscribeTeamEvents()
+        {
+            foreach (var t in _main.Teams)
             {
-                ncc.CollectionChanged += (s, e) =>
-                {
-                    if (e.NewItems != null) foreach (Team t in e.NewItems) t.PropertyChanged += OnTeamPropertyChanged;
-                    if (e.OldItems != null) foreach (Team t in e.OldItems) t.PropertyChanged -= OnTeamPropertyChanged;
-                };
+                t.PropertyChanged -= OnTeamPropertyChanged;
             }
+            _main.Teams.CollectionChanged -= OnTeamsCollectionChanged;
+        }
+
+        private void OnTeamsCollectionChanged(object? sender, NotifyCollectionChangedEventArgs e)
+        {
+            if (e.NewItems != null) foreach (Team t in e.NewItems) t.PropertyChanged += OnTeamPropertyChanged;
+            if (e.OldItems != null) foreach (Team t in e.OldItems) t.PropertyChanged -= OnTeamPropertyChanged;
         }
 
         private void OnTeamPropertyChanged(object? sender, PropertyChangedEventArgs e)
